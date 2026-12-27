@@ -131,52 +131,28 @@
       </div>
     </section>
 
-    <!-- ==================== TAB 02: DAILY 3-TRACK BRIEFING ==================== -->
+    <!-- ==================== TAB 02: DAILY 3-TRACK BRIEFING (3-COLUMN FULL-WIDTH) ==================== -->
     <section id="tab-daily" class="tab-view">
-      <div class="daily-grid">
-        <!-- Left: Date Archive Sidebar -->
-        <aside class="card daily-sidebar">
-          <div class="card-head">
-            <h2>브리핑 아카이브</h2>
-          </div>
-          <div id="dailySummaryBox" class="daily-meta-box"></div>
-          <div class="date-list" id="dailyDateList"></div>
-        </aside>
-
-        <!-- Center: 3-Track Briefing -->
-        <div class="daily-main">
-          <div class="card daily-header-card">
-            <div class="daily-head-top">
-              <div>
-                <span class="eyebrow" id="dailyDateEyebrow">DAILY INTELLIGENCE</span>
-                <h2 id="dailyMainHeading">데일리 수출 인텔리전스 브리핑</h2>
-              </div>
-              <div class="daily-head-actions">
-                <button id="copyDailyMdBtn" class="btn-outline btn-sm" type="button">📋 브리핑 요약 복사</button>
-              </div>
-            </div>
-            <p id="dailyExecSummary" class="exec-summary"></p>
-
-            <div class="track-filter-bar" id="trackFilterBar">
-              <button class="chip active" data-track="ALL" type="button">전체 트랙</button>
-              <button class="chip" data-track="A" type="button">✈️ Track A · 우리기종/직접수요</button>
-              <button class="chip" data-track="B" type="button">⚔️ Track B · 경쟁기종/판도</button>
-              <button class="chip" data-track="C" type="button">🤝 Track C · VIP/G2G 외교</button>
-            </div>
-          </div>
-
-          <div id="dailyTracksContainer" class="tracks-stack"></div>
+      <!-- Slim 1-Row Top Command Bar -->
+      <div class="toolbar-card daily-topbar">
+        <div class="daily-topbar-left">
+          <select id="dailyDateSelect" class="select-input select-date"></select>
+          <span id="dailyEnginePill" class="badge badge-plat">OSINT 엔진</span>
+          <span id="dailyScanStat" class="muted small-note"></span>
         </div>
 
-        <!-- Right: Linked Target Countries Today -->
-        <aside class="card daily-linked-card">
-          <div class="card-head">
-            <h2>오늘 언급된 타겟국</h2>
-          </div>
-          <p class="muted small-note">카드를 클릭하면 세계지도에서 해당 국가의 노후 기단과 예산을 바로 확인합니다.</p>
-          <div id="dailyLinkedCountries" class="linked-countries-list"></div>
-        </aside>
+        <div class="daily-topbar-countries">
+          <span class="toolbar-label">오늘 타겟국</span>
+          <div id="dailyLinkedCountries" class="country-pill-strip"></div>
+        </div>
+
+        <div class="daily-topbar-actions">
+          <button id="copyDailyMdBtn" class="btn-outline btn-sm" type="button">📋 브리핑 복사</button>
+        </div>
       </div>
+
+      <!-- Full-Width 3-Column Simultaneous Board: Track A | Track B | Track C -->
+      <div id="dailyTracksContainer" class="tracks-board-3col"></div>
     </section>
 
     <!-- ==================== TAB 03: VIP · G2G & AIRSHOW TRACKER ==================== -->

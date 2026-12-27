@@ -1,15 +1,15 @@
 {
-  "updated_at": "2026-12-27T02:50:14.458Z",
+  "updated_at": "2026-12-27T03:10:13.816Z",
   "latest_date": "2026-12-27",
   "total_days": 1,
   "dates": [
     {
       "date": "2026-12-27",
       "ai_mode": "rule-engine",
-      "track_a": 8,
-      "track_b": 8,
-      "track_c": 8,
-      "headline": "韓·페루, FTA 현대화 추진…\"FA-50 전투기 수출 발판\" - 한국경제"
+      "track_a": 5,
+      "track_b": 5,
+      "track_c": 5,
+      "headline": "韓·페루, FTA 현대화 추진…\"FA-50 전투기 수출 발판\""
     }
   ]
 }

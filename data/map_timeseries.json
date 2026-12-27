@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:50:14.460Z",
+  "updated_at": "2026-12-27T03:10:13.817Z",
   "snapshots": [
     {
       "label": "기준 베이스라인 (노후기단)",
@@ -11,35 +11,23 @@
           "news_heat": 0,
           "budget_growth": 21
         },
-        "USA": {
-          "opportunity": 75,
-          "aging": 99,
-          "news_heat": 0,
-          "budget_growth": 17
-        },
-        "POL": {
-          "opportunity": 81,
-          "aging": 83,
-          "news_heat": 0,
-          "budget_growth": 111
-        },
         "PER": {
           "opportunity": 67,
           "aging": 86,
           "news_heat": 0,
           "budget_growth": 0
         },
-        "IDN": {
-          "opportunity": 60,
-          "aging": 78,
+        "USA": {
+          "opportunity": 73,
+          "aging": 99,
           "news_heat": 0,
-          "budget_growth": 40
+          "budget_growth": 17
         },
-        "EGY": {
-          "opportunity": 61,
-          "aging": 86,
+        "POL": {
+          "opportunity": 71,
+          "aging": 83,
           "news_heat": 0,
-          "budget_growth": 0
+          "budget_growth": 111
         },
         "ESP": {
           "opportunity": 66,
@@ -58,6 +46,12 @@
           "aging": 62,
           "news_heat": 0,
           "budget_growth": 15
+        },
+        "IDN": {
+          "opportunity": 61,
+          "aging": 78,
+          "news_heat": 0,
+          "budget_growth": 40
         },
         "MAR": {
           "opportunity": 61,
@@ -143,6 +137,12 @@
           "news_heat": 0,
           "budget_growth": 32
         },
+        "EGY": {
+          "opportunity": 50,
+          "aging": 86,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
         "CAN": {
           "opportunity": 50,
           "aging": 69,
@@ -221,12 +221,6 @@
           "news_heat": 0,
           "budget_growth": 17
         },
-        "TUR": {
-          "opportunity": 27,
-          "aging": 15,
-          "news_heat": 0,
-          "budget_growth": 55
-        },
         "ZAF": {
           "opportunity": 37,
           "aging": 68,
@@ -257,6 +251,12 @@
           "news_heat": 0,
           "budget_growth": 0
         },
+        "TUR": {
+          "opportunity": 28,
+          "aging": 15,
+          "news_heat": 0,
+          "budget_growth": 55
+        },
         "NZL": {
           "opportunity": 27,
           "aging": 43,
@@ -275,35 +275,23 @@
           "news_heat": 100,
           "budget_growth": 21
         },
-        "USA": {
-          "opportunity": 100,
-          "aging": 99,
-          "news_heat": 100,
-          "budget_growth": 17
-        },
-        "POL": {
-          "opportunity": 86,
-          "aging": 83,
-          "news_heat": 42,
-          "budget_growth": 111
-        },
         "PER": {
           "opportunity": 86,
           "aging": 86,
           "news_heat": 100,
           "budget_growth": 0
         },
-        "IDN": {
-          "opportunity": 67,
-          "aging": 78,
+        "USA": {
+          "opportunity": 80,
+          "aging": 99,
           "news_heat": 56,
-          "budget_growth": 40
+          "budget_growth": 17
         },
-        "EGY": {
-          "opportunity": 66,
-          "aging": 86,
-          "news_heat": 42,
-          "budget_growth": 0
+        "POL": {
+          "opportunity": 71,
+          "aging": 83,
+          "news_heat": 0,
+          "budget_growth": 111
         },
         "ESP": {
           "opportunity": 66,
@@ -322,6 +310,12 @@
           "aging": 62,
           "news_heat": 42,
           "budget_growth": 15
+        },
+        "IDN": {
+          "opportunity": 61,
+          "aging": 78,
+          "news_heat": 0,
+          "budget_growth": 40
         },
         "MAR": {
           "opportunity": 61,
@@ -407,6 +401,12 @@
           "news_heat": 0,
           "budget_growth": 32
         },
+        "EGY": {
+          "opportunity": 50,
+          "aging": 86,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
         "CAN": {
           "opportunity": 50,
           "aging": 69,
@@ -485,12 +485,6 @@
           "news_heat": 0,
           "budget_growth": 17
         },
-        "TUR": {
-          "opportunity": 38,
-          "aging": 15,
-          "news_heat": 84,
-          "budget_growth": 55
-        },
         "ZAF": {
           "opportunity": 37,
           "aging": 68,
@@ -521,6 +515,12 @@
           "news_heat": 0,
           "budget_growth": 0
         },
+        "TUR": {
+          "opportunity": 28,
+          "aging": 15,
+          "news_heat": 0,
+          "budget_growth": 55
+        },
         "NZL": {
           "opportunity": 27,
           "aging": 43,
@@ -541,31 +541,7 @@
       ],
       "vip_count": 2,
       "kr_vip": 2,
-      "latest_title": "사우디 국방장관, 중국서 국왕 친서 전달·항행의 자유 협력 확인 - 글로벌이코노믹"
-    },
-    {
-      "iso3": "USA",
-      "name": "미국",
-      "continent": "North America",
-      "coords": [
-        -98.58,
-        39.83
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "latest_title": "한미 국방장관, 15일 미국서 회담…전작권 전환 해법 논의 주목(종합) - 연합뉴스"
-    },
-    {
-      "iso3": "POL",
-      "name": "폴란드",
-      "continent": "Europe",
-      "coords": [
-        19.14,
-        51.92
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "latest_title": "이 대통령, 伊·폴란드 정상과 약식회담…\"협력 확대\" - 연합뉴스"
+      "latest_title": "사우디 국방장관, 중국서 국왕 친서 전달·항행의 자유 협력 확인"
     },
     {
       "iso3": "PER",
@@ -577,19 +553,7 @@
       ],
       "vip_count": 2,
       "kr_vip": 2,
-      "latest_title": "이 대통령, 미·페루 순방 마치고 귀국……공항엔 한준호 대신 행안차관 참석 - 연합뉴스TV"
-    },
-    {
-      "iso3": "EGY",
-      "name": "이집트",
-      "continent": "MENA",
-      "coords": [
-        30.8,
-        26.82
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "latest_title": "李 대통령 \"한-이집트 CEPA 협상 시작…국방·방산 협력 강화\"(종합) - 더팩트"
+      "latest_title": "이 대통령, 미·페루 순방 마치고 귀국……공항엔 한준호 대신 행안차관 참석"
     },
     {
       "iso3": "ARE",
@@ -601,7 +565,7 @@
       ],
       "vip_count": 1,
       "kr_vip": 1,
-      "latest_title": "(뉴스 번역) 이스라엘 총리, UAE 대통령과 통화...\"양국 관계 심화할 것\"-Xinhua - 신화망"
+      "latest_title": "(뉴스 번역) 이스라엘 총리, UAE 대통령과 통화...\"양국 관계 심화할 것\"-Xinhua"
     }
   ],
   "competitor_pins": [
@@ -617,7 +581,7 @@
       "competitors": [
         "F-35A"
       ],
-      "latest_title": "Saudi Arabia Clears Last Hurdle Before Lockheed F-35 Contract Talks: Report - The Defense Post"
+      "latest_title": "Saudi Arabia Clears Last Hurdle Before Lockheed F-35 Contract Talks: Report"
     },
     {
       "iso3": "USA",
@@ -659,21 +623,7 @@
       "competitors": [
         "Gripen"
       ],
-      "latest_title": "Czech Republic Buys $61M in IRIS-T Missiles to Replace Gripen Sidewinders - The Defense Post"
-    },
-    {
-      "iso3": "TUR",
-      "name": "튀르키예",
-      "continent": "Europe",
-      "coords": [
-        35.24,
-        38.96
-      ],
-      "comp_count": 2,
-      "competitors": [
-        "KAAN"
-      ],
-      "latest_title": "President Erdogan hails Türkiye's KAAN fighter jet as it takes to skies - TRT World"
+      "latest_title": "Czech Republic Buys $61M in IRIS-T Missiles to Replace Gripen Sidewinders"
     }
   ]
 }

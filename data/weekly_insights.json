@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-27T02:50:14.460Z",
+  "updated_at": "2026-12-27T03:10:13.818Z",
   "continents": [
     {
       "continent": "North America",
       "countries": 2,
       "legacy_aircraft": 500,
       "total_budget_b": 991.9,
-      "signals": 4,
-      "avg_opp": 75
+      "signals": 1,
+      "avg_opp": 65
     },
     {
       "continent": "APAC",
       "countries": 7,
       "legacy_aircraft": 851,
       "total_budget_b": 138.7,
-      "signals": 4,
+      "signals": 3,
       "avg_opp": 57
     },
     {
@@ -30,16 +30,16 @@
       "countries": 9,
       "legacy_aircraft": 1085,
       "total_budget_b": 154,
-      "signals": 6,
-      "avg_opp": 54
+      "signals": 5,
+      "avg_opp": 53
     },
     {
       "continent": "Europe",
       "countries": 11,
       "legacy_aircraft": 488,
       "total_budget_b": 163.1,
-      "signals": 4,
-      "avg_opp": 52
+      "signals": 1,
+      "avg_opp": 50
     },
     {
       "continent": "Africa",
@@ -117,41 +117,6 @@
   },
   "competitor_board": [
     {
-      "name": "F-35A",
-      "mentions": 3,
-      "countries": [
-        "미국",
-        "사우디아라비아"
-      ],
-      "kai_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "items": [
-        {
-          "title": "Singapore’s first F-35B fighter jet rolled out at Lockheed Martin plant",
-          "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
-          "country": "미국",
-          "date": "2026-12-27",
-          "implication": "[경쟁기종 F-35A · 위협·파생기회 혼재] 미국 시장 동향 — 5세대 하이엔드 슬롯 잠식 위협이 있으나, F-35 전환훈련기(FA-50) 및 저비용 4.5세대 워크호스(KF-21) 보완 수요 파생 가능"
-        },
-        {
-          "title": "Saudi Arabia Clears Last Hurdle Before Lockheed F-35 Contract Talks: Report - The Defense Post",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pa1pIVmxXNUFQNlktdHpILWlYcHd0NG1sdThqS00zcXZhTDNrWU1oMkNQUUoyODZhbzd4Z3RyWFY5OTRJaW1TR3JKOUlvNWZRMU45Ukk3amZYbXlfSk9LWGlsNUZGV21lcGh5d3p4NlFoamU1LVduaQ?oc=5",
-          "country": "사우디아라비아",
-          "date": "2026-12-27",
-          "implication": "[경쟁기종 F-35A · 위협·파생기회 혼재] 사우디아라비아 시장 동향 — 5세대 하이엔드 슬롯 잠식 위협이 있으나, F-35 전환훈련기(FA-50) 및 저비용 4.5세대 워크호스(KF-21) 보완 수요 파생 가능"
-        },
-        {
-          "title": "Belgium delays purchase of 11 more F-35 jets following coalition collapse",
-          "url": "https://www.airforce-technology.com/news/belgium-f35-jets-delay/",
-          "country": "글로벌",
-          "date": "2026-12-27",
-          "implication": "[경쟁기종 F-35A · 위협·파생기회 혼재] 글로벌 시장 동향 — 5세대 하이엔드 슬롯 잠식 위협이 있으나, F-35 전환훈련기(FA-50) 및 저비용 4.5세대 워크호스(KF-21) 보완 수요 파생 가능"
-        }
-      ]
-    },
-    {
       "name": "Gripen",
       "mentions": 2,
       "countries": [
@@ -168,40 +133,42 @@
           "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
           "country": "브라질",
           "date": "2026-12-27",
-          "implication": "[경쟁기종 Gripen · 위협] 브라질 시장 동향 — 필리핀·콜롬비아·페루·태국 등 중저가 다목적전투기 시장의 핵심 경쟁기종"
+          "implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요"
         },
         {
-          "title": "Czech Republic Buys $61M in IRIS-T Missiles to Replace Gripen Sidewinders - The Defense Post",
+          "title": "Czech Republic Buys $61M in IRIS-T Missiles to Replace Gripen Sidewinders",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
           "country": "체코",
           "date": "2026-12-27",
-          "implication": "[경쟁기종 Gripen · 위협] 체코 시장 동향 — 필리핀·콜롬비아·페루·태국 등 중저가 다목적전투기 시장의 핵심 경쟁기종"
+          "implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요"
         }
       ]
     },
     {
-      "name": "KAAN",
+      "name": "F-35A",
       "mentions": 2,
       "countries": [
-        "튀르키예"
+        "미국",
+        "사우디아라비아"
       ],
       "kai_platforms": [
-        "KF-21"
+        "KF-21",
+        "FA-50"
       ],
       "items": [
         {
-          "title": "President Erdogan hails Türkiye's KAAN fighter jet as it takes to skies - TRT World",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5",
-          "country": "튀르키예",
+          "title": "Singapore’s first F-35B fighter jet rolled out at Lockheed Martin plant",
+          "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
+          "country": "미국",
           "date": "2026-12-27",
-          "implication": "[경쟁기종 KAAN · 직접위협] 튀르키예 시장 동향 — 튀르키예 차세대 전투기 — 사우디·인니·이슬람권 공동개발 파트너십에서 KF-21 직접 경쟁"
+          "implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검"
         },
         {
-          "title": "The homegrown technology behind Türkiye’s KAAN fighter jet - Hürriyet Daily News",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQjh2Z05ZWm5hQmk2YjdDa1Y4R3NhVnY2alNUZ0F2ZzBJZmlHcFdweEtIN25xY1hxYnpGRzVYeGNCeVVWM2NSam1sOUMyRm0xYmhHeWs0VGNfdnh2OEVDMk04SGM5T0NBTDJzOE03eVhHbTNNdFRXVF9WUHV3cFJYakNMQ0kzVWlFVDFHSUNwQkMzcDhmdHh4MDVhbUtJMUE?oc=5",
-          "country": "튀르키예",
+          "title": "Saudi Arabia Clears Last Hurdle Before Lockheed F-35 Contract Talks: Report",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pa1pIVmxXNUFQNlktdHpILWlYcHd0NG1sdThqS00zcXZhTDNrWU1oMkNQUUoyODZhbzd4Z3RyWFY5OTRJaW1TR3JKOUlvNWZRMU45Ukk3amZYbXlfSk9LWGlsNUZGV21lcGh5d3p4NlFoamU1LVduaQ?oc=5",
+          "country": "사우디아라비아",
           "date": "2026-12-27",
-          "implication": "[경쟁기종 KAAN · 직접위협] 튀르키예 시장 동향 — 튀르키예 차세대 전투기 — 사우디·인니·이슬람권 공동개발 파트너십에서 KF-21 직접 경쟁"
+          "implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검"
         }
       ]
     },
@@ -214,11 +181,11 @@
       ],
       "items": [
         {
-          "title": "Airbus Offers Eurofighter Typhoon to Replace Portugal’s Aging F-16 Fleet - The Defense Post",
+          "title": "Airbus Offers Eurofighter Typhoon to Replace Portugal’s Aging F-16 Fleet",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1hCTEZGTXRhVGxTVnc4QUtac1RQcGpIaEZKRXBJenJwb3dieXd4Ykt1ZU5uWkJRTFEtSy01V2trY2JqVnRYUHRYT04xYWxOSVU2akx3MkRHdHdpenNNQ2xYWjFDd1dJdERPbzRWQktEOVJxQkMwc0NZZEVOYXRxbHMwMlBaMFZ1NnRnRFc5d2x1X21hNnFfR0JvZGFkQloyTHQzWW1Lc1Q0QjJiYk1V?oc=5",
           "country": "글로벌",
           "date": "2026-12-27",
-          "implication": "[경쟁기종 Eurofighter · 위협] 글로벌 시장 동향 — 사우디·폴란드·중동 대형 전투기 사업 경쟁 — KF-21의 운용유지비·납기 우위 부각 필요"
+          "implication": "Eurofighter 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요"
         }
       ]
     }
@@ -244,41 +211,6 @@
       "vip_count": 2
     },
     {
-      "iso3": "USA",
-      "name_ko": "미국",
-      "continent": "North America",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50"
-      ],
-      "total_legacy_count": 400,
-      "avg_fleet_age": 42,
-      "budget_usd_b": 954.39,
-      "budget_5y_cagr": 4.2,
-      "expected_window": "2026-2031",
-      "opportunity_score": 100,
-      "vip_count": 1
-    },
-    {
-      "iso3": "POL",
-      "name_ko": "폴란드",
-      "continent": "Europe",
-      "kai_status": "기존운용국",
-      "target_platforms": [
-        "FA-50",
-        "KF-21",
-        "KUH",
-        "LAH"
-      ],
-      "total_legacy_count": 122,
-      "avg_fleet_age": 35.5,
-      "budget_usd_b": 46.76,
-      "budget_5y_cagr": 27.8,
-      "expected_window": "2026-2030",
-      "opportunity_score": 86,
-      "vip_count": 1
-    },
-    {
       "iso3": "PER",
       "name_ko": "페루",
       "continent": "Latin America",
@@ -298,9 +230,25 @@
       "vip_count": 2
     },
     {
-      "iso3": "IDN",
-      "name_ko": "인도네시아",
-      "continent": "APAC",
+      "iso3": "USA",
+      "name_ko": "미국",
+      "continent": "North America",
+      "kai_status": "유력잠재국",
+      "target_platforms": [
+        "FA-50"
+      ],
+      "total_legacy_count": 400,
+      "avg_fleet_age": 42,
+      "budget_usd_b": 954.39,
+      "budget_5y_cagr": 4.2,
+      "expected_window": "2026-2031",
+      "opportunity_score": 80,
+      "vip_count": 0
+    },
+    {
+      "iso3": "POL",
+      "name_ko": "폴란드",
+      "continent": "Europe",
       "kai_status": "기존운용국",
       "target_platforms": [
         "FA-50",
@@ -308,31 +256,13 @@
         "KUH",
         "LAH"
       ],
-      "total_legacy_count": 118,
-      "avg_fleet_age": 33.7,
-      "budget_usd_b": 15.03,
-      "budget_5y_cagr": 9.9,
-      "expected_window": "2026-2032",
-      "opportunity_score": 67,
+      "total_legacy_count": 122,
+      "avg_fleet_age": 35.5,
+      "budget_usd_b": 46.76,
+      "budget_5y_cagr": 27.8,
+      "expected_window": "2026-2030",
+      "opportunity_score": 71,
       "vip_count": 0
-    },
-    {
-      "iso3": "EGY",
-      "name_ko": "이집트",
-      "continent": "MENA",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50",
-        "LAH",
-        "KUH"
-      ],
-      "total_legacy_count": 265,
-      "avg_fleet_age": 36,
-      "budget_usd_b": 2.5,
-      "budget_5y_cagr": -11.1,
-      "expected_window": "2026-2029",
-      "opportunity_score": 66,
-      "vip_count": 1
     },
     {
       "iso3": "ESP",
@@ -387,6 +317,25 @@
       "expected_window": "2026-2031",
       "opportunity_score": 64,
       "vip_count": 1
+    },
+    {
+      "iso3": "IDN",
+      "name_ko": "인도네시아",
+      "continent": "APAC",
+      "kai_status": "기존운용국",
+      "target_platforms": [
+        "FA-50",
+        "KF-21",
+        "KUH",
+        "LAH"
+      ],
+      "total_legacy_count": 118,
+      "avg_fleet_age": 33.7,
+      "budget_usd_b": 15.03,
+      "budget_5y_cagr": 9.9,
+      "expected_window": "2026-2032",
+      "opportunity_score": 61,
+      "vip_count": 0
     },
     {
       "iso3": "MAR",
@@ -493,6 +442,23 @@
       "budget_usd_b": 10.49,
       "budget_5y_cagr": 7.9,
       "expected_window": "2027-2032",
+      "opportunity_score": 59,
+      "vip_count": 0
+    },
+    {
+      "iso3": "BRA",
+      "name_ko": "브라질",
+      "continent": "Latin America",
+      "kai_status": "전략모니터링",
+      "target_platforms": [
+        "FA-50",
+        "LAH"
+      ],
+      "total_legacy_count": 58,
+      "avg_fleet_age": 38,
+      "budget_usd_b": 23.95,
+      "budget_5y_cagr": 4.1,
+      "expected_window": "2028-2033",
       "opportunity_score": 59,
       "vip_count": 0
     }

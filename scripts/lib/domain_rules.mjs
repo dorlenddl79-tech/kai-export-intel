@@ -204,7 +204,7 @@ export function classifyArticleHeuristic(article, baselineByIso) {
   if (directPlatforms.length > 0) impactScore = Math.min(5, impactScore + 1);
   if (track === 'C' && !isDefenseAgenda) impactScore = baseline ? 3 : 2;
 
-  // 7. Polarity & KAI Strategic Implication (Korean)
+  // 7. Polarity & Ultra-Concise KAI Strategic Implication (1-line executive style!)
   let polarity = '중립';
   let kaiImplication = '';
   let fleetBridge = '';
@@ -212,41 +212,42 @@ export function classifyArticleHeuristic(article, baselineByIso) {
   const cName = baseline ? baseline.name_ko : (primaryIso || '글로벌');
   const mainFleet = baseline?.fleets?.[0];
   const fleetAge = mainFleet ? (2026 - mainFleet.delivery_year) : null;
+  const shortFleet = mainFleet
+    ? `${mainFleet.model.split('/')[0].trim()} 외 ${mainFleet.count}대(${fleetAge}년) → ${(mainFleet.replacement_kai || []).slice(0, 2).join('·')}`
+    : '';
 
   if (track === 'C') {
     polarity = hasKoreanVip ? '기회' : '주시';
-    if (!isDefenseAgenda && baseline && mainFleet) {
-      fleetBridge = `이번 회담에 항공기 언급은 없었으나, ${cName}은(는) ${mainFleet.model}(기령 약 ${fleetAge}년, ${mainFleet.count}대) 노후 기단 보유국입니다. 외교 우호 모멘텀에 맞춰 후속 장관급·실무 협의 시 ${(mainFleet.replacement_kai || []).join('·')} G2G 의제 연계 검토가 유효합니다.`;
-      kaiImplication = `${hasKoreanVip ? '한국 VIP ↔ ' : ''}${cName} 고위급 외교 접점 형성(비방산 의제). 수출기획 관점에서 G2G 후속 의제화 골든타임으로 추적 권고.`;
-    } else if (isDefenseAgenda) {
-      kaiImplication = `${hasKoreanVip ? '한-' : ''}${cName} 고위급 방산·안보 외교 접촉 포착. ${baseline ? `${baseline.target_platforms.join('/')} 공략 모멘텀과 연계 필요.` : '방산 협력 의제 후속 점검 필요.'}`;
-      if (baseline && mainFleet) {
-        fleetBridge = `${cName} 핵심 노후 기단: ${mainFleet.model} (${mainFleet.count}대, 추정 교체기 ${mainFleet.expected_window}).`;
-      }
+    if (!isDefenseAgenda) {
+      kaiImplication = hasKoreanVip
+        ? `비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회`
+        : `${cName} 외교·통상 지형 변화 — 중장기 방산 협력 여건 주시`;
+      fleetBridge = shortFleet;
     } else {
-      kaiImplication = `${cName} 고위급 외교 동향 포착 — 주요 수출 대상국 외교 지형 변화 모니터링.`;
+      kaiImplication = hasKoreanVip
+        ? `한-${cName} 방산·안보 고위급 접촉 — ${(baseline?.target_platforms || ['KAI']).slice(0, 2).join('·')} 세일즈 모멘텀`
+        : `${cName} 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검`;
+      fleetBridge = shortFleet;
     }
   } else if (track === 'B') {
     const comp = matchedCompetitors[0];
-    polarity = comp.verdict.includes('파생기회') ? '혼재(위협+기회)' : '위협';
-    kaiImplication = `[경쟁기종 ${comp.name} · ${comp.verdict}] ${cName} 시장 동향 — ${comp.note}`;
-    if (baseline && mainFleet) {
-      fleetBridge = `${cName} 타겟 기종(${baseline.target_platforms.join('·')}) · 추정 교체기 ${baseline.expected_window} 대비 경쟁 구도 점검.`;
-    }
+    polarity = comp.verdict.includes('파생기회') ? '혼재' : '위협';
+    kaiImplication = comp.verdict.includes('파생기회')
+      ? `${comp.name} 동향(${comp.verdict}) — 하이엔드 경쟁 속 전환훈련·보완수요 점검`
+      : `${comp.name} 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요`;
+    fleetBridge = shortFleet;
   } else {
     polarity = directPlatforms.length > 0 || signalType === '노후기교체·현대화' || signalType === 'RFI/RFP·LOA' ? '기회' : '중립';
-    const plats = [...inferredPlatforms].join('·') || '항공기';
+    const plats = [...inferredPlatforms].slice(0, 2).join('·') || '항공기';
     kaiImplication = directPlatforms.length > 0
-      ? `[KAI 직접 이슈] ${cName} 대상 ${plats} 관련 핵심 동향(${signalType}). 진행 경과 및 후속 수출기획 액션 점검.`
-      : `[잠재 수요 포착] ${cName}의 ${signalType} 시그널 — ${plats} 대체 수요로 연결 가능성 검토.`;
-    if (baseline && mainFleet) {
-      fleetBridge = `${cName} 보유 노후기: ${mainFleet.model} (${mainFleet.count}대, 평균기령 ${fleetAge}년, 국방비 $${baseline.budget_usd_b}B).`;
-    }
+      ? `${cName} ${plats} 핵심 진행 동향(${signalType}) — 후속 액션 점검`
+      : `${cName} ${signalType} 시그널 포착 — ${plats} 잠재 수요 연결 검토`;
+    fleetBridge = shortFleet;
   }
 
   return {
     id: `${(article.published_at || '').slice(0, 10)}_${Buffer.from(article.title).toString('base64').replace(/[^a-zA-Z0-9]/g, '').slice(0, 12)}`,
-    title: article.title,
+    title: cleanTitle,
     url: article.url,
     source: article.source,
     lang: article.lang,
@@ -258,14 +259,12 @@ export function classifyArticleHeuristic(article, baselineByIso) {
     country_iso3: primaryIso,
     country_name_ko: cName,
     continent: baseline?.continent || 'Global',
-    target_platforms: [...inferredPlatforms].slice(0, 4),
-    competitors: matchedCompetitors.map((c) => c.name),
+    target_platforms: [...inferredPlatforms].slice(0, 3),
+    competitors: matchedCompetitors.map((c) => c.name).slice(0, 2),
     signal_type: signalType,
     polarity,
     impact_score: impactScore,
-    summary_ko: article.lang === 'ko'
-      ? (article.snippet || article.title).slice(0, 220)
-      : `${cName} 관련 영문 방산 보도(${article.source}): ${article.title}`,
+    summary_ko: '',
     kai_implication: kaiImplication,
     fleet_bridge: fleetBridge
   };

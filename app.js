@@ -244,13 +244,9 @@ function setupEvents() {
     }, 1400);
   });
 
-  // Daily Track Filter
-  document.getElementById('trackFilterBar').addEventListener('click', (e) => {
-    const btn = e.target.closest('.chip');
-    if (!btn) return;
-    state.dailyTrackFilter = btn.dataset.track;
-    document.querySelectorAll('#trackFilterBar .chip').forEach((c) => c.classList.toggle('active', c === btn));
-    renderDailyTracks();
+  // Daily Date Select
+  document.getElementById('dailyDateSelect').addEventListener('change', (e) => {
+    loadDailyDate(e.target.value);
   });
 
   document.getElementById('copyDailyMdBtn').addEventListener('click', copyDailyMarkdown);
@@ -614,23 +610,15 @@ function copyCountryReport(c) {
   navigator.clipboard?.writeText(md).then(() => showToast(`${c.name_ko} 보고서 초안이 클립보드에 복사되었습니다.`));
 }
 
-// ==================== TAB 02: DAILY 3-TRACK BRIEFING ====================
+// ==================== TAB 02: DAILY 3-COLUMN EXECUTIVE BOARD ====================
 function renderDateList() {
-  const list = document.getElementById('dailyDateList');
+  const sel = document.getElementById('dailyDateSelect');
   const dates = state.briefingsIndex?.dates || [];
-  list.innerHTML = dates.map((d) => `
-    <button class="date-btn ${d.date === state.currentDailyDate ? 'active' : ''}" data-date="${d.date}" type="button">
-      <div class="d-top">
-        <span>${d.date}</span>
-        <span>${d.track_a + d.track_b + d.track_c}건</span>
-      </div>
-      <div class="d-counts">A:${d.track_a} · B:${d.track_b} · VIP:${d.track_c}</div>
-    </button>
+  sel.innerHTML = dates.map((d) => `
+    <option value="${d.date}" ${d.date === state.currentDailyDate ? 'selected' : ''}>
+      📅 ${d.date} (${d.track_a + d.track_b + d.track_c}건)
+    </option>
   `).join('');
-
-  list.querySelectorAll('.date-btn').forEach((btn) => {
-    btn.addEventListener('click', () => loadDailyDate(btn.dataset.date));
-  });
 }
 
 async function loadDailyDate(dateStr) {
@@ -638,7 +626,7 @@ async function loadDailyDate(dateStr) {
     state.dailyCache[dateStr] = await fetchJson(`./data/daily/${dateStr}.json`);
   }
   state.currentDailyDate = dateStr;
-  history.replaceState(null, '', `#${dateStr}`);
+  try { history.replaceState(null, '', `#${dateStr}`); } catch {}
   renderDateList();
   renderDailyView();
 }
@@ -647,40 +635,27 @@ function renderDailyView() {
   const d = state.dailyCache[state.currentDailyDate];
   if (!d) return;
 
-  document.getElementById('dailyDateEyebrow').textContent = `DAILY INTELLIGENCE · ${d.date}`;
-  document.getElementById('dailyMainHeading').textContent = `${d.date} 글로벌 수출기획 3트랙 브리핑`;
-  document.getElementById('dailyExecSummary').textContent = d.executive_summary || '';
-
-  document.getElementById('dailySummaryBox').innerHTML = `
-    <div><strong>분석 엔진:</strong> ${esc(d.ai_mode)}</div>
-    <div><strong>스캔 원문:</strong> ${d.stats?.raw_scanned || 0}건</div>
-    <div><strong>선별 시그널:</strong> A(${d.stats?.track_a || 0}) / B(${d.stats?.track_b || 0}) / C(${d.stats?.track_c || 0})</div>
-  `;
+  const isGemini = (d.ai_mode || '').startsWith('gemini');
+  document.getElementById('dailyEnginePill').textContent = isGemini ? `✨ Gemini AI` : 'OSINT 엔진';
+  document.getElementById('dailyScanStat').textContent = `원문 ${d.stats?.raw_scanned || 0}건 중 핵심 ${(d.stats?.track_a || 0) + (d.stats?.track_b || 0) + (d.stats?.track_c || 0)}건`;
 
   renderDailyTracks();
 
-  // Right sidebar: Linked countries
+  // Slim top bar: clickable target country jump pills
   const isos = d.stats?.top_countries || [];
   const linkedEl = document.getElementById('dailyLinkedCountries');
-  linkedEl.innerHTML = isos.map((iso) => {
+  linkedEl.innerHTML = isos.slice(0, 9).map((iso) => {
     const c = state.countryByIso[iso];
     if (!c) return '';
     return `
-      <div class="linked-country-card" data-jump-iso="${iso}">
-        <div style="display:flex;justify-content:space-between;align-items:center">
-          <strong>${esc(c.name_ko)} (${iso})</strong>
-          <span class="badge badge-plat">기회 ${c.opportunity_score}점</span>
-        </div>
-        <div class="muted" style="margin-top:3px">노후 ${c.total_legacy_count}대 (평균 ${c.avg_fleet_age}년) · $${c.budget_usd_b}B</div>
-        <div class="badge-row" style="margin:5px 0 0">
-          ${(c.target_platforms || []).map((p) => `<span class="badge badge-status">${esc(p)}</span>`).join('')}
-        </div>
-      </div>`;
-  }).join('') || '<p class="muted">매칭된 타겟국 없음</p>';
+      <button class="country-jump-pill" data-jump-iso="${iso}" type="button" title="클릭 시 지도에서 ${esc(c.name_ko)} 상세 보기">
+        📍 ${esc(c.name_ko)} <span class="pill-score">${c.opportunity_score}</span>
+      </button>`;
+  }).join('') || '<span class="muted small-note">매칭 타겟국 없음</span>';
 
-  linkedEl.querySelectorAll('[data-jump-iso]').forEach((card) => {
-    card.addEventListener('click', () => {
-      const iso = card.dataset.jumpIso;
+  linkedEl.querySelectorAll('[data-jump-iso]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const iso = btn.dataset.jumpIso;
       switchTab('map');
       state.selectedIso = iso;
       renderCountryProfile(iso, 'countryDrawer');
@@ -689,31 +664,33 @@ function renderDailyView() {
 }
 
 function renderIntelCardHtml(it) {
-  const polarityClass = it.polarity?.includes('기회') && !it.polarity?.includes('혼재')
-    ? 'badge-opp'
-    : it.polarity?.includes('위협') ? (it.polarity.includes('혼재') ? 'badge-mixed' : 'badge-threat')
-    : 'badge-status';
+  // Ultra-scannable 3-row card: Meta(3 tags max) -> Headline -> 1-Line Insight + Compact Fleet Pill
+  let keyTag = '';
+  if (it.track === 'C') {
+    keyTag = `<span class="badge ${it.is_defense_agenda ? 'badge-vip-def' : 'badge-vip-non'}">${it.is_defense_agenda ? '방산의제' : '비방산'}</span>`;
+  } else if (it.track === 'B' && it.competitors?.[0]) {
+    keyTag = `<span class="badge badge-threat">vs ${esc(it.competitors[0])}</span>`;
+  } else {
+    keyTag = `<span class="badge badge-opp">${esc(it.signal_type)}</span>`;
+  }
 
-  const vipBadge = it.track === 'C'
-    ? `<span class="badge ${it.is_defense_agenda ? 'badge-vip-def' : 'badge-vip-non'}">${esc(it.vip_subtype || 'VIP 외교')}</span>`
+  const platBadge = it.target_platforms?.[0]
+    ? `<span class="badge badge-plat">${esc(it.target_platforms.slice(0, 2).join('·'))}</span>`
     : '';
 
   return `
     <article class="intel-card">
       <div class="intel-card-top">
-        <div class="badge-row" style="margin:0">
+        <div class="badge-row" style="margin:0;gap:4px">
           <span class="badge badge-status">📍 ${esc(it.country_name_ko)}</span>
-          ${vipBadge}
-          <span class="badge ${polarityClass}">${esc(it.signal_type)} · ${esc(it.polarity)}</span>
-          ${(it.target_platforms || []).map((p) => `<span class="badge badge-plat">${esc(p)}</span>`).join('')}
-          ${(it.competitors || []).map((cp) => `<span class="badge badge-threat">vs ${esc(cp)}</span>`).join('')}
+          ${keyTag}
+          ${platBadge}
         </div>
-        <span class="muted" style="font-size:11px">${esc(it.source)} · 중요도 ${'★'.repeat(it.impact_score || 3)}</span>
+        <span class="muted" style="font-size:11px;white-space:nowrap">${'★'.repeat(Math.min(5, it.impact_score || 3))}</span>
       </div>
       <a class="intel-title" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">${esc(it.title_ko || it.title)} ↗</a>
-      <p class="intel-summary">${esc(it.summary_ko || '')}</p>
-      <div class="intel-implication"><strong>KAI 시사점:</strong> ${esc(it.kai_implication)}</div>
-      ${it.fleet_bridge ? `<div class="intel-bridge"><strong>🔗 노후 기단 · G2G 교차 연계:</strong> ${esc(it.fleet_bridge)}</div>` : ''}
+      <div class="intel-implication">▶ ${esc(it.kai_implication)}</div>
+      ${it.fleet_bridge ? `<div class="intel-bridge">🔗 ${esc(it.fleet_bridge)}</div>` : ''}
     </article>
   `;
 }
@@ -721,14 +698,13 @@ function renderIntelCardHtml(it) {
 function renderDailyTracks() {
   const d = state.dailyCache[state.currentDailyDate];
   if (!d) return;
-  const f = state.dailyTrackFilter;
   const container = document.getElementById('dailyTracksContainer');
 
   const sections = [
-    { key: 'A', cls: 'track-a', title: '✈️ Track A · 우리 기종(FA-50·KF-21·KUH·LAH) & 직접 수요', items: d.tracks?.A_kai_direct || [] },
-    { key: 'B', cls: 'track-b', title: '⚔️ Track B · 경쟁 기종 & 글로벌 시장 판도 변동', items: d.tracks?.B_competitors || [] },
-    { key: 'C', cls: 'track-c', title: '🤝 Track C · 한국 VIP & 대상국 VIP · G2G 외교 동향 (방산 / 비방산 구분)', items: d.tracks?.C_vip_diplomacy || [] }
-  ].filter((s) => f === 'ALL' || f === s.key);
+    { key: 'A', cls: 'track-a', title: '✈️ Track A · 우리기종 & 직접수요', items: (d.tracks?.A_kai_direct || []).slice(0, 5) },
+    { key: 'B', cls: 'track-b', title: '⚔️ Track B · 경쟁기종 & 시장판도', items: (d.tracks?.B_competitors || []).slice(0, 5) },
+    { key: 'C', cls: 'track-c', title: '🤝 Track C · VIP · G2G 외교', items: (d.tracks?.C_vip_diplomacy || []).slice(0, 5) }
+  ];
 
   container.innerHTML = sections.map((sec) => `
     <section class="track-section ${sec.cls}">
@@ -736,7 +712,7 @@ function renderDailyTracks() {
         <h3>${sec.title}</h3>
         <span class="badge badge-status">${sec.items.length}건</span>
       </div>
-      ${sec.items.length ? sec.items.map(renderIntelCardHtml).join('') : '<p class="muted">해당 트랙에 선별된 기사가 없습니다.</p>'}
+      ${sec.items.length ? sec.items.map(renderIntelCardHtml).join('') : '<p class="muted">선별된 기사가 없습니다.</p>'}
     </section>
   `).join('');
 }

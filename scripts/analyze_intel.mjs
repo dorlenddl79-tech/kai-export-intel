@@ -51,17 +51,17 @@ async function enrichWithGemini(items, baselineByIso) {
     };
   });
 
-  const prompt = `당신은 KAI(한국항공우주산업) 수출기획팀 수석 시장분석가입니다. 대상 기종은 FA-50, KF-21, KUH(수리온), LAH(미르온) 4종입니다.
-아래 오늘 수집된 글로벌/국내 기사 목록을 검토하여 각 항목(idx)별로 실무에 바로 쓸 수 있는 한국어 분석 JSON 배열을 반환하세요.
+  const prompt = `당신은 KAI(한국항공우주산업) 수출기획팀 수석 애널리스트입니다. 대상 기종은 FA-50, KF-21, KUH, LAH입니다.
+아래 오늘 기사 목록을 임원 대시보드에 바로 올릴 수 있도록 **극도로 간결한 1줄 핵심형** 한국어 JSON 배열로 변환하세요. (장황한 문장 금지!)
 
-규칙:
-1. Track A(우리기종·직접수요): 핵심 사실 1~2문장 + KAI 수출기획 액션 시사점 1문장.
-2. Track B(경쟁기종·시장변동): 경쟁사 동향이 KAI 4기종에 미치는 위협과 파생기회를 균형 있게 분석(예: F-35A 도입 시 LIFT FA-50 연계 가능성 등).
-3. Track C(VIP·G2G 외교): 비방산 회담(경제·통상·정상외교)인 경우 "항공기 직접 언급 없음"을 명확히 밝히되, 제공된 fleet_context(노후 기단)와 연결해 수출기획 G2G 후속 의제화 포인트를 제시.
-4. 없는 수치를 지어내지 말고, 입력에 있는 팩트와 fleet_context만 사용.
+엄수 규칙:
+1. title_ko: 34자 이내 직관적 한국어 헤드라인 (영문 기사는 핵심만 자연스럽게 번역).
+2. kai_implication: **52자 이내 단 1줄** KAI 수출기획 핵심 포인트 (Track B는 위협/파생기회 명시, Track C 비방산은 '비방산 회담·G2G 의제화 포인트' 명시).
+3. fleet_bridge: 제공된 fleet_context가 있을 때만 **32자 이내 짧은 태그형** (예: "F-5 등 10대(44년) → FA-50 연계"). 없으면 빈 문자열 "".
+4. 없는 수치를 절대 창작하지 말 것.
 
 반환 형식 (순수 JSON 배열):
-[{"idx":0,"title_ko":"자연스러운 한국어 헤드라인","summary_ko":"핵심 팩트 1~2문장","kai_implication":"KAI 수출기획팀 관점 시사점 1~2문장","fleet_bridge":"보유 노후기단·예산 연계 포인트 1문장(해당 시)","impact_score":4}]
+[{"idx":0,"title_ko":"34자 이내 헤드라인","kai_implication":"52자 이내 1줄 핵심 시사점","fleet_bridge":"32자 이내 기단 태그","impact_score":4}]
 
 입력 데이터:
 ${JSON.stringify(compactInput)}`;
@@ -169,9 +169,9 @@ export async function analyzeDailyIntel({ dateStr = getKstDateString(), force = 
     return chosen;
   }
 
-  const trackA = selectDiverse(classified.filter((x) => x.track === 'A'), 8, 2);
-  const trackB = selectDiverse(classified.filter((x) => x.track === 'B'), 8, 2);
-  const trackC = selectDiverse(classified.filter((x) => x.track === 'C'), 8, 2);
+  const trackA = selectDiverse(classified.filter((x) => x.track === 'A'), 5, 2);
+  const trackB = selectDiverse(classified.filter((x) => x.track === 'B'), 5, 2);
+  const trackC = selectDiverse(classified.filter((x) => x.track === 'C'), 5, 2);
 
   const combined = [...trackA, ...trackB, ...trackC];
   const enriched = await enrichWithGemini(combined, baselineByIso);
