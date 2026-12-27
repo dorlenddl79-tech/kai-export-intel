@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T04:22:33.704Z",
+  "updated_at": "2026-12-27T05:36:06.640Z",
   "countries": [
     {
       "iso3": "PER",
@@ -31,28 +31,48 @@
       "procurement_stage": "경쟁평가·MOU",
       "fleets": [
         {
-          "model": "Mirage 2000P / MiG-29 / Su-25 / A-37B",
-          "category": "전투·공격기",
-          "count": 56,
-          "delivery_year": 1988,
+          "model": "A-37B / Su-25 경공격기",
+          "category": "경전투기",
+          "count": 32,
+          "delivery_year": 1986,
           "replacement_kai": [
-            "FA-50",
-            "KF-21"
+            "FA-50"
           ],
           "expected_window": "2026-2029",
-          "note": "KT-1P 20대 공동생산 성공! 차기 전투기 24대 사업(KF-21/FA-50 부품 공동생산 MOU 체결)"
+          "note": "KT-1P 운용 기반 FA-50 부품 공동생산·수출 핵심"
         },
         {
-          "model": "Mi-17 / Bell 212 / Bo-105",
-          "category": "기동·경헬기",
-          "count": 62,
+          "model": "Mirage 2000P / MiG-29",
+          "category": "전투기",
+          "count": 24,
+          "delivery_year": 1988,
+          "replacement_kai": [
+            "KF-21"
+          ],
+          "expected_window": "2026-2030",
+          "note": "페루 차기전투기 24대 도입 사업"
+        },
+        {
+          "model": "Mi-17 / Bell 212 기동헬기",
+          "category": "기동헬기",
+          "count": 44,
           "delivery_year": 1990,
           "replacement_kai": [
-            "KUH",
+            "KUH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "안데스 고고도 기동헬기 교체"
+        },
+        {
+          "model": "Bo-105 경무장헬기",
+          "category": "무장헬기",
+          "count": 18,
+          "delivery_year": 1991,
+          "replacement_kai": [
             "LAH"
           ],
-          "expected_window": "2027-2031",
-          "note": "고산지대·안데스 작전용 노후 Mi-17 대체 수요"
+          "expected_window": "2027-2032",
+          "note": "노후 경무장헬기 현대화"
         }
       ],
       "g2g_note": "중남미 최핵심 교두보(KT-1P·함정·장갑차 G2G), 정상회담·SITDEF 연계 최우선",
@@ -86,19 +106,19 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 118,
-      "avg_fleet_age": 36.9,
-      "oldest_fleet_age": 38,
+      "avg_fleet_age": 37.3,
+      "oldest_fleet_age": 40,
       "platform_scores": {
         "FA-50": 98,
-        "KF-21": 78,
-        "KUH": 81,
-        "LAH": 78
+        "KF-21": 75,
+        "KUH": 79,
+        "LAH": 70
       },
       "platform_fleet_counts": {
-        "FA-50": 56,
-        "KF-21": 0,
-        "KUH": 62,
-        "LAH": 0
+        "FA-50": 32,
+        "KF-21": 24,
+        "KUH": 44,
+        "LAH": 18
       },
       "opportunity_score": 98,
       "signal_counts": {
@@ -186,28 +206,48 @@
       "procurement_stage": "기존운용·후속확장",
       "fleets": [
         {
-          "model": "MiG-29 / Su-22",
+          "model": "MiG-29 / Su-22 잔여 노후기",
           "category": "전투기",
           "count": 32,
           "delivery_year": 1989,
           "replacement_kai": [
-            "FA-50",
             "KF-21"
           ],
           "expected_window": "2026-2029",
-          "note": "FA-50GF/PL 48대 도입 진행, 차기 32대 전투기(KF-21/Eurofighter/F-15EX) 검토"
+          "note": "차기 32대 전투기 소요(KF-21/Eurofighter/F-15EX)"
         },
         {
-          "model": "Mi-2 / Mi-8 / W-3 Sokol",
+          "model": "FA-50GF/PL 후속·전환 훈련",
+          "category": "경전투·훈련기",
+          "count": 16,
+          "delivery_year": 2005,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2029",
+          "note": "FA-50PL 48대 후속 군수·추가 개량"
+        },
+        {
+          "model": "Mi-8 / W-3 Sokol 기동헬기",
           "category": "기동헬기",
-          "count": 90,
+          "count": 62,
           "delivery_year": 1991,
           "replacement_kai": [
-            "KUH",
+            "KUH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "구형 소련제 중형 기동헬기 현대화"
+        },
+        {
+          "model": "Mi-2 경무장·정찰헬기",
+          "category": "무장헬기",
+          "count": 28,
+          "delivery_year": 1988,
+          "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2027-2032",
-          "note": "노후 소련제·구형 헬기 대규모 현대화 소요"
+          "note": "노후 경정찰·무장헬기 대체"
         }
       ],
       "g2g_note": "한-폴란드 대규모 방산 패키지 핵심 파트너, MRO 허브·현지화 연계 강점",
@@ -240,20 +280,20 @@
       ],
       "stage_tier": 5,
       "stage_label": "기존 운용국",
-      "total_legacy_count": 122,
-      "avg_fleet_age": 35.5,
-      "oldest_fleet_age": 37,
+      "total_legacy_count": 138,
+      "avg_fleet_age": 34.4,
+      "oldest_fleet_age": 38,
       "platform_scores": {
-        "FA-50": 91,
+        "FA-50": 76,
         "KF-21": 93,
-        "KUH": 91,
-        "LAH": 88
+        "KUH": 89,
+        "LAH": 86
       },
       "platform_fleet_counts": {
-        "FA-50": 32,
-        "KF-21": 0,
-        "KUH": 90,
-        "LAH": 0
+        "FA-50": 16,
+        "KF-21": 32,
+        "KUH": 62,
+        "LAH": 28
       },
       "opportunity_score": 93,
       "signal_counts": {
@@ -295,28 +335,48 @@
       "procurement_stage": "공동개발·추가협상",
       "fleets": [
         {
-          "model": "Hawk 109/209 & F-16A/B",
-          "category": "경공격·전투기",
-          "count": 46,
+          "model": "Hawk 109 / 209 경공격기",
+          "category": "경전투기",
+          "count": 32,
           "delivery_year": 1996,
           "replacement_kai": [
-            "FA-50",
-            "KF-21"
+            "FA-50"
           ],
-          "expected_window": "2027-2033",
-          "note": "T-50i 운용국이자 KF-21 공동개발 파트너, 분담금·양산 도입 협상 주목"
+          "expected_window": "2027-2032",
+          "note": "노후 호크 경공격기 후속"
         },
         {
-          "model": "Bell 412 / NAS-332 / Bo-105",
-          "category": "기동·경헬기",
-          "count": 72,
+          "model": "F-16A/B 초기형",
+          "category": "전투기",
+          "count": 14,
           "delivery_year": 1990,
           "replacement_kai": [
-            "KUH",
+            "KF-21"
+          ],
+          "expected_window": "2027-2032",
+          "note": "KF-21 공동개발 파트너 후속 전력화"
+        },
+        {
+          "model": "Bell 412 / NAS-332 기동헬기",
+          "category": "기동헬기",
+          "count": 48,
+          "delivery_year": 1992,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2027-2033",
+          "note": "도서지역 중형 기동헬기 대체"
+        },
+        {
+          "model": "Bo-105 경무장헬기",
+          "category": "무장헬기",
+          "count": 24,
+          "delivery_year": 1988,
+          "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2027-2032",
-          "note": "광활한 도서 방위용 노후 헬기 대체 수요"
+          "note": "구형 경무장헬기 현대화"
         }
       ],
       "g2g_note": "KF-21 핵심 파트너, PTDI 현지 협력 및 외교 현안 상시 모니터링 필수",
@@ -350,21 +410,21 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 118,
-      "avg_fleet_age": 33.7,
-      "oldest_fleet_age": 36,
+      "avg_fleet_age": 34,
+      "oldest_fleet_age": 38,
       "platform_scores": {
-        "FA-50": 86,
-        "KF-21": 81,
-        "KUH": 86,
-        "LAH": 83
+        "FA-50": 84,
+        "KF-21": 82,
+        "KUH": 81,
+        "LAH": 80
       },
       "platform_fleet_counts": {
-        "FA-50": 46,
-        "KF-21": 0,
-        "KUH": 72,
-        "LAH": 0
+        "FA-50": 32,
+        "KF-21": 14,
+        "KUH": 48,
+        "LAH": 24
       },
-      "opportunity_score": 86,
+      "opportunity_score": 84,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -403,27 +463,37 @@
       "procurement_stage": "후속현대화",
       "fleets": [
         {
-          "model": "F-5T / Alpha Jet / F-16A/B",
-          "category": "전투·경공격기",
-          "count": 48,
-          "delivery_year": 1988,
+          "model": "F-5T / Alpha Jet",
+          "category": "경전투기",
+          "count": 28,
+          "delivery_year": 1987,
           "replacement_kai": [
-            "FA-50",
-            "KF-21"
+            "FA-50"
           ],
-          "expected_window": "2026-2031",
-          "note": "T-50TH 14대 운용 중, 구형 F-5/Alpha Jet 및 초기 F-16 교체 진행"
+          "expected_window": "2026-2030",
+          "note": "T-50TH 운용 기반 FA-50 후속"
         },
         {
-          "model": "UH-1H / Bell 212",
+          "model": "F-16A/B 초기형",
+          "category": "전투기",
+          "count": 20,
+          "delivery_year": 1989,
+          "replacement_kai": [
+            "KF-21"
+          ],
+          "expected_window": "2028-2033",
+          "note": "차기 다목적전투기 2차 사업"
+        },
+        {
+          "model": "UH-1H / Bell 212 기동헬기",
           "category": "기동헬기",
           "count": 65,
           "delivery_year": 1984,
           "replacement_kai": [
             "KUH"
           ],
-          "expected_window": "2026-2030",
-          "note": "육군·공군 구형 휴이 기단 노후화 심각"
+          "expected_window": "2026-2031",
+          "note": "대규모 구형 기동헬기 교체"
         }
       ],
       "g2g_note": "T-50TH 운용 실적 기반 후속 무장·성능개량 및 헬기 시장 연계 가능",
@@ -457,21 +527,21 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 113,
-      "avg_fleet_age": 40.3,
+      "avg_fleet_age": 40.4,
       "oldest_fleet_age": 42,
       "platform_scores": {
-        "FA-50": 86,
-        "KF-21": 75,
+        "FA-50": 84,
+        "KF-21": 70,
         "KUH": 82,
         "LAH": 59
       },
       "platform_fleet_counts": {
-        "FA-50": 48,
-        "KF-21": 0,
+        "FA-50": 28,
+        "KF-21": 20,
         "KUH": 65,
         "LAH": 0
       },
-      "opportunity_score": 86,
+      "opportunity_score": 84,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -510,28 +580,48 @@
       "procurement_stage": "RFP·추가도입",
       "fleets": [
         {
-          "model": "FA-50PH (기존) + MRF 소요",
-          "category": "경전투기/다목적전투기",
+          "model": "FA-50PH 추가 도입 (LIFT)",
+          "category": "경전투기",
           "count": 12,
           "delivery_year": 2016,
           "replacement_kai": [
-            "FA-50",
-            "KF-21"
+            "FA-50"
           ],
-          "expected_window": "2026-2029",
-          "note": "FA-50 추가 12대 및 차기 다목적전투기(MRF) 40대급 중장기 소요"
+          "expected_window": "2026-2028",
+          "note": "FA-50PH 12대 추가 및 기존기 개량"
         },
         {
-          "model": "UH-1H / Bell 412 / MG-520",
-          "category": "기동·무장헬기",
-          "count": 38,
+          "model": "MRF 차기 다목적전투기 소요",
+          "category": "전투기",
+          "count": 24,
+          "delivery_year": 1995,
+          "replacement_kai": [
+            "KF-21"
+          ],
+          "expected_window": "2027-2032",
+          "note": "남중국해 대응 MRF 다목적전투기 소요"
+        },
+        {
+          "model": "UH-1H / Bell 412 기동헬기",
+          "category": "기동헬기",
+          "count": 26,
           "delivery_year": 1986,
           "replacement_kai": [
-            "KUH",
+            "KUH"
+          ],
+          "expected_window": "2026-2030",
+          "note": "구형 휴이 기동헬기 대체"
+        },
+        {
+          "model": "MG-520 경공격헬기",
+          "category": "무장헬기",
+          "count": 12,
+          "delivery_year": 1990,
+          "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2026-2030",
-          "note": "구형 휴이·경공격헬기 대체 지속 소요"
+          "note": "노후 경공격헬기 대체"
         }
       ],
       "g2g_note": "FA-50PH 실전 운용 만족도 높음, 남중국해 긴장 고조로 Horizon 3 현대화 가속",
@@ -564,22 +654,22 @@
       ],
       "stage_tier": 5,
       "stage_label": "기존 운용국",
-      "total_legacy_count": 50,
-      "avg_fleet_age": 32.8,
+      "total_legacy_count": 74,
+      "avg_fleet_age": 31.6,
       "oldest_fleet_age": 40,
       "platform_scores": {
         "FA-50": 64,
-        "KF-21": 53,
-        "KUH": 81,
-        "LAH": 78
+        "KF-21": 72,
+        "KUH": 79,
+        "LAH": 69
       },
       "platform_fleet_counts": {
         "FA-50": 12,
-        "KF-21": 0,
-        "KUH": 38,
-        "LAH": 0
+        "KF-21": 24,
+        "KUH": 26,
+        "LAH": 12
       },
-      "opportunity_score": 81,
+      "opportunity_score": 79,
       "signal_counts": {
         "total": 2,
         "direct": 2,
@@ -751,26 +841,36 @@
       "fleets": [
         {
           "model": "T-50IQ (기존) & L-159",
-          "category": "경공격·훈련기",
+          "category": "경전투기",
           "count": 34,
           "delivery_year": 2016,
           "replacement_kai": [
             "FA-50"
           ],
-          "expected_window": "2026-2029",
-          "note": "T-50IQ 후속 군수지원(CLS) 및 성능개량"
+          "expected_window": "2026-2030",
+          "note": "T-50IQ 후속 군수·추가 개량"
         },
         {
-          "model": "Mi-17 / Bell 407 / EC635",
-          "category": "기동·경헬기",
-          "count": 76,
+          "model": "Mi-17 기동헬기",
+          "category": "기동헬기",
+          "count": 48,
           "delivery_year": 2008,
           "replacement_kai": [
-            "KUH",
-            "LAH"
+            "KUH"
           ],
           "expected_window": "2026-2030",
-          "note": "KUH 수리온 첫 해외수출(소방·기동) 발판, 군·내무부 후속 물량 유력"
+          "note": "KUH 수리온 수출 계약 및 후속 물량"
+        },
+        {
+          "model": "Bell 407 / EC635 경무장",
+          "category": "무장헬기",
+          "count": 28,
+          "delivery_year": 2011,
+          "replacement_kai": [
+            "LAH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "경무장·정찰헬기 현대화"
         }
       ],
       "g2g_note": "T-50IQ 및 KUH 수리온 첫 해외 수출국, 중동 회전익 교두보",
@@ -804,21 +904,21 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 110,
-      "avg_fleet_age": 15.5,
+      "avg_fleet_age": 14.8,
       "oldest_fleet_age": 18,
       "platform_scores": {
         "FA-50": 58,
         "KF-21": null,
-        "KUH": 66,
-        "LAH": 58
+        "KUH": 64,
+        "LAH": 52
       },
       "platform_fleet_counts": {
         "FA-50": 34,
         "KF-21": 0,
-        "KUH": 76,
-        "LAH": 0
+        "KUH": 48,
+        "LAH": 28
       },
-      "opportunity_score": 66,
+      "opportunity_score": 64,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -855,16 +955,26 @@
       "procurement_stage": "후속확장",
       "fleets": [
         {
-          "model": "KA-1S (기존) / Mi-17 / Bell 206",
-          "category": "경공격·기동헬기",
-          "count": 12,
-          "delivery_year": 2010,
+          "model": "KA-1S (기존) 후속 경전투",
+          "category": "경전투기",
+          "count": 4,
+          "delivery_year": 2020,
           "replacement_kai": [
-            "FA-50",
+            "FA-50"
+          ],
+          "expected_window": "2027-2032",
+          "note": "KA-1S 운용 기반 FA-50 확장"
+        },
+        {
+          "model": "Mi-17 / Bell 206 기동헬기",
+          "category": "기동헬기",
+          "count": 8,
+          "delivery_year": 1994,
+          "replacement_kai": [
             "KUH"
           ],
-          "expected_window": "2027-2031",
-          "note": "KAI KA-1S 운용국 — 서아프리카 레퍼런스 거점"
+          "expected_window": "2027-2032",
+          "note": "기동헬기 현대화"
         }
       ],
       "g2g_note": "아프리카 최초 KAI 항공기(KA-1S) 도입국",
@@ -898,21 +1008,21 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 12,
-      "avg_fleet_age": 16,
-      "oldest_fleet_age": 16,
+      "avg_fleet_age": 23.3,
+      "oldest_fleet_age": 32,
       "platform_scores": {
-        "FA-50": 47,
+        "FA-50": 42,
         "KF-21": null,
-        "KUH": 49,
-        "LAH": 33
+        "KUH": 64,
+        "LAH": 40
       },
       "platform_fleet_counts": {
-        "FA-50": 12,
+        "FA-50": 4,
         "KF-21": 0,
-        "KUH": 0,
+        "KUH": 8,
         "LAH": 0
       },
-      "opportunity_score": 49,
+      "opportunity_score": 64,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -959,21 +1069,41 @@
           "replacement_kai": [
             "KF-21"
           ],
-          "expected_window": "2027-2032",
-          "note": "F-35A LOA/Rafale/Eurofighter 등과 경쟁·보완, Vision 2030 현지생산(SAMI) 핵심"
+          "expected_window": "2026-2032",
+          "note": "토네이도·F-15 구형 대규모 대체, KF-21 공동개발·현지생산 유력"
         },
         {
-          "model": "Hawk Mk.65 / Bell 412 / AS365",
-          "category": "훈련기·헬기",
-          "count": 84,
-          "delivery_year": 1993,
+          "model": "Hawk Mk.65 고등훈련기",
+          "category": "훈련기",
+          "count": 40,
+          "delivery_year": 1990,
           "replacement_kai": [
-            "FA-50",
-            "KUH",
-            "LAH"
+            "FA-50"
           ],
           "expected_window": "2027-2031",
-          "note": "5세대(F-35A) 전환훈련용 LIFT(FA-50) 및 국경·치안 헬기 수요"
+          "note": "노후 호크 고등훈련기 교체 소요"
+        },
+        {
+          "model": "Bell 412 기동헬기",
+          "category": "기동헬기",
+          "count": 28,
+          "delivery_year": 1995,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "중형 유틸리티 기동헬기 현대화"
+        },
+        {
+          "model": "AS365 다목적·무장헬기",
+          "category": "무장헬기",
+          "count": 16,
+          "delivery_year": 1995,
+          "replacement_kai": [
+            "LAH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "경무장·해상정찰 헬기 대체"
         }
       ],
       "g2g_note": "Vision 2030 방산 50% 현지화 목표, 한-사우디 정상·국방 고위급 교류 최우선국",
@@ -1007,19 +1137,19 @@
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 224,
-      "avg_fleet_age": 37.4,
+      "avg_fleet_age": 37.5,
       "oldest_fleet_age": 40,
       "platform_scores": {
         "FA-50": 99,
         "KF-21": 99,
-        "KUH": 94,
-        "LAH": 91
+        "KUH": 87,
+        "LAH": 82
       },
       "platform_fleet_counts": {
-        "FA-50": 84,
+        "FA-50": 40,
         "KF-21": 140,
-        "KUH": 0,
-        "LAH": 0
+        "KUH": 28,
+        "LAH": 16
       },
       "opportunity_score": 99,
       "signal_counts": {
@@ -1295,112 +1425,6 @@
       ]
     },
     {
-      "iso3": "COL",
-      "name_ko": "콜롬비아",
-      "name_en": "Colombia",
-      "continent": "Latin America",
-      "coords": [
-        -74.3,
-        4.57
-      ],
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KF-21",
-        "KUH"
-      ],
-      "competitors": [
-        "Gripen E",
-        "F-16V",
-        "Rafale",
-        "M-346"
-      ],
-      "budget_usd_b": 14.5,
-      "budget_gdp_pct": 3.2,
-      "budget_5y_cagr": 8.7,
-      "expected_window": "2026-2028",
-      "procurement_stage": "긴급교체·경쟁평가",
-      "fleets": [
-        {
-          "model": "IAI Kfir C10/C12 / A-37B",
-          "category": "전투·경공격기",
-          "count": 28,
-          "delivery_year": 1989,
-          "replacement_kai": [
-            "KF-21",
-            "FA-50"
-          ],
-          "expected_window": "2026-2028",
-          "note": "이스라엘 외교 단절로 Kfir 정비 중단 위기 — 차기 전투기·경공격기 긴급 소요"
-        },
-        {
-          "model": "Bell 212 / UH-1N / Mi-17",
-          "category": "기동헬기",
-          "count": 70,
-          "delivery_year": 1986,
-          "replacement_kai": [
-            "KUH"
-          ],
-          "expected_window": "2027-2031",
-          "note": "러시아제 Mi-17 정비난 및 구형 벨 헬기 교체 필요"
-        }
-      ],
-      "g2g_note": "중남미 유일 6·25 참전국, 높은 방산 신뢰도 및 Expodefensa 연계 핵심",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 9.55
-        },
-        {
-          "year": 2021,
-          "usd_b": 10.18
-        },
-        {
-          "year": 2022,
-          "usd_b": 9.66
-        },
-        {
-          "year": 2023,
-          "usd_b": 10.78
-        },
-        {
-          "year": 2024,
-          "usd_b": 13.88
-        },
-        {
-          "year": 2025,
-          "usd_b": 14.5
-        }
-      ],
-      "stage_tier": 4,
-      "stage_label": "입찰·경쟁 중",
-      "total_legacy_count": 98,
-      "avg_fleet_age": 39.1,
-      "oldest_fleet_age": 40,
-      "platform_scores": {
-        "FA-50": 81,
-        "KF-21": 77,
-        "KUH": 86,
-        "LAH": null
-      },
-      "platform_fleet_counts": {
-        "FA-50": 0,
-        "KF-21": 28,
-        "KUH": 70,
-        "LAH": 0
-      },
-      "opportunity_score": 86,
-      "signal_counts": {
-        "total": 0,
-        "direct": 0,
-        "competitor": 0,
-        "vip": 0,
-        "kr_vip": 0
-      },
-      "recent_signals": []
-    },
-    {
       "iso3": "EGY",
       "name_ko": "이집트",
       "name_en": "Egypt",
@@ -1430,26 +1454,36 @@
       "fleets": [
         {
           "model": "Alpha Jet / K-8E / L-39",
-          "category": "고등훈련·경공격기",
+          "category": "경전투·훈련기",
           "count": 145,
-          "delivery_year": 1995,
+          "delivery_year": 1988,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2026-2030",
-          "note": "대규모 고등훈련기·경공격기(최대 100대급) AOI 현지 조립생산 사업 추진"
+          "note": "이집트 고등훈련기 현지생산(36~100대) 핵심 타겟"
         },
         {
-          "model": "SA342 Gazelle / Mi-8·17",
-          "category": "무장·기동헬기",
-          "count": 120,
-          "delivery_year": 1984,
+          "model": "SA342 Gazelle 무장헬기",
+          "category": "무장헬기",
+          "count": 65,
+          "delivery_year": 1986,
           "replacement_kai": [
-            "LAH",
+            "LAH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "노후 가젤 대전차 무장헬기 대체"
+        },
+        {
+          "model": "Mi-8 / Mi-17 기동헬기",
+          "category": "기동헬기",
+          "count": 55,
+          "delivery_year": 1989,
+          "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2027-2032",
-          "note": "가젤 무장헬기 극심한 노후화"
+          "note": "구형 소련제 기동헬기 현대화"
         }
       ],
       "g2g_note": "K9 자주포 대규모 계약 선례, 이집트 공군 FA-50 현지생산 협상 핵심 타겟",
@@ -1483,21 +1517,137 @@
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 265,
-      "avg_fleet_age": 36,
-      "oldest_fleet_age": 42,
+      "avg_fleet_age": 38.3,
+      "oldest_fleet_age": 40,
       "platform_scores": {
-        "FA-50": 78,
+        "FA-50": 86,
         "KF-21": null,
-        "KUH": 80,
-        "LAH": 84
+        "KUH": 71,
+        "LAH": 79
       },
       "platform_fleet_counts": {
         "FA-50": 145,
         "KF-21": 0,
-        "KUH": 0,
-        "LAH": 120
+        "KUH": 55,
+        "LAH": 65
       },
-      "opportunity_score": 84,
+      "opportunity_score": 86,
+      "signal_counts": {
+        "total": 0,
+        "direct": 0,
+        "competitor": 0,
+        "vip": 0,
+        "kr_vip": 0
+      },
+      "recent_signals": []
+    },
+    {
+      "iso3": "COL",
+      "name_ko": "콜롬비아",
+      "name_en": "Colombia",
+      "continent": "Latin America",
+      "coords": [
+        -74.3,
+        4.57
+      ],
+      "kai_status": "유력잠재국",
+      "target_platforms": [
+        "FA-50",
+        "KF-21",
+        "KUH"
+      ],
+      "competitors": [
+        "Gripen E",
+        "F-16V",
+        "Rafale",
+        "M-346"
+      ],
+      "budget_usd_b": 14.5,
+      "budget_gdp_pct": 3.2,
+      "budget_5y_cagr": 8.7,
+      "expected_window": "2026-2028",
+      "procurement_stage": "긴급교체·경쟁평가",
+      "fleets": [
+        {
+          "model": "IAI Kfir C10/C12",
+          "category": "전투기",
+          "count": 18,
+          "delivery_year": 1989,
+          "replacement_kai": [
+            "KF-21"
+          ],
+          "expected_window": "2026-2030",
+          "note": "노후 크피르 긴급 교체 소요"
+        },
+        {
+          "model": "A-37B 경공격기",
+          "category": "경전투기",
+          "count": 10,
+          "delivery_year": 1983,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2030",
+          "note": "노후 경공격기 대체"
+        },
+        {
+          "model": "Bell 212 / UH-1N / Mi-17",
+          "category": "기동헬기",
+          "count": 70,
+          "delivery_year": 1986,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2026-2032",
+          "note": "대규모 중형 기동헬기 교체"
+        }
+      ],
+      "g2g_note": "중남미 유일 6·25 참전국, 높은 방산 신뢰도 및 Expodefensa 연계 핵심",
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 9.55
+        },
+        {
+          "year": 2021,
+          "usd_b": 10.18
+        },
+        {
+          "year": 2022,
+          "usd_b": 9.66
+        },
+        {
+          "year": 2023,
+          "usd_b": 10.78
+        },
+        {
+          "year": 2024,
+          "usd_b": 13.88
+        },
+        {
+          "year": 2025,
+          "usd_b": 14.5
+        }
+      ],
+      "stage_tier": 4,
+      "stage_label": "입찰·경쟁 중",
+      "total_legacy_count": 98,
+      "avg_fleet_age": 39.8,
+      "oldest_fleet_age": 43,
+      "platform_scores": {
+        "FA-50": 82,
+        "KF-21": 75,
+        "KUH": 86,
+        "LAH": null
+      },
+      "platform_fleet_counts": {
+        "FA-50": 10,
+        "KF-21": 18,
+        "KUH": 70,
+        "LAH": 0
+      },
+      "opportunity_score": 86,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -1743,26 +1893,36 @@
       "fleets": [
         {
           "model": "Alpha Jet / F-5E/F / Mirage F1",
-          "category": "훈련·경전투기",
+          "category": "경전투기",
           "count": 64,
           "delivery_year": 1982,
           "replacement_kai": [
             "FA-50"
           ],
-          "expected_window": "2026-2029",
-          "note": "북아프리카 최상위 노후 기단(평균 44년), 알제리 견제용 공군 현대화 적극적"
+          "expected_window": "2026-2031",
+          "note": "40년 이상 초노후 경전투기 교체"
         },
         {
-          "model": "SA330 Puma / AB205 / Gazelle",
-          "category": "기동·무장헬기",
-          "count": 68,
+          "model": "SA330 Puma / AB205 기동헬기",
+          "category": "기동헬기",
+          "count": 44,
           "delivery_year": 1981,
           "replacement_kai": [
-            "KUH",
+            "KUH"
+          ],
+          "expected_window": "2026-2031",
+          "note": "구형 기동헬기 대규모 교체"
+        },
+        {
+          "model": "SA342 Gazelle 무장헬기",
+          "category": "무장헬기",
+          "count": 24,
+          "delivery_year": 1982,
+          "replacement_kai": [
             "LAH"
           ],
-          "expected_window": "2026-2030",
-          "note": "구형 푸마·가젤 대체 소요"
+          "expected_window": "2027-2032",
+          "note": "노후 경무장헬기 교체"
         }
       ],
       "g2g_note": "친서방·친미 성향, 국방비 GDP 3.7% 지속 투자, 아프리카 핵심 유망시장",
@@ -1796,220 +1956,21 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 132,
-      "avg_fleet_age": 44.5,
+      "avg_fleet_age": 44.3,
       "oldest_fleet_age": 45,
       "platform_scores": {
         "FA-50": 87,
         "KF-21": null,
-        "KUH": 82,
-        "LAH": 78
+        "KUH": 80,
+        "LAH": 74
       },
       "platform_fleet_counts": {
         "FA-50": 64,
         "KF-21": 0,
-        "KUH": 68,
-        "LAH": 0
+        "KUH": 44,
+        "LAH": 24
       },
       "opportunity_score": 87,
-      "signal_counts": {
-        "total": 0,
-        "direct": 0,
-        "competitor": 0,
-        "vip": 0,
-        "kr_vip": 0
-      },
-      "recent_signals": []
-    },
-    {
-      "iso3": "ROU",
-      "name_ko": "루마니아",
-      "name_en": "Romania",
-      "continent": "Europe",
-      "coords": [
-        24.97,
-        45.94
-      ],
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KUH",
-        "LAH"
-      ],
-      "competitors": [
-        "M-346",
-        "F-35A",
-        "H215M",
-        "S-70i"
-      ],
-      "budget_usd_b": 9.73,
-      "budget_gdp_pct": 2.3,
-      "budget_5y_cagr": 14,
-      "expected_window": "2026-2031",
-      "procurement_stage": "소요제기",
-      "fleets": [
-        {
-          "model": "IAR-99 Soim",
-          "category": "고등훈련·경공격기",
-          "count": 21,
-          "delivery_year": 1990,
-          "replacement_kai": [
-            "FA-50"
-          ],
-          "expected_window": "2027-2031",
-          "note": "유럽 F-16 훈련센터 운영국 — 차세대 초음속 LIFT(FA-50) 수요"
-        },
-        {
-          "model": "IAR-330 Puma",
-          "category": "기동·무장헬기",
-          "count": 58,
-          "delivery_year": 1986,
-          "replacement_kai": [
-            "KUH",
-            "LAH"
-          ],
-          "expected_window": "2027-2032",
-          "note": "노후 푸마 대규모 대체 사업"
-        }
-      ],
-      "g2g_note": "K9 자주포 수출 성사로 한국 방산 신뢰도 급상승, 동유럽 2차 핵심국",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 5.05
-        },
-        {
-          "year": 2021,
-          "usd_b": 5.29
-        },
-        {
-          "year": 2022,
-          "usd_b": 5.19
-        },
-        {
-          "year": 2023,
-          "usd_b": 5.62
-        },
-        {
-          "year": 2024,
-          "usd_b": 8.32
-        },
-        {
-          "year": 2025,
-          "usd_b": 9.73
-        }
-      ],
-      "stage_tier": 3,
-      "stage_label": "소요 제기·검토",
-      "total_legacy_count": 79,
-      "avg_fleet_age": 38.9,
-      "oldest_fleet_age": 40,
-      "platform_scores": {
-        "FA-50": 75,
-        "KF-21": null,
-        "KUH": 86,
-        "LAH": 82
-      },
-      "platform_fleet_counts": {
-        "FA-50": 21,
-        "KF-21": 0,
-        "KUH": 58,
-        "LAH": 0
-      },
-      "opportunity_score": 86,
-      "signal_counts": {
-        "total": 0,
-        "direct": 0,
-        "competitor": 0,
-        "vip": 0,
-        "kr_vip": 0
-      },
-      "recent_signals": []
-    },
-    {
-      "iso3": "CAN",
-      "name_ko": "캐나다",
-      "name_en": "Canada",
-      "continent": "North America",
-      "coords": [
-        -106.35,
-        56.13
-      ],
-      "kai_status": "중장기잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [
-        "M-346",
-        "T-7A",
-        "Bell 412"
-      ],
-      "budget_usd_b": 37.49,
-      "budget_gdp_pct": 1.6,
-      "budget_5y_cagr": 9.8,
-      "expected_window": "2027-2032",
-      "procurement_stage": "소요검토",
-      "fleets": [
-        {
-          "model": "CT-155 Hawk / CH-146 Griffon",
-          "category": "훈련기·기동헬기",
-          "count": 100,
-          "delivery_year": 1996,
-          "replacement_kai": [
-            "FA-50",
-            "KUH"
-          ],
-          "expected_window": "2027-2032",
-          "note": "CT-155 호크 퇴역 결정에 따른 차세대 제트훈련기(FA-50) + CH-146 헬기 후속 소요"
-        }
-      ],
-      "g2g_note": "한-캐나다 방산·안보(잠수함·항공) 고위급 교류 급증",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 23.46
-        },
-        {
-          "year": 2021,
-          "usd_b": 24.7
-        },
-        {
-          "year": 2022,
-          "usd_b": 25.12
-        },
-        {
-          "year": 2023,
-          "usd_b": 28.88
-        },
-        {
-          "year": 2024,
-          "usd_b": 30.62
-        },
-        {
-          "year": 2025,
-          "usd_b": 37.49
-        }
-      ],
-      "stage_tier": 3,
-      "stage_label": "소요 제기·검토",
-      "total_legacy_count": 100,
-      "avg_fleet_age": 30,
-      "oldest_fleet_age": 30,
-      "platform_scores": {
-        "FA-50": 86,
-        "KF-21": null,
-        "KUH": 75,
-        "LAH": null
-      },
-      "platform_fleet_counts": {
-        "FA-50": 100,
-        "KF-21": 0,
-        "KUH": 0,
-        "LAH": 0
-      },
-      "opportunity_score": 86,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -2055,39 +2016,49 @@
           "replacement_kai": [
             "KF-21"
           ],
-          "expected_window": "2028-2034",
-          "note": "KF-21 차세대 협력·공동투자 및 6세대 유무인 복합 관심 높음"
+          "expected_window": "2027-2033",
+          "note": "KF-21 공동개발·기술협력 파트너십"
         },
         {
-          "model": "AS550 / Bell 407 / Puma",
-          "category": "경공격·기동헬기",
-          "count": 48,
-          "delivery_year": 1996,
+          "model": "AS550 / Bell 407 경무장",
+          "category": "무장헬기",
+          "count": 28,
+          "delivery_year": 1998,
           "replacement_kai": [
-            "LAH",
+            "LAH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "사막 운용 경공격·정찰헬기"
+        },
+        {
+          "model": "SA330 Puma 기동헬기",
+          "category": "기동헬기",
+          "count": 20,
+          "delivery_year": 1992,
+          "replacement_kai": [
             "KUH"
           ],
-          "expected_window": "2027-2031",
-          "note": "EDGE 그룹과 현지화·MUM-T 협력 잠재력"
+          "expected_window": "2026-2031",
+          "note": "노후 중형 기동헬기 대체"
         }
       ],
       "g2g_note": "천궁-II 수출 성공으로 최고 수준 신뢰 확보, KF-21·수송기 전략 협력국",
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 184,
-      "avg_fleet_age": 24.8,
-      "oldest_fleet_age": 30,
+      "avg_fleet_age": 25,
+      "oldest_fleet_age": 34,
       "platform_scores": {
         "FA-50": 52,
         "KF-21": 82,
         "KUH": 70,
-        "LAH": 73
+        "LAH": 67
       },
       "platform_fleet_counts": {
         "FA-50": 0,
         "KF-21": 136,
-        "KUH": 0,
-        "LAH": 48
+        "KUH": 20,
+        "LAH": 28
       },
       "opportunity_score": 82,
       "signal_counts": {
@@ -2117,6 +2088,122 @@
       ]
     },
     {
+      "iso3": "ROU",
+      "name_ko": "루마니아",
+      "name_en": "Romania",
+      "continent": "Europe",
+      "coords": [
+        24.97,
+        45.94
+      ],
+      "kai_status": "유력잠재국",
+      "target_platforms": [
+        "FA-50",
+        "KUH",
+        "LAH"
+      ],
+      "competitors": [
+        "M-346",
+        "F-35A",
+        "H215M",
+        "S-70i"
+      ],
+      "budget_usd_b": 9.73,
+      "budget_gdp_pct": 2.3,
+      "budget_5y_cagr": 14,
+      "expected_window": "2026-2031",
+      "procurement_stage": "소요제기",
+      "fleets": [
+        {
+          "model": "IAR-99 Soim 훈련기",
+          "category": "훈련기",
+          "count": 21,
+          "delivery_year": 1991,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2031",
+          "note": "NATO 동부전선 LIFT 교체"
+        },
+        {
+          "model": "IAR-330 Puma 기동헬기",
+          "category": "기동헬기",
+          "count": 38,
+          "delivery_year": 1989,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "노후 중형 기동헬기 대체"
+        },
+        {
+          "model": "IAR-330 SOCAT 무장형",
+          "category": "무장헬기",
+          "count": 20,
+          "delivery_year": 1999,
+          "replacement_kai": [
+            "LAH"
+          ],
+          "expected_window": "2028-2033",
+          "note": "무장헬기 현대화"
+        }
+      ],
+      "g2g_note": "K9 자주포 수출 성사로 한국 방산 신뢰도 급상승, 동유럽 2차 핵심국",
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 5.05
+        },
+        {
+          "year": 2021,
+          "usd_b": 5.29
+        },
+        {
+          "year": 2022,
+          "usd_b": 5.19
+        },
+        {
+          "year": 2023,
+          "usd_b": 5.62
+        },
+        {
+          "year": 2024,
+          "usd_b": 8.32
+        },
+        {
+          "year": 2025,
+          "usd_b": 9.73
+        }
+      ],
+      "stage_tier": 3,
+      "stage_label": "소요 제기·검토",
+      "total_legacy_count": 79,
+      "avg_fleet_age": 33.9,
+      "oldest_fleet_age": 37,
+      "platform_scores": {
+        "FA-50": 73,
+        "KF-21": null,
+        "KUH": 81,
+        "LAH": 62
+      },
+      "platform_fleet_counts": {
+        "FA-50": 21,
+        "KF-21": 0,
+        "KUH": 38,
+        "LAH": 20
+      },
+      "opportunity_score": 81,
+      "signal_counts": {
+        "total": 0,
+        "direct": 0,
+        "competitor": 0,
+        "vip": 0,
+        "kr_vip": 0
+      },
+      "recent_signals": []
+    },
+    {
       "iso3": "BGR",
       "name_ko": "불가리아",
       "name_en": "Bulgaria",
@@ -2143,26 +2230,36 @@
       "fleets": [
         {
           "model": "Su-25 / L-39ZA / MiG-29",
-          "category": "공격·훈련기",
+          "category": "경전투기",
           "count": 24,
           "delivery_year": 1988,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2026-2030",
-          "note": "F-16V 16대 도입에 맞춘 구소련제 훈련·공격기 대체 필요"
+          "note": "소련제 노후 전술기 대체"
         },
         {
-          "model": "Mi-17 / Mi-24",
-          "category": "기동·공격헬기",
-          "count": 14,
+          "model": "Mi-17 기동헬기",
+          "category": "기동헬기",
+          "count": 8,
+          "delivery_year": 1989,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2027-2031",
+          "note": "구형 기동헬기 교체"
+        },
+        {
+          "model": "Mi-24 공격헬기",
+          "category": "무장헬기",
+          "count": 6,
           "delivery_year": 1986,
           "replacement_kai": [
-            "KUH",
             "LAH"
           ],
           "expected_window": "2027-2031",
-          "note": "노후 러시아제 헬기 교체"
+          "note": "노후 공격헬기 대체"
         }
       ],
       "g2g_note": "NATO 동부전선, 폴란드·슬로바키아 FA-50 벨트 확장 타겟",
@@ -2196,21 +2293,124 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 38,
-      "avg_fleet_age": 38.7,
+      "avg_fleet_age": 38.1,
       "oldest_fleet_age": 40,
       "platform_scores": {
         "FA-50": 81,
         "KF-21": null,
-        "KUH": 75,
-        "LAH": 68
+        "KUH": 70,
+        "LAH": 65
       },
       "platform_fleet_counts": {
         "FA-50": 24,
         "KF-21": 0,
-        "KUH": 14,
-        "LAH": 0
+        "KUH": 8,
+        "LAH": 6
       },
       "opportunity_score": 81,
+      "signal_counts": {
+        "total": 0,
+        "direct": 0,
+        "competitor": 0,
+        "vip": 0,
+        "kr_vip": 0
+      },
+      "recent_signals": []
+    },
+    {
+      "iso3": "CAN",
+      "name_ko": "캐나다",
+      "name_en": "Canada",
+      "continent": "North America",
+      "coords": [
+        -106.35,
+        56.13
+      ],
+      "kai_status": "중장기잠재국",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [
+        "M-346",
+        "T-7A",
+        "Bell 412"
+      ],
+      "budget_usd_b": 37.49,
+      "budget_gdp_pct": 1.6,
+      "budget_5y_cagr": 9.8,
+      "expected_window": "2027-2032",
+      "procurement_stage": "소요검토",
+      "fleets": [
+        {
+          "model": "CT-155 Hawk 고등훈련기",
+          "category": "훈련기",
+          "count": 18,
+          "delivery_year": 2000,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2030",
+          "note": "캐나다 공군 차기 전술훈련기(FLIT) 핵심 타겟"
+        },
+        {
+          "model": "CH-146 Griffon 기동헬기",
+          "category": "기동헬기",
+          "count": 82,
+          "delivery_year": 1995,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2028-2034",
+          "note": "대규모 중형 기동헬기(nTACS) 교체 사업"
+        }
+      ],
+      "g2g_note": "한-캐나다 방산·안보(잠수함·항공) 고위급 교류 급증",
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 23.46
+        },
+        {
+          "year": 2021,
+          "usd_b": 24.7
+        },
+        {
+          "year": 2022,
+          "usd_b": 25.12
+        },
+        {
+          "year": 2023,
+          "usd_b": 28.88
+        },
+        {
+          "year": 2024,
+          "usd_b": 30.62
+        },
+        {
+          "year": 2025,
+          "usd_b": 37.49
+        }
+      ],
+      "stage_tier": 3,
+      "stage_label": "소요 제기·검토",
+      "total_legacy_count": 100,
+      "avg_fleet_age": 30.1,
+      "oldest_fleet_age": 31,
+      "platform_scores": {
+        "FA-50": 73,
+        "KF-21": null,
+        "KUH": 75,
+        "LAH": null
+      },
+      "platform_fleet_counts": {
+        "FA-50": 18,
+        "KF-21": 0,
+        "KUH": 82,
+        "LAH": 0
+      },
+      "opportunity_score": 75,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -2249,26 +2449,36 @@
       "fleets": [
         {
           "model": "Alpha Jet / F-7Ni",
-          "category": "경공격·전투기",
+          "category": "경전투기",
           "count": 21,
           "delivery_year": 1985,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2026-2030",
-          "note": "대테러 작전 소모율 높음, M-346FA 도입 병행하며 추가 경공격기·헬기 수요"
+          "note": "노후 경공격기 대체"
         },
         {
-          "model": "Mi-171 / Mi-35 / Bell 412",
-          "category": "기동·공격헬기",
-          "count": 32,
-          "delivery_year": 2004,
+          "model": "Mi-171 / Bell 412 기동헬기",
+          "category": "기동헬기",
+          "count": 20,
+          "delivery_year": 1998,
           "replacement_kai": [
-            "KUH",
+            "KUH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "중형 기동헬기 현대화"
+        },
+        {
+          "model": "Mi-35 공격헬기",
+          "category": "무장헬기",
+          "count": 12,
+          "delivery_year": 2000,
+          "replacement_kai": [
             "LAH"
           ],
-          "expected_window": "2027-2031",
-          "note": "서아프리카 최대 공군력 현대화 시장"
+          "expected_window": "2027-2032",
+          "note": "경공격헬기 대체"
         }
       ],
       "g2g_note": "아프리카 최대 경제국, 에너지·인프라 협력 연계",
@@ -2302,19 +2512,19 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 53,
-      "avg_fleet_age": 29.5,
+      "avg_fleet_age": 32.7,
       "oldest_fleet_age": 41,
       "platform_scores": {
         "FA-50": 74,
         "KF-21": null,
-        "KUH": 46,
+        "KUH": 50,
         "LAH": 50
       },
       "platform_fleet_counts": {
         "FA-50": 21,
         "KF-21": 0,
-        "KUH": 32,
-        "LAH": 0
+        "KUH": 20,
+        "LAH": 12
       },
       "opportunity_score": 74,
       "signal_counts": {
@@ -2446,16 +2656,26 @@
       "procurement_stage": "소요검토",
       "fleets": [
         {
-          "model": "F-7BG / MiG-29 / Mi-171",
-          "category": "전투·기동헬기",
-          "count": 72,
-          "delivery_year": 1999,
+          "model": "F-7BG / MiG-29",
+          "category": "경전투기",
+          "count": 44,
+          "delivery_year": 1996,
           "replacement_kai": [
-            "FA-50",
+            "FA-50"
+          ],
+          "expected_window": "2026-2031",
+          "note": "중국산 J-10CE·유로파이터 경쟁 속 경전투기 공략"
+        },
+        {
+          "model": "Mi-171 기동헬기",
+          "category": "기동헬기",
+          "count": 28,
+          "delivery_year": 2001,
+          "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2027-2032",
-          "note": "Forces Goal 2030 다목적전투기·헬기 현대화 추진"
+          "note": "중형 기동헬기 현대화"
         }
       ],
       "g2g_note": "중국·서방 균형 조달 추구, 가격경쟁력·금융패키지 핵심",
@@ -2489,21 +2709,21 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 72,
-      "avg_fleet_age": 27,
-      "oldest_fleet_age": 27,
+      "avg_fleet_age": 28.1,
+      "oldest_fleet_age": 30,
       "platform_scores": {
-        "FA-50": 65,
-        "KF-21": 41,
-        "KUH": 58,
+        "FA-50": 66,
+        "KF-21": 43,
+        "KUH": 51,
         "LAH": null
       },
       "platform_fleet_counts": {
-        "FA-50": 72,
+        "FA-50": 44,
         "KF-21": 0,
-        "KUH": 0,
+        "KUH": 28,
         "LAH": 0
       },
-      "opportunity_score": 65,
+      "opportunity_score": 66,
       "signal_counts": {
         "total": 1,
         "direct": 1,
@@ -2554,16 +2774,26 @@
       "procurement_stage": "소요제기",
       "fleets": [
         {
-          "model": "SH-2G(I) Seasprite / A109",
-          "category": "해상·경헬기",
-          "count": 13,
+          "model": "SH-2G(I) 해상·기동헬기",
+          "category": "기동헬기",
+          "count": 8,
           "delivery_year": 2001,
           "replacement_kai": [
-            "KUH",
-            "LAH"
+            "KUH"
           ],
           "expected_window": "2027-2031",
-          "note": "해상작전헬기(SH-2G) 교체 사업 추진 중"
+          "note": "해상작전·기동헬기 교체 사업"
+        },
+        {
+          "model": "A109 경량 훈련·정찰헬기",
+          "category": "무장헬기",
+          "count": 5,
+          "delivery_year": 2011,
+          "replacement_kai": [
+            "LAH"
+          ],
+          "expected_window": "2029-2034",
+          "note": "경량 다목적헬기 보강"
         }
       ],
       "g2g_note": "인도-태평양 우방국, 해양감시·헬기 현대화 예산 편성",
@@ -2597,21 +2827,21 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 13,
-      "avg_fleet_age": 25,
+      "avg_fleet_age": 21.2,
       "oldest_fleet_age": 25,
       "platform_scores": {
         "FA-50": null,
         "KF-21": null,
-        "KUH": 49,
-        "LAH": 45
+        "KUH": 47,
+        "LAH": 32
       },
       "platform_fleet_counts": {
         "FA-50": 0,
         "KF-21": 0,
-        "KUH": 13,
-        "LAH": 0
+        "KUH": 8,
+        "LAH": 5
       },
-      "opportunity_score": 49,
+      "opportunity_score": 47,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -2732,101 +2962,6 @@
       ]
     },
     {
-      "iso3": "GRC",
-      "name_ko": "그리스",
-      "name_en": "Greece",
-      "continent": "Europe",
-      "coords": [
-        21.82,
-        39.07
-      ],
-      "kai_status": "중장기잠재국",
-      "target_platforms": [
-        "KUH",
-        "LAH",
-        "KF-21"
-      ],
-      "competitors": [
-        "UH-60M",
-        "NH90",
-        "F-35A",
-        "Rafale"
-      ],
-      "budget_usd_b": 8.39,
-      "budget_gdp_pct": 3,
-      "budget_5y_cagr": 7.7,
-      "expected_window": "2027-2032",
-      "procurement_stage": "모니터링",
-      "fleets": [
-        {
-          "model": "UH-1H / AB205 / OH-58D",
-          "category": "기동·정찰헬기",
-          "count": 115,
-          "delivery_year": 1984,
-          "replacement_kai": [
-            "KUH",
-            "LAH"
-          ],
-          "expected_window": "2027-2032",
-          "note": "유럽 최다급 노후 휴이·OH-58 보유국, 단계적 교체 진행 중"
-        }
-      ],
-      "g2g_note": "GDP 대비 국방비 3.1%, 유럽 내 높은 군비 투자국",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 5.79
-        },
-        {
-          "year": 2021,
-          "usd_b": 8.3
-        },
-        {
-          "year": 2022,
-          "usd_b": 8.76
-        },
-        {
-          "year": 2023,
-          "usd_b": 7.02
-        },
-        {
-          "year": 2024,
-          "usd_b": 7.39
-        },
-        {
-          "year": 2025,
-          "usd_b": 8.39
-        }
-      ],
-      "stage_tier": 2,
-      "stage_label": "잠재 시장",
-      "total_legacy_count": 115,
-      "avg_fleet_age": 42,
-      "oldest_fleet_age": 42,
-      "platform_scores": {
-        "FA-50": null,
-        "KF-21": 51,
-        "KUH": 87,
-        "LAH": 83
-      },
-      "platform_fleet_counts": {
-        "FA-50": 0,
-        "KF-21": 0,
-        "KUH": 115,
-        "LAH": 0
-      },
-      "opportunity_score": 87,
-      "signal_counts": {
-        "total": 0,
-        "direct": 0,
-        "competitor": 0,
-        "vip": 0,
-        "kr_vip": 0
-      },
-      "recent_signals": []
-    },
-    {
       "iso3": "FIN",
       "name_ko": "핀란드",
       "name_en": "Finland",
@@ -2918,6 +3053,111 @@
       "recent_signals": []
     },
     {
+      "iso3": "GRC",
+      "name_ko": "그리스",
+      "name_en": "Greece",
+      "continent": "Europe",
+      "coords": [
+        21.82,
+        39.07
+      ],
+      "kai_status": "중장기잠재국",
+      "target_platforms": [
+        "KUH",
+        "LAH",
+        "KF-21"
+      ],
+      "competitors": [
+        "UH-60M",
+        "NH90",
+        "F-35A",
+        "Rafale"
+      ],
+      "budget_usd_b": 8.39,
+      "budget_gdp_pct": 3,
+      "budget_5y_cagr": 7.7,
+      "expected_window": "2027-2032",
+      "procurement_stage": "모니터링",
+      "fleets": [
+        {
+          "model": "UH-1H / AB205 기동헬기",
+          "category": "기동헬기",
+          "count": 75,
+          "delivery_year": 1983,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2026-2031",
+          "note": "대규모 구형 기동헬기 대체"
+        },
+        {
+          "model": "OH-58D 정찰·무장헬기",
+          "category": "무장헬기",
+          "count": 40,
+          "delivery_year": 1987,
+          "replacement_kai": [
+            "LAH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "정찰·경무장헬기 현대화"
+        }
+      ],
+      "g2g_note": "GDP 대비 국방비 3.1%, 유럽 내 높은 군비 투자국",
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 5.79
+        },
+        {
+          "year": 2021,
+          "usd_b": 8.3
+        },
+        {
+          "year": 2022,
+          "usd_b": 8.76
+        },
+        {
+          "year": 2023,
+          "usd_b": 7.02
+        },
+        {
+          "year": 2024,
+          "usd_b": 7.39
+        },
+        {
+          "year": 2025,
+          "usd_b": 8.39
+        }
+      ],
+      "stage_tier": 2,
+      "stage_label": "잠재 시장",
+      "total_legacy_count": 115,
+      "avg_fleet_age": 41.6,
+      "oldest_fleet_age": 43,
+      "platform_scores": {
+        "FA-50": null,
+        "KF-21": 51,
+        "KUH": 85,
+        "LAH": 75
+      },
+      "platform_fleet_counts": {
+        "FA-50": 0,
+        "KF-21": 0,
+        "KUH": 75,
+        "LAH": 40
+      },
+      "opportunity_score": 85,
+      "signal_counts": {
+        "total": 0,
+        "direct": 0,
+        "competitor": 0,
+        "vip": 0,
+        "kr_vip": 0
+      },
+      "recent_signals": []
+    },
+    {
       "iso3": "MEX",
       "name_ko": "멕시코",
       "name_en": "Mexico",
@@ -2952,20 +3192,30 @@
           "replacement_kai": [
             "FA-50"
           ],
-          "expected_window": "2026-2029",
-          "note": "기령 44년 초노후 초음속기 — 멕시코 공군 유일 제트전투기 교체 시급"
+          "expected_window": "2026-2030",
+          "note": "44년 초노후 영공방어기 대체"
         },
         {
-          "model": "Mi-17 / Bell 212·412 / MD530F",
-          "category": "기동·경헬기",
-          "count": 88,
+          "model": "Mi-17 / Bell 212·412 기동헬기",
+          "category": "기동헬기",
+          "count": 64,
           "delivery_year": 1994,
           "replacement_kai": [
-            "KUH",
+            "KUH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "치안·재난대응 중형 기동헬기"
+        },
+        {
+          "model": "MD530F 경무장헬기",
+          "category": "무장헬기",
+          "count": 24,
+          "delivery_year": 1996,
+          "replacement_kai": [
             "LAH"
           ],
-          "expected_window": "2026-2031",
-          "note": "치안·마약단속·재난구호용 헬기 가동률 확보 및 Mi-17 대체 수요 큼"
+          "expected_window": "2027-2032",
+          "note": "경무장·정찰헬기 현대화"
         }
       ],
       "g2g_note": "한-멕시코 정상회담 등 경제·통상 외교 모멘텀 활용 시 G2G 방산 의제화 유망",
@@ -2999,19 +3249,19 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 98,
-      "avg_fleet_age": 33.2,
+      "avg_fleet_age": 32.7,
       "oldest_fleet_age": 44,
       "platform_scores": {
         "FA-50": 81,
         "KF-21": null,
-        "KUH": 74,
-        "LAH": 70
+        "KUH": 73,
+        "LAH": 63
       },
       "platform_fleet_counts": {
         "FA-50": 10,
         "KF-21": 0,
-        "KUH": 88,
-        "LAH": 0
+        "KUH": 64,
+        "LAH": 24
       },
       "opportunity_score": 81,
       "signal_counts": {
@@ -3051,27 +3301,37 @@
       "procurement_stage": "잠재",
       "fleets": [
         {
-          "model": "F-5E/F Tigre III / A-36 Halcon",
-          "category": "경전투·훈련기",
+          "model": "F-5E/F Tigre III / A-36",
+          "category": "경전투기",
           "count": 28,
-          "delivery_year": 1985,
+          "delivery_year": 1986,
           "replacement_kai": [
             "FA-50"
           ],
-          "expected_window": "2027-2030",
-          "note": "F-5 및 구형 훈련기 대체 소요, FIDAE 에어쇼 핵심 시장"
+          "expected_window": "2026-2031",
+          "note": "노후 경전투·훈련기 대체"
         },
         {
-          "model": "UH-1H / Bell 412 / Bo-105",
-          "category": "기동·경헬기",
-          "count": 42,
-          "delivery_year": 1989,
+          "model": "UH-1H / Bell 412 기동헬기",
+          "category": "기동헬기",
+          "count": 28,
+          "delivery_year": 1988,
           "replacement_kai": [
-            "KUH",
+            "KUH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "중형 기동헬기 대체"
+        },
+        {
+          "model": "Bo-105 경무장헬기",
+          "category": "무장헬기",
+          "count": 14,
+          "delivery_year": 1990,
+          "replacement_kai": [
             "LAH"
           ],
-          "expected_window": "2027-2031",
-          "note": "재난·산불·기동헬기 노후화"
+          "expected_window": "2027-2032",
+          "note": "노후 경무장헬기 교체"
         }
       ],
       "g2g_note": "한-칠레 최초 FTA 체결 우방, FIDAE 에어쇼 거점",
@@ -3105,21 +3365,110 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 70,
-      "avg_fleet_age": 38.6,
-      "oldest_fleet_age": 41,
+      "avg_fleet_age": 38.4,
+      "oldest_fleet_age": 40,
       "platform_scores": {
-        "FA-50": 75,
+        "FA-50": 74,
         "KF-21": null,
-        "KUH": 68,
-        "LAH": 64
+        "KUH": 67,
+        "LAH": 58
       },
       "platform_fleet_counts": {
         "FA-50": 28,
         "KF-21": 0,
-        "KUH": 42,
-        "LAH": 0
+        "KUH": 28,
+        "LAH": 14
       },
-      "opportunity_score": 75,
+      "opportunity_score": 74,
+      "signal_counts": {
+        "total": 0,
+        "direct": 0,
+        "competitor": 0,
+        "vip": 0,
+        "kr_vip": 0
+      },
+      "recent_signals": []
+    },
+    {
+      "iso3": "QAT",
+      "name_ko": "카타르",
+      "name_en": "Qatar",
+      "continent": "MENA",
+      "coords": [
+        51.18,
+        25.35
+      ],
+      "kai_status": "중장기잠재국",
+      "target_platforms": [
+        "KF-21",
+        "KUH",
+        "LAH"
+      ],
+      "competitors": [
+        "F-15QA",
+        "Rafale",
+        "Eurofighter",
+        "NH90"
+      ],
+      "budget_usd_b": 15.41,
+      "budget_gdp_pct": 6.5,
+      "budget_5y_cagr": 32.9,
+      "expected_window": "2028-2033",
+      "procurement_stage": "모니터링",
+      "fleets": [
+        {
+          "model": "SA342 Gazelle 경무장",
+          "category": "무장헬기",
+          "count": 14,
+          "delivery_year": 1990,
+          "replacement_kai": [
+            "LAH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "구형 경무장헬기 대체"
+        },
+        {
+          "model": "AW139 / 구형 기동헬기",
+          "category": "기동헬기",
+          "count": 18,
+          "delivery_year": 2006,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2028-2033",
+          "note": "유틸리티 기동헬기 보강"
+        }
+      ],
+      "g2g_note": "LNG·인프라 중심 한-카타르 우호관계, 방산 협력 다변화 추세",
+      "budget_year": 2022,
+      "budget_history": [
+        {
+          "year": 2021,
+          "usd_b": 11.59
+        },
+        {
+          "year": 2022,
+          "usd_b": 15.41
+        }
+      ],
+      "stage_tier": 2,
+      "stage_label": "잠재 시장",
+      "total_legacy_count": 32,
+      "avg_fleet_age": 27,
+      "oldest_fleet_age": 36,
+      "platform_scores": {
+        "FA-50": null,
+        "KF-21": 58,
+        "KUH": 59,
+        "LAH": 73
+      },
+      "platform_fleet_counts": {
+        "FA-50": 0,
+        "KF-21": 0,
+        "KUH": 18,
+        "LAH": 14
+      },
+      "opportunity_score": 73,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -3156,28 +3505,37 @@
       "procurement_stage": "잠재",
       "fleets": [
         {
-          "model": "Hawk Mk.64 / F/A-18C/D",
-          "category": "훈련·전투기",
-          "count": 40,
-          "delivery_year": 1991,
+          "model": "Hawk Mk.64 훈련기",
+          "category": "훈련기",
+          "count": 10,
+          "delivery_year": 1986,
           "replacement_kai": [
-            "FA-50",
+            "FA-50"
+          ],
+          "expected_window": "2026-2030",
+          "note": "노후 고등훈련기 교체"
+        },
+        {
+          "model": "F/A-18C/D 초기형",
+          "category": "전투기",
+          "count": 30,
+          "delivery_year": 1992,
+          "replacement_kai": [
             "KF-21"
           ],
-          "expected_window": "2027-2031",
-          "note": "구형 호크 훈련기 교체 및 중고 호넷 퇴역 후속"
+          "expected_window": "2027-2032",
+          "note": "호넷 퇴역 후속 다목적기"
         },
         {
           "model": "SA342 Gazelle / AS332",
-          "category": "무장·기동헬기",
+          "category": "무장헬기",
           "count": 18,
-          "delivery_year": 1985,
+          "delivery_year": 1988,
           "replacement_kai": [
-            "LAH",
-            "KUH"
+            "LAH"
           ],
-          "expected_window": "2027-2030",
-          "note": "가젤 대체 수요"
+          "expected_window": "2027-2032",
+          "note": "구형 헬기 현대화"
         }
       ],
       "g2g_note": "걸프협력회의(GCC) 국가, 건설·에너지 외교 기반 방산 확장 가능",
@@ -3211,17 +3569,17 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 58,
-      "avg_fleet_age": 36.9,
-      "oldest_fleet_age": 41,
+      "avg_fleet_age": 36.3,
+      "oldest_fleet_age": 40,
       "platform_scores": {
         "FA-50": 73,
-        "KF-21": 55,
-        "KUH": 71,
-        "LAH": 67
+        "KF-21": 53,
+        "KUH": 53,
+        "LAH": 64
       },
       "platform_fleet_counts": {
-        "FA-50": 40,
-        "KF-21": 0,
+        "FA-50": 10,
+        "KF-21": 30,
         "KUH": 0,
         "LAH": 18
       },
@@ -3266,24 +3624,34 @@
           "model": "F-5E/F Tiger II",
           "category": "경전투기",
           "count": 21,
-          "delivery_year": 1982,
+          "delivery_year": 1981,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2026-2030",
-          "note": "동아프리카 대표 F-5 노후 기단(평균 44년)"
+          "note": "45년 초노후 전투기 교체"
         },
         {
-          "model": "MD500 / SA330 Puma / UH-1H",
-          "category": "경공격·기동헬기",
-          "count": 46,
-          "delivery_year": 1986,
+          "model": "MD500 경무장헬기",
+          "category": "무장헬기",
+          "count": 26,
+          "delivery_year": 1983,
           "replacement_kai": [
-            "LAH",
+            "LAH"
+          ],
+          "expected_window": "2026-2031",
+          "note": "대규모 구형 경무장헬기 교체"
+        },
+        {
+          "model": "SA330 Puma / UH-1H",
+          "category": "기동헬기",
+          "count": 20,
+          "delivery_year": 1984,
+          "replacement_kai": [
             "KUH"
           ],
-          "expected_window": "2026-2030",
-          "note": "한국 육군과 동일한 MD500·UH-1H 교체 패턴 ➔ LAH/KUH 최적합"
+          "expected_window": "2026-2031",
+          "note": "중형 기동헬기 교체"
         }
       ],
       "g2g_note": "동아프리카 핵심 친서방국, 한-아프리카 정상회의 협력 파트너",
@@ -3317,19 +3685,19 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 67,
-      "avg_fleet_age": 41.3,
-      "oldest_fleet_age": 44,
+      "avg_fleet_age": 43.3,
+      "oldest_fleet_age": 45,
       "platform_scores": {
         "FA-50": 73,
         "KF-21": null,
-        "KUH": 66,
-        "LAH": 70
+        "KUH": 64,
+        "LAH": 69
       },
       "platform_fleet_counts": {
         "FA-50": 21,
         "KF-21": 0,
-        "KUH": 0,
-        "LAH": 46
+        "KUH": 20,
+        "LAH": 26
       },
       "opportunity_score": 73,
       "signal_counts": {
@@ -3369,16 +3737,26 @@
       "procurement_stage": "잠재",
       "fleets": [
         {
-          "model": "AH-1E/F Cobra / MD500 / UH-1H",
-          "category": "공격·기동헬기",
-          "count": 48,
-          "delivery_year": 1988,
+          "model": "AH-1E/F Cobra / MD500",
+          "category": "무장헬기",
+          "count": 26,
+          "delivery_year": 1985,
           "replacement_kai": [
-            "LAH",
+            "LAH"
+          ],
+          "expected_window": "2026-2031",
+          "note": "구형 공격·정찰헬기 교체"
+        },
+        {
+          "model": "UH-1H 기동헬기",
+          "category": "기동헬기",
+          "count": 22,
+          "delivery_year": 1984,
+          "replacement_kai": [
             "KUH"
           ],
-          "expected_window": "2027-2031",
-          "note": "노후 코브라·MD500·휴이 대량 운용, LAH/KUH 적합도 높음"
+          "expected_window": "2026-2031",
+          "note": "노후 휴이 기동헬기 대체"
         }
       ],
       "g2g_note": "친서방·중동 안보 요충지, SOFEX 방산전시회 개최국",
@@ -3412,10 +3790,10 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 48,
-      "avg_fleet_age": 38,
-      "oldest_fleet_age": 38,
+      "avg_fleet_age": 41.5,
+      "oldest_fleet_age": 42,
       "platform_scores": {
-        "FA-50": 49,
+        "FA-50": 53,
         "KF-21": null,
         "KUH": 65,
         "LAH": 69
@@ -3423,105 +3801,10 @@
       "platform_fleet_counts": {
         "FA-50": 0,
         "KF-21": 0,
-        "KUH": 0,
-        "LAH": 48
+        "KUH": 22,
+        "LAH": 26
       },
       "opportunity_score": 69,
-      "signal_counts": {
-        "total": 0,
-        "direct": 0,
-        "competitor": 0,
-        "vip": 0,
-        "kr_vip": 0
-      },
-      "recent_signals": []
-    },
-    {
-      "iso3": "ECU",
-      "name_ko": "에콰도르",
-      "name_en": "Ecuador",
-      "continent": "Latin America",
-      "coords": [
-        -78.18,
-        -1.83
-      ],
-      "kai_status": "중장기잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KUH",
-        "LAH"
-      ],
-      "competitors": [
-        "M-346",
-        "A-29",
-        "H145M"
-      ],
-      "budget_usd_b": 2.74,
-      "budget_gdp_pct": 2.1,
-      "budget_5y_cagr": 3,
-      "expected_window": "2026-2030",
-      "procurement_stage": "잠재",
-      "fleets": [
-        {
-          "model": "Atlas Cheetah / A-29 / Mi-17 / Gazelle",
-          "category": "전투·헬기",
-          "count": 38,
-          "delivery_year": 1988,
-          "replacement_kai": [
-            "FA-50",
-            "KUH",
-            "LAH"
-          ],
-          "expected_window": "2026-2030",
-          "note": "치타 전투기 가동 불가 수준, 러시아제 Mi-17 미국 이관·대체 추진"
-        }
-      ],
-      "g2g_note": "한-에콰도르 SECA 체결 등 통상·치안 협력 확대",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 2.36
-        },
-        {
-          "year": 2021,
-          "usd_b": 2.41
-        },
-        {
-          "year": 2022,
-          "usd_b": 2.59
-        },
-        {
-          "year": 2023,
-          "usd_b": 2.69
-        },
-        {
-          "year": 2024,
-          "usd_b": 2.88
-        },
-        {
-          "year": 2025,
-          "usd_b": 2.74
-        }
-      ],
-      "stage_tier": 2,
-      "stage_label": "잠재 시장",
-      "total_legacy_count": 38,
-      "avg_fleet_age": 38,
-      "oldest_fleet_age": 38,
-      "platform_scores": {
-        "FA-50": 66,
-        "KF-21": null,
-        "KUH": 68,
-        "LAH": 64
-      },
-      "platform_fleet_counts": {
-        "FA-50": 38,
-        "KF-21": 0,
-        "KUH": 0,
-        "LAH": 0
-      },
-      "opportunity_score": 68,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -3557,16 +3840,26 @@
       "procurement_stage": "제약모니터링",
       "fleets": [
         {
-          "model": "A-4AR Fightinghawk / Bell 212",
-          "category": "공격기·헬기",
-          "count": 32,
-          "delivery_year": 1995,
+          "model": "A-4AR Fightinghawk",
+          "category": "경전투기",
+          "count": 18,
+          "delivery_year": 1997,
           "replacement_kai": [
-            "FA-50",
+            "FA-50"
+          ],
+          "expected_window": "2027-2032",
+          "note": "경공격기 대체 소요"
+        },
+        {
+          "model": "Bell 212 기동헬기",
+          "category": "기동헬기",
+          "count": 14,
+          "delivery_year": 1985,
+          "replacement_kai": [
             "KUH"
           ],
-          "expected_window": "2028-2033",
-          "note": "영국 부품 금수 이슈 유의 필요(FA-50 국산화율 확대 시 재진입 가능)"
+          "expected_window": "2027-2032",
+          "note": "남극·산악 기동헬기 교체"
         }
       ],
       "g2g_note": "영국산 부품(마틴베이커 등) 금수 리스크 해소 여부가 관건",
@@ -3600,21 +3893,21 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 32,
-      "avg_fleet_age": 31,
-      "oldest_fleet_age": 31,
+      "avg_fleet_age": 34.3,
+      "oldest_fleet_age": 41,
       "platform_scores": {
-        "FA-50": 66,
+        "FA-50": 61,
         "KF-21": null,
-        "KUH": 61,
+        "KUH": 68,
         "LAH": null
       },
       "platform_fleet_counts": {
-        "FA-50": 32,
+        "FA-50": 18,
         "KF-21": 0,
-        "KUH": 0,
+        "KUH": 14,
         "LAH": 0
       },
-      "opportunity_score": 66,
+      "opportunity_score": 68,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -3625,85 +3918,96 @@
       "recent_signals": []
     },
     {
-      "iso3": "ZAF",
-      "name_ko": "남아프리카공화국",
-      "name_en": "South Africa",
-      "continent": "Africa",
+      "iso3": "OMN",
+      "name_ko": "오만",
+      "name_en": "Oman",
+      "continent": "MENA",
       "coords": [
-        22.94,
-        -30.56
+        55.98,
+        21.47
       ],
-      "kai_status": "전략모니터링",
+      "kai_status": "중장기잠재국",
       "target_platforms": [
         "FA-50",
         "KUH"
       ],
       "competitors": [
-        "Gripen",
-        "Hawk"
+        "Hawk",
+        "NH90",
+        "Bell 412"
       ],
-      "budget_usd_b": 3.17,
-      "budget_gdp_pct": 0.7,
+      "budget_usd_b": 5.99,
+      "budget_gdp_pct": 5.7,
       "budget_5y_cagr": -0.4,
-      "expected_window": "2029-2034",
-      "procurement_stage": "모니터링",
+      "expected_window": "2028-2033",
+      "procurement_stage": "잠재",
       "fleets": [
         {
-          "model": "Hawk Mk.120 / Oryx (Puma)",
-          "category": "훈련기·기동헬기",
-          "count": 62,
-          "delivery_year": 1995,
+          "model": "F-16C/D (Block 50) 보강",
+          "category": "경전투기",
+          "count": 12,
+          "delivery_year": 2005,
           "replacement_kai": [
-            "FA-50",
+            "FA-50"
+          ],
+          "expected_window": "2028-2033",
+          "note": "전환훈련·경전투 보강"
+        },
+        {
+          "model": "Bell 206 / 212 기동헬기",
+          "category": "기동헬기",
+          "count": 20,
+          "delivery_year": 1988,
+          "replacement_kai": [
             "KUH"
           ],
-          "expected_window": "2029-2034",
-          "note": "예산 제약으로 가동률 저하, 중장기 대체 모니터링"
+          "expected_window": "2026-2031",
+          "note": "노후 중형 기동헬기 교체"
         }
       ],
-      "g2g_note": "AAD 아프리카 최대 방산전시회 개최국",
+      "g2g_note": "중동 중립 외교국, 높은 GDP 대비 국방비(5.4%)",
       "budget_year": 2025,
       "budget_history": [
         {
           "year": 2020,
-          "usd_b": 3.23
+          "usd_b": 6.1
         },
         {
           "year": 2021,
-          "usd_b": 3.55
+          "usd_b": 5.78
         },
         {
           "year": 2022,
-          "usd_b": 3.46
+          "usd_b": 5.78
         },
         {
           "year": 2023,
-          "usd_b": 3.06
+          "usd_b": 5.85
         },
         {
           "year": 2024,
-          "usd_b": 3.03
+          "usd_b": 5.99
         },
         {
           "year": 2025,
-          "usd_b": 3.17
+          "usd_b": 5.99
         }
       ],
       "stage_tier": 2,
       "stage_label": "잠재 시장",
-      "total_legacy_count": 62,
-      "avg_fleet_age": 31,
-      "oldest_fleet_age": 31,
+      "total_legacy_count": 32,
+      "avg_fleet_age": 31.6,
+      "oldest_fleet_age": 38,
       "platform_scores": {
-        "FA-50": 66,
+        "FA-50": 42,
         "KF-21": null,
-        "KUH": 61,
+        "KUH": 66,
         "LAH": null
       },
       "platform_fleet_counts": {
-        "FA-50": 62,
+        "FA-50": 12,
         "KF-21": 0,
-        "KUH": 0,
+        "KUH": 20,
         "LAH": 0
       },
       "opportunity_score": 66,
@@ -3809,73 +4113,96 @@
       "recent_signals": []
     },
     {
-      "iso3": "QAT",
-      "name_ko": "카타르",
-      "name_en": "Qatar",
-      "continent": "MENA",
+      "iso3": "ZAF",
+      "name_ko": "남아프리카공화국",
+      "name_en": "South Africa",
+      "continent": "Africa",
       "coords": [
-        51.18,
-        25.35
+        22.94,
+        -30.56
       ],
-      "kai_status": "중장기잠재국",
+      "kai_status": "전략모니터링",
       "target_platforms": [
-        "KF-21",
-        "KUH",
-        "LAH"
+        "FA-50",
+        "KUH"
       ],
       "competitors": [
-        "F-15QA",
-        "Rafale",
-        "Eurofighter",
-        "NH90"
+        "Gripen",
+        "Hawk"
       ],
-      "budget_usd_b": 15.41,
-      "budget_gdp_pct": 6.5,
-      "budget_5y_cagr": 32.9,
-      "expected_window": "2028-2033",
+      "budget_usd_b": 3.17,
+      "budget_gdp_pct": 0.7,
+      "budget_5y_cagr": -0.4,
+      "expected_window": "2029-2034",
       "procurement_stage": "모니터링",
       "fleets": [
         {
-          "model": "Hawk Mk.167 / SA342 Gazelle / AW139",
-          "category": "훈련·헬기",
-          "count": 32,
+          "model": "Hawk Mk.120 고등훈련기",
+          "category": "훈련기",
+          "count": 24,
           "delivery_year": 2005,
           "replacement_kai": [
-            "LAH",
+            "FA-50"
+          ],
+          "expected_window": "2028-2033",
+          "note": "훈련·경전투기 현대화"
+        },
+        {
+          "model": "Oryx (Puma) 기동헬기",
+          "category": "기동헬기",
+          "count": 38,
+          "delivery_year": 1991,
+          "replacement_kai": [
             "KUH"
           ],
-          "expected_window": "2028-2032",
-          "note": "고급 전투기 3종 도입 완료 후 유무인·경헬기·MRO 관심"
+          "expected_window": "2027-2032",
+          "note": "노후 중형 기동헬기 대체"
         }
       ],
-      "g2g_note": "LNG·인프라 중심 한-카타르 우호관계, 방산 협력 다변화 추세",
-      "budget_year": 2022,
+      "g2g_note": "AAD 아프리카 최대 방산전시회 개최국",
+      "budget_year": 2025,
       "budget_history": [
         {
+          "year": 2020,
+          "usd_b": 3.23
+        },
+        {
           "year": 2021,
-          "usd_b": 11.59
+          "usd_b": 3.55
         },
         {
           "year": 2022,
-          "usd_b": 15.41
+          "usd_b": 3.46
+        },
+        {
+          "year": 2023,
+          "usd_b": 3.06
+        },
+        {
+          "year": 2024,
+          "usd_b": 3.03
+        },
+        {
+          "year": 2025,
+          "usd_b": 3.17
         }
       ],
       "stage_tier": 2,
       "stage_label": "잠재 시장",
-      "total_legacy_count": 32,
-      "avg_fleet_age": 21,
-      "oldest_fleet_age": 21,
+      "total_legacy_count": 62,
+      "avg_fleet_age": 29.6,
+      "oldest_fleet_age": 35,
       "platform_scores": {
-        "FA-50": null,
-        "KF-21": 51,
+        "FA-50": 50,
+        "KF-21": null,
         "KUH": 63,
-        "LAH": 59
+        "LAH": null
       },
       "platform_fleet_counts": {
-        "FA-50": 0,
+        "FA-50": 24,
         "KF-21": 0,
-        "KUH": 0,
-        "LAH": 32
+        "KUH": 38,
+        "LAH": 0
       },
       "opportunity_score": 63,
       "signal_counts": {
@@ -3996,6 +4323,121 @@
       ]
     },
     {
+      "iso3": "ECU",
+      "name_ko": "에콰도르",
+      "name_en": "Ecuador",
+      "continent": "Latin America",
+      "coords": [
+        -78.18,
+        -1.83
+      ],
+      "kai_status": "중장기잠재국",
+      "target_platforms": [
+        "FA-50",
+        "KUH",
+        "LAH"
+      ],
+      "competitors": [
+        "M-346",
+        "A-29",
+        "H145M"
+      ],
+      "budget_usd_b": 2.74,
+      "budget_gdp_pct": 2.1,
+      "budget_5y_cagr": 3,
+      "expected_window": "2026-2030",
+      "procurement_stage": "잠재",
+      "fleets": [
+        {
+          "model": "Atlas Cheetah / A-29",
+          "category": "경전투기",
+          "count": 16,
+          "delivery_year": 1992,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2031",
+          "note": "노후 경전투기 대체"
+        },
+        {
+          "model": "Mi-17 기동헬기",
+          "category": "기동헬기",
+          "count": 12,
+          "delivery_year": 1995,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "중형 기동헬기 현대화"
+        },
+        {
+          "model": "SA342 Gazelle 경무장",
+          "category": "무장헬기",
+          "count": 10,
+          "delivery_year": 1988,
+          "replacement_kai": [
+            "LAH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "구형 경무장헬기 대체"
+        }
+      ],
+      "g2g_note": "한-에콰도르 SECA 체결 등 통상·치안 협력 확대",
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 2.36
+        },
+        {
+          "year": 2021,
+          "usd_b": 2.41
+        },
+        {
+          "year": 2022,
+          "usd_b": 2.59
+        },
+        {
+          "year": 2023,
+          "usd_b": 2.69
+        },
+        {
+          "year": 2024,
+          "usd_b": 2.88
+        },
+        {
+          "year": 2025,
+          "usd_b": 2.74
+        }
+      ],
+      "stage_tier": 2,
+      "stage_label": "잠재 시장",
+      "total_legacy_count": 38,
+      "avg_fleet_age": 34.1,
+      "oldest_fleet_age": 38,
+      "platform_scores": {
+        "FA-50": 57,
+        "KF-21": null,
+        "KUH": 55,
+        "LAH": 58
+      },
+      "platform_fleet_counts": {
+        "FA-50": 16,
+        "KF-21": 0,
+        "KUH": 12,
+        "LAH": 10
+      },
+      "opportunity_score": 58,
+      "signal_counts": {
+        "total": 0,
+        "direct": 0,
+        "competitor": 0,
+        "vip": 0,
+        "kr_vip": 0
+      },
+      "recent_signals": []
+    },
+    {
       "iso3": "HRV",
       "name_ko": "크로아티아",
       "name_en": "Croatia",
@@ -4020,16 +4462,26 @@
       "procurement_stage": "잠재",
       "fleets": [
         {
-          "model": "Mi-171Sh / PC-9M",
-          "category": "기동헬기·훈련기",
-          "count": 24,
-          "delivery_year": 2002,
+          "model": "PC-9M 훈련기 (LIFT 확대)",
+          "category": "훈련기",
+          "count": 14,
+          "delivery_year": 1997,
           "replacement_kai": [
-            "KUH",
             "FA-50"
           ],
-          "expected_window": "2027-2031",
-          "note": "중고 Rafale 도입 후 훈련·기동헬기 NATO 표준화 진행"
+          "expected_window": "2027-2032",
+          "note": "고등전술훈련기 소요"
+        },
+        {
+          "model": "Mi-171Sh 기동헬기",
+          "category": "기동헬기",
+          "count": 10,
+          "delivery_year": 2007,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2028-2033",
+          "note": "러시아제 헬기 탈피 NATO 표준화"
         }
       ],
       "g2g_note": "NATO 국방비 2% 달성 추진, 구소련제 헬기 우크라 공여 후속 보충",
@@ -4063,114 +4515,21 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 24,
-      "avg_fleet_age": 24,
-      "oldest_fleet_age": 24,
+      "avg_fleet_age": 24.8,
+      "oldest_fleet_age": 29,
       "platform_scores": {
-        "FA-50": 53,
+        "FA-50": 56,
         "KF-21": null,
-        "KUH": 55,
+        "KUH": 45,
         "LAH": null
       },
       "platform_fleet_counts": {
-        "FA-50": 0,
+        "FA-50": 14,
         "KF-21": 0,
-        "KUH": 24,
+        "KUH": 10,
         "LAH": 0
       },
-      "opportunity_score": 55,
-      "signal_counts": {
-        "total": 0,
-        "direct": 0,
-        "competitor": 0,
-        "vip": 0,
-        "kr_vip": 0
-      },
-      "recent_signals": []
-    },
-    {
-      "iso3": "OMN",
-      "name_ko": "오만",
-      "name_en": "Oman",
-      "continent": "MENA",
-      "coords": [
-        55.98,
-        21.47
-      ],
-      "kai_status": "중장기잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [
-        "Hawk",
-        "NH90",
-        "Bell 412"
-      ],
-      "budget_usd_b": 5.99,
-      "budget_gdp_pct": 5.7,
-      "budget_5y_cagr": -0.4,
-      "expected_window": "2028-2033",
-      "procurement_stage": "잠재",
-      "fleets": [
-        {
-          "model": "F-16C/D (Block 50) / Bell 206·212",
-          "category": "전투·기동헬기",
-          "count": 32,
-          "delivery_year": 2005,
-          "replacement_kai": [
-            "FA-50",
-            "KUH"
-          ],
-          "expected_window": "2028-2033",
-          "note": "구형 경헬기·훈련체계 현대화 잠재"
-        }
-      ],
-      "g2g_note": "중동 중립 외교국, 높은 GDP 대비 국방비(5.4%)",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 6.1
-        },
-        {
-          "year": 2021,
-          "usd_b": 5.78
-        },
-        {
-          "year": 2022,
-          "usd_b": 5.78
-        },
-        {
-          "year": 2023,
-          "usd_b": 5.85
-        },
-        {
-          "year": 2024,
-          "usd_b": 5.99
-        },
-        {
-          "year": 2025,
-          "usd_b": 5.99
-        }
-      ],
-      "stage_tier": 2,
-      "stage_label": "잠재 시장",
-      "total_legacy_count": 32,
-      "avg_fleet_age": 21,
-      "oldest_fleet_age": 21,
-      "platform_scores": {
-        "FA-50": 46,
-        "KF-21": null,
-        "KUH": 48,
-        "LAH": null
-      },
-      "platform_fleet_counts": {
-        "FA-50": 32,
-        "KF-21": 0,
-        "KUH": 0,
-        "LAH": 0
-      },
-      "opportunity_score": 48,
+      "opportunity_score": 56,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -4300,15 +4659,26 @@
       "procurement_stage": "경쟁국·MRFA주시",
       "fleets": [
         {
-          "model": "MiG-21 / Jaguar / Mirage 2000 / Mi-17",
-          "category": "전투기·헬기",
-          "count": 320,
-          "delivery_year": 1988,
+          "model": "MiG-21 / Jaguar / Mirage 2000",
+          "category": "전투기",
+          "count": 220,
+          "delivery_year": 1986,
           "replacement_kai": [
             "KF-21"
           ],
-          "expected_window": "2027-2033",
-          "note": "MRFA 114대 사업 및 자국산 Tejas 수출(경쟁사) 동향 동시 추적 필수"
+          "expected_window": "2026-2033",
+          "note": "대규모 전투기 퇴역(자체 Tejas·MRFA 경쟁)"
+        },
+        {
+          "model": "Mi-17 기동헬기",
+          "category": "기동헬기",
+          "count": 100,
+          "delivery_year": 1994,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2028-2034",
+          "note": "중형 기동헬기 현대화"
         }
       ],
       "g2g_note": "K9 바지라 현지생산 성공, 동시에 Tejas는 FA-50의 직접 글로벌 경쟁기종",
@@ -4342,21 +4712,21 @@
       "stage_tier": 1,
       "stage_label": "핵심 경쟁국",
       "total_legacy_count": 320,
-      "avg_fleet_age": 38,
-      "oldest_fleet_age": 38,
+      "avg_fleet_age": 37.5,
+      "oldest_fleet_age": 40,
       "platform_scores": {
         "FA-50": null,
-        "KF-21": 92,
-        "KUH": 64,
-        "LAH": 60
+        "KF-21": 94,
+        "KUH": 78,
+        "LAH": 59
       },
       "platform_fleet_counts": {
         "FA-50": 0,
-        "KF-21": 320,
-        "KUH": 0,
+        "KF-21": 220,
+        "KUH": 100,
         "LAH": 0
       },
-      "opportunity_score": 92,
+      "opportunity_score": 94,
       "signal_counts": {
         "total": 0,
         "direct": 0,
