@@ -6,6 +6,7 @@
     {
       "id": "idex-2027",
       "name": "IDEX & NAVDEX 2027",
+      "url": "https://idexuae.ae/",
       "location": "아부다비, UAE",
       "iso3": "ARE",
       "continent": "MENA",
@@ -18,6 +19,7 @@
     {
       "id": "avalon-2027",
       "name": "Avalon Australian International Airshow 2027",
+      "url": "https://www.airshow.com.au/",
       "location": "질롱, 호주",
       "iso3": "AUS",
       "continent": "Oceania",
@@ -30,6 +32,7 @@
     {
       "id": "sitdef-2027",
       "name": "SITDEF Peru 2027",
+      "url": "https://www.sitdef.com/",
       "location": "리마, 페루",
       "iso3": "PER",
       "continent": "Latin America",
@@ -42,6 +45,7 @@
     {
       "id": "lima-2027",
       "name": "LIMA 2027 (Langkawi Maritime & Aerospace)",
+      "url": "https://www.limamalaysia.com.my/",
       "location": "랑카위, 말레이시아",
       "iso3": "MYS",
       "continent": "APAC",
@@ -54,6 +58,7 @@
     {
       "id": "paris-2027",
       "name": "Paris Air Show 2027 (Le Bourget)",
+      "url": "https://www.siae.fr/en/",
       "location": "파리, 프랑스",
       "iso3": "FRA",
       "continent": "Europe",
@@ -66,6 +71,7 @@
     {
       "id": "mspo-2027",
       "name": "MSPO 2027 (International Defence Industry Exhibition)",
+      "url": "https://www.targikielce.pl/en/mspo",
       "location": "키엘체, 폴란드",
       "iso3": "POL",
       "continent": "Europe",
@@ -78,6 +84,7 @@
     {
       "id": "adex-2027",
       "name": "Seoul ADEX 2027",
+      "url": "https://www.seouladex.com/",
       "location": "성남/고양, 대한민국",
       "iso3": "KOR",
       "continent": "APAC",
@@ -90,6 +97,7 @@
     {
       "id": "dubai-2027",
       "name": "Dubai Airshow 2027",
+      "url": "https://www.dubaiairshow.aero/",
       "location": "두바이, UAE",
       "iso3": "ARE",
       "continent": "MENA",
@@ -102,6 +110,7 @@
     {
       "id": "expodefensa-2027",
       "name": "Expodefensa 2027",
+      "url": "https://www.expodefensa.com.co/",
       "location": "보고타, 콜롬비아",
       "iso3": "COL",
       "continent": "Latin America",
@@ -114,6 +123,7 @@
     {
       "id": "singapore-2028",
       "name": "Singapore Airshow 2028",
+      "url": "https://www.singaporeairshow.com/",
       "location": "싱가포르",
       "iso3": "SGP",
       "continent": "APAC",

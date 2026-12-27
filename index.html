@@ -28,7 +28,7 @@
       </nav>
     </div>
     <div class="mh-right">
-      <span id="metaSyncBadge" class="sync-badge"><i class="live-dot"></i>로딩 중</span>
+      <span id="metaSyncBadge" class="sync-badge">기준일 로딩 중</span>
     </div>
   </header>
 
@@ -112,15 +112,17 @@
             <button class="ar-toggle" id="arToggle" type="button">접기 ›</button>
           </div>
           <div class="ar-body" id="arBody"></div>
+          <div class="ar-foot" id="arFoot">※ 출처: 각 글로벌 에어쇼 공식 일정</div>
         </aside>
       </div>
     </section>
 
-    <!-- ==================== TAB 02: DAILY BRIEFING (CHARTS FIRST ON TOP + PLATFORM FILTER + 3-TRACK CARDS BELOW) ==================== -->
+    <!-- ==================== TAB 02: DAILY BRIEFING (STRICTLY SEPARATED SECTION CONTROLS!) ==================== -->
     <section id="tab-daily" class="tab-view">
+      <!-- TOP COMMON BAR: Platform Filter ONLY (Applies to Both Upper Charts & Lower Daily Briefing) -->
       <div class="sub-toolbar">
         <div class="st-grp">
-          <span class="st-lbl">KAI 기종 필터</span>
+          <span class="st-lbl">공통 기종 필터</span>
           <div class="seg" id="dailyPlatformGroup">
             <button class="active" data-platform="ALL" type="button">전체</button>
             <button class="p-fa50" data-platform="FA-50" type="button">FA-50</button>
@@ -128,38 +130,29 @@
             <button class="p-kuh" data-platform="KUH" type="button">KUH</button>
             <button class="p-lah" data-platform="LAH" type="button">LAH</button>
           </div>
-          <span class="st-lbl">기간</span>
-          <div class="seg" id="dailyPeriodGroup">
-            <button class="active" data-period="ALL" type="button">전체 (24.01~)</button>
-            <button data-period="2026" type="button">2026년</button>
-            <button data-period="2025" type="button">2025년</button>
-            <button data-period="2024" type="button">2024년</button>
-          </div>
-          <select id="dailyMonthSelect" class="sel-inp" title="연·월 선택"></select>
-          <select id="dailyDateSelect" class="sel-inp" title="일자 선택"></select>
-          <span id="dailyEnginePill" class="meta-chip">Gemini AI</span>
-          <span id="dailyScanStat" class="st-muted"></span>
-        </div>
-        <div class="st-grp">
-          <button id="exportWordBtn" class="btn-outline btn-excel" type="button">Word 보고서 출력 (.doc)</button>
-          <button id="copyDailyMdBtn" class="btn-outline" type="button">텍스트 복사</button>
+          <span class="st-muted">상단 누적 분석 그래프와 하단 일일 브리핑·Word 보고서에 공통 적용</span>
         </div>
       </div>
 
       <div class="daily-wrap">
-        <!-- TOP: VISUAL CROSS-TRACK SYNTHESIS (KPI RIBBON + 50:50 CHARTS FIRST!) -->
+        <!-- SECTION A (UPPER): CUMULATIVE 3-TRACK ANALYTICS — OWNS PERIOD & CHART MODE CONTROLS -->
         <div class="synth-bridge">
           <div class="sb-left">
-            <span class="sb-tag">3-TRACK SYNTHESIS</span>
             <div>
-              <div class="sb-title" id="synthTitle">3개 트랙(직접수요 + 경쟁기종 + VIP외교) 통합 분석</div>
-              <div class="sb-sub" id="synthSub">누적 수집 데이터 기반 우리 4기종 수요 대비 경쟁기종 위협 및 타겟국 집중도</div>
+              <div class="sb-title" id="synthTitle">누적 3트랙 통합 분석 (직접수요 · 경쟁기종 · VIP외교)</div>
+              <div class="sb-sub" id="synthSub">2024-01-01 ~ 현재 축적 아카이브 집계</div>
             </div>
           </div>
           <div class="sb-right">
+            <div class="seg seg-dark" id="dailyPeriodGroup" title="상단 누적 KPI·그래프 전용 기간 필터">
+              <button class="active" data-period="ALL" type="button">전체 (24.01~)</button>
+              <button data-period="2026" type="button">2026년</button>
+              <button data-period="2025" type="button">2025년</button>
+              <button data-period="2024" type="button">2024년</button>
+            </div>
             <div class="seg seg-dark" id="dailyChartModeGroup">
-              <button class="active" data-cmode="compare" type="button">요약 비교 (공수대결·국가랭킹)</button>
-              <button data-cmode="timeline" type="button">36개월 월별 시계열 추이</button>
+              <button class="active" data-cmode="compare" type="button">요약 비교</button>
+              <button data-cmode="timeline" type="button">36개월 월별 추이</button>
             </div>
             <div class="mono sb-counts" id="synthCounts"></div>
           </div>
@@ -192,7 +185,22 @@
           <div id="dailyMonthlyChart" class="chart-box-300"></div>
         </div>
 
-        <!-- BOTTOM: 3-TRACK DAILY NEWS CARDS (MUTED EDITORIAL LEFT-STAMP) -->
+        <div class="src-note" id="dailyChartSourceNote">※ 집계 출처: Defense News · Breaking Defense · Airforce Tech · Google News(EN/KR) RSS 수집 아카이브</div>
+
+        <!-- SECTION B (LOWER): DAILY / MONTHLY BRIEFING CARDS — OWNS DATE SELECTOR & WORD EXPORT -->
+        <div class="daily-sec-bar">
+          <div class="st-grp">
+            <strong class="dsb-title">일일 · 월간 브리핑 상세</strong>
+            <select id="dailyMonthSelect" class="sel-inp" title="하단 브리핑 연·월 선택"></select>
+            <select id="dailyDateSelect" class="sel-inp" title="하단 브리핑 일자 선택"></select>
+            <span id="dailyScanStat" class="st-muted"></span>
+          </div>
+          <div class="st-grp">
+            <button id="exportWordBtn" class="btn-outline btn-excel" type="button">Word 보고서 출력 (.doc)</button>
+            <button id="copyDailyMdBtn" class="btn-outline" type="button">텍스트 복사</button>
+          </div>
+        </div>
+
         <section class="grid-3" id="dailyTracksGrid">
           <div class="track-panel">
             <div class="th">
@@ -251,10 +259,10 @@
                   <th class="sortable" data-sort="count" style="min-width:100px">총 노후기 <span class="sort-ind"></span></th>
                   <th style="min-width:340px">보유 기종별 1:1 대수 · 기령 · 대체 KAI</th>
                   <th class="sortable num" data-sort="budget" style="min-width:86px">국방비 <span class="sort-ind"></span></th>
-                  <th class="sortable center" data-sort="fa50" style="min-width:60px">FA-50 <span class="sort-ind"></span></th>
-                  <th class="sortable center" data-sort="kf21" style="min-width:60px">KF-21 <span class="sort-ind"></span></th>
-                  <th class="sortable center" data-sort="kuh" style="min-width:60px">KUH <span class="sort-ind"></span></th>
-                  <th class="sortable center" data-sort="lah" style="min-width:60px">LAH <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="fa50" data-plat-hdr="FA-50" style="min-width:60px">FA-50 <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="kf21" data-plat-hdr="KF-21" style="min-width:60px">KF-21 <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="kuh" data-plat-hdr="KUH" style="min-width:60px">KUH <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="lah" data-plat-hdr="LAH" style="min-width:60px">LAH <span class="sort-ind"></span></th>
                 </tr>
                 <tr class="excel-filter-row">
                   <th>
@@ -365,6 +373,9 @@
               </thead>
               <tbody id="countriesTableBody"></tbody>
             </table>
+          </div>
+          <div class="ft-source-bar" id="fleetSourceBar">
+            ※ 국방비: World Bank Open API (2020~2025 실측 · UAE 추정) &nbsp;|&nbsp; ※ KAI 기수출: KAI 공식 발표·koreaaero.com (2026-12 기준 · 9개국 236대) &nbsp;|&nbsp; ※ 노후기단: FlightGlobal WAF·SIPRI 공개 자료 기반 1차 OSINT 베이스라인 (2026년 기준 · 추정치 포함)
           </div>
         </div>
         <div class="splitter" id="splitterFleet" title="드래그하여 너비 조정"></div>

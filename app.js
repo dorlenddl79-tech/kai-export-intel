@@ -104,6 +104,7 @@ const state = {
 let geo50, countries = [], byIso = {}, mapTs = {}, vipEvents = [], airshows = [], briefingsIndex = {}, synthesisArchive = { items: [] };
 let dailyCache = {}, currentDaily = null, lastFilteredCountries = [];
 const chronCache = {};
+const periodStatsCache = {};
 
 let svg, gRoot, gWorld, gFocus, gLabels, gPieces, projection, pathGen, zoomBeh, currentZoomK = 1;
 let charts = {};
@@ -112,28 +113,93 @@ function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
 }
 
+// Reusable ECharts instance helper (Zero dispose()/init() thrashing on filter clicks!)
+function getOrInitChart(key, elId) {
+  const el = document.getElementById(elId);
+  if (!el) return null;
+  if (charts[key] && !charts[key].isDisposed() && charts[key].getDom() === el) {
+    return charts[key];
+  }
+  if (charts[key] && !charts[key].isDisposed()) {
+    try { charts[key].dispose(); } catch {}
+  }
+  charts[key] = echarts.init(el);
+  return charts[key];
+}
+
 function getCleanFleets(c) {
-  return (c.fleets || []).map(f => ({
+  if (c._cleanFleets) return c._cleanFleets;
+  c._cleanFleets = (c.fleets || []).map(f => ({
     model: f.model,
     count: Number(f.count) || 0,
     delivery_year: Number(f.delivery_year) || 1992,
     age: Math.max(0, 2026 - (Number(f.delivery_year) || 1992)),
     kai: (f.replacement_kai && f.replacement_kai[0]) || 'FA-50'
   }));
+  return c._cleanFleets;
 }
 
 function getPlatMetrics(c, plat) {
+  if (c._pmCache && c._pmCache[plat]) return c._pmCache[plat];
+  if (!c._pmCache) c._pmCache = {};
   const fls = getCleanFleets(c);
-  if (plat === 'ALL') return { count: c.total_legacy_count, age: c.avg_fleet_age, score: c.opportunity_score, models: fls.map(f => f.model) };
+  if (plat === 'ALL') {
+    c._pmCache[plat] = { count: c.total_legacy_count, age: c.avg_fleet_age, score: c.opportunity_score, models: fls.map(f => f.model) };
+    return c._pmCache[plat];
+  }
   const sub = fls.filter(f => f.kai === plat);
   let cnt = 0, wAge = 0;
   for (const f of sub) { cnt += f.count; wAge += f.count * f.age; }
-  return {
+  c._pmCache[plat] = {
     count: cnt,
     age: cnt > 0 ? Math.round((wAge / cnt) * 10) / 10 : c.avg_fleet_age,
     score: c.platform_scores?.[plat] ?? 0,
     models: sub.map(f => f.model)
   };
+  return c._pmCache[plat];
+}
+
+// Universal Score Formula Popover (works on 01 Map Spec bars, 03 Table headers, and 03 Table score cells!)
+function showScoreFormulaPopover(ev, iso, plat, isHeaderOnly = false) {
+  const pop = document.getElementById('scoreHoverPop');
+  if (!pop) return;
+  const formulaLine = `<div class="spop-formula">산정 공식: 노후도(25) + 물량(20) + 예산(20) + 단계·기수출(20) + 동향·VIP(15) − 경쟁장벽(최대 20)</div>`;
+  if (isHeaderOnly) {
+    pop.style.display = 'block';
+    pop.style.left = Math.min(window.innerWidth - 310, Math.max(12, ev.clientX - 240)) + 'px';
+    pop.style.top = Math.min(window.innerHeight - 170, Math.max(12, ev.clientY + 14)) + 'px';
+    pop.innerHTML = `
+      <div class="spop-head"><strong>${esc(plat)} 적합도 산출 공식</strong><strong class="mono">0~92점</strong></div>
+      ${formulaLine}
+      <div style="font-size:11px;color:#CDD2DB">각 국가 점수에 마우스를 올리면 해당 국가의 6대 항목별 가감점과 실제 경합 기종이 표시됩니다.</div>
+    `;
+    return;
+  }
+  const c = byIso[iso];
+  const bd = c?.platform_score_breakdown?.[plat];
+  if (!c || !bd) return;
+  pop.style.display = 'block';
+  pop.style.left = Math.min(window.innerWidth - 310, Math.max(12, ev.clientX - 280)) + 'px';
+  pop.style.top = Math.min(window.innerHeight - 250, Math.max(12, ev.clientY + 14)) + 'px';
+  const rivalsTxt = (bd.rivals || []).length ? bd.rivals.join(' · ') : '주요 경합 기종 적음';
+  pop.innerHTML = `
+    <div class="spop-head"><strong>${esc(c.name_ko)} · ${esc(plat)} 적합도</strong><strong class="mono">${bd.net}점</strong></div>
+    ${formulaLine}
+    <div class="spop-grid">
+      <span>1. 기체 노후도 (평균 ${bd.avg_age}년)</span><b>+${bd.age}</b>
+      <span>2. 대체 물량 (${bd.count}대)</span><b>+${bd.vol}</b>
+      <span>3. 국방예산 구매력 ($${c.budget_usd_b}B)</span><b>+${bd.budget}</b>
+      <span>4. 사업 단계 · 기수출 레버리지</span><b>+${bd.stage}</b>
+      <span>5. 최근 3개년 동향(${bd.direct_news})·VIP(${bd.vip_news})</span><b>+${bd.momentum}</b>
+      <span class="spop-neg">6. 경쟁기종 장벽 차감</span><b class="spop-neg">${bd.comp_penalty}</b>
+    </div>
+    <div class="spop-rivals">경합 기종: ${esc(rivalsTxt)} (최근 경쟁 보도 ${bd.comp_news}건)</div>
+  `;
+}
+
+function hideScoreFormulaPopover() {
+  const pop = document.getElementById('scoreHoverPop');
+  if (pop) pop.style.display = 'none';
 }
 
 function buildVisualStamp(it) {
@@ -163,6 +229,7 @@ function getMapPeriodItems() {
 }
 
 function getMapPeriodStats() {
+  if (periodStatsCache[state.mapPeriod]) return periodStatsCache[state.mapPeriod];
   const items = getMapPeriodItems();
   const activityByIso = {};
   const vipByIso = {};
@@ -189,7 +256,9 @@ function getMapPeriodStats() {
     iso3: v.iso3, name: v.name, coords: v.coords, vip_count: v.vip_count,
     vip_roles: [...v.rolesSet], latest_title: latestTitleMap[v.iso3] || `${v.name} VIP·G2G 외교 동향 (${v.vip_count}건)`
   }));
-  return { activityByIso, vipPins, vipRoleCounts, totalVipEvents };
+  const result = { activityByIso, vipPins, vipRoleCounts, totalVipEvents };
+  periodStatsCache[state.mapPeriod] = result;
+  return result;
 }
 
 function getMapFill(c, actByIso) {
@@ -374,8 +443,8 @@ function isPointVisibleOnGlobe(coords) {
 
 function renderMapStyles() {
   const ps = getMapPeriodStats();
+  // Instant attribute update (zero 160ms 241-path SVG transition lag!)
   gWorld.selectAll('path.c-path')
-    .transition().duration(160)
     .attr('fill', d => {
       const c = byIso[d.properties.iso3];
       if (!c || (state.mapPlatform !== 'ALL' && !c.target_platforms.includes(state.mapPlatform))) return GRAPHITE_THEME.land;
@@ -557,7 +626,7 @@ async function renderCountrySpec(iso, mountId) {
       </div>` : '';
 
     return `
-      <div class="sp-item">
+      <div class="sp-item has-score" data-iso="${esc(c.iso3)}" data-plat="${p}">
         <div class="sp-row">
           <span class="sp-lbl" style="color:${col}">${p}</span>
           <div class="sp-track"><div class="sp-fill" style="width:${score}%;background:${col}"></div></div>
@@ -574,15 +643,17 @@ async function renderCountrySpec(iso, mountId) {
     : `<div class="budget-fallback">World Bank 연간 시계열 미공개 국가 · 공개 추정 국방예산 <strong>$${c.budget_usd_b}B</strong> (GDP ${c.budget_gdp_pct}%)</div>`;
 
   const expList = c.kai_exports || [];
+  const syncDt = briefingsIndex.latest_date || '2026-12-27';
   const kaiExportBox = expList.length
     ? `<div class="kai-exp-box">
         <div class="keb-head">
-          <span class="keb-title">KAI 공식 기수출 실적 (koreaaero.com)</span>
+          <span class="keb-title">KAI 공식 기수출 실적</span>
           <span class="keb-tot">누적 ${c.kai_export_total}대</span>
         </div>
         <div class="keb-list">
           ${expList.map(x => `<div class="keb-row"><strong>${esc(x.model)} ${x.count}대</strong> <span>(${esc(x.year)}) · ${esc(x.note)}</span></div>`).join('')}
         </div>
+        <div class="spec-src-note">※ 출처: 한국항공우주산업(KAI) 공식 발표 · koreaaero.com (2026-12 기준)</div>
       </div>`
     : '';
 
@@ -600,9 +671,10 @@ async function renderCountrySpec(iso, mountId) {
     <div class="score-panel">
       <div class="sp-head">
         <span>KAI 기종별 적합도 · 노후 근거 · 경쟁장벽</span>
-        <button class="sp-guide-link" type="button" onclick="document.getElementById('scoreGuideModal').style.display='flex'">산출 기준?</button>
+        <button class="sp-guide-link" type="button" onclick="document.getElementById('scoreGuideModal').style.display='flex'">산출 공식?</button>
       </div>
       ${platRows}
+      <div class="spec-src-note">※ 기단 출처: FlightGlobal WAF · SIPRI 공개 자료 기반 1차 OSINT 베이스라인 (2026년 기준 · 추정치 포함)</div>
     </div>
 
     <div class="kpi4">
@@ -614,6 +686,7 @@ async function renderCountrySpec(iso, mountId) {
 
     <div class="sec-h"><span>국방예산 추이 ($B)</span><span style="color:var(--muted);font-weight:500">GDP ${c.budget_gdp_pct}%</span></div>
     ${budgetBlock}
+    <div class="spec-src-note">※ 예산 출처: World Bank Open API · 2020~2025 공식 통계 (동기화: ${esc(syncDt)}${hist.length ? '' : ' · UAE 추정치'})</div>
 
     <div class="vtl-head">
       <span style="font-size:11.5px;font-weight:800">${esc(c.name_ko)} 연혁 (24.01~)</span>
@@ -703,8 +776,10 @@ function renderAirshowRail() {
   })).filter(a => a.dday >= -7).sort((a, b) => a.dday - b.dday);
 
   if (list[0]) document.getElementById('arDdayVert').textContent = `D-${list[0].dday}`;
+  const arFoot = document.getElementById('arFoot');
+  if (arFoot) arFoot.textContent = `※ 출처: 각 글로벌 에어쇼 공식 공개 일정 (기준: ${briefingsIndex.latest_date || '2026-12-27'})`;
   document.getElementById('arBody').innerHTML = list.map(a => `
-    <div class="ar-card ${a.iso3 === state.selectedIso ? 'active-host' : ''}" data-iso="${esc(a.iso3)}">
+    <a class="ar-card ${a.iso3 === state.selectedIso ? 'active-host' : ''}" href="${esc(a.url || '#')}" target="_blank" rel="noopener" data-iso="${esc(a.iso3)}" title="${esc(a.url || '')}">
       <div class="ar-top">
         <span class="ar-name">${esc(a.name)}</span>
         <span class="ar-dday ${a.dday <= 90 ? 'soon' : ''}">${a.dday >= 0 ? `D-${a.dday}` : '진행중'}</span>
@@ -712,15 +787,8 @@ function renderAirshowRail() {
       <div class="ar-meta">${esc(a.start_date.slice(2))} · ${esc(a.location)}</div>
       <div class="ar-opp">${esc(a.vip_opportunity)}</div>
       <div class="ar-plats">${(a.focus_platforms || []).map(p => `<span class="ptag ptag-${p.toLowerCase().replace('-', '')}">${p}</span>`).join('')}</div>
-    </div>
+    </a>
   `).join('');
-
-  document.querySelectorAll('#arBody .ar-card').forEach(card => {
-    card.addEventListener('click', () => {
-      const iso = card.dataset.iso;
-      if (byIso[iso]) selectCountryOnMap(iso);
-    });
-  });
 }
 
 // ==================== TAB 02: CHARTS-FIRST DAILY BRIEFING + PLATFORM FILTER ====================
@@ -772,11 +840,16 @@ function renderDailyTab() {
   if (!currentDaily) return;
   const p = state.dailyPlatform;
   const per = state.dailyPeriod;
-  const perLbl = per === 'ALL' ? '2024.01 ~ 현재 (3개년 누적)' : `${per}년 누적`;
+  const perLbl = per === 'ALL' ? `2024.01 ~ ${briefingsIndex.latest_date || '현재'} (3개년 누적)` : `${per}년 누적`;
+  const rawCnt = currentDaily.stats?.raw_scanned || currentDaily.total_raw_scanned || 0;
 
-  document.getElementById('dailyEnginePill').textContent =
-    currentDaily.ai_mode?.startsWith('gemini') ? 'Gemini 3 Flash' : (currentDaily.is_historical_archive ? '월간 아카이브' : 'Rule Engine');
-  document.getElementById('dailyScanStat').textContent = `원문 ${currentDaily.total_raw_scanned || 0}건 스캔 · ${currentDaily.date}`;
+  document.getElementById('dailyScanStat').textContent =
+    `${currentDaily.is_historical_archive ? '월간 아카이브' : '일간 브리핑'} · 원문 ${rawCnt.toLocaleString()}건 스캔 · 기준일 ${currentDaily.date}`;
+
+  const srcNoteEl = document.getElementById('dailyChartSourceNote');
+  if (srcNoteEl) {
+    srcNoteEl.textContent = `※ 집계 출처: Defense News · Breaking Defense · Airforce Tech · Naval News · Google News(EN/KR) RSS 수집 아카이브 (집계 기준: 2024-01-01 ~ ${briefingsIndex.latest_date || '2026-12-27'})`;
+  }
 
   // Use 1-request 3-year synthesisArchive (2024-01-01 ~ present!)
   const cumItems = (synthesisArchive.items || []).filter(it => synthItemMatches(it, p, per));
@@ -785,9 +858,9 @@ function renderDailyTab() {
   const cC = cumItems.filter(x => x.t === 'C');
 
   document.getElementById('synthTitle').textContent =
-    `${p === 'ALL' ? '전체 4기종' : p} · 3개 트랙(직접수요 + 경쟁기종 + VIP외교) 통합 분석`;
+    `${p === 'ALL' ? '전체 4기종' : p} · 누적 3트랙 통합 분석 (직접수요 · 경쟁기종 · VIP외교)`;
   document.getElementById('synthSub').textContent =
-    `${perLbl} · 2024-01-01부터 축적된 전체 OSINT 아카이브 실시간 집계`;
+    `${perLbl} · 상단 기간 필터 기준 실시간 집계`;
   document.getElementById('synthCounts').innerHTML =
     `직접 <b>${cA.length}</b> + 경쟁 <b>${cB.length}</b> + VIP <b>${cC.length}</b> = 총 <b>${cumItems.length}건</b>`;
 
@@ -831,7 +904,7 @@ function renderDailyTab() {
   timelinePane.style.display = isTimeline ? 'block' : 'none';
 
   if (isTimeline) {
-    // Full-Width 36-Month Monthly Multi-Track Time-Series Chart (2024.01 ~ 2026.12!)
+    // Full-Width 36-Month Monthly Multi-Track Time-Series Chart (Reuses live ECharts instance!)
     const monthBuckets = {};
     cumItems.forEach(it => {
       const ym = it.m;
@@ -842,13 +915,13 @@ function renderDailyTab() {
     const months = Object.keys(monthBuckets).sort();
     document.getElementById('dailyTimelineTitle').textContent =
       `${p === 'ALL' ? '전체 4기종' : p} · 월별 3트랙 시그널 추이 (${months[0] || '2024-01'} ~ ${months[months.length - 1] || '2026-12'})`;
-    if (charts.dailyMonthly) charts.dailyMonthly.dispose();
-    charts.dailyMonthly = echarts.init(document.getElementById('dailyMonthlyChart'));
-    charts.dailyMonthly.setOption({
+    const chM = getOrInitChart('dailyMonthly', 'dailyMonthlyChart');
+    chM.setOption({
+      animationDuration: 160,
       tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
-      legend: { top: 0, textStyle: { fontSize: 11.5, color: '#3F4650' } },
+      legend: { top: 0, textStyle: { fontSize: 12, color: '#3F4650' } },
       grid: { top: 34, right: 20, bottom: 28, left: 38 },
-      xAxis: { type: 'category', data: months.map(m => m.slice(2)), axisLabel: { color: '#6C737E', fontSize: 10.5 } },
+      xAxis: { type: 'category', data: months.map(m => m.slice(2)), axisLabel: { color: '#6C737E', fontSize: 11 } },
       yAxis: { type: 'value', minInterval: 1, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
       series: [
         { name: 'Track A · 직접수요', type: 'bar', stack: 'm', barMaxWidth: 20, itemStyle: { color: '#3A5A8C' }, data: months.map(m => monthBuckets[m].A) },
@@ -856,40 +929,43 @@ function renderDailyTab() {
         { name: 'Track C · VIP외교',  type: 'bar', stack: 'm', barMaxWidth: 20, itemStyle: { color: '#2E6668' }, data: months.map(m => monthBuckets[m].C) },
         { name: '월별 합계 추이', type: 'line', smooth: 0.3, symbolSize: 5, lineStyle: { width: 2, color: '#1C2026' }, itemStyle: { color: '#1C2026' }, data: months.map(m => monthBuckets[m].A + monthBuckets[m].B + monthBuckets[m].C) }
       ]
-    });
+    }, true);
+    chM.resize();
   } else {
-    // Chart 1: Mirror Butterfly Chart (KAI Direct vs Competitor Threat)
+    // Chart 1: Mirror Butterfly Chart (Reuses live ECharts instance — 10x faster!)
     const mirrorPlats = p === 'ALL' ? ['LAH', 'KUH', 'KF-21', 'FA-50'] : [p];
-    if (charts.dailyMirror) charts.dailyMirror.dispose();
-    charts.dailyMirror = echarts.init(document.getElementById('dailyMirrorChart'));
-    charts.dailyMirror.setOption({
+    const ch1 = getOrInitChart('dailyMirror', 'dailyMirrorChart');
+    ch1.setOption({
+      animationDuration: 160,
       tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: params => params.map(x => `${x.seriesName}: <b>${Math.abs(x.value)}건</b>`).join('<br/>') },
-      legend: { top: 0, textStyle: { fontSize: 11, color: '#3F4650' } },
-      grid: { top: 32, right: 24, bottom: 24, left: 64 },
+      legend: { top: 0, textStyle: { fontSize: 12, color: '#3F4650' } },
+      grid: { top: 32, right: 24, bottom: 24, left: 68 },
       xAxis: { type: 'value', minInterval: 1, axisLabel: { formatter: v => Math.abs(v), color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
-      yAxis: { type: 'category', data: mirrorPlats.map(x => `${x}급`), axisLabel: { fontWeight: 700, color: '#1C2026' } },
+      yAxis: { type: 'category', data: mirrorPlats.map(x => `${x}급`), axisLabel: { fontWeight: 700, color: '#1C2026', fontSize: 12 } },
       series: [
         { name: 'KAI 직접 수요', type: 'bar', stack: 'vs', barMaxWidth: 24, itemStyle: { color: '#3A5A8C', borderRadius: [3, 0, 0, 3] }, data: mirrorPlats.map(pl => -platDirectCount[pl]) },
         { name: '경쟁기종 공세', type: 'bar', stack: 'vs', barMaxWidth: 24, itemStyle: { color: '#8C3B48', borderRadius: [0, 3, 3, 0] }, data: mirrorPlats.map(pl => platCompCount[pl]) }
       ]
-    });
+    }, true);
+    ch1.resize();
 
-    // Chart 2: Target Country 3-Track Stacked Convergence Ranking (Real target countries only!)
+    // Chart 2: Target Country 3-Track Stacked Convergence Ranking
     const rankedC = Object.values(byCountry).sort((a, b) => b.total - a.total).slice(0, 8).reverse();
-    if (charts.dailyCountry) charts.dailyCountry.dispose();
-    charts.dailyCountry = echarts.init(document.getElementById('dailyCountryChart'));
-    charts.dailyCountry.setOption({
+    const ch2 = getOrInitChart('dailyCountry', 'dailyCountryChart');
+    ch2.setOption({
+      animationDuration: 160,
       tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
-      legend: { top: 0, textStyle: { fontSize: 11, color: '#3F4650' } },
-      grid: { top: 32, right: 20, bottom: 24, left: 86 },
+      legend: { top: 0, textStyle: { fontSize: 12, color: '#3F4650' } },
+      grid: { top: 32, right: 20, bottom: 24, left: 90 },
       xAxis: { type: 'value', minInterval: 1, axisLabel: { color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
-      yAxis: { type: 'category', data: rankedC.map(x => x.name), axisLabel: { fontWeight: 700, color: '#1C2026' } },
+      yAxis: { type: 'category', data: rankedC.map(x => x.name), axisLabel: { fontWeight: 700, color: '#1C2026', fontSize: 12 } },
       series: [
         { name: '직접수요', type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#3A5A8C' }, data: rankedC.map(x => x.A) },
         { name: '경쟁위협', type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#8C3B48' }, data: rankedC.map(x => x.B) },
         { name: 'VIP외교',  type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#2E6668' }, data: rankedC.map(x => x.C) }
       ]
-    });
+    }, true);
+    ch2.resize();
   }
 
   // Bottom: Selected Day/Month 3-Track Cards (Filtered by Platform!)
@@ -1021,41 +1097,7 @@ function renderCountriesTable() {
     </tr>`;
   }).join('') : `<tr><td colspan="10" style="text-align:center;padding:28px;color:var(--muted)">현재 엑셀 필터 조건에 일치하는 국가가 없습니다. [필터 초기화]를 눌러주세요.</td></tr>`;
 
-  document.querySelectorAll('#countriesTableBody tr[data-iso]').forEach(tr => {
-    tr.addEventListener('click', () => {
-      state.ctSelectedIso = tr.dataset.iso;
-      document.querySelectorAll('#countriesTableBody tr').forEach(r => r.classList.toggle('selected', r === tr));
-      renderCountrySpec(state.ctSelectedIso, 'fleetRightSpec');
-    });
-  });
-
-  // Live Score Evidence Hover Popover (shows exact 6-factor math + competitor barrier!)
-  const pop = document.getElementById('scoreHoverPop');
-  document.querySelectorAll('#countriesTableBody .score-mini[data-iso]').forEach(el => {
-    el.addEventListener('mousemove', ev => {
-      const c = byIso[el.dataset.iso];
-      const pl = el.dataset.plat;
-      const bd = c?.platform_score_breakdown?.[pl];
-      if (!c || !bd) return;
-      pop.style.display = 'block';
-      pop.style.left = Math.min(window.innerWidth - 310, Math.max(12, ev.clientX - 280)) + 'px';
-      pop.style.top = Math.min(window.innerHeight - 230, Math.max(12, ev.clientY + 14)) + 'px';
-      const rivalsTxt = (bd.rivals || []).length ? bd.rivals.join(' · ') : '주요 경합 기종 적음';
-      pop.innerHTML = `
-        <div class="spop-head"><strong>${esc(c.name_ko)} · ${pl} 적합도</strong><strong class="mono">${bd.net}점</strong></div>
-        <div class="spop-grid">
-          <span>1. 기체 노후도 (평균 ${bd.avg_age}년)</span><b>+${bd.age}</b>
-          <span>2. 대체 물량 (${bd.count}대)</span><b>+${bd.vol}</b>
-          <span>3. 국방예산 구매력 ($${c.budget_usd_b}B)</span><b>+${bd.budget}</b>
-          <span>4. 사업 단계 · 기수출 레버리지</span><b>+${bd.stage}</b>
-          <span>5. 최근 3개년 동향(${bd.direct_news})·VIP(${bd.vip_news})</span><b>+${bd.momentum}</b>
-          <span class="spop-neg">6. 경쟁기종 장벽 차감</span><b class="spop-neg">${bd.comp_penalty}</b>
-        </div>
-        <div class="spop-rivals">경합 기종: ${esc(rivalsTxt)} (최근 경쟁 보도 ${bd.comp_news}건)</div>
-      `;
-    });
-    el.addEventListener('mouseleave', () => { pop.style.display = 'none'; });
-  });
+  // Delegated listeners handle row click & score hover once on boot (zero per-render listener churn!)
 }
 
 // ==================== EXECUTIVE MICROSOFT WORD (.DOC) DAILY REPORT GENERATOR ====================
@@ -1132,7 +1174,7 @@ function exportDailyWordReport() {
   <div style="background:#1C2026;color:#FFFFFF;padding:14pt 16pt;margin-bottom:12pt">
     <div style="font-size:9pt;color:#D08163;font-weight:bold;letter-spacing:1pt">K-AERO MARKET DESK · EXECUTIVE BRIEFING</div>
     <div style="font-size:17pt;font-weight:bold;margin-top:3pt">KAI 글로벌 수출기획 일일 동향 보고서</div>
-    <div style="font-size:9.5pt;color:#CBD5E1;margin-top:4pt">기준일자: ${esc(currentDaily.date)} &nbsp;|&nbsp; 조회 범위: ${esc(pLabel)} &nbsp;|&nbsp; 스캔 원문: ${currentDaily.total_raw_scanned || 0}건</div>
+    <div style="font-size:9.5pt;color:#CBD5E1;margin-top:4pt">기준일자: ${esc(currentDaily.date)} &nbsp;|&nbsp; 조회 범위: ${esc(pLabel)} &nbsp;|&nbsp; 스캔 원문: ${(currentDaily.stats?.raw_scanned || currentDaily.total_raw_scanned || 0).toLocaleString()}건</div>
   </div>
 
   <table border="1" cellspacing="0" cellpadding="7" style="width:100%;margin-bottom:12pt;font-size:9.5pt;text-align:center">
@@ -1246,14 +1288,14 @@ function bindExcelFilters() {
   });
 }
 
-// ==================== DRAGGABLE COLUMN SPLITTERS (PERSISTED IN LOCALSTORAGE!) ====================
-function setupSplitter(splitterId, targetEl, minW, maxW, storageKey, onResize, invertDelta = false) {
+// ==================== DRAGGABLE COLUMN SPLITTERS (SMOOTH DRAG — REBUILDS MAP ONLY ON MOUSEUP!) ====================
+function setupSplitter(splitterId, targetEl, minW, maxW, storageKey, onLiveResize, onEndResize, invertDelta = false) {
   const sp = document.getElementById(splitterId);
   if (!sp || !targetEl) return;
   const saved = Number(localStorage.getItem(storageKey));
   if (saved >= minW && saved <= maxW) targetEl.style.width = `${saved}px`;
 
-  let startX = 0, startW = 0, active = false;
+  let startX = 0, startW = 0, active = false, rafPending = false;
   sp.addEventListener('mousedown', e => {
     active = true;
     startX = e.clientX;
@@ -1266,7 +1308,10 @@ function setupSplitter(splitterId, targetEl, minW, maxW, storageKey, onResize, i
     const dx = e.clientX - startX;
     const nextW = Math.max(minW, Math.min(maxW, startW + (invertDelta ? -dx : dx)));
     targetEl.style.width = `${nextW}px`;
-    if (onResize) onResize();
+    if (onLiveResize && !rafPending) {
+      rafPending = true;
+      requestAnimationFrame(() => { rafPending = false; onLiveResize(); });
+    }
   });
   window.addEventListener('mouseup', () => {
     if (!active) return;
@@ -1274,7 +1319,7 @@ function setupSplitter(splitterId, targetEl, minW, maxW, storageKey, onResize, i
     sp.classList.remove('dragging');
     document.body.style.cursor = '';
     localStorage.setItem(storageKey, String(Math.round(targetEl.getBoundingClientRect().width)));
-    if (onResize) onResize();
+    if (onEndResize) onEndResize();
   });
 }
 
@@ -1303,7 +1348,42 @@ function resizeAllCharts() {
     briefingsIndex = bIdx || {};
     synthesisArchive = synArch || { items: [] };
 
-    document.getElementById('metaSyncBadge').innerHTML = `<i class="live-dot"></i>24.01 ~ ${briefingsIndex.latest_date || '최신'} (${synthesisArchive.total_items || 0}건)`;
+    document.getElementById('metaSyncBadge').textContent = `기준 24.01 ~ ${briefingsIndex.latest_date || '최신'} (${synthesisArchive.total_items || 0}건)`;
+
+    // Delegated Universal Score Formula Hover & Table Click Listeners (Zero per-render churn!)
+    const tbodyEl = document.getElementById('countriesTableBody');
+    tbodyEl.addEventListener('click', e => {
+      const tr = e.target.closest('tr[data-iso]');
+      if (!tr) return;
+      state.ctSelectedIso = tr.dataset.iso;
+      tbodyEl.querySelectorAll('tr.selected').forEach(r => r.classList.remove('selected'));
+      tr.classList.add('selected');
+      renderCountrySpec(state.ctSelectedIso, 'fleetRightSpec');
+    });
+    tbodyEl.addEventListener('mousemove', e => {
+      const pill = e.target.closest('.score-mini[data-iso]');
+      if (pill) showScoreFormulaPopover(e, pill.dataset.iso, pill.dataset.plat, false);
+      else hideScoreFormulaPopover();
+    });
+    tbodyEl.addEventListener('mouseleave', hideScoreFormulaPopover);
+
+    const theadEl = document.querySelector('.excel-tbl thead');
+    theadEl.addEventListener('mousemove', e => {
+      const th = e.target.closest('th[data-plat-hdr]');
+      if (th) showScoreFormulaPopover(e, null, th.dataset.platHdr, true);
+      else hideScoreFormulaPopover();
+    });
+    theadEl.addEventListener('mouseleave', hideScoreFormulaPopover);
+
+    ['countryDrawer', 'fleetRightSpec'].forEach(id => {
+      const box = document.getElementById(id);
+      box.addEventListener('mousemove', e => {
+        const item = e.target.closest('.sp-item[data-iso][data-plat]');
+        if (item) showScoreFormulaPopover(e, item.dataset.iso, item.dataset.plat, false);
+        else hideScoreFormulaPopover();
+      });
+      box.addEventListener('mouseleave', hideScoreFormulaPopover);
+    });
 
     // Load only latest day initially (historical months load on demand; synthesis uses 1-request synthesis_archive.json!)
     if (briefingsIndex.latest_date) {
@@ -1320,11 +1400,11 @@ function resizeAllCharts() {
 
     initDailySelectors();
 
-    // Draggable Splitters (Map | Spec AND Spec | Airshow AND Fleet Table | Spec!)
+    // Smooth Draggable Splitters (No heavy SVG rebuilds during drag!)
     const redrawMapAndCharts = () => { initMap(); resizeAllCharts(); };
-    setupSplitter('splitter1', document.getElementById('countryDrawer'), 320, 720, 'kaero_w_spec', redrawMapAndCharts, true);
-    setupSplitter('splitter2', document.getElementById('airshowRail'), 210, 440, 'kaero_w_airshow', redrawMapAndCharts, true);
-    setupSplitter('splitterFleet', document.getElementById('fleetRightSpec'), 320, 640, 'kaero_w_fspec', resizeAllCharts, true);
+    setupSplitter('splitter1', document.getElementById('countryDrawer'), 340, 740, 'kaero_w_spec', resizeAllCharts, redrawMapAndCharts, true);
+    setupSplitter('splitter2', document.getElementById('airshowRail'), 210, 440, 'kaero_w_airshow', resizeAllCharts, redrawMapAndCharts, true);
+    setupSplitter('splitterFleet', document.getElementById('fleetRightSpec'), 340, 680, 'kaero_w_fspec', resizeAllCharts, resizeAllCharts, true);
 
     // Airshow Rail Collapse / Expand (also hides/shows splitter2!)
     document.getElementById('arToggle').addEventListener('click', () => {
