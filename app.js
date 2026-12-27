@@ -414,7 +414,8 @@ function initMap() {
       gRoot.attr('transform', ev.transform);
       gWorld.selectAll('path').attr('stroke-width', d => (d.properties.iso3 === state.selectedIso ? 1.0 : 0.6) / Math.sqrt(currentZoomK));
       gLabels.selectAll('text').attr('font-size', d => (d.sel ? 11.5 : 10) / Math.sqrt(currentZoomK));
-      gPieces.selectAll('g.vip-piece').attr('transform', d => `translate(${d.px},${d.py}) scale(${1 / Math.sqrt(currentZoomK)})`);
+      const ps = ((document.getElementById('mapViewport')?.clientWidth || 900) < 820 ? 0.78 : 1) / Math.sqrt(currentZoomK);
+      gPieces.selectAll('g.vip-piece').attr('transform', d => `translate(${d.px},${d.py}) scale(${ps})`);
       gFocus.selectAll('g.focus-beacon').attr('transform', d => `translate(${d.px},${d.py}) scale(${1 / Math.sqrt(currentZoomK)})`);
     });
     svg.on('.drag', null).call(zoomBeh);
@@ -486,6 +487,11 @@ function renderFocusBeacon() {
 
 function renderMapLabels() {
   const placed = [];
+  const vpW = document.getElementById('mapViewport')?.clientWidth || 900;
+  const compact = vpW < 820;
+  const minDx = compact ? 50 : 42;
+  const minDy = compact ? 19 : 15;
+
   const ordered = [...countries].sort((a, b) => {
     const aSel = a.iso3 === state.selectedIso ? 1 : 0, bSel = b.iso3 === state.selectedIso ? 1 : 0;
     const aAct = (state.mapPlatform === 'ALL' || a.target_platforms.includes(state.mapPlatform)) ? 1 : 0;
@@ -499,28 +505,26 @@ function renderMapLabels() {
     if (!isPointVisibleOnGlobe(c.coords)) continue;
     const pt = projection(c.coords);
     if (!pt) continue;
-    if (placed.some(p => Math.abs(p[0] - pt[0]) < 36 && Math.abs(p[1] - pt[1]) < 14)) continue;
+    if (placed.some(p => Math.abs(p[0] - pt[0]) < minDx && Math.abs(p[1] - pt[1]) < minDy)) continue;
     placed.push(pt);
     showList.push({
-      iso3: c.iso3, px: pt[0], py: pt[1] + (c.iso3 === state.selectedIso ? 18 : 3),
+      iso3: c.iso3, px: pt[0], py: pt[1] + (c.iso3 === state.selectedIso ? 18 : 6),
       name: c.name_ko.replace('(UAE)', '').replace('아랍에미리트', 'UAE').replace('남아프리카공화국', '남아공').replace('사우디아라비아', '사우디'),
       sel: c.iso3 === state.selectedIso
     });
   }
 
+  // Crisp text-shadow labels (NO thick SVG stroke halo that breaks in Samsung Dark Mode!)
   gLabels.selectAll('text')
     .data(showList, d => d.iso3)
     .join('text')
+    .attr('class', 'map-c-label')
     .attr('x', d => d.px)
     .attr('y', d => d.py)
     .attr('text-anchor', 'middle')
     .attr('font-size', d => (d.sel ? 11.5 : 10) / Math.sqrt(currentZoomK))
-    .attr('font-weight', d => d.sel ? 800 : 600)
+    .attr('font-weight', d => d.sel ? 800 : 700)
     .attr('fill', GRAPHITE_THEME.textFill)
-    .attr('stroke', GRAPHITE_THEME.textHalo)
-    .attr('stroke-width', 3 / Math.sqrt(currentZoomK))
-    .attr('paint-order', 'stroke')
-    .style('pointer-events', 'none')
     .text(d => d.name);
 }
 
@@ -552,11 +556,13 @@ function renderVipPiecesOnMap() {
     });
   }
 
+  const vpW = box.clientWidth || 900;
+  const basePieceScale = vpW < 820 ? 0.78 : 1;
   const grp = gPieces.selectAll('g.vip-piece')
     .data(pieces, d => d.key)
     .join('g')
     .attr('class', 'vip-piece')
-    .attr('transform', d => `translate(${d.px},${d.py}) scale(${1 / Math.sqrt(currentZoomK)})`)
+    .attr('transform', d => `translate(${d.px},${d.py}) scale(${basePieceScale / Math.sqrt(currentZoomK)})`)
     .style('cursor', 'pointer')
     .on('mousemove', (ev, d) => {
       const rect = box.getBoundingClientRect();
