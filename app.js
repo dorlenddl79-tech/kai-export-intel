@@ -239,8 +239,13 @@ async function init() {
       switchTab('daily');
     }
 
+    let resizeDebounce = null;
     window.addEventListener('resize', () => {
       Object.values(charts).forEach((ch) => ch && ch.resize());
+      clearTimeout(resizeDebounce);
+      resizeDebounce = setTimeout(() => {
+        if (state.activeTab === 'map') renderD3WorldMap();
+      }, 150);
     });
   } catch (err) {
     console.error(err);
@@ -440,12 +445,16 @@ function renderD3WorldMap() {
   document.getElementById('mapQuickStats').textContent =
     `${matchingCountries.length}개국 · 노후기단 ${totalLegacy.toLocaleString()}대`;
 
-  const w = 960;
-  const h = 485;
-  const projection = d3.geoNaturalEarth1().fitExtent([[12, 10], [w - 12, h - 10]], { type: 'Sphere' });
+  // Dynamically fit map SVG to the EXACT container dimensions & populated 7 continents (zero dead Antarctic space!)
+  const rect = wrap.getBoundingClientRect();
+  const w = Math.max(960, Math.round(rect.width || 1100));
+  const h = Math.max(540, Math.round(rect.height || 640));
+  const projection = d3.geoNaturalEarth1().fitExtent([[18, 14], [w - 18, h - 14]], state.geo);
   const path = d3.geoPath(projection);
 
-  const svg = d3.select(wrap).insert('svg', ':first-child').attr('viewBox', `0 0 ${w} ${h}`);
+  const svg = d3.select(wrap).insert('svg', ':first-child')
+    .attr('viewBox', `0 0 ${w} ${h}`)
+    .attr('preserveAspectRatio', 'xMidYMid meet');
   const g = svg.append('g');
 
   const zoom = d3.zoom().scaleExtent([1, 6]).on('zoom', (ev) => g.attr('transform', ev.transform));
@@ -453,7 +462,6 @@ function renderD3WorldMap() {
   state.d3Svg = svg;
   state.d3Zoom = zoom;
 
-  g.append('path').datum({ type: 'Sphere' }).attr('class', 'map-sphere').attr('d', path);
   g.append('path').datum(d3.geoGraticule10()).attr('class', 'map-graticule').attr('d', path);
 
   const pal = MAP_PALETTES[state.mapPalette] || MAP_PALETTES.alert;
@@ -560,17 +568,28 @@ function renderD3WorldMap() {
     activity: (a, b) => (b.signal_counts?.total || 0) - (a.signal_counts?.total || 0)
   }[state.mapLayer];
 
-  const topCallouts = [...matchingCountries].sort(sorter).slice(0, 5);
+  const topCallouts = [...matchingCountries].sort(sorter).slice(0, 6);
+  const placedBoxes = [];
   for (const c of topCallouts) {
     const xy = projection(c.coords);
     if (!xy) continue;
     const fact = getCountryFactDisplay(c, state.mapLayer);
     const label = `${c.name_ko.replace('(UAE)', '').replace('아랍에미리트', 'UAE')} · ${fact.short}`;
-    const boxW = Math.max(52, label.length * 6.6 + 10);
-    const cg = g.append('g').attr('transform', `translate(${xy[0] - boxW / 2}, ${xy[1] + 10})`).style('cursor', 'pointer')
+    const boxW = Math.max(58, label.length * 7.2 + 12);
+    const boxH = 17;
+    let bx = xy[0] - boxW / 2;
+    let by = xy[1] + 10;
+    // Prevent callout badge overlap (shift upward or right if colliding)
+    for (const pb of placedBoxes) {
+      if (bx < pb.x + pb.w + 4 && bx + boxW + 4 > pb.x && by < pb.y + pb.h + 4 && by + boxH + 4 > pb.y) {
+        by = pb.y - boxH - 5;
+      }
+    }
+    placedBoxes.push({ x: bx, y: by, w: boxW, h: boxH });
+    const cg = g.append('g').attr('transform', `translate(${bx}, ${by})`).style('cursor', 'pointer')
       .on('click', () => { state.selectedIso = c.iso3; renderCountrySpec(c.iso3, 'countryDrawer'); });
-    cg.append('rect').attr('class', 'map-callout-bg').attr('width', boxW).attr('height', 15);
-    cg.append('text').attr('class', 'map-callout-txt').attr('x', boxW / 2).attr('y', 10.5).attr('text-anchor', 'middle').text(label);
+    cg.append('rect').attr('class', 'map-callout-bg').attr('width', boxW).attr('height', boxH);
+    cg.append('text').attr('class', 'map-callout-txt').attr('x', boxW / 2).attr('y', 11.8).attr('text-anchor', 'middle').text(label);
   }
 }
 
@@ -583,12 +602,13 @@ function renderCountrySpec(iso3, containerId) {
   const sparkId = `spark_${containerId}`;
   const fleetsRows = (c.fleets || []).map((f) => {
     const age = Math.max(0, 2026 - (f.delivery_year || 2026));
-    const shortModel = f.model.length > 26 ? `${f.model.slice(0, 25)}…` : f.model;
+    const shortModel = f.model.length > 30 ? `${f.model.slice(0, 29)}…` : f.model;
     return `
       <tr>
         <td><strong>${esc(shortModel)}</strong></td>
         <td class="num">${f.count}대 · ${age}년</td>
         <td class="num" style="color:#1D4ED8">${esc((f.replacement_kai || []).slice(0, 2).join('/'))}</td>
+        <td class="num" style="color:#64748B">${esc((f.expected_window || '').replace(/^(\d{4})-20(\d{2})$/, '$1-$2'))}</td>
       </tr>`;
   }).join('');
 
@@ -600,7 +620,7 @@ function renderCountrySpec(iso3, containerId) {
   }
 
   const signalsHtml = signals.length
-    ? `<div class="mini-timeline">${signals.slice(0, 4).map((s) => {
+    ? `<div class="mini-timeline">${signals.slice(0, 6).map((s) => {
       const cls = s.track === 'A' ? 'a' : s.track === 'B' ? 'b' : 'c';
       const lbl = s.track === 'A' ? (s.target_platforms?.[0] || '수요')
         : s.track === 'B' ? (`vs ${s.competitors?.[0] || '경쟁'}`)
@@ -671,7 +691,7 @@ function renderCountrySpec(iso3, containerId) {
       <button class="btn-ghost btn-xs" data-copy-iso="${c.iso3}" type="button">요약 복사</button>
     </div>
     <table class="fleet-table">
-      <thead><tr><th>보유 기종</th><th style="text-align:right">수량·기령</th><th style="text-align:right">대체 후보</th></tr></thead>
+      <thead><tr><th>보유 기종</th><th style="text-align:right">수량·기령</th><th style="text-align:right">대체 후보</th><th style="text-align:right">예상시기</th></tr></thead>
       <tbody>${fleetsRows}</tbody>
     </table>
 
