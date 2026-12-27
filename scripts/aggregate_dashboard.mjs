@@ -53,6 +53,15 @@ function computeFleetMetrics(country) {
   return { totalCount, avgAge, oldestAge, agingScore, waveBuckets };
 }
 
+function normalizeStageTier(country) {
+  const st = `${country.kai_status || ''} ${country.procurement_stage || ''}`;
+  if (st.includes('경쟁국')) return { code: 1, label: '핵심 경쟁국' };
+  if (country.kai_status === '기존운용국') return { code: 5, label: '기존 운용국' };
+  if (/(RFI|RFP|경쟁평가|긴급교체|대형사업|현지생산)/.test(st)) return { code: 4, label: '입찰·경쟁 중' };
+  if (/(소요|협의|MOU|협력논의|검토)/.test(st)) return { code: 3, label: '소요 제기·검토' };
+  return { code: 2, label: '잠재 시장' };
+}
+
 export function aggregateAll() {
   const baseline = JSON.parse(fs.readFileSync(BASELINE_PATH, 'utf8'));
   fs.mkdirSync(DAILY_DIR, { recursive: true });
@@ -106,7 +115,20 @@ export function aggregateAll() {
   // 2. countries_summary.json
   const countriesSummary = baseline.countries.map((c) => {
     const fm = computeFleetMetrics(c);
-    const cItems = itemsByIso[c.iso3] || [];
+    const stageInfo = normalizeStageTier(c);
+
+    // Deduplicate country timeline events across all daily snapshots (preserves full multi-month chronicle!)
+    const rawItems = itemsByIso[c.iso3] || [];
+    const seenKeys = new Set();
+    const cItems = [];
+    for (const it of rawItems) {
+      const k = (it.url || '').split('?')[0].toLowerCase() + '|' + (it.title || '').slice(0, 32);
+      if (seenKeys.has(k)) continue;
+      seenKeys.add(k);
+      cItems.push(it);
+    }
+    cItems.sort((a, b) => Date.parse(b.published_at || b.briefing_date) - Date.parse(a.published_at || a.briefing_date));
+
     const newsA = cItems.filter((x) => x.track === 'A');
     const newsB = cItems.filter((x) => x.track === 'B');
     const newsC = cItems.filter((x) => x.track === 'C');
@@ -131,6 +153,8 @@ export function aggregateAll() {
 
     return {
       ...c,
+      stage_tier: stageInfo.code,
+      stage_label: stageInfo.label,
       total_legacy_count: fm.totalCount,
       avg_fleet_age: fm.avgAge,
       oldest_fleet_age: fm.oldestAge,
@@ -147,7 +171,7 @@ export function aggregateAll() {
         vip: newsC.length,
         kr_vip: krVipCount
       },
-      recent_signals: cItems.slice(0, 8)
+      recent_signals: cItems.slice(0, 80)
     };
   });
 

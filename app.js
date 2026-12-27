@@ -13,10 +13,20 @@ const CONTINENT_KO = {
 };
 
 const LAYER_META = {
-  opportunity: { title: '글로벌 7대륙 종합 수출기회 지도', unit: '점' },
-  aging: { title: '글로벌 7대륙 노후 기단 압력 지도', unit: '점' },
-  news_heat: { title: '글로벌 방산·조달 이슈 활성도 지도', unit: '점' },
-  budget_growth: { title: '글로벌 국방예산 5년 성장 모멘텀 지도', unit: '지수' }
+  stage: { title: '글로벌 7대륙 사업 단계별 현황', unit: '' },
+  age: { title: '글로벌 7대륙 기체 노후도 (평균 기령)', unit: '년' },
+  volume: { title: '글로벌 7대륙 노후기 대체 물량', unit: '대' },
+  budget: { title: '글로벌 7대륙 국방예산 규모', unit: '$B' },
+  activity: { title: '글로벌 7대륙 최근 보도·동향 건수', unit: '건' }
+};
+
+// Categorical semantic colors for Stage mode (clear business stage distinction)
+const STAGE_COLORS = {
+  5: { color: '#1E3A8A', label: '기존 운용국', short: '운용국' },
+  4: { color: '#E11D48', label: '입찰·경쟁 중', short: '입찰중' },
+  3: { color: '#F59E0B', label: '소요 제기', short: '소요제기' },
+  2: { color: '#14B8A6', label: '잠재 시장', short: '잠재' },
+  1: { color: '#475569', label: '핵심 경쟁국', short: '경쟁국' }
 };
 
 // 3 High-Craft Cartography Palettes (Zero muddy brown, instant executive hierarchy!)
@@ -83,7 +93,7 @@ const state = {
   airshows: [],
 
   activeTab: 'map',
-  mapLayer: 'opportunity',
+  mapLayer: 'stage', // 'stage' | 'age' | 'volume' | 'budget' | 'activity'
   mapPlatform: 'ALL',
   mapVipRole: 'ALL', // 'ALL' | role name | 'OFF'
   mapPalette: 'alert', // 'alert' | 'coral' | 'indigo'
@@ -92,6 +102,11 @@ const state = {
   selectedIso: null,
   d3Zoom: null,
   d3Svg: null,
+
+  dailyViewMode: 'tracks', // 'tracks' | 'chronicle'
+  chronicleIso: null,
+  chronicleTrack: 'ALL',
+  chronicleOrder: 'desc',
 
   vipFilter: 'ALL',
   labPlatform: 'ALL',
@@ -130,13 +145,44 @@ function getChart(domId) {
   return charts[domId];
 }
 
-function scoreToMapColor(val, pal) {
-  if (val === null || val === undefined) return pal.land;
-  if (val >= 78) return pal.scale[4];
-  if (val >= 65) return pal.scale[3];
-  if (val >= 48) return pal.scale[2];
-  if (val >= 32) return pal.scale[1];
-  return pal.scale[0];
+function getCountryFactDisplay(c, layer) {
+  if (layer === 'stage') return { fill: STAGE_COLORS[c.stage_tier || 2]?.color || '#14B8A6', short: STAGE_COLORS[c.stage_tier || 2]?.short || c.stage_label, full: c.stage_label || c.kai_status };
+  const pal = MAP_PALETTES[state.mapPalette] || MAP_PALETTES.alert;
+  if (layer === 'age') {
+    const v = c.avg_fleet_age || 0;
+    const idx = v >= 40 ? 4 : v >= 35 ? 3 : v >= 30 ? 2 : v >= 20 ? 1 : 0;
+    return { fill: pal.scale[idx], short: `${v}년`, full: `평균 ${v}년` };
+  }
+  if (layer === 'volume') {
+    const v = c.total_legacy_count || 0;
+    const idx = v >= 200 ? 4 : v >= 100 ? 3 : v >= 50 ? 2 : v >= 20 ? 1 : 0;
+    return { fill: pal.scale[idx], short: `${v}대`, full: `노후기 ${v}대` };
+  }
+  if (layer === 'budget') {
+    const v = c.budget_usd_b || 0;
+    const idx = v >= 30 ? 4 : v >= 15 ? 3 : v >= 7 ? 2 : v >= 3 ? 1 : 0;
+    return { fill: pal.scale[idx], short: `$${v}B`, full: `국방비 $${v}B` };
+  }
+  // activity
+  const v = c.signal_counts?.total || 0;
+  const idx = v >= 3 ? 4 : v === 2 ? 3 : v === 1 ? 2 : 0;
+  return { fill: v === 0 ? '#E8EEF5' : pal.scale[idx], short: `${v}건`, full: `최근 보도 ${v}건` };
+}
+
+function renderMapLegend(layer, pal) {
+  const el = document.getElementById('mapLegendArea');
+  if (!el) return;
+  if (layer === 'stage') {
+    el.innerHTML = [5, 4, 3, 2, 1].map((k) => `<span class="legend-item"><i style="background:${STAGE_COLORS[k].color}"></i>${STAGE_COLORS[k].label}</span>`).join('');
+    return;
+  }
+  const labels = {
+    age: ['<20년', '40년+'],
+    volume: ['<20대', '200대+'],
+    budget: ['<$3B', '$30B+'],
+    activity: ['0건', '3건+']
+  }[layer] || ['낮음', '높음'];
+  el.innerHTML = `<span>${labels[0]}</span><span class="swatches">${pal.scale.map((c) => `<i style="background:${c}"></i>`).join('')}</span><span>${labels[1]}</span>`;
 }
 
 // ==================== INITIALIZATION ====================
@@ -303,6 +349,29 @@ function setupEvents() {
     }, 1400);
   });
 
+  // Tab 02: Daily View Mode (3-Track vs Country Vertical Chronicle)
+  document.getElementById('dailyViewModeGroup').addEventListener('click', (e) => {
+    const btn = e.target.closest('.seg-btn');
+    if (!btn) return;
+    setDailyViewMode(btn.dataset.mode);
+  });
+
+  document.getElementById('chronicleSearchInput').addEventListener('input', renderChronicleSidebar);
+  document.getElementById('chronicleTrackFilter').addEventListener('click', (e) => {
+    const btn = e.target.closest('.seg-btn');
+    if (!btn) return;
+    state.chronicleTrack = btn.dataset.ctrack;
+    document.querySelectorAll('#chronicleTrackFilter .seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+    renderChronicleTimeline();
+  });
+  document.getElementById('chronicleOrderGroup').addEventListener('click', (e) => {
+    const btn = e.target.closest('.seg-btn');
+    if (!btn) return;
+    state.chronicleOrder = btn.dataset.corder;
+    document.querySelectorAll('#chronicleOrderGroup .seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+    renderChronicleTimeline();
+  });
+
   // Tab 02: Daily Date Select & Copy
   document.getElementById('dailyDateSelect').addEventListener('change', (e) => loadDailyDate(e.target.value));
   document.getElementById('copyDailyMdBtn').addEventListener('click', copyDailyMarkdown);
@@ -388,8 +457,9 @@ function renderD3WorldMap() {
   g.append('path').datum(d3.geoGraticule10()).attr('class', 'map-graticule').attr('d', path);
 
   const pal = MAP_PALETTES[state.mapPalette] || MAP_PALETTES.alert;
-  const swatchEl = document.getElementById('mapLegendSwatches');
-  if (swatchEl) swatchEl.innerHTML = pal.scale.map((col) => `<i style="background:${col}"></i>`).join('');
+  const palGroup = document.getElementById('mapPaletteGroup');
+  if (palGroup) palGroup.style.display = state.mapLayer === 'stage' ? 'none' : 'inline-flex';
+  renderMapLegend(state.mapLayer, pal);
 
   g.selectAll('path.map-country')
     .data(state.geo.features)
@@ -406,8 +476,7 @@ function renderD3WorldMap() {
       const c = state.countryByIso[iso];
       if (!c) return pal.land;
       if (state.mapPlatform !== 'ALL' && !(c.target_platforms || []).includes(state.mapPlatform)) return pal.land;
-      const val = snap?.values?.[iso]?.[state.mapLayer] ?? c.opportunity_score;
-      return scoreToMapColor(val, pal);
+      return getCountryFactDisplay(c, state.mapLayer).fill;
     })
     .on('mousemove', (ev, d) => {
       const iso = d.properties.iso3 || d.id;
@@ -417,8 +486,8 @@ function renderD3WorldMap() {
       tip.style.top = Math.max(8, ev.clientY - rect.top - 12) + 'px';
       tip.style.opacity = '1';
       if (c) {
-        const val = snap?.values?.[iso]?.[state.mapLayer] ?? c.opportunity_score;
-        tip.innerHTML = `<strong>${esc(c.name_ko)} (${iso})</strong> · ${val}${meta.unit}<br/>${esc((c.target_platforms || []).join(' / '))} · 평균 ${c.avg_fleet_age}년 · $${c.budget_usd_b}B`;
+        const fact = getCountryFactDisplay(c, state.mapLayer);
+        tip.innerHTML = `<strong>${esc(c.name_ko)} (${iso})</strong> · ${esc(fact.full)}<br/>${esc((c.target_platforms || []).join(' / '))} · ${c.total_legacy_count}대(${c.avg_fleet_age}년) · $${c.budget_usd_b}B`;
       } else {
         tip.innerHTML = `${esc(d.properties.displayName || iso)}`;
       }
@@ -482,13 +551,22 @@ function renderD3WorldMap() {
       .attr('fill', pal.vip).attr('stroke', '#fff').attr('stroke-width', 1.3);
   }
 
-  // Crisp Inline Callout Pills on Map for Top 5 Priority Nations (1-Second Visual Scan!)
-  const topCallouts = matchingCountries.slice(0, 5);
+  // Crisp Inline Fact Callout Pills on Map for Top 5 Nations under active fact metric
+  const sorter = {
+    stage: (a, b) => (b.stage_tier * 100 + b.total_legacy_count) - (a.stage_tier * 100 + a.total_legacy_count),
+    age: (a, b) => b.avg_fleet_age - a.avg_fleet_age,
+    volume: (a, b) => b.total_legacy_count - a.total_legacy_count,
+    budget: (a, b) => b.budget_usd_b - a.budget_usd_b,
+    activity: (a, b) => (b.signal_counts?.total || 0) - (a.signal_counts?.total || 0)
+  }[state.mapLayer];
+
+  const topCallouts = [...matchingCountries].sort(sorter).slice(0, 5);
   for (const c of topCallouts) {
     const xy = projection(c.coords);
     if (!xy) continue;
-    const label = `${c.name_ko.replace('(UAE)', '')} ${c.opportunity_score}`;
-    const boxW = Math.max(44, label.length * 6.8 + 10);
+    const fact = getCountryFactDisplay(c, state.mapLayer);
+    const label = `${c.name_ko.replace('(UAE)', '').replace('아랍에미리트', 'UAE')} · ${fact.short}`;
+    const boxW = Math.max(52, label.length * 6.6 + 10);
     const cg = g.append('g').attr('transform', `translate(${xy[0] - boxW / 2}, ${xy[1] + 10})`).style('cursor', 'pointer')
       .on('click', () => { state.selectedIso = c.iso3; renderCountrySpec(c.iso3, 'countryDrawer'); });
     cg.append('rect').attr('class', 'map-callout-bg').attr('width', boxW).attr('height', 15);
@@ -522,31 +600,34 @@ function renderCountrySpec(iso3, containerId) {
   }
 
   const signalsHtml = signals.length
-    ? signals.slice(0, 3).map((s) => {
+    ? `<div class="mini-timeline">${signals.slice(0, 4).map((s) => {
       const cls = s.track === 'A' ? 'a' : s.track === 'B' ? 'b' : 'c';
       const lbl = s.track === 'A' ? (s.target_platforms?.[0] || '수요')
-        : s.track === 'B' ? (s.competitors?.[0] || '경쟁')
+        : s.track === 'B' ? (`vs ${s.competitors?.[0] || '경쟁'}`)
         : (s.vip_roles?.[0] || 'VIP');
+      const dt = (s.published_at || s.briefing_date || '').slice(0, 10).replace(/-/g, '.');
       return `
-        <a class="sig-compact-row" href="${esc(s.url)}" target="_blank" rel="noopener">
-          <span class="sig-compact-tag ${cls}">${esc(lbl)}</span>
-          <span class="sig-compact-title">${esc(s.title_ko || s.title)}</span>
+        <a class="mt-item" href="${esc(s.url)}" target="_blank" rel="noopener">
+          <span class="mt-dot ${cls}"></span>
+          <div class="mt-top"><span class="mono">${dt}</span><span>${esc(lbl)}</span></div>
+          <div class="mt-title">${esc(s.title_ko || s.title)}</div>
         </a>`;
-    }).join('')
+    }).join('')}</div>`
     : '<div class="muted-sm">최근 수집 기간 내 보도 없음</div>';
 
   const cagrColor = (c.budget_5y_cagr || 0) >= 0 ? '#047857' : '#BE123C';
   const compactWindow = (c.expected_window || '-').replace(/^(\d{4})-20(\d{2})$/, '$1-$2');
+  const stageColor = STAGE_COLORS[c.stage_tier || 2]?.color || '#1D4ED8';
 
   container.innerHTML = `
     <div class="spec-head">
       <div>
         <div class="spec-country-name">${esc(c.name_ko)} <span class="mono" style="font-size:12px;color:#64748B">${c.iso3}</span></div>
-        <div class="spec-country-sub">${esc(CONTINENT_KO[c.continent] || c.continent)} · ${esc(c.kai_status)} · ${esc(c.procurement_stage || '')}</div>
+        <div class="spec-country-sub">${esc(CONTINENT_KO[c.continent] || c.continent)} · ${esc(c.procurement_stage || c.kai_status)}</div>
       </div>
-      <div class="spec-score-box">
-        <div class="spec-score-num">${c.opportunity_score}</div>
-        <div class="spec-score-lbl">기회점수</div>
+      <div class="spec-score-box" style="background:${stageColor}">
+        <div class="spec-score-num" style="font-size:13px">${esc(c.stage_label || c.kai_status)}</div>
+        <div class="spec-score-lbl">사업 단계</div>
       </div>
     </div>
 
@@ -601,13 +682,18 @@ function renderCountrySpec(iso3, containerId) {
     <div id="${sparkId}" class="sparkline-box"></div>
 
     <div class="spec-sec-head">
-      <span>최근 시그널 (${c.signal_counts.total}건)</span>
+      <span>뉴스 연혁 타임라인 (${c.signal_counts.total}건)</span>
+      <button class="btn-ghost btn-xs" data-open-chronicle="${c.iso3}" type="button">전체 연혁 보기</button>
     </div>
-    <div class="sig-compact-list">${signalsHtml}</div>
+    ${signalsHtml}
   `;
 
   const copyBtn = container.querySelector('[data-copy-iso]');
   if (copyBtn) copyBtn.addEventListener('click', () => copyCountryReport(c));
+  const chronBtn = container.querySelector('[data-open-chronicle]');
+  if (chronBtn) {
+    chronBtn.addEventListener('click', () => openCountryChronicle(c.iso3));
+  }
 
   const hist = c.budget_history || [];
   if (hist.length > 0) {
@@ -733,6 +819,132 @@ function renderDailyView() {
       renderCountrySpec(state.selectedIso, 'countryDrawer');
     });
   });
+}
+
+// ==================== TAB 02: VERTICAL COUNTRY NEWS CHRONICLE (세로 연혁 타임라인) ====================
+function setDailyViewMode(mode) {
+  state.dailyViewMode = mode;
+  document.querySelectorAll('#dailyViewModeGroup .seg-btn').forEach((b) => b.classList.toggle('active', b.dataset.mode === mode));
+  document.getElementById('dailyTracksContainer').style.display = mode === 'tracks' ? 'grid' : 'none';
+  document.getElementById('countryChronicleView').style.display = mode === 'chronicle' ? 'grid' : 'none';
+  document.getElementById('dailyDateSelect').style.display = mode === 'tracks' ? '' : 'none';
+  document.getElementById('dailyCountriesWrap').style.display = mode === 'tracks' ? 'flex' : 'none';
+
+  if (mode === 'chronicle') {
+    if (!state.chronicleIso) {
+      const withNews = state.countries.find((c) => (c.signal_counts?.total || 0) > 0) || state.countries[0];
+      state.chronicleIso = withNews?.iso3 || null;
+    }
+    renderChronicleSidebar();
+    renderChronicleTimeline();
+  }
+}
+
+function openCountryChronicle(iso3) {
+  state.chronicleIso = iso3;
+  switchTab('daily');
+  setDailyViewMode('chronicle');
+}
+
+function renderChronicleSidebar() {
+  const q = (document.getElementById('chronicleSearchInput').value || '').toLowerCase().trim();
+  const sorted = [...state.countries]
+    .filter((c) => !q || `${c.name_ko} ${c.name_en} ${c.iso3}`.toLowerCase().includes(q))
+    .sort((a, b) => (b.signal_counts?.total || 0) - (a.signal_counts?.total || 0) || b.stage_tier - a.stage_tier);
+
+  const el = document.getElementById('chronicleCountryList');
+  el.innerHTML = sorted.map((c) => {
+    const cnt = c.signal_counts?.total || 0;
+    return `
+      <button class="cc-btn ${c.iso3 === state.chronicleIso ? 'active' : ''}" data-ciso="${c.iso3}" type="button">
+        <div>
+          <span class="cc-name">${esc(c.name_ko)}</span>
+          <span class="cc-sub">${esc(c.stage_label || c.kai_status)} · ${(c.target_platforms || []).slice(0, 2).join('/')}</span>
+        </div>
+        <span class="cc-count ${cnt === 0 ? 'zero' : ''}">${cnt}</span>
+      </button>`;
+  }).join('');
+
+  el.querySelectorAll('.cc-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      state.chronicleIso = btn.dataset.ciso;
+      renderChronicleSidebar();
+      renderChronicleTimeline();
+    });
+  });
+}
+
+function formatDateGap(prevIso, curIso) {
+  const t1 = Date.parse(prevIso);
+  const t2 = Date.parse(curIso);
+  if (Number.isNaN(t1) || Number.isNaN(t2)) return '';
+  const diffDays = Math.abs(Math.round((t2 - t1) / (1000 * 60 * 60 * 24)));
+  if (diffDays === 0) return '같은 날';
+  if (diffDays >= 30) return `${Math.round(diffDays / 30)}개월 간격`;
+  return `${diffDays}일 간격`;
+}
+
+function renderChronicleTimeline() {
+  const c = state.countryByIso[state.chronicleIso];
+  if (!c) return;
+
+  const stageColor = STAGE_COLORS[c.stage_tier || 2]?.color || '#1D4ED8';
+  document.getElementById('chronicleHead').innerHTML = `
+    <div>
+      <div class="ch-title">${esc(c.name_ko)} <span class="mono" style="font-size:13px;color:#64748B">${c.iso3}</span>
+        <span class="tag" style="background:${stageColor};color:#fff;margin-left:8px;vertical-align:middle">${esc(c.stage_label || c.kai_status)}</span>
+      </div>
+      <div class="muted-sm" style="margin-top:3px">${esc(c.g2g_note)}</div>
+    </div>
+    <div class="ch-stats">
+      <span>대체기종 <strong>${esc((c.target_platforms || []).join('·'))}</strong></span>
+      <span>노후기단 <strong>${c.total_legacy_count}대 (${c.avg_fleet_age}년)</strong></span>
+      <span>국방예산 <strong>$${c.budget_usd_b}B</strong></span>
+      <span>예상소요 <strong>${esc(c.expected_window)}</strong></span>
+    </div>
+  `;
+
+  let items = [...(c.recent_signals || [])];
+  if (state.chronicleTrack !== 'ALL') {
+    items = items.filter((x) => x.track === state.chronicleTrack);
+  }
+  items.sort((a, b) => {
+    const da = Date.parse(a.published_at || a.briefing_date || 0);
+    const db = Date.parse(b.published_at || b.briefing_date || 0);
+    return state.chronicleOrder === 'asc' ? da - db : db - da;
+  });
+
+  const tlEl = document.getElementById('chronicleTimeline');
+  if (!items.length) {
+    tlEl.innerHTML = '<div class="empty-state" style="padding:40px 0">아직 누적된 뉴스 연혁이 없습니다. 매일 GitHub Actions 자동 수집이 쌓이면 이 국가의 시계열 추이가 연혁처럼 자동으로 이어집니다.</div>';
+    return;
+  }
+
+  tlEl.innerHTML = items.map((it, idx) => {
+    const dtRaw = it.published_at || it.briefing_date || '';
+    const dtLabel = dtRaw.slice(0, 10).replace(/-/g, '.');
+    const prevRaw = idx > 0 ? (items[idx - 1].published_at || items[idx - 1].briefing_date || '') : null;
+    const gap = prevRaw ? formatDateGap(prevRaw, dtRaw) : (state.chronicleOrder === 'desc' ? '최신' : '시작');
+    const nodeCls = it.track === 'A' ? 'a' : it.track === 'B' ? 'b' : 'c';
+    const bars = Array.from({ length: 5 }, (_, i) => `<i class="${i < (it.impact_score || 3) ? 'on' : ''}"></i>`).join('');
+
+    return `
+      <div class="vt-row">
+        <div class="vt-date">${dtLabel}<span class="vt-gap">${esc(gap)}</span></div>
+        <span class="vt-node ${nodeCls}"></span>
+        <a class="vt-card" href="${esc(it.url)}" target="_blank" rel="noopener">
+          ${buildLeftStamp(it, it.track)}
+          <div class="vbody">
+            <div class="vmeta">
+              <span class="vcountry">${esc(it.source || '')} · ${esc(it.signal_type || '')}</span>
+              <span class="vmeter">${bars}</span>
+            </div>
+            <div class="vtitle">${esc(it.title_ko || it.title)}</div>
+            <div class="vverdict" style="-webkit-line-clamp:2">${esc(it.kai_implication)}</div>
+          </div>
+        </a>
+      </div>`;
+  }).join('');
 }
 
 function copyDailyMarkdown() {

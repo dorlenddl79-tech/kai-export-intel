@@ -25,11 +25,11 @@
       </div>
 
       <nav class="main-nav" id="mainTabs" role="tablist">
-        <button class="nav-tab active" data-tab="map" type="button">01 글로벌 레이더</button>
-        <button class="nav-tab" data-tab="daily" type="button">02 데일리 3트랙</button>
-        <button class="nav-tab" data-tab="vip" type="button">03 VIP · 에어쇼</button>
-        <button class="nav-tab" data-tab="lab" type="button">04 6대지표 분석</button>
-        <button class="nav-tab" data-tab="countries" type="button">05 국가 기단 DB</button>
+        <button class="nav-tab active" data-tab="map" type="button">01 글로벌 시장 지도</button>
+        <button class="nav-tab" data-tab="daily" type="button">02 데일리 · 국가 연혁</button>
+        <button class="nav-tab" data-tab="vip" type="button">03 VIP · 전시회 일정</button>
+        <button class="nav-tab" data-tab="lab" type="button">04 교체시기 · 시장분석</button>
+        <button class="nav-tab" data-tab="countries" type="button">05 국가별 기단 현황</button>
       </nav>
 
       <div class="masthead-meta">
@@ -55,12 +55,13 @@
         </div>
 
         <div class="ctrl-group">
-          <span class="ctrl-label">지도 지표</span>
+          <span class="ctrl-label">지도 기준</span>
           <select id="mapLayerSelect" class="select-input">
-            <option value="opportunity">종합 수출기회</option>
-            <option value="aging">노후 기단 압력</option>
-            <option value="news_heat">최근 이슈 활성도</option>
-            <option value="budget_growth">국방예산 성장률</option>
+            <option value="stage">사업 단계 (운용·입찰·소요·잠재)</option>
+            <option value="age">기체 노후도 (평균 기령·년)</option>
+            <option value="volume">대체 물량 (노후기 대수)</option>
+            <option value="budget">국방예산 규모 ($B)</option>
+            <option value="activity">최근 동향 (포착 건수)</option>
           </select>
         </div>
 
@@ -93,17 +94,7 @@
                 <button class="seg-btn" data-palette="coral" type="button">코랄 히트</button>
                 <button class="seg-btn" data-palette="indigo" type="button">인디고</button>
               </div>
-              <div class="legend-scale">
-                <span>낮음</span>
-                <span class="swatches" id="mapLegendSwatches">
-                  <i style="background:#CCFBF1"></i>
-                  <i style="background:#5EEAD4"></i>
-                  <i style="background:#0D9488"></i>
-                  <i style="background:#F59E0B"></i>
-                  <i style="background:#E11D48"></i>
-                </span>
-                <span>최우선</span>
-              </div>
+              <div class="legend-scale" id="mapLegendArea"></div>
               <button id="mapResetZoomBtn" class="btn-ghost btn-xs" type="button">원래 비율</button>
             </div>
           </div>
@@ -132,16 +123,20 @@
       </div>
     </section>
 
-    <!-- ==================== TAB 02: DAILY 3-TRACK BRIEFING (LEFT 1-SECOND VISUAL STAMPS) ==================== -->
+    <!-- ==================== TAB 02: DAILY 3-TRACK + VERTICAL COUNTRY CHRONICLE ==================== -->
     <section id="tab-daily" class="tab-view">
       <div class="control-bar daily-topbar">
         <div class="ctrl-group">
+          <div class="seg-group" id="dailyViewModeGroup">
+            <button class="seg-btn active" data-mode="tracks" type="button">오늘 3트랙 보기</button>
+            <button class="seg-btn" data-mode="chronicle" type="button">국가별 연혁 타임라인</button>
+          </div>
           <select id="dailyDateSelect" class="select-input select-date"></select>
           <span id="dailyEnginePill" class="tag tag-accent">Gemini AI</span>
           <span id="dailyScanStat" class="muted-sm"></span>
         </div>
 
-        <div class="ctrl-group ctrl-grow">
+        <div class="ctrl-group ctrl-grow" id="dailyCountriesWrap">
           <span class="ctrl-label">오늘 타겟국</span>
           <div id="dailyLinkedCountries" class="country-pill-strip"></div>
         </div>
@@ -151,8 +146,33 @@
         </div>
       </div>
 
-      <!-- 3-Column Simultaneous Board with Left Platform / Weight-Class Visual Stamps -->
+      <!-- Mode 1: 3-Column Simultaneous Board -->
       <div id="dailyTracksContainer" class="tracks-board-3col"></div>
+
+      <!-- Mode 2: Vertical Country News Chronicle (세로 연혁 타임라인) -->
+      <div id="countryChronicleView" class="chronicle-layout" style="display:none">
+        <aside class="panel chronicle-sidebar">
+          <input id="chronicleSearchInput" class="search-input" style="min-width:0;width:100%;margin-bottom:10px" type="search" placeholder="국가 검색..." />
+          <div id="chronicleCountryList" class="chronicle-country-list"></div>
+        </aside>
+
+        <div class="panel chronicle-main">
+          <div class="chronicle-head" id="chronicleHead"></div>
+          <div class="chronicle-toolbar">
+            <div class="seg-group" id="chronicleTrackFilter">
+              <button class="seg-btn active" data-ctrack="ALL" type="button">전체</button>
+              <button class="seg-btn" data-ctrack="A" type="button">우리기종</button>
+              <button class="seg-btn" data-ctrack="B" type="button">경쟁기종</button>
+              <button class="seg-btn" data-ctrack="C" type="button">VIP·G2G</button>
+            </div>
+            <div class="seg-group" id="chronicleOrderGroup">
+              <button class="seg-btn active" data-corder="desc" type="button">최신순</button>
+              <button class="seg-btn" data-corder="asc" type="button">과거 → 최신 추이순</button>
+            </div>
+          </div>
+          <div id="chronicleTimeline" class="vtimeline"></div>
+        </div>
+      </div>
     </section>
 
     <!-- ==================== TAB 03: VIP · G2G & AIRSHOW TRACKER ==================== -->
