@@ -213,8 +213,8 @@ function buildVisualStamp(it) {
     const cls = COMP_CLASS_MAP[comp] || p;
     return `<div class="vstamp st-comp">${SVG_JET}<div class="vstamp-main">${cls}급</div><div class="vstamp-sub">vs ${esc(comp)}</div></div>`;
   }
-  const roleShort = (it.vip_roles || []).map(r => VIP_PIECES[r]?.short || '정상')[0] || '정상';
-  return `<div class="vstamp ${it.is_defense_agenda ? 'st-vipd' : 'st-vipn'}">${SVG_G2G}<div class="vstamp-main">${it.is_defense_agenda ? 'G2G 방산' : 'G2G 외교'}</div><div class="vstamp-sub">${roleShort} · ${p}</div></div>`;
+  const roleFull = (it.vip_roles || [])[0] || '대통령·정상';
+  return `<div class="vstamp ${it.is_defense_agenda ? 'st-vipd' : 'st-vipn'}">${SVG_G2G}<div class="vstamp-main">${it.is_defense_agenda ? 'G2G 방산' : 'G2G 외교'}</div><div class="vstamp-sub">${esc(roleFull)} · ${p}</div></div>`;
 }
 
 // ==================== MAP PERIOD FILTER + COLOR & LEGEND (1:1 SYNCED!) ====================
@@ -261,7 +261,7 @@ function getMapPeriodStats() {
   return result;
 }
 
-function getMapFill(c, actByIso) {
+function getMapFill(c) {
   const pm = getPlatMetrics(c, state.mapPlatform);
   if (state.mapLayer === 'stage' && state.mapPlatform !== 'ALL') {
     const sc = PLAT_SCALES_DARK[state.mapPlatform];
@@ -270,10 +270,7 @@ function getMapFill(c, actByIso) {
   if (state.mapLayer === 'stage') return GRAPHITE_THEME.stagePal[c.stage_tier || 2].color;
   if (state.mapLayer === 'age') return pm.age >= 40 ? '#C4666E' : pm.age >= 35 ? '#CFA054' : pm.age >= 30 ? '#52998D' : '#8CC4B9';
   if (state.mapLayer === 'volume') return pm.count >= 200 ? '#9BBDF0' : pm.count >= 100 ? '#769ED6' : pm.count >= 50 ? '#5F82B5' : '#4D6A96';
-  if (state.mapLayer === 'budget') return c.budget_usd_b >= 30 ? '#B7A7D6' : c.budget_usd_b >= 15 ? '#9582BA' : c.budget_usd_b >= 7 ? '#786699' : '#5C4E78';
-  const v = actByIso ? (actByIso[c.iso3] || 0) : (c.signal_counts?.total || 0);
-  if (state.mapPeriod === '90D') return v >= 4 ? '#D1707A' : v >= 2 ? '#B55B65' : v >= 1 ? '#8F4D55' : GRAPHITE_THEME.land;
-  return v >= 15 ? '#D1707A' : v >= 6 ? '#B55B65' : v >= 1 ? '#8F4D55' : GRAPHITE_THEME.land;
+  return c.budget_usd_b >= 30 ? '#B7A7D6' : c.budget_usd_b >= 15 ? '#9582BA' : c.budget_usd_b >= 7 ? '#786699' : '#5C4E78';
 }
 
 function renderMapDockLegend() {
@@ -291,15 +288,9 @@ function renderMapDockLegend() {
   } else if (state.mapLayer === 'volume') {
     title = '대체 물량';
     items = [{ col: '#4D6A96', lbl: '50대 미만' }, { col: '#5F82B5', lbl: '50~99대' }, { col: '#769ED6', lbl: '100~199대' }, { col: '#9BBDF0', lbl: '200대+' }];
-  } else if (state.mapLayer === 'budget') {
+  } else {
     title = '국방예산';
     items = [{ col: '#5C4E78', lbl: '$7B 미만' }, { col: '#786699', lbl: '$7~15B' }, { col: '#9582BA', lbl: '$15~30B' }, { col: '#B7A7D6', lbl: '$30B+' }];
-  } else {
-    const perTxt = state.mapPeriod === '90D' ? '최근 90일 동향' : state.mapPeriod === '2026' ? '2026년 동향' : '3개년 동향';
-    title = perTxt;
-    items = state.mapPeriod === '90D'
-      ? [{ col: '#8F4D55', lbl: '1건' }, { col: '#B55B65', lbl: '2~3건' }, { col: '#D1707A', lbl: '4건+' }]
-      : [{ col: '#8F4D55', lbl: '1~5건' }, { col: '#B55B65', lbl: '6~14건' }, { col: '#D1707A', lbl: '15건+' }];
   }
   document.getElementById('mapLegendArea').innerHTML = `<span class="lg-title">${title}</span>` +
     items.map(x => `<span class="lg-it"><i style="background:${x.col}"></i>${x.lbl}</span>`).join('');
@@ -319,10 +310,10 @@ function renderVipPieceBar() {
     return `<svg class="vip-mini-svg" viewBox="-9 -9 18 18"><circle r="7.5" fill="${vp.fill}" stroke="${vp.rim}" stroke-width="1.4"/>${vp.glyph}</svg>`;
   };
   el.innerHTML = [
-    `<button class="vip-piece-btn ${state.vipRole === 'ALL' ? 'active' : ''}" data-r="ALL" type="button">말판 전체(${ps.totalVipEvents})</button>`,
+    `<button class="vip-piece-btn ${state.vipRole === 'ALL' ? 'active' : ''}" data-r="ALL" type="button">VIP 전체 (${ps.totalVipEvents})</button>`,
     ...roles.map(r => {
       const cnt = ps.vipRoleCounts[r] || 0;
-      return `<button class="vip-piece-btn ${state.vipRole === r ? 'active' : ''}" data-r="${r}" type="button">${miniSvg(r)}${VIP_PIECES[r].short}(${cnt})</button>`;
+      return `<button class="vip-piece-btn ${state.vipRole === r ? 'active' : ''}" data-r="${r}" type="button">${miniSvg(r)}${r} (${cnt})</button>`;
     }),
     `<button class="vip-piece-btn ${state.vipRole === 'OFF' ? 'active' : ''}" data-r="OFF" type="button">숨김</button>`
   ].join('');
@@ -447,13 +438,12 @@ function isPointVisibleOnGlobe(coords) {
 }
 
 function renderMapStyles() {
-  const ps = getMapPeriodStats();
   // Instant attribute update (zero 160ms 241-path SVG transition lag!)
   gWorld.selectAll('path.c-path')
     .attr('fill', d => {
       const c = byIso[d.properties.iso3];
       if (!c || (state.mapPlatform !== 'ALL' && !c.target_platforms.includes(state.mapPlatform))) return GRAPHITE_THEME.land;
-      return getMapFill(c, ps.activityByIso);
+      return getMapFill(c);
     })
     .attr('fill-opacity', d => {
       const iso = d.properties.iso3;
@@ -573,7 +563,7 @@ function renderVipPiecesOnMap() {
       tip.style.display = 'block';
       tip.style.left = Math.min(rect.width - 260, Math.max(10, ev.clientX - rect.left + 14)) + 'px';
       tip.style.top = Math.max(10, ev.clientY - rect.top - 12) + 'px';
-      tip.innerHTML = `<b>[${esc(d.name)} VIP 말판 · 누적 ${d.count}건]</b><div class="mt-sub">접촉 직급: ${esc(d.allRoles.join(' · '))}</div><div class="mt-sub">${esc(d.title)}</div>`;
+      tip.innerHTML = `<b>[${esc(d.name)} VIP 접촉 · 누적 ${d.count}건]</b><div class="mt-sub">접촉 직급: ${esc(d.allRoles.join(' · '))}</div><div class="mt-sub">${esc(d.title)}</div>`;
     })
     .on('mouseleave', () => { tip.style.display = 'none'; })
     .on('click', (ev, d) => {
