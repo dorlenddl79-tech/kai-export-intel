@@ -1,61 +1,68 @@
 {
-  "updated_at": "2026-12-27T03:44:59.541Z",
+  "updated_at": "2026-12-27T04:22:33.704Z",
   "continents": [
     {
-      "continent": "North America",
-      "countries": 2,
-      "legacy_aircraft": 500,
-      "total_budget_b": 991.9,
-      "signals": 1,
-      "avg_opp": 64
+      "continent": "MENA",
+      "countries": 9,
+      "total": 1085,
+      "FA-50": 399,
+      "KF-21": 276,
+      "KUH": 144,
+      "LAH": 266
     },
     {
       "continent": "APAC",
       "countries": 7,
-      "legacy_aircraft": 851,
-      "total_budget_b": 138.7,
-      "signals": 3,
-      "avg_opp": 56
+      "total": 851,
+      "FA-50": 252,
+      "KF-21": 346,
+      "KUH": 253,
+      "LAH": 0
     },
     {
       "continent": "Latin America",
       "countries": 7,
-      "legacy_aircraft": 512,
-      "total_budget_b": 66.7,
-      "signals": 4,
-      "avg_opp": 55
+      "total": 512,
+      "FA-50": 222,
+      "KF-21": 28,
+      "KUH": 262,
+      "LAH": 0
     },
     {
-      "continent": "MENA",
-      "countries": 9,
-      "legacy_aircraft": 1085,
-      "total_budget_b": 154,
-      "signals": 5,
-      "avg_opp": 52
+      "continent": "North America",
+      "countries": 2,
+      "total": 500,
+      "FA-50": 500,
+      "KF-21": 0,
+      "KUH": 0,
+      "LAH": 0
     },
     {
       "continent": "Europe",
       "countries": 11,
-      "legacy_aircraft": 488,
-      "total_budget_b": 163.1,
-      "signals": 1,
-      "avg_opp": 50
+      "total": 488,
+      "FA-50": 155,
+      "KF-21": 0,
+      "KUH": 333,
+      "LAH": 0
     },
     {
       "continent": "Africa",
       "countries": 5,
-      "legacy_aircraft": 208,
-      "total_budget_b": 8,
-      "signals": 0,
-      "avg_opp": 40
+      "total": 208,
+      "FA-50": 130,
+      "KF-21": 0,
+      "KUH": 32,
+      "LAH": 46
     },
     {
       "continent": "Oceania",
       "countries": 2,
-      "legacy_aircraft": 46,
-      "total_budget_b": 38.2,
-      "signals": 0,
-      "avg_opp": 37
+      "total": 46,
+      "FA-50": 33,
+      "KF-21": 0,
+      "KUH": 13,
+      "LAH": 0
     }
   ],
   "replacement_wave_years": [
@@ -132,15 +139,13 @@
           "title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문",
           "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
           "country": "브라질",
-          "date": "2026-12-27",
-          "implication": "경쟁 기종 그리펜의 시장 점유율 확대에 따른 FA-50/KF-21 입지 위축 우려"
+          "date": "2026-12-21"
         },
         {
           "title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
           "country": "체코",
-          "date": "2026-12-27",
-          "implication": "그리펜 무장 체계 강화 위협 대응 위해 FA-50 무장 국산화 및 통합 시급"
+          "date": "2026-12-15"
         }
       ]
     },
@@ -160,15 +165,13 @@
           "title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속",
           "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
           "country": "미국",
-          "date": "2026-12-27",
-          "implication": "하이급 시장 F-35 독주 체제 강화, KF-21의 가성비 및 틈새 전략 중요성 증대"
+          "date": "2026-12-22"
         },
         {
           "title": "사우디, F-35 도입 협상 최종 관문 통과 임박",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pa1pIVmxXNUFQNlktdHpILWlYcHd0NG1sdThqS00zcXZhTDNrWU1oMkNQUUoyODZhbzd4Z3RyWFY5OTRJaW1TR3JKOUlvNWZRMU45Ukk3amZYbXlfSk9LWGlsNUZGV21lcGh5d3p4NlFoamU1LVduaQ?oc=5",
           "country": "사우디아라비아",
-          "date": "2026-12-27",
-          "implication": "미-사우디 안보 협력 복원에 따른 KF-21 공동개발 및 수출 변수 관리 필요"
+          "date": "2026-12-15"
         }
       ]
     },
@@ -184,283 +187,9 @@
           "title": "에어버스, 포르투갈 F-16 대체기로 유로파이터 제안",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1hCTEZGTXRhVGxTVnc4QUtac1RQcGpIaEZKRXBJenJwb3dieXd4Ykt1ZU5uWkJRTFEtSy01V2trY2JqVnRYUHRYT04xYWxOSVU2akx3MkRHdHdpenNNQ2xYWjFDd1dJdERPbzRWQktEOVJxQkMwc0NZZEVOYXRxbHMwMlBaMFZ1NnRnRFc5d2x1X21hNnFfR0JvZGFkQloyTHQzWW1Lc1Q0QjJiYk1V?oc=5",
           "country": "글로벌",
-          "date": "2026-12-27",
-          "implication": "유럽 내 유로파이터 마케팅 강화에 따른 FA-50 가격 경쟁력 소구 필요"
+          "date": "2026-12-25"
         }
       ]
-    }
-  ],
-  "top_opportunities": [
-    {
-      "iso3": "SAU",
-      "name_ko": "사우디아라비아",
-      "continent": "MENA",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "KF-21",
-        "FA-50",
-        "KUH",
-        "LAH"
-      ],
-      "total_legacy_count": 224,
-      "avg_fleet_age": 37.4,
-      "budget_usd_b": 83.18,
-      "budget_5y_cagr": 5.2,
-      "expected_window": "2026-2032",
-      "opportunity_score": 97,
-      "vip_count": 2
-    },
-    {
-      "iso3": "PER",
-      "name_ko": "페루",
-      "continent": "Latin America",
-      "kai_status": "기존운용국",
-      "target_platforms": [
-        "FA-50",
-        "KF-21",
-        "KUH",
-        "LAH"
-      ],
-      "total_legacy_count": 118,
-      "avg_fleet_age": 36.9,
-      "budget_usd_b": 2.6,
-      "budget_5y_cagr": -0.4,
-      "expected_window": "2026-2029",
-      "opportunity_score": 89,
-      "vip_count": 2
-    },
-    {
-      "iso3": "USA",
-      "name_ko": "미국",
-      "continent": "North America",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50"
-      ],
-      "total_legacy_count": 400,
-      "avg_fleet_age": 42,
-      "budget_usd_b": 954.39,
-      "budget_5y_cagr": 4.2,
-      "expected_window": "2026-2031",
-      "opportunity_score": 78,
-      "vip_count": 0
-    },
-    {
-      "iso3": "POL",
-      "name_ko": "폴란드",
-      "continent": "Europe",
-      "kai_status": "기존운용국",
-      "target_platforms": [
-        "FA-50",
-        "KF-21",
-        "KUH",
-        "LAH"
-      ],
-      "total_legacy_count": 122,
-      "avg_fleet_age": 35.5,
-      "budget_usd_b": 46.76,
-      "budget_5y_cagr": 27.8,
-      "expected_window": "2026-2030",
-      "opportunity_score": 71,
-      "vip_count": 0
-    },
-    {
-      "iso3": "PHL",
-      "name_ko": "필리핀",
-      "continent": "APAC",
-      "kai_status": "기존운용국",
-      "target_platforms": [
-        "FA-50",
-        "KF-21",
-        "KUH",
-        "LAH"
-      ],
-      "total_legacy_count": 50,
-      "avg_fleet_age": 32.8,
-      "budget_usd_b": 6.38,
-      "budget_5y_cagr": 6.3,
-      "expected_window": "2026-2029",
-      "opportunity_score": 67,
-      "vip_count": 0
-    },
-    {
-      "iso3": "ESP",
-      "name_ko": "스페인",
-      "continent": "Europe",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50"
-      ],
-      "total_legacy_count": 19,
-      "avg_fleet_age": 54,
-      "budget_usd_b": 40.21,
-      "budget_5y_cagr": 18.2,
-      "expected_window": "2026-2029",
-      "opportunity_score": 66,
-      "vip_count": 0
-    },
-    {
-      "iso3": "ARE",
-      "name_ko": "아랍에미리트(UAE)",
-      "continent": "MENA",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "KF-21",
-        "FA-50",
-        "LAH",
-        "KUH"
-      ],
-      "total_legacy_count": 184,
-      "avg_fleet_age": 24.8,
-      "budget_usd_b": 23.5,
-      "budget_5y_cagr": 3.8,
-      "expected_window": "2026-2031",
-      "opportunity_score": 63,
-      "vip_count": 1
-    },
-    {
-      "iso3": "IDN",
-      "name_ko": "인도네시아",
-      "continent": "APAC",
-      "kai_status": "기존운용국",
-      "target_platforms": [
-        "FA-50",
-        "KF-21",
-        "KUH",
-        "LAH"
-      ],
-      "total_legacy_count": 118,
-      "avg_fleet_age": 33.7,
-      "budget_usd_b": 15.03,
-      "budget_5y_cagr": 9.9,
-      "expected_window": "2026-2032",
-      "opportunity_score": 61,
-      "vip_count": 0
-    },
-    {
-      "iso3": "MAR",
-      "name_ko": "모로코",
-      "continent": "MENA",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KUH",
-        "LAH"
-      ],
-      "total_legacy_count": 132,
-      "avg_fleet_age": 44.5,
-      "budget_usd_b": 6.33,
-      "budget_5y_cagr": 5.6,
-      "expected_window": "2026-2030",
-      "opportunity_score": 61,
-      "vip_count": 0
-    },
-    {
-      "iso3": "COL",
-      "name_ko": "콜롬비아",
-      "continent": "Latin America",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KF-21",
-        "KUH"
-      ],
-      "total_legacy_count": 98,
-      "avg_fleet_age": 39.1,
-      "budget_usd_b": 14.5,
-      "budget_5y_cagr": 8.7,
-      "expected_window": "2026-2028",
-      "opportunity_score": 61,
-      "vip_count": 0
-    },
-    {
-      "iso3": "ROU",
-      "name_ko": "루마니아",
-      "continent": "Europe",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KUH",
-        "LAH"
-      ],
-      "total_legacy_count": 79,
-      "avg_fleet_age": 38.9,
-      "budget_usd_b": 9.73,
-      "budget_5y_cagr": 14,
-      "expected_window": "2026-2031",
-      "opportunity_score": 61,
-      "vip_count": 0
-    },
-    {
-      "iso3": "THA",
-      "name_ko": "태국",
-      "continent": "APAC",
-      "kai_status": "기존운용국",
-      "target_platforms": [
-        "FA-50",
-        "KF-21",
-        "KUH",
-        "LAH"
-      ],
-      "total_legacy_count": 113,
-      "avg_fleet_age": 40.3,
-      "budget_usd_b": 5.98,
-      "budget_5y_cagr": -3.9,
-      "expected_window": "2026-2031",
-      "opportunity_score": 60,
-      "vip_count": 0
-    },
-    {
-      "iso3": "IND",
-      "name_ko": "인도",
-      "continent": "APAC",
-      "kai_status": "전략모니터링",
-      "target_platforms": [
-        "KF-21",
-        "KUH",
-        "LAH"
-      ],
-      "total_legacy_count": 320,
-      "avg_fleet_age": 38,
-      "budget_usd_b": 92.06,
-      "budget_5y_cagr": 4.8,
-      "expected_window": "2027-2033",
-      "opportunity_score": 60,
-      "vip_count": 0
-    },
-    {
-      "iso3": "VNM",
-      "name_ko": "베트남",
-      "continent": "APAC",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "total_legacy_count": 134,
-      "avg_fleet_age": 38.1,
-      "budget_usd_b": 10.49,
-      "budget_5y_cagr": 7.9,
-      "expected_window": "2027-2032",
-      "opportunity_score": 59,
-      "vip_count": 0
-    },
-    {
-      "iso3": "BGR",
-      "name_ko": "불가리아",
-      "continent": "Europe",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "total_legacy_count": 38,
-      "avg_fleet_age": 38.7,
-      "budget_usd_b": 2.59,
-      "budget_5y_cagr": 18.3,
-      "expected_window": "2026-2030",
-      "opportunity_score": 57,
-      "vip_count": 0
     }
   ]
 }

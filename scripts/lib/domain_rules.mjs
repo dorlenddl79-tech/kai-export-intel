@@ -88,8 +88,7 @@ export const VIP_ROLE_RULES = [
   { role: '국방장관', terms: ['국방장관', '국방부 장관', 'defense minister', 'defence minister', 'secretary of defense'] },
   { role: '외교장관', terms: ['외교장관', '외교부 장관', 'foreign minister', 'secretary of state'] },
   { role: '방사청장', terms: ['방사청장', '방위사업청장', 'dapa chief', 'dapa minister', 'dapa'] },
-  { role: '참모총장', terms: ['공군참모총장', '육군참모총장', '합참의장', '사령관', 'air force chief', 'army chief', 'chief of staff'] },
-  { role: 'KAI 경영진', terms: ['kai 사장', '강구영', 'kai 대표', 'kai ceo', '한국항공우주산업 사장', 'kai executive'] }
+  { role: '참모총장', terms: ['공군참모총장', '육군참모총장', '합참의장', '사령관', 'air force chief', 'army chief', 'chief of staff'] }
 ];
 
 export function detectVipRoles(text = '') {

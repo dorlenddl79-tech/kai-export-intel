@@ -1,10 +1,14 @@
 {
-  "updated_at": "2026-12-27T03:44:59.536Z",
+  "updated_at": "2026-12-27T04:22:33.648Z",
   "latest_date": "2026-12-27",
   "total_days": 1,
+  "months": [
+    "2026-12"
+  ],
   "dates": [
     {
       "date": "2026-12-27",
+      "month": "2026-12",
       "ai_mode": "gemini:gemini-3-flash-preview",
       "track_a": 5,
       "track_b": 5,
