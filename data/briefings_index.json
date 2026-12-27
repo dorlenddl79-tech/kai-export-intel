@@ -1,9 +1,44 @@
 {
-  "updated_at": "2026-12-27T05:52:27.381Z",
+  "updated_at": "2026-12-27T06:10:09.357Z",
   "latest_date": "2026-12-27",
-  "total_days": 1,
+  "total_days": 37,
   "months": [
-    "2026-12"
+    "2026-12",
+    "2026-11",
+    "2026-10",
+    "2026-09",
+    "2026-08",
+    "2026-07",
+    "2026-06",
+    "2026-05",
+    "2026-04",
+    "2026-03",
+    "2026-02",
+    "2026-01",
+    "2025-12",
+    "2025-11",
+    "2025-10",
+    "2025-09",
+    "2025-08",
+    "2025-07",
+    "2025-06",
+    "2025-05",
+    "2025-04",
+    "2025-03",
+    "2025-02",
+    "2025-01",
+    "2024-12",
+    "2024-11",
+    "2024-10",
+    "2024-09",
+    "2024-08",
+    "2024-07",
+    "2024-06",
+    "2024-05",
+    "2024-04",
+    "2024-03",
+    "2024-02",
+    "2024-01"
   ],
   "dates": [
     {
@@ -14,6 +49,330 @@
       "track_b": 5,
       "track_c": 5,
       "headline": "한-페루 FTA 현대화 추진, FA-50 수출 동력 확보"
+    },
+    {
+      "date": "2026-12-26",
+      "month": "2026-12",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 10,
+      "track_c": 8,
+      "headline": "South Korea pushes KF-21 fighter jet for Air Force"
+    },
+    {
+      "date": "2026-11-30",
+      "month": "2026-11",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 10,
+      "track_c": 6,
+      "headline": "KAI, KF-21 잠재 수출 ‘200대+α’ 전망…6세대 개발 경쟁 속 4.5세대 시장 노린다"
+    },
+    {
+      "date": "2026-10-31",
+      "month": "2026-10",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 10,
+      "track_c": 6,
+      "headline": "S.Korea bans LIG D&A from defense tenders for 2 years over bribery scandal; shares plummet"
+    },
+    {
+      "date": "2026-09-30",
+      "month": "2026-09",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 8,
+      "track_c": 8,
+      "headline": "𝗣𝗛𝗜𝗟𝗜𝗣𝗣𝗜𝗡𝗘𝗦–𝗦𝗢𝗨𝗧𝗛 𝗞𝗢𝗥𝗘𝗔 𝗖𝗢-𝗣𝗥𝗢𝗗𝗨𝗖𝗧𝗜𝗢𝗡 𝗢𝗙 𝗗𝗘𝗙𝗘𝗡𝗦𝗘 𝗔𝗦𝗦𝗘𝗧𝗦 #PTVExclusive: Defense Secretary Gilberto Teodoro Jr. said South Korea remains as the Philippines’ preferred defense supplier. Sec. Teodoro held a bilateral meeting today, Sept. 7, with South Korean Minister of National Defense Ahn Gyu-back, during which they also discussed the possibility of co-producing defense assets between the two countries. Among the defense assets procured from South Korea are the Philippine Air Force’s FA-50 fighter jets, as well as the Philippine Navy’s newly acquired Malvar-class frigates and Sulayman-class offshore patrol vessel. | via Patrick de Jesus"
+    },
+    {
+      "date": "2026-08-31",
+      "month": "2026-08",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 10,
+      "track_c": 2,
+      "headline": "공정위 문턱 넘은 한화-KAI···KF-21은 동맹, 위성은 경쟁"
+    },
+    {
+      "date": "2026-07-31",
+      "month": "2026-07",
+      "ai_mode": "historical-osint",
+      "track_a": 4,
+      "track_b": 9,
+      "track_c": 3,
+      "headline": "KF-21 Boramae: South Korea Finishes Its Fighter"
+    },
+    {
+      "date": "2026-06-30",
+      "month": "2026-06",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 10,
+      "track_c": 7,
+      "headline": "한·캐나다 정상회담서 방산협력 강조…한화오션 60조원 잠수함 수주전 '청신호' 주목"
+    },
+    {
+      "date": "2026-05-31",
+      "month": "2026-05",
+      "ai_mode": "historical-osint",
+      "track_a": 7,
+      "track_b": 10,
+      "track_c": 6,
+      "headline": "LOOK: Defense Secretary Gilberto Teodoro meets with South Korean Defense Minister Ahn Gyu-Back in a bilateral meeting at the Shangri-La Dialogues in Singapore. Korea pledges more support toward the AFP modernization and defense capabilities. | via Chino Gaston/GMA News Visit gmanetwork.com/news for more updates."
+    },
+    {
+      "date": "2026-04-30",
+      "month": "2026-04",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 7,
+      "track_c": 6,
+      "headline": "'국산화 성공' 수리온 기어박스, 공격헬기에 적용할 수 있을까"
+    },
+    {
+      "date": "2026-03-31",
+      "month": "2026-03",
+      "ai_mode": "historical-osint",
+      "track_a": 8,
+      "track_b": 5,
+      "track_c": 8,
+      "headline": "'분담금·기술유출' 잠재운 ‘신뢰의 힘’…KF-21 수출 관문 열까 [K-방산, 50년 런칭 파트너]"
+    },
+    {
+      "date": "2026-02-28",
+      "month": "2026-02",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 7,
+      "track_c": 8,
+      "headline": "韓 외교·국방 장관, 캐나다 60조 잠수함 사업 수주 ‘총력전’"
+    },
+    {
+      "date": "2026-01-31",
+      "month": "2026-01",
+      "ai_mode": "historical-osint",
+      "track_a": 7,
+      "track_b": 9,
+      "track_c": 3,
+      "headline": "말레이시아, 신형 전투기 확보 총력 공식화…한국산 FA-50 도입 유력"
+    },
+    {
+      "date": "2025-12-31",
+      "month": "2025-12",
+      "ai_mode": "historical-osint",
+      "track_a": 6,
+      "track_b": 5,
+      "track_c": 1,
+      "headline": "KAI, KF-21 추가무장시험 사업 계약 체결"
+    },
+    {
+      "date": "2025-11-30",
+      "month": "2025-11",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 9,
+      "track_c": 8,
+      "headline": "[영상] 한국·이집트, FA-50 100대 도입협상 체결 임박…70대 현지 생산 추진"
+    },
+    {
+      "date": "2025-10-31",
+      "month": "2025-10",
+      "ai_mode": "historical-osint",
+      "track_a": 8,
+      "track_b": 7,
+      "track_c": 8,
+      "headline": "60조 잠수함 수주전 앞…한-캐나다 ‘국방·안보 전략적 동반자’로"
+    },
+    {
+      "date": "2025-09-30",
+      "month": "2025-09",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 1,
+      "track_c": 8,
+      "headline": "폴란드 국방부 \"FA-50 전투기 예정대로 인도…한국과 협력 차질없어\""
+    },
+    {
+      "date": "2025-08-31",
+      "month": "2025-08",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 10,
+      "track_c": 5,
+      "headline": "‘FA-50’ 앞세운 KAI, 수주잔고 26조 돌파… 민영화 숙제로"
+    },
+    {
+      "date": "2025-07-31",
+      "month": "2025-07",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 10,
+      "track_c": 5,
+      "headline": "K-방산의 저력: 10대 명품무기⑩ 보라매(KF-21)"
+    },
+    {
+      "date": "2025-06-30",
+      "month": "2025-06",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 5,
+      "track_c": 8,
+      "headline": "KAI, KF-21 20대 최초 양산 잔여 계약 체결…내년 말부터 공군 전력화"
+    },
+    {
+      "date": "2025-05-31",
+      "month": "2025-05",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 8,
+      "track_c": 1,
+      "headline": "한서대, 이라크 헬기 조종사 양성.. 국산 첫 수출 헬기 ‘수리온’ 위탁교육"
+    },
+    {
+      "date": "2025-04-30",
+      "month": "2025-04",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 10,
+      "track_c": 0,
+      "headline": "K-방산의 저력: 10대 명품무기⑧ FA-50 경공격기"
+    },
+    {
+      "date": "2025-03-31",
+      "month": "2025-03",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 0,
+      "track_c": 8,
+      "headline": "폴란드에 이어 \"슬로바키아도 K2 전차와 FA-50에 눈독\""
+    },
+    {
+      "date": "2025-02-28",
+      "month": "2025-02",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 0,
+      "track_c": 5,
+      "headline": "말레이시아 공군총장, FA-50 개발 상황 점검 KAI 실무 방문"
+    },
+    {
+      "date": "2025-01-31",
+      "month": "2025-01",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 0,
+      "track_c": 2,
+      "headline": "폴란드, 한국 'KGGB 유도폭탄' 도입하나…FA-50 무장 'SOS'"
+    },
+    {
+      "date": "2024-12-31",
+      "month": "2024-12",
+      "ai_mode": "historical-osint",
+      "track_a": 9,
+      "track_b": 4,
+      "track_c": 6,
+      "headline": "국산 헬기 '수리온' 첫 수출…이라크와 1천358억원 계약 체결"
+    },
+    {
+      "date": "2024-11-30",
+      "month": "2024-11",
+      "ai_mode": "historical-osint",
+      "track_a": 8,
+      "track_b": 4,
+      "track_c": 6,
+      "headline": "KF-21, 무사고 비행 ‘1000소티’ 달성…2026년 전력화 순항"
+    },
+    {
+      "date": "2024-10-31",
+      "month": "2024-10",
+      "ai_mode": "historical-osint",
+      "track_a": 9,
+      "track_b": 5,
+      "track_c": 8,
+      "headline": "FA-50 성능 진화… 수출 경쟁력 훨훨"
+    },
+    {
+      "date": "2024-09-30",
+      "month": "2024-09",
+      "ai_mode": "historical-osint",
+      "track_a": 3,
+      "track_b": 3,
+      "track_c": 7,
+      "headline": "사브, 필리핀 전투기 도입 사업에 KF-21과 경쟁"
+    },
+    {
+      "date": "2024-08-31",
+      "month": "2024-08",
+      "ai_mode": "historical-osint",
+      "track_a": 4,
+      "track_b": 4,
+      "track_c": 0,
+      "headline": "KAI FA-50, 호주 피치블랙 훈련서 스웨덴 그리펜에 완승...공중전 능력 '또' 과시"
+    },
+    {
+      "date": "2024-07-31",
+      "month": "2024-07",
+      "ai_mode": "historical-osint",
+      "track_a": 9,
+      "track_b": 6,
+      "track_c": 1,
+      "headline": "국산 신형 4.5세대 전투기 KF-21, 佛 라팔 위상 넘본다"
+    },
+    {
+      "date": "2024-06-30",
+      "month": "2024-06",
+      "ai_mode": "historical-osint",
+      "track_a": 8,
+      "track_b": 6,
+      "track_c": 5,
+      "headline": "첫 양산돌입 KF-21 대당 1100여억원 가격경쟁력 있을까"
+    },
+    {
+      "date": "2024-05-31",
+      "month": "2024-05",
+      "ai_mode": "historical-osint",
+      "track_a": 9,
+      "track_b": 6,
+      "track_c": 4,
+      "headline": "[단독] KAI, 美 아셀런트와 KF-21 SHM 시스템 공급 계약 '품질 경쟁력 UP'"
+    },
+    {
+      "date": "2024-04-30",
+      "month": "2024-04",
+      "ai_mode": "historical-osint",
+      "track_a": 9,
+      "track_b": 8,
+      "track_c": 7,
+      "headline": "KF-21, '극한 강우·결빙' 환경서도 정상 작동 확인…올해 첫 양산"
+    },
+    {
+      "date": "2024-03-31",
+      "month": "2024-03",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 0,
+      "track_c": 4,
+      "headline": "올해 KF-21 양산 20대만 계약…무장 검증 후 내년에 추가"
+    },
+    {
+      "date": "2024-02-29",
+      "month": "2024-02",
+      "ai_mode": "historical-osint",
+      "track_a": 10,
+      "track_b": 0,
+      "track_c": 8,
+      "headline": "한-콜롬비아 항공기 감항 인증…FA-50 수출 ‘기대’"
+    },
+    {
+      "date": "2024-01-31",
+      "month": "2024-01",
+      "ai_mode": "historical-osint",
+      "track_a": 8,
+      "track_b": 0,
+      "track_c": 0,
+      "headline": "KF-21, 최대 70도 '고받음각 비행시험' 성공"
     }
   ]
 }

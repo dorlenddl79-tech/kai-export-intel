@@ -1,0 +1,361 @@
+{
+  "date": "2025-12-31",
+  "archive_month": "2025-12",
+  "is_historical_archive": true,
+  "generated_at": "2026-12-27T06:10:09.211Z",
+  "ai_mode": "historical-osint",
+  "total_raw_scanned": 18,
+  "executive_summary": "2025-12 월간 주요 방산·경쟁기종·VIP 동향 아카이브 (12건)",
+  "tracks": {
+    "A_kai_direct": [
+      {
+        "id": "2025-12-18_S0FJLCBLRi0y",
+        "title": "KAI, KF-21 추가무장시험 사업 계약 체결",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA3a21zTUdTSmdxcWJLcVJkMzV1UzM2RUotcG9UcDRDaEEwR243SzJaVGt6REdnNFdfUzN4TWZadk5aOE5UemowQlcwQnJvc2VHTVFhQVlkXzBFMFFpSHNkVTBoRVRqczVtYzJWRGpDOXHSAXRBVV95cUxQMDVmMVZIclE3QXllNTlTUkhUU3FUUGpGeUpQMWVlV3NkOUkzNTN6NjhNa2dhS2ZZcWVFeTJ2QVN5NF91VklIVXNKYVl5QXg1UElOV01FR0YwMkNGNlBMVnhWNFNpOVk4LXdEWEVhS1NSQ1hrYQ?oc=5",
+        "source": "주간한국",
+        "lang": "ko",
+        "published_at": "2025-12-18T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "글로벌 KF-21 핵심 진행 동향(RFI/RFP·LOA) — 후속 액션 점검",
+        "fleet_bridge": "",
+        "title_ko": "KAI, KF-21 추가무장시험 사업 계약 체결"
+      },
+      {
+        "id": "2025-12-24_TElH64Sl7Iqk",
+        "title": "LIG넥스원, 전자전기로 KF-21 작전 체계 잇는다",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE80ZDBEckkwS2QtS0VqUHhEUDB0ZjBKMElEZEFLZk1MdjQ2N0pTUi1jMkV4YVZNV3NScTFvbDNXNkRiWTdQVXhXcV9RQ3ZiNDkwbk5tckFSeklXelJla1pLWC1YLWtabVhsMV9j0gFvQVVfeXFMTWJXOFRWU0R1SGxXeWpnQ1FTY2d5c25lbmJpb3pKVElHYjlSdU04Zk1QTGdSaDlEMWg0bHF2NWNRRjFPRzgxNHA5UHh6SjFUSVdKajM3TmdPa1dYb18xTDVPVGptM3dUemcwVmFNOHJB?oc=5",
+        "source": "뉴스로드",
+        "lang": "ko",
+        "published_at": "2025-12-24T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "fleet_bridge": "",
+        "title_ko": "LIG넥스원, 전자전기로 KF-21 작전 체계 잇는다"
+      },
+      {
+        "id": "2025-12-21_S0FJLCDri6Tr",
+        "title": "KAI, 다목적 헬기 수리온 713억에 납품 확정… K-방산 수출 주역 예고",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBrTGUtOGxtTFhEaHJxckkwUTdqZTBxV3FDOVdQRU9aLWVfWkJPNi0xdzBVQ3RJX0FpQVRkVWJHcHUxQ2hiMGRKZnFZdGFtOTJEOHJoLW5NNVVTeW5JeU4xOXJIdGxfQlhq?oc=5",
+        "source": "녹색경제신문",
+        "lang": "ko",
+        "published_at": "2025-12-21T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "글로벌 KUH 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "fleet_bridge": "",
+        "title_ko": "KAI, 다목적 헬기 수리온 713억에 납품 확정… K-방산 수출 주역 예고"
+      },
+      {
+        "id": "2025-12-01_WyYpOuPmeujo",
+        "title": "[오동룡의 밀리터리 인사이드] KF-21 전투기, 필리핀 ADAS서 첫 수출무대 '데뷔'",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xZnhNTzR2bDhvY0pqRVZRcXc3UE9hTXVtc1NKLXBYRG4ycm91d2xYcWUtcVpMS1d3RG9BNUgxUjBSRUx6WF9SSmZ4bER4bFpWWG1QbEJKSzd5d3hi?oc=5",
+        "source": "뉴스핌",
+        "lang": "ko",
+        "published_at": "2025-12-01T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "PHL",
+        "country_name_ko": "필리핀",
+        "continent": "APAC",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "필리핀 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
+        "title_ko": "[오동룡의 밀리터리 인사이드] KF-21 전투기, 필리핀 ADAS서 첫 수출무대 '데뷔'"
+      },
+      {
+        "id": "2025-12-01_7ZWE66as7ZWA",
+        "title": "필리핀, 한국산 KF-21 보라매 20대 도입 추진…클라크 기지 MRO센터 설립 협의",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1OLXhuMzZWenM1R2NqYzRXMzBoS2wwanRpXy1YcnJpcF9PYnU4bnBKbXlEMC00VUxyMm45YWlhVElEYW9iV2tDLUR3VWNHcmMzOFJuR0ViRXpwUWFaWFdVSWtTeVdfT0lUbXlTMnZvYjRLUQ?oc=5",
+        "source": "글로벌이코노믹",
+        "lang": "ko",
+        "published_at": "2025-12-01T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "PHL",
+        "country_name_ko": "필리핀",
+        "continent": "APAC",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "필리핀 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
+        "title_ko": "필리핀, 한국산 KF-21 보라매 20대 도입 추진…클라크 기지 MRO센터 설립 협의"
+      },
+      {
+        "id": "2025-12-30_UG9sYW5kIHN1",
+        "title": "Poland submarine bid loss offers lessons for Korea’s defense industry",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPMUZQdTcwX2pjNVFFTUNSd1JDZkN2UXZIbWFVYWt5X0VjTUF1elVZMU5fN2hFeDJWR3RpMkRILVdmMnc2a3BXaFEtOW96QmhmOWkyRnNldEM2aDZSSkIwUDhJSkRMX1JDZk9tSUlkNnp1c1ZvR1c0cWd1OEtDd1lmRmRRWlA3c1ZsRU5aOGNKRWF5MnExbmxZa1lFaEpkMV92SnpNdUdwelgwNTlDd0ljbHdUVFhWcGdHMnFqUQ?oc=5",
+        "source": "Korea JoongAng Daily",
+        "lang": "en",
+        "published_at": "2025-12-30T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "POL",
+        "country_name_ko": "폴란드",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50",
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "폴란드 시장동향 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
+        "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
+        "title_ko": "Poland submarine bid loss offers lessons for Korea’s defense industry"
+      }
+    ],
+    "B_competitors": [
+      {
+        "id": "2025-12-22_WzIwMjYg576O",
+        "title": "[2026 美국방비 분석 ①] F-35 도입 47대로 제한, F-47 등 차세대 무기 투자는 확대",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5mczA0ZHdGYmpKUU1LVENydU42NEFFY08xbWZiU3BPS0NHNTVHT0ZTenREX2YxQWhhdmw2LS1QaDdNeXdLemF2d0Y0N0kweWhSX3lXRXpNU19VUmRNc1lleEdOQTdnR1Vfb3VRWEdTaF9nZw?oc=5",
+        "source": "뉴스임팩트",
+        "lang": "ko",
+        "published_at": "2025-12-22T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "",
+        "title_ko": "[2026 美국방비 분석 ①] F-35 도입 47대로 제한, F-47 등 차세대 무기 투자는 확대"
+      },
+      {
+        "id": "2025-12-20_Ri0zNeuKlCDs",
+        "title": "F-35는 잊으세요: 프랑스의 F5 Super Rafale 전투기가 온다",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5PODB6anFNVzF5dHQ5c0U2OXFNME9yUnU0c0Rkalo4NGZMSl9kY2NyWXNvSzZwSWJxT1J6NGFWTE1nY1JQXzhoWUQzNDg1Y014Q2I4?oc=5",
+        "source": "비겐의 무기사진",
+        "lang": "ko",
+        "published_at": "2025-12-20T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A",
+          "Rafale"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "",
+        "title_ko": "F-35는 잊으세요: 프랑스의 F5 Super Rafale 전투기가 온다"
+      },
+      {
+        "id": "2025-12-18_7YqA66W07YKk",
+        "title": "튀르키예, 러시아에 ‘S-400’ 반환 타진…美 F-35 도입 포석",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1NcFBnQ2VvRFdlVVRkeEswaEVqbmtzX0k1aWJnamNnd2Rvc3JtR2ZtVkNFRmdHNXJrdkdPaVRZMDQ4SmFkOG1tbHQ3TFZ1T2hKVVM0bWF4aGxYZTcwWmo0cGhIRVJxbExVQURMTXZxeTltSGc?oc=5",
+        "source": "마켓인",
+        "lang": "ko",
+        "published_at": "2025-12-18T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "TUR",
+        "country_name_ko": "튀르키예",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
+        "title_ko": "튀르키예, 러시아에 ‘S-400’ 반환 타진…美 F-35 도입 포석"
+      },
+      {
+        "id": "2025-12-10_576OICLtioDr",
+        "title": "美 \"튀르키예 F-35 프로그램 복귀 논의…러 방공망 보유 안돼\"",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IdGNfOGpPR0R0bnhKOTFqQVZGcUVsOWJPbjF5bDh5TVRhSHJiT0ZIODJTVklyQlYxeWtaRExlUG0tcTRfcm5lNHdUUjBRYk1hMEJoM3hYTExCQ0nSAWBBVV95cUxOSWtrQWdoV1Nxb1cxcHJUMFg1Tm40Ri1DdDU0NEdnbDZNQVdFZTBsb21pRmpaWEh3QkItMjh3ZGpnS0pVbndiSkVmRFJoWWdnbTFOUFJqcllWU2pRX194cXg?oc=5",
+        "source": "연합뉴스",
+        "lang": "ko",
+        "published_at": "2025-12-10T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "TUR",
+        "country_name_ko": "튀르키예",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
+        "title_ko": "美 \"튀르키예 F-35 프로그램 복귀 논의…러 방공망 보유 안돼\""
+      },
+      {
+        "id": "2025-12-03_WyLrOy4teu2h",
+        "title": "[심층분석] 러시아 SU-57은 과연 지구최강 전투기 F-35를 위협할 수 있을까",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9JZENiUmg3bkhfSEFTZnFPbzJvbWZBRzZkVGFRYnZ2TUpNY01MUjBkTTNuV2pKUHl5d1BEWnY4d0ExY2duTkFEZ2RDV2VwNGpGUGR5ZGhhSkpKRTBmSjMwTkdCb2I2MEIyZmdNcFJlaEItUQ?oc=5",
+        "source": "뉴스임팩트",
+        "lang": "ko",
+        "published_at": "2025-12-03T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "",
+        "title_ko": "[심층분석] 러시아 SU-57은 과연 지구최강 전투기 F-35를 위협할 수 있을까"
+      }
+    ],
+    "C_vip_diplomacy": [
+      {
+        "id": "2025-12-09_7JWI6rec67Cx",
+        "title": "안규백, 방한 UAE 국방장관과 회담…방산협력 집중 논의",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mVVNCUzJmaV9MVVJBa0VOb1ZrNVlsajFoSW5zN0VXVFdUV09rRmFGdzJqT2JESjFnc1MxZE15WkNxU0hfLXRSTV9tXzI1MGdCSEtZd1ZIMWd4cGPSAWBBVV95cUxNdnBYVHdqQzJ1XzlPWWZSWDlRQ1MxbmtSV0FSRF8xYUM2b3NuaFR3R2k1cFJwZTFlb3ZFZzNqQ1BjbmstcEd1THA1a2NlM05CY0V3ckEzWU5QOEp3U2F3Nmk?oc=5",
+        "source": "연합뉴스",
+        "lang": "ko",
+        "published_at": "2025-12-09T08:00:00.000Z",
+        "track": "C",
+        "vip_subtype": "방산·안보 의제",
+        "vip_roles": [
+          "국방장관"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "ARE",
+        "country_name_ko": "아랍에미리트(UAE)",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "기회",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "한-아랍에미리트(UAE) 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
+        "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
+        "title_ko": "안규백, 방한 UAE 국방장관과 회담…방산협력 집중 논의"
+      }
+    ]
+  }
+}

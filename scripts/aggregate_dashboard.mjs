@@ -364,13 +364,32 @@ export function aggregateAll() {
       .sort((a, b) => b.mentions - a.mentions)
   };
 
+  // 6. Ultra-compact multi-year synthesis archive (2024-01-01 ~ present) for 1-request Tab 02 analytics!
+  const synthesisArchive = {
+    updated_at: new Date().toISOString(),
+    since: '2024-01-01',
+    total_items: allItems.length,
+    items: allItems.map((it) => ({
+      d: (it.published_at || it.briefing_date || '').slice(0, 10),
+      m: (it.published_at || it.briefing_date || '').slice(0, 7),
+      y: (it.published_at || it.briefing_date || '').slice(0, 4),
+      t: it.track,
+      iso: it.country_iso3 || 'GLB',
+      c: it.country_name_ko || '글로벌',
+      p: it.target_platforms || [],
+      cp: it.competitors || [],
+      vr: it.vip_roles || []
+    }))
+  };
+
   fs.writeFileSync(path.join(DATA_DIR, 'briefings_index.json'), JSON.stringify(briefingsIndex, null, 2), 'utf8');
   fs.writeFileSync(path.join(DATA_DIR, 'countries_summary.json'), JSON.stringify({ updated_at: new Date().toISOString(), countries: countriesSummary }, null, 2), 'utf8');
   fs.writeFileSync(path.join(DATA_DIR, 'map_timeseries.json'), JSON.stringify(mapTimeseries, null, 2), 'utf8');
   fs.writeFileSync(path.join(DATA_DIR, 'vip_tracker.json'), JSON.stringify(vipTracker, null, 2), 'utf8');
   fs.writeFileSync(path.join(DATA_DIR, 'weekly_insights.json'), JSON.stringify(weeklyInsights, null, 2), 'utf8');
+  fs.writeFileSync(path.join(DATA_DIR, 'synthesis_archive.json'), JSON.stringify(synthesisArchive), 'utf8');
 
-  console.log(`[Aggregate] Scalable shards ready: ${countriesSummary.length} country chronicles, ${Object.keys(vipByMonth).length} VIP month shards, summary=${Math.round(fs.statSync(path.join(DATA_DIR, 'countries_summary.json')).size / 1024)}KB.`);
+  console.log(`[Aggregate] Scalable shards ready: ${countriesSummary.length} country chronicles, ${Object.keys(vipByMonth).length} VIP month shards, synthesis=${allItems.length} items (${Math.round(fs.statSync(path.join(DATA_DIR, 'synthesis_archive.json')).size / 1024)}KB), summary=${Math.round(fs.statSync(path.join(DATA_DIR, 'countries_summary.json')).size / 1024)}KB.`);
   return { briefingsIndex, countriesSummary, mapTimeseries, vipTracker, weeklyInsights };
 }
 

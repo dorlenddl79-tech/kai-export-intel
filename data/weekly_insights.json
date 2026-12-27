@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:52:27.405Z",
+  "updated_at": "2026-12-27T06:10:09.407Z",
   "continents": [
     {
       "continent": "MENA",
@@ -127,37 +127,20 @@
   },
   "competitor_board": [
     {
-      "name": "Gripen",
-      "mentions": 2,
-      "countries": [
-        "브라질",
-        "체코"
-      ],
-      "kai_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "items": [
-        {
-          "title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문",
-          "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
-          "country": "브라질",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
-          "country": "체코",
-          "date": "2026-12-15"
-        }
-      ]
-    },
-    {
       "name": "F-35A",
-      "mentions": 2,
+      "mentions": 137,
       "countries": [
         "미국",
-        "사우디아라비아"
+        "사우디아라비아",
+        "튀르키예",
+        "인도",
+        "요르단",
+        "폴란드",
+        "스페인",
+        "캐나다",
+        "아랍에미리트(UAE)",
+        "루마니아",
+        "베트남"
       ],
       "kai_platforms": [
         "KF-21",
@@ -175,13 +158,123 @@
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pa1pIVmxXNUFQNlktdHpILWlYcHd0NG1sdThqS00zcXZhTDNrWU1oMkNQUUoyODZhbzd4Z3RyWFY5OTRJaW1TR3JKOUlvNWZRMU45Ukk3amZYbXlfSk9LWGlsNUZGV21lcGh5d3p4NlFoamU1LVduaQ?oc=5",
           "country": "사우디아라비아",
           "date": "2026-12-15"
+        },
+        {
+          "title": "Saudi Arabia Signs Letter of Offer for 48 F-35A Fighters",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVU4R1RtVDFCcW5xaHBlOTlTVTVKc0dqVGVVb19yWkR6M0dhWXowdV9uTVplRC1PMzZOb3loNnBzRFlHcV9GamNlVUdMNndRUGMzTm0xQ0J5NHlmVU8tOVZfTkdBQXRQa2xMYTFMdERkMlBoY1I5ekpmX2lJV1ZaOXNGT2tHdDVTWV8wT1duWEZodzhWekVjWUJvWEh5WnRiNWc?oc=5",
+          "country": "사우디아라비아",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Saudi Arabia negotiates $24.3 billion deal for 48 F-35A fighter jets",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDVnSl9MX0pKbG5VSEo5d05ZZ1pTNWQ0eU82ZTZ4VmNuQ0dlOWVEbkJGNFNvdll5cXEyNzdIc2NjYjZBZm1La3NmS3FaR1hRRDdVRkpkTk9NYlNtWG1iamJtcU1WTnl2RTlQMTJXTHQ1ZUZiN2lNNWwxcUxQMF9KSUFsanp6QzJLRXFpSlNfalM0S2FabG5EYzJxQi0xTWlwcTlrQm1HN1h1dm5oZnI2TmxGeTBFQW5rT1MxQzV5dFJOUQ?oc=5",
+          "country": "사우디아라비아",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "name": "Rafale",
+      "mentions": 63,
+      "countries": [
+        "페루",
+        "인도",
+        "말레이시아",
+        "아랍에미리트(UAE)",
+        "이집트",
+        "필리핀",
+        "방글라데시",
+        "인도네시아",
+        "베트남",
+        "스페인",
+        "그리스",
+        "미국",
+        "크로아티아"
+      ],
+      "kai_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "items": [
+        {
+          "title": "F-16 Beats Gripen and Rafale: Peru Commits to 24 Vipers to Replace MiG-29 & Mirage-2000 Fighter Jets",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGFtcUtfaURWS3BFdXlJTFV6bzVoM2dkeFB1UDN6aVlkUE9iX29tUGpLTVNPeEJ1dzJ1YTFTM3haQXFJZjlHcjJhcEhScGRBVHI1MUtCMEgxcThsLW0zcWwtSzRiS3p5eTdqVEVXQWdNMGJVODFVczkzdEZJZGEtdTRHd2NvTVNKOUxMSE9DOVVwTGRyLXlzdUM5dmlFUGloR3BFajhsNEU1SGctc3g3RDcyOHcxUVJkZzRjd0I0YnA1NEIxNUxR0gHHAUFVX3lxTE5wYW1xS19pRFZLcEV1eUlMVXpvNWgzZ2R4UHVQM3ppWWRQT2Jfb21QaktNU094QnV3MnVhMVMzeFpBcUlmOUdyMmFwSFJwZEFUcjUxS0IwSDFxOGwtbTNxbC1LNGJLenl5N2pURVdBZ00wYlU4MVVzOTN0RklkYS11NEd3Y29NU0o5TExIT0M5VXBMZHIteXN1Qzl2aUVQaWhHcEVqOGw0RTVIZy1zeDdENzI4dzFRUmRnNGN3QjRicDU0QjE1TFE?oc=5",
+          "country": "페루",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "인도 전투기 도입, 라팔 중심으로 재편…F-35·Su-57E는 비용·기술이전 장벽 - Meta-Defense",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VODZYaXphelNHQjYzTkFkdTlUdlYtb0d0eGhKQTBLelI3a2NWd2lhX0d0d3UzY0FCOGlTbkQ3cXU5VnBPdGszcDJNc0hwZ0hMbmEwZEM1T2x0MXFZa21oeFRSVWFhVFVpeTU3X2xsT2I?oc=5",
+          "country": "인도",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "프랑스 다쏘 라팔, 10년 만에 말레이시아 36대 전투기 교체전 복귀…KF-21과 경쟁 구도",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdDk1ZmJ1WmdacmQxdXRXZEtBdE95aV9kUy1YeGo5V1YwX0xicE5HcWtRa1licjBpUVRYVzdzbjFZR3VHX0xLMHZvdXE1NWtnRFp6QkFySG1YZjg0QVRNWDNjeEl3MjAwRUNHN2lOQ2U2NS1yd2RVckpXMUVRbnlacnVHZFVKSkxJ?oc=5",
+          "country": "말레이시아",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "아랍에미리트 라팔 F5 손잡았다…KF-21 대안론 후퇴",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE92QlViUGhxV0JpTmFseWg1UG5nNnVENnRYbXFSUEtKcEFucHpFdUN4el93ckhFSUNzLWROTTZnUHptNXRDUzAwRXREMEl3WlhkWFBfcUVQTkpONEUwOVVvdWNwQTN3NTQ?oc=5",
+          "country": "아랍에미리트(UAE)",
+          "date": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "name": "Gripen",
+      "mentions": 35,
+      "countries": [
+        "브라질",
+        "체코",
+        "페루",
+        "폴란드",
+        "콜롬비아",
+        "미국",
+        "인도",
+        "태국",
+        "호주",
+        "필리핀"
+      ],
+      "kai_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "items": [
+        {
+          "title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문",
+          "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
+          "country": "브라질",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
+          "country": "체코",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "F-16 Beats Gripen and Rafale: Peru Commits to 24 Vipers to Replace MiG-29 & Mirage-2000 Fighter Jets",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGFtcUtfaURWS3BFdXlJTFV6bzVoM2dkeFB1UDN6aVlkUE9iX29tUGpLTVNPeEJ1dzJ1YTFTM3haQXFJZjlHcjJhcEhScGRBVHI1MUtCMEgxcThsLW0zcWwtSzRiS3p5eTdqVEVXQWdNMGJVODFVczkzdEZJZGEtdTRHd2NvTVNKOUxMSE9DOVVwTGRyLXlzdUM5dmlFUGloR3BFajhsNEU1SGctc3g3RDcyOHcxUVJkZzRjd0I0YnA1NEIxNUxR0gHHAUFVX3lxTE5wYW1xS19pRFZLcEV1eUlMVXpvNWgzZ2R4UHVQM3ppWWRQT2Jfb21QaktNU094QnV3MnVhMVMzeFpBcUlmOUdyMmFwSFJwZEFUcjUxS0IwSDFxOGwtbTNxbC1LNGJLenl5N2pURVdBZ00wYlU4MVVzOTN0RklkYS11NEd3Y29NU0o5TExIT0M5VXBMZHIteXN1Qzl2aUVQaWhHcEVqOGw0RTVIZy1zeDdENzI4dzFRUmRnNGN3QjRicDU0QjE1TFE?oc=5",
+          "country": "페루",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "브라질, 스웨덴 그리펜 전투기 16대 구매…총 52대 주문",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdWdFcUtvVE9nZlZHVDRfVmxrYWRwelBHcklhRXFPdi1wMDhHTW1FZnJZTWhJTlRfUzNGeUdxUlczbVRqUjhNVXpORlBwYTBEdjk5dTJ3MldjNnfSAWBBVV95cUxNVWtZSzlxVmlkRkhrSGFjbXF5NUpFTU1ubE1PN1pIelFBcnktNHVTbTBvM3pFY01QYzN2SjZOaExDVzdfYkl1emJDMTlyMTNWZ2lBendGSmRfUTBnVEpVV0Y?oc=5",
+          "country": "브라질",
+          "date": "2026-12-18"
         }
       ]
     },
     {
       "name": "Eurofighter",
-      "mentions": 1,
-      "countries": [],
+      "mentions": 14,
+      "countries": [
+        "사우디아라비아",
+        "튀르키예"
+      ],
       "kai_platforms": [
         "KF-21"
       ],
@@ -191,6 +284,116 @@
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1hCTEZGTXRhVGxTVnc4QUtac1RQcGpIaEZKRXBJenJwb3dieXd4Ykt1ZU5uWkJRTFEtSy01V2trY2JqVnRYUHRYT04xYWxOSVU2akx3MkRHdHdpenNNQ2xYWjFDd1dJdERPbzRWQktEOVJxQkMwc0NZZEVOYXRxbHMwMlBaMFZ1NnRnRFc5d2x1X21hNnFfR0JvZGFkQloyTHQzWW1Lc1Q0QjJiYk1V?oc=5",
           "country": "글로벌",
           "date": "2026-12-25"
+        },
+        {
+          "title": "‘유로파이터 전투기 12대’ 우크라 지원?…伊 국방부, 부인 넘어 기소 거론하며 발끈 [핫이슈]",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9UWnpabzJvUnUtZEc0ZzNaRWtsVHFMU3ZSTHlFZ2RWaGxjYUU5ZDJZQ0JFTzM5YXFoT2ZQTWNYaTFDLUZyUUdkclQ2a1JZeV9PRE5vNEcwTHE4VVF4SUhhWHlDWjRGSzk5U2FONGpQQjU?oc=5",
+          "country": "글로벌",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "\"이탈리아, 우크라에 2조8천억원 추가 지원…유로파이터 포함\"",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1uMmdCdDVDNGtQX2ZJUlhhZGU1MTJXWENjeGkwSzJ0a3UwcFFpX0VfZUVnRzJ5SnI0emViaEhPZHRLVEhXS2hwWEt6TlVjS3lzRU5GZ0U0QUlRalnSAWBBVV95cUxQZ09FSzUzM0Y5bWdsdGR1V0JlYkNIS25aNWJPbFA2OUIzVHhiNEJyYVRsUjI5WnE5WUVxczdrbDRfSkFXN2F6dEhHWU9yZVlmYWdmS1ZNd2NDOFBqWFJzemY?oc=5",
+          "country": "글로벌",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "F-15 Jets Outscore Eurofighter Typhoons: Why Saudi Arabia Prefers U.S. Fighter Jets as it Fights Houthis?",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjQ0WFlKR2tZd21jWHE3WHFVSV84MVZmdkt0N2Z4U2drbGZzeVpDRldReWo2eURTSFR5LXNqbm94cWticUxSZHBYemEtVFNkTjhxWmZnNjBFOThuNDl0ZkxqWUZubFlXZ3JSbGwwcjBLb0xhdmxjQlVjUzJkNUNpR3YyYjJGZHp3UkNhWHlRamJuVXJqUVHSAZYBQVVfeXFMTTI0NFhZSkdrWXdtY1hxN1hxVUlfODFWZnZLdDdmeFNna2xmc3laQ0ZXUXlqNnlEU0hUeS1zam5veHFrYnFMUmRwWHphLVRTZE44cVpmZzYwRTk4bjQ5dGZMallGbmxZV2dyUmxsMHIwS29MYXZsY0JVY1MyZDVDaUd2MmIyRmR6d1JDYVh5UWpiblVyalFR?oc=5",
+          "country": "사우디아라비아",
+          "date": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "name": "KAAN",
+      "mentions": 8,
+      "countries": [
+        "튀르키예",
+        "사우디아라비아",
+        "스페인",
+        "인도네시아"
+      ],
+      "kai_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "items": [
+        {
+          "title": "튀르키예 방산 기고자 \"칸 전투기 과장 홍보 대신 주권형 파트너십 내세워야\"",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2VfV1lkREFnUlN6dTJLYUF5VXg0clBtY3lsbUV2MHEza05CV0VtS2VBeldUMUJuNDJ5SlRFV2k1LW41OTU4eWhTeFE2cnlDSGpmalJtc1VicDVXQXQ1RDZMbkdkSDQycTVYd1I4ckdmdFMyN3lVQ21kejJDLUZoOUF4LUN5Z3hI?oc=5",
+          "country": "튀르키예",
+          "date": "2026-11-16"
+        },
+        {
+          "title": "Saudi Arabia joins Egypt in exploring Türkiye’s fifth-generation KAAN fighter jet programme as US and Israeli concerns delay its F-35 ambitions",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbHl4aXJHdk1pRlNraVI3V0pNSExlQzlWNXFUVnJxcHU0alJXbGVLT3pXNXBEZjFUQ0R2dFMtUUk5WWcyUGZ0NlZnYS1RNVBQSkRhaWRLalVyV3ZxNFNfakE4ZkhqS3JfQ0pHTVk4Q2hfM0ZhNzlaaWVpWE5MLUloN0tmazdHNDFRZkxzOTdXZEpRb0tyUUNrdTZGUnVscDA3dWdLb1VraWR2c1REY2NWaGFmZ0IxdzJobS1aeklUZTNEZ0NWNGJHUTk3NE92MlNUOTF1bDh3?oc=5",
+          "country": "사우디아라비아",
+          "date": "2026-09-08"
+        },
+        {
+          "title": "F-35 거부한 스페인, 튀르키예 KAAN 스텔스기 도입 협상 착수",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYThlbTFmLVlFZGJHajUtV0JBNnF2cmpqNUtqQ1o5ZEhhR0V2amZHUm5sU2pkQXMyUE93Q1cwbXFIT2Q4MWphV1hBRXpyRzNCZGNYWlQ3bW5yZklVMl9CaV9VYmtkay1hbFZRTnBwNkhnalk0UFBLR3IzTGprck9ZSW1IdWlTVm43?oc=5",
+          "country": "스페인",
+          "date": "2026-05-09"
+        },
+        {
+          "title": "KF-21 함께 만들던 인니, 왜 칸 전투기에도 조건을 달았나",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zc0hHMEl5NjViclMxOUh4c3Q3X2lKdjhrQ0g4Nk5hYnlOQ201Z19FN3lKNV9Kb2xuZ2N6RGtxNlNaWjZ1OTUyS1BYTk4takdBb2wwRTMwbHdvNWh5QlFjNDdEemN2UjZ1aUpyQl9leFU?oc=5",
+          "country": "인도네시아",
+          "date": "2026-01-25"
+        }
+      ]
+    },
+    {
+      "name": "M-346",
+      "mentions": 1,
+      "countries": [
+        "인도네시아"
+      ],
+      "kai_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "items": [
+        {
+          "title": "인도네시아, 라팔 도입 4년 만에 伊 레오나르도와 M-346 계약…공군력 재무장 속도",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zVVQ3UTZlMndfVXhOX2tpUmdJejhnMmZpSnRhMndaNWpubWQ5RUhFd3Y3ZzF1TFJJbndlY05BNGJhTWNhczJTZEZiOE95blYzaWxRbEl4M19EV05iUk82MXhjNEdyQ2VoRVZYclIyR21nZw?oc=5",
+          "country": "인도네시아",
+          "date": "2026-07-25"
+        }
+      ]
+    },
+    {
+      "name": "L-15 / L-39NG",
+      "mentions": 1,
+      "countries": [],
+      "kai_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "items": [
+        {
+          "title": "中CCTV, 이번엔 '라팔 격추' PL-15E 미사일 생산라인 공개",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAteXBXNEZxZ0VDbjhGTWlFUURGeGpHYnF1ZHRhMzFTcUdNel9HbXJhcUtzU3FWVlFxZEJVRGpTNmJlNFcxcFplUkVPb1c3RnViYXFlVXVFR0UwVkXSAWBBVV95cUxQSUQxS1U3RFVBYUVaSll5WXdpLU1oT2xmT2JxYWhBZGRXZ0NnWU5SNTctM3Fyallscnp6QUZEelZIbTZUN2lPTllIdzN3NVFncWo2TXJPNG1oZlI1WDRmOFc?oc=5",
+          "country": "글로벌",
+          "date": "2025-06-05"
+        }
+      ]
+    },
+    {
+      "name": "UH-60 / S-70i",
+      "mentions": 1,
+      "countries": [],
+      "kai_platforms": [
+        "KUH"
+      ],
+      "items": [
+        {
+          "title": "록히드마틴, \"무인 자율 조종, AI...거실 소파에서도 블랙호크 몰 수 있다\"",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHZzalo1c2tsWjgyVnlqdXRVTTBEY1U5Q0g4U25odzVWMThjalZjU3FXYzIwcS1HREpGZ1FaNGxPRVo1dnlqZWh4LXdGUDdwaWJJYjc3Y2ItcDRMdkFXVDk4OWc3TnZFUzg3U01tcjBNRGlaTmthREs5cGp2alA0N2JXUHB6dw?oc=5",
+          "country": "글로벌",
+          "date": "2024-10-31"
         }
       ]
     }

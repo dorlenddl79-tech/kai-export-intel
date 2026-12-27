@@ -76,6 +76,7 @@ const state = {
   vipRole: 'ALL',
   selectedIso: 'SAU',
   dailyPlatform: 'ALL',
+  dailyPeriod: 'ALL',
   dailyDate: null,
   ctSortKey: 'count',
   ctSortAsc: false,
@@ -98,8 +99,8 @@ const state = {
   }
 };
 
-let geo50, countries = [], byIso = {}, mapTs = {}, vipEvents = [], airshows = [], briefingsIndex = {};
-let dailyCache = {}, allLoadedItems = [], currentDaily = null, lastFilteredCountries = [];
+let geo50, countries = [], byIso = {}, mapTs = {}, vipEvents = [], airshows = [], briefingsIndex = {}, synthesisArchive = { items: [] };
+let dailyCache = {}, currentDaily = null, lastFilteredCountries = [];
 const chronCache = {};
 
 let svg, gRoot, gWorld, gFocus, gLabels, gPieces, projection, pathGen, zoomBeh, currentZoomK = 1;
@@ -413,6 +414,7 @@ function renderVipPiecesOnMap() {
   const box = document.getElementById('mapViewport');
   const pieces = [];
 
+  const ROLE_PRIORITY = ['대통령·정상', '국방장관', '방사청장', '외교장관', '참모총장'];
   for (const p of (mapTs.vip_pins || [])) {
     const c = byIso[p.iso3];
     if (!c || (state.mapPlatform !== 'ALL' && !c.target_platforms.includes(state.mapPlatform))) continue;
@@ -420,13 +422,15 @@ function renderVipPiecesOnMap() {
     if (!isPointVisibleOnGlobe(p.coords)) continue;
     const base = projection(p.coords);
     if (!base) continue;
-    const roles = state.vipRole === 'ALL' ? (p.vip_roles || ['대통령·정상']) : [state.vipRole];
-    roles.forEach((role, idx) => {
-      const offsetX = (idx - (roles.length - 1) / 2) * 18;
-      pieces.push({
-        key: `${p.iso3}_${role}`, iso3: p.iso3, name: p.name, role,
-        title: p.latest_title, px: base[0] + offsetX, py: base[1] - 11
-      });
+    const availRoles = p.vip_roles || ['대통령·정상'];
+    // Anti-collision: show 1 primary high-rank board piece + count badge in ALL mode; exact role piece when filtered!
+    const primaryRole = state.vipRole === 'ALL'
+      ? (ROLE_PRIORITY.find(r => availRoles.includes(r)) || availRoles[0])
+      : state.vipRole;
+    pieces.push({
+      key: `${p.iso3}_${primaryRole}`, iso3: p.iso3, name: p.name, role: primaryRole,
+      allRoles: availRoles, count: p.vip_count || 1,
+      title: p.latest_title, px: base[0], py: base[1] - 11
     });
   }
 
@@ -439,9 +443,9 @@ function renderVipPiecesOnMap() {
     .on('mousemove', (ev, d) => {
       const rect = box.getBoundingClientRect();
       tip.style.display = 'block';
-      tip.style.left = Math.min(rect.width - 250, Math.max(10, ev.clientX - rect.left + 14)) + 'px';
+      tip.style.left = Math.min(rect.width - 260, Math.max(10, ev.clientX - rect.left + 14)) + 'px';
       tip.style.top = Math.max(10, ev.clientY - rect.top - 12) + 'px';
-      tip.innerHTML = `<b>[${esc(d.role)} 말판] ${esc(d.name)}</b><div class="mt-sub">${esc(d.title)}</div>`;
+      tip.innerHTML = `<b>[${esc(d.name)} VIP 말판 · 누적 ${d.count}건]</b><div class="mt-sub">접촉 직급: ${esc(d.allRoles.join(' · '))}</div><div class="mt-sub">${esc(d.title)}</div>`;
     })
     .on('mouseleave', () => { tip.style.display = 'none'; })
     .on('click', (ev, d) => {
@@ -457,6 +461,10 @@ function renderVipPiecesOnMap() {
     .attr('stroke-width', 1.4)
     .attr('filter', 'url(#pieceShadow)');
   grp.append('g').attr('transform', 'translate(0,-0.4)').html(d => (VIP_PIECES[d.role] || VIP_PIECES['대통령·정상']).glyph);
+  // Crisp miniature count pill for multi-contact nations (24.01~26.12)
+  const badge = grp.filter(d => d.count > 1);
+  badge.append('rect').attr('x', 5).attr('y', -11).attr('width', d => d.count >= 10 ? 16 : 12).attr('height', 11).attr('rx', 5.5).attr('fill', '#1C2026').attr('stroke', '#F4F3EF').attr('stroke-width', 0.9);
+  badge.append('text').attr('x', d => d.count >= 10 ? 13 : 11).attr('y', -3.3).attr('text-anchor', 'middle').attr('font-size', 7.5).attr('font-weight', 800).attr('fill', '#FFFFFF').text(d => d.count);
 }
 
 function selectCountryOnMap(iso) {
@@ -548,12 +556,20 @@ async function renderCountrySpec(iso, mountId) {
     ${budgetBlock}
 
     <div class="vtl-head">
-      <span style="font-size:11.5px;font-weight:800">${esc(c.name_ko)} 연혁 타임라인</span>
-      <div class="seg" id="chronFilter_${mountId}">
-        <button class="active" data-tr="ALL" type="button">전체</button>
-        <button data-tr="A" type="button">직접</button>
-        <button data-tr="B" type="button">경쟁</button>
-        <button data-tr="C" type="button">VIP</button>
+      <span style="font-size:11.5px;font-weight:800">${esc(c.name_ko)} 연혁 (24.01~)</span>
+      <div style="display:flex;gap:4px;flex-wrap:wrap">
+        <div class="seg" id="chronYear_${mountId}">
+          <button class="active" data-yr="ALL" type="button">전체</button>
+          <button data-yr="2026" type="button">26</button>
+          <button data-yr="2025" type="button">25</button>
+          <button data-yr="2024" type="button">24</button>
+        </div>
+        <div class="seg" id="chronFilter_${mountId}">
+          <button class="active" data-tr="ALL" type="button">전체</button>
+          <button data-tr="A" type="button">직접</button>
+          <button data-tr="B" type="button">경쟁</button>
+          <button data-tr="C" type="button">VIP</button>
+        </div>
       </div>
     </div>
     <div class="vtl" id="chron_${mountId}"></div>
@@ -572,32 +588,40 @@ async function renderCountrySpec(iso, mountId) {
     charts[chartId] = ch;
   }
 
-  let localTrack = 'ALL';
+  let localTrack = 'ALL', localYear = 'ALL';
   const fBar = document.getElementById(`chronFilter_${mountId}`);
+  const yBar = document.getElementById(`chronYear_${mountId}`);
   fBar.addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     localTrack = b.dataset.tr;
     fBar.querySelectorAll('button').forEach(x => x.classList.toggle('active', x === b));
-    drawCountryChronicle(iso, mountId, localTrack);
+    drawCountryChronicle(iso, mountId, localTrack, localYear);
+  });
+  yBar.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    localYear = b.dataset.yr;
+    yBar.querySelectorAll('button').forEach(x => x.classList.toggle('active', x === b));
+    drawCountryChronicle(iso, mountId, localTrack, localYear);
   });
 
-  await drawCountryChronicle(iso, mountId, localTrack);
+  await drawCountryChronicle(iso, mountId, localTrack, localYear);
 }
 
-async function drawCountryChronicle(iso, mountId, trackFilter) {
+async function drawCountryChronicle(iso, mountId, trackFilter, yearFilter = 'ALL') {
   if (!chronCache[iso]) {
     try { chronCache[iso] = await fetch(`./data/chronicles/${iso}.json`).then(r => r.json()); }
     catch { chronCache[iso] = { events: [] }; }
   }
   let evs = chronCache[iso].events || [];
   if (trackFilter !== 'ALL') evs = evs.filter(x => x.track === trackFilter);
+  if (yearFilter !== 'ALL') evs = evs.filter(x => (x.published_at || '').startsWith(yearFilter));
 
   const el = document.getElementById(`chron_${mountId}`);
   if (!el) return;
   el.innerHTML = evs.length
     ? evs.map(it => `
         <div class="vtl-row">
-          <div class="vtl-dt">${esc((it.published_at || '').slice(5, 10).replace('-', '.'))}</div>
+          <div class="vtl-dt">${esc((it.published_at || '').slice(2, 10).replace(/-/g, '.'))}</div>
           <span class="vtl-dot ${it.track === 'B' ? 'b' : it.track === 'C' ? 'c' : 'a'}"></span>
           <a class="vtl-card" href="${esc(it.url)}" target="_blank" rel="noopener">
             ${buildVisualStamp(it)}
@@ -607,7 +631,7 @@ async function drawCountryChronicle(iso, mountId, trackFilter) {
             </div>
           </a>
         </div>`).join('')
-    : '<div style="font-size:11.5px;color:var(--muted);padding:6px 0">해당 조건의 누적 국가 연혁이 아직 없습니다.</div>';
+    : '<div style="font-size:11.5px;color:var(--muted);padding:6px 0">해당 조건의 누적 국가 연혁이 없습니다.</div>';
 }
 
 // ==================== PINNED RESIZABLE & COLLAPSIBLE AIRSHOW SIDEBAR ====================
@@ -676,54 +700,66 @@ function itemMatchesPlatform(it, plat) {
   return false;
 }
 
+function synthItemMatches(it, plat, period) {
+  if (period !== 'ALL' && it.y !== period) return false;
+  if (plat === 'ALL') return true;
+  if ((it.p || []).includes(plat)) return true;
+  if ((it.cp || []).some(cp => COMP_CLASS_MAP[cp] === plat)) return true;
+  return false;
+}
+
 function renderDailyTab() {
   if (!currentDaily) return;
   const p = state.dailyPlatform;
+  const per = state.dailyPeriod;
+  const perLbl = per === 'ALL' ? '2024.01 ~ 현재 (3개년 누적)' : `${per}년 누적`;
 
-  document.getElementById('dailyEnginePill').textContent = currentDaily.ai_mode === 'gemini' ? 'Gemini 3 Flash' : 'Rule Engine';
+  document.getElementById('dailyEnginePill').textContent =
+    currentDaily.ai_mode?.startsWith('gemini') ? 'Gemini 3 Flash' : (currentDaily.is_historical_archive ? '월간 아카이브' : 'Rule Engine');
   document.getElementById('dailyScanStat').textContent = `원문 ${currentDaily.total_raw_scanned || 0}건 스캔 · ${currentDaily.date}`;
 
-  // Filter BOTH cumulative synthesis dataset AND selected-day 3-track cards by selected platform!
-  const cumItems = allLoadedItems.filter(it => itemMatchesPlatform(it, p));
-  const cA = cumItems.filter(x => x.track === 'A');
-  const cB = cumItems.filter(x => x.track === 'B');
-  const cC = cumItems.filter(x => x.track === 'C');
+  // Use 1-request 3-year synthesisArchive (2024-01-01 ~ present!)
+  const cumItems = (synthesisArchive.items || []).filter(it => synthItemMatches(it, p, per));
+  const cA = cumItems.filter(x => x.t === 'A');
+  const cB = cumItems.filter(x => x.t === 'B');
+  const cC = cumItems.filter(x => x.t === 'C');
 
   document.getElementById('synthTitle').textContent =
     `${p === 'ALL' ? '전체 4기종' : p} · 3개 트랙(직접수요 + 경쟁기종 + VIP외교) 통합 분석`;
   document.getElementById('synthSub').textContent =
-    `누적 ${briefingsIndex.total_days || 1}일치 수집 데이터 통합 (${p === 'ALL' ? '전체 필터' : `${p} 전용 필터 적용`})`;
+    `${perLbl} · 2024-01-01부터 축적된 전체 OSINT 아카이브 실시간 집계`;
   document.getElementById('synthCounts').innerHTML =
     `직접 <b>${cA.length}</b> + 경쟁 <b>${cB.length}</b> + VIP <b>${cC.length}</b> = 총 <b>${cumItems.length}건</b>`;
 
-  // Top KPI Ribbon
+  // Top KPI Ribbon (Exclude generic '글로벌' from Top Target Country!)
   const byCountry = {};
   cumItems.forEach(it => {
-    const k = it.country_name_ko || '글로벌';
+    const k = it.c || '글로벌';
+    if (k === '글로벌') return;
     if (!byCountry[k]) byCountry[k] = { name: k, A: 0, B: 0, C: 0, total: 0 };
-    byCountry[k][it.track]++;
+    byCountry[k][it.t]++;
     byCountry[k].total++;
   });
   const topCountry = Object.values(byCountry).sort((a, b) => b.total - a.total)[0] || { name: '-', total: 0, C: 0 };
 
   const compCount = {};
-  cumItems.forEach(it => (it.competitors || []).forEach(cp => { compCount[cp] = (compCount[cp] || 0) + 1; }));
+  cumItems.forEach(it => (it.cp || []).forEach(cp => { compCount[cp] = (compCount[cp] || 0) + 1; }));
   const topComp = Object.entries(compCount).sort((a, b) => b[1] - a[1])[0] || ['-', 0];
 
   const platDirectCount = { 'FA-50': 0, 'KF-21': 0, 'KUH': 0, 'LAH': 0 };
   const platCompCount = { 'FA-50': 0, 'KF-21': 0, 'KUH': 0, 'LAH': 0 };
-  cA.forEach(it => (it.target_platforms || []).forEach(pl => { if (platDirectCount[pl] !== undefined) platDirectCount[pl]++; }));
+  cA.forEach(it => (it.p || []).forEach(pl => { if (platDirectCount[pl] !== undefined) platDirectCount[pl]++; }));
   cB.forEach(it => {
     const matched = new Set();
-    (it.competitors || []).forEach(cp => { if (COMP_CLASS_MAP[cp]) matched.add(COMP_CLASS_MAP[cp]); });
-    if (!matched.size && it.target_platforms?.[0]) matched.add(it.target_platforms[0]);
+    (it.cp || []).forEach(cp => { if (COMP_CLASS_MAP[cp]) matched.add(COMP_CLASS_MAP[cp]); });
+    if (!matched.size && it.p?.[0]) matched.add(it.p[0]);
     matched.forEach(pl => { if (platCompCount[pl] !== undefined) platCompCount[pl]++; });
   });
   const topPlat = Object.entries(platDirectCount).sort((a, b) => b[1] - a[1])[0] || ['FA-50', 0];
 
   document.getElementById('dailyKpiRibbon').innerHTML = `
-    <div class="kr-box"><span>3트랙 누적 총량</span><strong class="mono">${cumItems.length}건</strong><small>직접 ${cA.length} · 경쟁 ${cB.length} · VIP ${cC.length}</small></div>
-    <div class="kr-box"><span>최다 시그널 집중국</span><strong>${esc(topCountry.name)}</strong><small>3트랙 합산 ${topCountry.total}건 (VIP ${topCountry.C}건)</small></div>
+    <div class="kr-box"><span>3트랙 누적 총량 (${per === 'ALL' ? '24~26' : per})</span><strong class="mono">${cumItems.length}건</strong><small>직접 ${cA.length} · 경쟁 ${cB.length} · VIP ${cC.length}</small></div>
+    <div class="kr-box"><span>최다 시그널 집중 타겟국</span><strong>${esc(topCountry.name)}</strong><small>3트랙 합산 ${topCountry.total}건 (VIP ${topCountry.C}건)</small></div>
     <div class="kr-box"><span>최다 포착 경쟁기종</span><strong style="color:var(--c-comp)">${esc(topComp[0])}</strong><small>누적 ${topComp[1]}건 언급</small></div>
     <div class="kr-box"><span>핵심 활성 기종</span><strong style="color:${PLAT_COLORS[p === 'ALL' ? topPlat[0] : p]}">${p === 'ALL' ? topPlat[0] : p}</strong><small>직접수요 ${platDirectCount[p === 'ALL' ? topPlat[0] : p]}건 · 경쟁 ${platCompCount[p === 'ALL' ? topPlat[0] : p]}건</small></div>
   `;
@@ -744,14 +780,14 @@ function renderDailyTab() {
     ]
   });
 
-  // Chart 2: Target Country 3-Track Stacked Convergence Ranking
+  // Chart 2: Target Country 3-Track Stacked Convergence Ranking (Real target countries only!)
   const rankedC = Object.values(byCountry).sort((a, b) => b.total - a.total).slice(0, 8).reverse();
   if (charts.dailyCountry) charts.dailyCountry.dispose();
   charts.dailyCountry = echarts.init(document.getElementById('dailyCountryChart'));
   charts.dailyCountry.setOption({
     tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
     legend: { top: 0, textStyle: { fontSize: 11, color: '#3F4650' } },
-    grid: { top: 32, right: 20, bottom: 24, left: 82 },
+    grid: { top: 32, right: 20, bottom: 24, left: 86 },
     xAxis: { type: 'value', minInterval: 1, axisLabel: { color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
     yAxis: { type: 'category', data: rankedC.map(x => x.name), axisLabel: { fontWeight: 700, color: '#1C2026' } },
     series: [
@@ -761,7 +797,7 @@ function renderDailyTab() {
     ]
   });
 
-  // Bottom: Selected Day's 3-Track Cards (Filtered by Platform!)
+  // Bottom: Selected Day/Month 3-Track Cards (Filtered by Platform!)
   const renderCol = (items, listId, countId) => {
     const filtered = (items || []).filter(it => itemMatchesPlatform(it, p));
     document.getElementById(countId).textContent = `${filtered.length}건`;
@@ -770,7 +806,7 @@ function renderDailyTab() {
           <a class="dcard" href="${esc(it.url)}" target="_blank" rel="noopener">
             ${buildVisualStamp(it)}
             <div style="min-width:0">
-              <div class="dmeta"><strong style="color:var(--ink)">${esc(it.country_name_ko)}</strong><span>${esc((it.published_at || '').slice(5, 10))}</span></div>
+              <div class="dmeta"><strong style="color:var(--ink)">${esc(it.country_name_ko)}</strong><span>${esc((it.published_at || '').slice(2, 10).replace(/-/g, '.'))}</span></div>
               <div class="dtitle">${esc(it.title_ko || it.title)}</div>
               <div class="dverdict">${esc(it.kai_implication)}</div>
             </div>
@@ -1001,13 +1037,14 @@ function resizeAllCharts() {
 // ==================== BOOT ====================
 (async () => {
   try {
-    const [g50, cSum, mts, vipT, airC, bIdx] = await Promise.all([
+    const [g50, cSum, mts, vipT, airC, bIdx, synArch] = await Promise.all([
       fetch('./data/world-50m.json').then(r => r.json()),
       fetch('./data/countries_summary.json').then(r => r.json()),
       fetch('./data/map_timeseries.json').then(r => r.json()),
       fetch('./data/vip_tracker.json').then(r => r.json()),
       fetch('./data/airshows_calendar.json').then(r => r.json()),
-      fetch('./data/briefings_index.json').then(r => r.json())
+      fetch('./data/briefings_index.json').then(r => r.json()),
+      fetch('./data/synthesis_archive.json').then(r => r.json()).catch(() => ({ items: [] }))
     ]);
     geo50 = g50;
     countries = cSum.countries || [];
@@ -1016,20 +1053,16 @@ function resizeAllCharts() {
     vipEvents = vipT.events || [];
     airshows = airC.events || [];
     briefingsIndex = bIdx || {};
+    synthesisArchive = synArch || { items: [] };
 
-    document.getElementById('metaSyncBadge').innerHTML = `<i class="live-dot"></i>${briefingsIndex.latest_date || '최신'} 갱신`;
+    document.getElementById('metaSyncBadge').innerHTML = `<i class="live-dot"></i>24.01 ~ ${briefingsIndex.latest_date || '최신'} (${synthesisArchive.total_items || 0}건)`;
 
-    // Preload recent daily files (up to 30) for true cumulative synthesis charts
-    const recentDates = (briefingsIndex.dates || []).slice(0, 30).map(d => d.date);
-    const loadedDailies = await Promise.all(recentDates.map(dt => fetch(`./data/daily/${dt}.json`).then(r => r.json()).catch(() => null)));
-    const seen = new Set();
-    loadedDailies.filter(Boolean).forEach(d => {
-      dailyCache[d.date] = d;
-      [...(d.tracks?.A_kai_direct || []), ...(d.tracks?.B_competitors || []), ...(d.tracks?.C_vip_diplomacy || [])].forEach(it => {
-        const k = `${it.track}|${it.url}|${it.title}`;
-        if (!seen.has(k)) { seen.add(k); allLoadedItems.push(it); }
-      });
-    });
+    // Load only latest day initially (historical months load on demand; synthesis uses 1-request synthesis_archive.json!)
+    if (briefingsIndex.latest_date) {
+      state.dailyDate = briefingsIndex.latest_date;
+      currentDaily = await fetch(`./data/daily/${state.dailyDate}.json`).then(r => r.json()).catch(() => null);
+      if (currentDaily) dailyCache[state.dailyDate] = currentDaily;
+    }
 
     // ALWAYS open directly on Tab 01 (Global Market Map) without injecting #YYYY-MM-DD hash!
     renderVipPieceBar();
@@ -1038,10 +1071,6 @@ function resizeAllCharts() {
     renderAirshowRail();
 
     initDailySelectors();
-    if (briefingsIndex.latest_date) {
-      state.dailyDate = briefingsIndex.latest_date;
-      currentDaily = dailyCache[state.dailyDate];
-    }
 
     // Draggable Splitters (Map | Spec AND Spec | Airshow AND Fleet Table | Spec!)
     const redrawMapAndCharts = () => { initMap(); resizeAllCharts(); };
@@ -1099,11 +1128,17 @@ function resizeAllCharts() {
       redrawGlobeFrame();
     });
 
-    // Daily Platform Filter + Copy Briefing
+    // Daily Platform & 3-Year Period Filter + Copy Briefing
     document.getElementById('dailyPlatformGroup').addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
       state.dailyPlatform = b.dataset.platform;
       document.querySelectorAll('#dailyPlatformGroup button').forEach(x => x.classList.toggle('active', x === b));
+      renderDailyTab();
+    });
+    document.getElementById('dailyPeriodGroup').addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      state.dailyPeriod = b.dataset.period;
+      document.querySelectorAll('#dailyPeriodGroup button').forEach(x => x.classList.toggle('active', x === b));
       renderDailyTab();
     });
     document.getElementById('copyDailyMdBtn').addEventListener('click', async () => {

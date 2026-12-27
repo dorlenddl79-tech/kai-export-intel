@@ -1,0 +1,488 @@
+{
+  "date": "2026-07-31",
+  "archive_month": "2026-07",
+  "is_historical_archive": true,
+  "generated_at": "2026-12-27T06:10:09.214Z",
+  "ai_mode": "historical-osint",
+  "total_raw_scanned": 16,
+  "executive_summary": "2026-07 월간 주요 방산·경쟁기종·VIP 동향 아카이브 (16건)",
+  "tracks": {
+    "A_kai_direct": [
+      {
+        "id": "2026-07-31_S0YtMjEgQm9y",
+        "title": "KF-21 Boramae: South Korea Finishes Its Fighter",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNNnBQVnpGbVdneHZHX0NqNlJocVVGdkluU2FGX3RuQ3M5MlVYenpMM2dGZjZjRnJMUDJUaExBR2tpd1R0QmZYRTMwd2RGenNORkI3X3BIcUNKbWtFZ0xWRFY3SUxSWTkxdml0MldMTjdUbjNGLWxJZWtZNEFqS0FmempEV1p0aERuWF91eA?oc=5",
+        "source": "MiGFlug",
+        "lang": "en",
+        "published_at": "2026-07-31T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "fleet_bridge": "",
+        "title_ko": "KF-21 Boramae: South Korea Finishes Its Fighter"
+      },
+      {
+        "id": "2026-07-30_U291dGggS29y",
+        "title": "South Korea completes development of KF-21 fighter",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOWlB1dHlRc0ZMNXJCRWp6Y053UHdDUktUenJ6NnNvNFY5dVpQNEp5OXZBY1FOWXJPUGZPQm1hTlRZQm1sS2Jndjd5aGFjRnRPN3EwZDY2UG9Vc3ZsNWpkdDEyc1lQVTFVNlRReGJGOVlUd0lfYzVOR2kwTlFMME0yNWFDTm02Rm1wakRwVjlJUk3SAZYBQVVfeXFMTmNfeHduZWI2am5kRC13TnlrNXpoaWtvWFA2dUlwZWdrWklhSVUta1l6V3hCQUFIOVdJZ1ByMWdlS0RrWEMyTUFCOXB6TUh1UkNRdXBOWUg3WEpncDBaRFd3UDQ3TUVYenBOWmlWVlRYMFVRSlpuSVNobnMxTGZOLVZ3M3pGSmVSOU41LVBqTzZWV1FuU25B?oc=5",
+        "source": "upi",
+        "lang": "en",
+        "published_at": "2026-07-30T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "fleet_bridge": "",
+        "title_ko": "South Korea completes development of KF-21 fighter"
+      },
+      {
+        "id": "2026-07-30_65287YyUwrdG",
+        "title": "라팔·F-16 주문 밀린 틈···‘KF-21’에 수출 기회 열리나",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44aXJhS1NuTlNpdHhtMGsySEpZOU85WkR6ZjA0c1JJWTdQUEFWOUN3VFlYUUk4aW1jaC0xRFNWbzdVSHM1d2lYamc0Q3FQazhxLXEtR3l4eXVWZXJsdnFUYk9Kd2w3WGx4cUVPT19lVTjSAXRBVV95cUxPUk55UjBOLVlCUmw4LUJEd1dZbWFmMjQ5MHJlaFl2cHZGRllvejF2dUtxS1lBbHpYTjdJQWx3MC1fejhOQVpGSnNBYzhjckxDU0pRZHdselJVZ29Kc0JycjU5UWhLaGcxVnNwWU5oM1paUG9zMA?oc=5",
+        "source": "이뉴스투데이",
+        "lang": "ko",
+        "published_at": "2026-07-30T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [
+          "Rafale"
+        ],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "fleet_bridge": "",
+        "title_ko": "라팔·F-16 주문 밀린 틈···‘KF-21’에 수출 기회 열리나"
+      },
+      {
+        "id": "2026-07-29_Uy4gS29yZWEg",
+        "title": "S. Korea formally completes development of homegrown KF-21 fighter jet",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4wV1hVLUhMM3lSTXhoWnZvMEdxa2lSSnh6QTh3Si01aGgxLXZjQXJMOXFDbzc4U1hlWGdnRkU2anpNYkppNk90NG5KR0liRTYzdVdCY2t2amJzUQ?oc=5",
+        "source": "Yonhap News Agency",
+        "lang": "en",
+        "published_at": "2026-07-29T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "fleet_bridge": "",
+        "title_ko": "S. Korea formally completes development of homegrown KF-21 fighter jet"
+      }
+    ],
+    "B_competitors": [
+      {
+        "id": "2026-07-31_WyYgeyDgV0gS",
+        "title": "[영상] IRGC \"F-35 전투기 3대 파괴\"…미군 \"모든 미사일 요격\"",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0wV0tEWE0tUHV6SlBhakxQc1p4MFZyUlRZd1RiOFJxY3BUbjdtMzhkYTZhalRjc3hiMFEtOVhXNEpmc2JSUTVLOGE3aEN3QVBndDlwRlczb2RETUnSAWBBVV95cUxQOHB4QmRaa0tQRHZGS1NOSnJvYkpLR1hkUWV5OTNUeTVILXhBdF9YQi1iVkUybTUtLVFBU3p4ZnRQeFVDX09naWo5NFRoQjFOaVVuREJNQktWZzNxVkl2RzU?oc=5",
+        "source": "연합뉴스",
+        "lang": "ko",
+        "published_at": "2026-07-31T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "",
+        "title_ko": "[영상] IRGC \"F-35 전투기 3대 파괴\"…미군 \"모든 미사일 요격\""
+      },
+      {
+        "id": "2026-07-30_7J20656AICLs",
+        "title": "이란 \"요르단 미군기지 공격해 F-35 전투기 3대 파괴\"",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MLWlZb0FHRjJrYTMyamwzS0JVLTdNSnFocWRTb0RzOGgxYUhBOGZ3aERCQXBxSUtORzhpVk9VMnBZQnJBV2ZXdk1oXzRGaU9qVjctR29sWnZBWEtlS0JBN25yalJsS0k?oc=5",
+        "source": "연합뉴스TV",
+        "lang": "ko",
+        "published_at": "2026-07-30T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "JOR",
+        "country_name_ko": "요르단",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "AH-1E 외 26대(41년) → LAH",
+        "title_ko": "이란 \"요르단 미군기지 공격해 F-35 전투기 3대 파괴\""
+      },
+      {
+        "id": "2026-07-30_7J20656AIOKA",
+        "title": "이란 “요르단 미군 기지 공격…F-35 전투기 3대 파괴”",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE94ZG1tZ2F4cWJBbmcxRzZiOHJhZkNPZXJuVHBuWjdoa0dmck1Pa2RCd1AtTEJaOTl6YzBWa0tRRTlaNEJBbTJoT0ZsOGh0X01pc2p1eHl3?oc=5",
+        "source": "중앙일보",
+        "lang": "ko",
+        "published_at": "2026-07-30T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "JOR",
+        "country_name_ko": "요르단",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "AH-1E 외 26대(41년) → LAH",
+        "title_ko": "이란 “요르단 미군 기지 공격…F-35 전투기 3대 파괴”"
+      },
+      {
+        "id": "2026-07-30_7J20656AICLs",
+        "title": "이란 \"요르단 미군 기지 공격‥F-35 전투기 3대 파괴\" 주장",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE82YWF0NUhzdkpNU3ZHMTA3eWdEN3dGemtuYUtWZDUzNDNHSTVydjNDaTlmeEdmNlV5cTdOMmRUajh6QjhuSkRUdHhNMS1CSURTb0xEQkxfaE1MZW84REZzWWdsWW9OTkU4a3g5dkxXVncxVFdj0gF0QVVfeXFMT2Z2UG04a0VmUjF2SENJT0s5YkpnaFRtdWFFamFSSmlJbmQySkREVTd0WEk2dGNjVjJBMVc5ck5ZcTNLMnJEanVzczh3aF9kU2VYSjh4Nk5rSWxaOFRPTWNHUEh6SnVXcFpmZld0TTNQWEM1T1c?oc=5",
+        "source": "MBC 뉴스",
+        "lang": "ko",
+        "published_at": "2026-07-30T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "JOR",
+        "country_name_ko": "요르단",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "AH-1E 외 26대(41년) → LAH",
+        "title_ko": "이란 \"요르단 미군 기지 공격‥F-35 전투기 3대 파괴\" 주장"
+      },
+      {
+        "id": "2026-07-25_7J2464E64Sk7",
+        "title": "인도네시아, 라팔 도입 4년 만에 伊 레오나르도와 M-346 계약…공군력 재무장 속도",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zVVQ3UTZlMndfVXhOX2tpUmdJejhnMmZpSnRhMndaNWpubWQ5RUhFd3Y3ZzF1TFJJbndlY05BNGJhTWNhczJTZEZiOE95blYzaWxRbEl4M19EV05iUk82MXhjNEdyQ2VoRVZYclIyR21nZw?oc=5",
+        "source": "글로벌이코노믹",
+        "lang": "ko",
+        "published_at": "2026-07-25T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "IDN",
+        "country_name_ko": "인도네시아",
+        "continent": "APAC",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Rafale",
+          "M-346"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
+        "title_ko": "인도네시아, 라팔 도입 4년 만에 伊 레오나르도와 M-346 계약…공군력 재무장 속도"
+      },
+      {
+        "id": "2026-07-11_Iu2KgOultO2C",
+        "title": "\"튀르키예, S-400 걸프 국가에 매각\"…F-35 도입 열리나(종합)",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UbkRxV3N1aDVQdHJyaDVyZjJlUUE3YXJxRkNIVmpVNGtUMVAtNm9Udm1hMmttTW1MckxjMjFHX2J4bEQ2b1N1U01scXhRTlVGV01rZGlnVjVsT1HSAWBBVV95cUxNdllIY2IzTzFZZzZ0akNLcXJvaVlSMTJ1LVpHX0J0cktEQm5MdFZVMlo2SHRVVVEzdDJvOE81b0hIR2xDSTMxRG5hMUxVRFQzM1RWLWxzTzZ5bHJ0MHNDc3U?oc=5",
+        "source": "연합뉴스",
+        "lang": "ko",
+        "published_at": "2026-07-11T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "TUR",
+        "country_name_ko": "튀르키예",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
+        "title_ko": "\"튀르키예, S-400 걸프 국가에 매각\"…F-35 도입 열리나(종합)"
+      },
+      {
+        "id": "2026-07-08_7Yq46587ZSEI",
+        "title": "트럼프 \"F-35 전투기 튀르키예에 판매 검토… 제재 해제할 것\"",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLS3VPakpydXAwQlVZOERJbVUwMFA2UGstUEt3dzZ0Y3VZZ2lTYXlOb3NJQVR2SUVnUkd4c3NPV0lndVpoU29DTi1QbUxmTFlDU2RielladWg5S2pfT0JTQVI4bUpJbkR1UndBTHJn0gFzQVVfeXFMTjVhWXpKV2k4Z2pLYTRhc3poX2FWZWNzdnYwOUZsbi1pdnhMWkRFOUFKMlJwSllma0YtbDQxSXhQQmFFdTlFUTVtR3I5aEF4dVdZZ0ZtdXdKSkdLLTkyUDBSbDF6azd5QzhQUmQ2R3NTb0lfdw?oc=5",
+        "source": "한국일보",
+        "lang": "ko",
+        "published_at": "2026-07-08T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "TUR",
+        "country_name_ko": "튀르키예",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
+        "title_ko": "트럼프 \"F-35 전투기 튀르키예에 판매 검토… 제재 해제할 것\""
+      },
+      {
+        "id": "2026-07-08_7Yq46587ZSEI",
+        "title": "트럼프 대통령 “대튀르키예 F-35 판매 검토할 것”",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNN21EV3RndkFieGJPOGF4SXFYMmdZQ09HSTdIMXcyYmRKZlN1TlgtVURwZnRtVnhpVUpSYktFeHZYYVZyM1FtWVhJZ2JWUDlXWVJLTm0yLWFzTU9aeFBwallyYjlfUGN4RXU4Qi1nRzN1ODRBM2hhWG9QT0xnMGx0dHZLVlduYWdrbHdKRkpvOGJXWEZvV2dKYlJrWk9JNmhGVUtVWUdKNDVySm5yclBCS2xvONIBtgFBVV95cUxNTC1QdXlWc0w0eXozVlVJcWJaY19XQ1lfVmJSX29NQWQtNTVEU0FLUW9MRGg2WnR5bW1nYjNYT3cyc1pfLXh5ZEs4MnVoc1JpVjBDdFRUS1VoLWZsZEpvbkU2S3M5STM2NjNXYkxoOU81YlFwUGVyd3BPRnNDSG9xWE5UOHo5UWdZaHBETHlyUlZUMV9JLUZzUU9LSlE5cnEzVHhrcm1yeFNQVEZlVGQ3YlJZWWRadw?oc=5",
+        "source": "VOA 한국어 홈페이지",
+        "lang": "ko",
+        "published_at": "2026-07-08T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "TUR",
+        "country_name_ko": "튀르키예",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
+        "title_ko": "트럼프 대통령 “대튀르키예 F-35 판매 검토할 것”"
+      },
+      {
+        "id": "2026-07-07_64KY7YagIOyg",
+        "title": "나토 정상회의 간 트럼프 \"튀르키예에 F-35 전투기 판매 고려\"",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rQV9XMFQtN2h0aDdTRUlTRU5zV2FpbjNKOGozbjVNcGlhZ182SnFxclpjSjNiMkpCWFJWRnhYX25lS0drMmM2U2tFeS12OEFTdGlQckxGTmV1TjTSAWBBVV95cUxNU01VclMyOVlSV3p0bFZMajZfTEE3c2dXQnRpdFJtbDZobjQ3ellfREhkRzc5UUlZeHYyMnpJQndEcHRsT2ZpOVNkWndTNGlnNEhBSU0zeXp4T28xS2RMMkg?oc=5",
+        "source": "연합뉴스",
+        "lang": "ko",
+        "published_at": "2026-07-07T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "TUR",
+        "country_name_ko": "튀르키예",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
+        "title_ko": "나토 정상회의 간 트럼프 \"튀르키예에 F-35 전투기 판매 고려\""
+      }
+    ],
+    "C_vip_diplomacy": [
+      {
+        "id": "2026-07-08_7J207Jqp7LKg",
+        "title": "이용철 방사청장 “캐나다 잠수함 수주 실패 죄송…방위산업 혁신”",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41WkVWdk42S1Fhc0JxUGwxS1hGcVZUV210c1lPaXdxWHN6Vi1PUVliTnN1NVlYVWxZazJKQjJwVkdoYXF5N2FhNWM1N201ZTVyaUNWTElteUNRTGNodGpEVk1qYTJjTXYzTWk2eFBkONIBc0FVX3lxTE84Mlk2SUROU29CUjFlNERVeFFkZnh1dFltT2xEa3ZxeHBkNUM0Tl9CNmIzWHRnV1hLSC1peksyTVc5MUttVGRFc3M2U1RlTWVKbVNvZExmZ0x5dkZwLXJWdmp4M1h0RUs5dV9jY2dKemFGdUk?oc=5",
+        "source": "시사저널",
+        "lang": "ko",
+        "published_at": "2026-07-08T07:00:00.000Z",
+        "track": "C",
+        "vip_subtype": "방산·안보 의제",
+        "vip_roles": [
+          "방사청장"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "CAN",
+        "country_name_ko": "캐나다",
+        "continent": "North America",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
+        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
+        "title_ko": "이용철 방사청장 “캐나다 잠수함 수주 실패 죄송…방위산업 혁신”"
+      },
+      {
+        "id": "2026-07-02_66eQ66CI7J20",
+        "title": "말레이시아 국방장관, 튀르키예산 미사일 도입 부인....\"LIG D&A 해성 등 4개 제품 검토\"",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uT2NNTW9lMkQwYkh5Wm9sTFh2SnVOZC01RnF2YWN0XzVNNlluUW1oSVZ3Rl9RMU1VNG1Fc1ZGY1ZXbWtFTThoSWVucGpVdFN6eENnZ1ZZdWkwMzRtQWc?oc=5",
+        "source": "더구루",
+        "lang": "ko",
+        "published_at": "2026-07-02T07:00:00.000Z",
+        "track": "C",
+        "vip_subtype": "방산·안보 의제",
+        "vip_roles": [
+          "국방장관"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "MYS",
+        "country_name_ko": "말레이시아",
+        "continent": "APAC",
+        "target_platforms": [
+          "FA-50",
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "국방예산·도입계획",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "한-말레이시아 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+        "fleet_bridge": "Hawk 108 외 18대(32년) → FA-50",
+        "title_ko": "말레이시아 국방장관, 튀르키예산 미사일 도입 부인....\"LIG D&A 해성 등 4개 제품 검토\""
+      },
+      {
+        "id": "2026-07-30_7IKs7Jqw65SU",
+        "title": "사우디 국방장관, 밴스 부통령과 회담…\"이란전 논의\"",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IZnVINFpHcHBYeGhNUG41MVpnUnMzMl9EeDZpUnpRMDRkdjRnUUxmNzkwMmRCektsZ0pldmxCbnp4ZlNtUjRBajJxWkIzc3hhZHBTTWp6cjBIMHJu?oc=5",
+        "source": "뉴스핌",
+        "lang": "ko",
+        "published_at": "2026-07-30T07:00:00.000Z",
+        "track": "C",
+        "vip_subtype": "방산·안보 의제",
+        "vip_roles": [
+          "국방장관"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "SAU",
+        "country_name_ko": "사우디아라비아",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "기회",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
+        "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
+        "title_ko": "사우디 국방장관, 밴스 부통령과 회담…\"이란전 논의\""
+      }
+    ]
+  }
+}

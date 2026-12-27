@@ -265,10 +265,10 @@ body {
 /* Country-Only Vertical Chronicle with Muted Editorial Left-Stamp Cards */
 .vtl-head { display: flex; justify-content: space-between; align-items: center; gap: 6px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border); flex-wrap: wrap; }
 .vtl-head .seg button { font-size: 10.5px; padding: 2px 7px; }
-.vtl { position: relative; padding-left: 50px; display: flex; flex-direction: column; gap: 7px; margin-top: 8px; }
-.vtl::before { content: ''; position: absolute; left: 40px; top: 8px; bottom: 8px; width: 1.5px; background: var(--border-strong); }
+.vtl { position: relative; padding-left: 66px; display: flex; flex-direction: column; gap: 7px; margin-top: 8px; }
+.vtl::before { content: ''; position: absolute; left: 56px; top: 8px; bottom: 8px; width: 1.5px; background: var(--border-strong); }
 .vtl-row { position: relative; }
-.vtl-dt { position: absolute; left: -50px; top: 11px; width: 36px; text-align: right; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; font-weight: 600; color: var(--muted); }
+.vtl-dt { position: absolute; left: -66px; top: 11px; width: 52px; text-align: right; font-family: 'JetBrains Mono', monospace; font-size: 9.5px; font-weight: 600; color: var(--muted); white-space: nowrap; }
 .vtl-dot { position: absolute; left: -13.5px; top: 13px; width: 8px; height: 8px; border-radius: 50%; background: var(--surface); border: 2px solid var(--c-fa50); }
 .vtl-dot.b { border-color: var(--c-comp); }
 .vtl-dot.c { border-color: var(--c-vip-d); }
