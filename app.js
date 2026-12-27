@@ -19,7 +19,30 @@ const LAYER_META = {
   budget_growth: { title: '글로벌 국방예산 5년 성장 모멘텀 지도', unit: '지수' }
 };
 
-const COBALT_SCALE = ['#DBEAFE', '#93C5FD', '#3B82F6', '#1D4ED8', '#1E3A8A'];
+// 3 High-Craft Cartography Palettes (Zero muddy brown, instant executive hierarchy!)
+const MAP_PALETTES = {
+  // 1. Teal-to-Alert Two-Tone: Calm teal/mint for watch markets -> Gold & Crimson ALERT for Top Priority (>70)
+  alert: {
+    scale: ['#CCFBF1', '#5EEAD4', '#0D9488', '#F59E0B', '#E11D48'],
+    land: '#FFFFFF',
+    vip: '#1D4ED8',
+    comp: '#0F172A'
+  },
+  // 2. Coral Heat (FT/Apple style): Pure crisp blush -> rose -> crimson -> deep burgundy on clean white land
+  coral: {
+    scale: ['#FFE4E6', '#FDA4AF', '#FB7185', '#E11D48', '#881337'],
+    land: '#FFFFFF',
+    vip: '#1D4ED8',
+    comp: '#D97706'
+  },
+  // 3. Spectrum Indigo (Economist style): Sky cyan -> teal -> royal cobalt -> deep indigo -> midnight
+  indigo: {
+    scale: ['#E0F2FE', '#7DD3FC', '#0284C7', '#4338CA', '#1E1B4B'],
+    land: '#FFFFFF',
+    vip: '#F43F5E',
+    comp: '#F59E0B'
+  }
+};
 
 // Minimalist aerospace vector silhouettes (zero emojis)
 const SVG_JET = `<svg viewBox="0 0 36 22" fill="currentColor"><path d="M18 1L20.5 8.5L34 13.5V15.8L20.5 13.3L19.8 18.5L24 20.2V21.5L18 20.2L12 21.5V20.2L16.2 18.5L15.5 13.3L2 15.8V13.5L15.5 8.5L18 1Z"/></svg>`;
@@ -63,6 +86,7 @@ const state = {
   mapLayer: 'opportunity',
   mapPlatform: 'ALL',
   mapVipRole: 'ALL', // 'ALL' | role name | 'OFF'
+  mapPalette: 'alert', // 'alert' | 'coral' | 'indigo'
   timelineIdx: 0,
   playTimer: null,
   selectedIso: null,
@@ -106,13 +130,13 @@ function getChart(domId) {
   return charts[domId];
 }
 
-function scoreToCobalt(val) {
-  if (val === null || val === undefined) return '#E8EEF5';
-  if (val >= 80) return COBALT_SCALE[4];
-  if (val >= 65) return COBALT_SCALE[3];
-  if (val >= 48) return COBALT_SCALE[2];
-  if (val >= 30) return COBALT_SCALE[1];
-  return COBALT_SCALE[0];
+function scoreToMapColor(val, pal) {
+  if (val === null || val === undefined) return pal.land;
+  if (val >= 78) return pal.scale[4];
+  if (val >= 65) return pal.scale[3];
+  if (val >= 48) return pal.scale[2];
+  if (val >= 32) return pal.scale[1];
+  return pal.scale[0];
 }
 
 // ==================== INITIALIZATION ====================
@@ -222,6 +246,15 @@ function setupEvents() {
   // Tab 01: Map Metric Select
   document.getElementById('mapLayerSelect').addEventListener('change', (e) => {
     state.mapLayer = e.target.value;
+    renderD3WorldMap();
+  });
+
+  // Tab 01: Map Palette Switcher
+  document.getElementById('mapPaletteGroup').addEventListener('click', (e) => {
+    const btn = e.target.closest('.seg-btn');
+    if (!btn) return;
+    state.mapPalette = btn.dataset.palette;
+    document.querySelectorAll('#mapPaletteGroup .seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
     renderD3WorldMap();
   });
 
@@ -354,18 +387,27 @@ function renderD3WorldMap() {
   g.append('path').datum({ type: 'Sphere' }).attr('class', 'map-sphere').attr('d', path);
   g.append('path').datum(d3.geoGraticule10()).attr('class', 'map-graticule').attr('d', path);
 
+  const pal = MAP_PALETTES[state.mapPalette] || MAP_PALETTES.alert;
+  const swatchEl = document.getElementById('mapLegendSwatches');
+  if (swatchEl) swatchEl.innerHTML = pal.scale.map((col) => `<i style="background:${col}"></i>`).join('');
+
   g.selectAll('path.map-country')
     .data(state.geo.features)
     .join('path')
-    .attr('class', (d) => `map-country ${(d.properties.iso3 || d.id) === state.selectedIso ? 'selected' : ''}`)
+    .attr('class', (d) => {
+      const iso = d.properties.iso3 || d.id;
+      const c = state.countryByIso[iso];
+      const isActive = c && (state.mapPlatform === 'ALL' || (c.target_platforms || []).includes(state.mapPlatform));
+      return `map-country${isActive ? ' active-target' : ''}${iso === state.selectedIso ? ' selected' : ''}`;
+    })
     .attr('d', path)
     .attr('fill', (d) => {
       const iso = d.properties.iso3 || d.id;
       const c = state.countryByIso[iso];
-      if (!c) return '#E8EEF5';
-      if (state.mapPlatform !== 'ALL' && !(c.target_platforms || []).includes(state.mapPlatform)) return '#E8EEF5';
+      if (!c) return pal.land;
+      if (state.mapPlatform !== 'ALL' && !(c.target_platforms || []).includes(state.mapPlatform)) return pal.land;
       const val = snap?.values?.[iso]?.[state.mapLayer] ?? c.opportunity_score;
-      return scoreToCobalt(val);
+      return scoreToMapColor(val, pal);
     })
     .on('mousemove', (ev, d) => {
       const iso = d.properties.iso3 || d.id;
@@ -401,19 +443,24 @@ function renderD3WorldMap() {
     const xy = projection(p.coords);
     if (!xy) continue;
     g.append('circle')
-      .attr('cx', xy[0] + 4.5).attr('cy', xy[1] - 4.5).attr('r', 4.5)
-      .attr('fill', '#F59E0B').attr('stroke', '#fff').attr('stroke-width', 1.2)
+      .attr('cx', xy[0] + 4.5).attr('cy', xy[1] - 4.5).attr('r', 4.3)
+      .attr('fill', pal.comp).attr('stroke', '#fff').attr('stroke-width', 1.2)
       .style('cursor', 'pointer')
       .on('click', () => { state.selectedIso = p.iso3; renderCountrySpec(p.iso3, 'countryDrawer'); });
   }
 
-  // VIP Pins (Coral Red — Filtered by Explicit VIP Role!)
+  // VIP Pins (Filtered by Explicit VIP Role!)
   const vipPins = state.mapVipRole === 'OFF' ? [] : (state.mapTimeseries?.vip_pins || []).filter((p) => {
     const platOk = state.mapPlatform === 'ALL' || (state.countryByIso[p.iso3]?.target_platforms || []).includes(state.mapPlatform);
     const roleOk = state.mapVipRole === 'ALL' || (p.vip_roles || []).includes(state.mapVipRole);
     return platOk && roleOk;
   });
   document.getElementById('vipPinCount').textContent = vipPins.length;
+
+  // Update footer pin legend dots to match active palette
+  const dots = document.querySelectorAll('.pin-legend .pin-dot');
+  if (dots[0]) dots[0].style.background = pal.vip;
+  if (dots[1]) dots[1].style.background = pal.comp;
 
   for (const p of vipPins) {
     const xy = projection(p.coords);
@@ -430,9 +477,22 @@ function renderD3WorldMap() {
       .on('click', () => { state.selectedIso = p.iso3; renderCountrySpec(p.iso3, 'countryDrawer'); });
 
     grp.append('circle').attr('cx', xy[0]).attr('cy', xy[1]).attr('r', 9.5)
-      .attr('fill', 'none').attr('stroke', '#F43F5E').attr('stroke-width', 1.6).attr('opacity', 0.75);
+      .attr('fill', 'none').attr('stroke', pal.vip).attr('stroke-width', 1.7).attr('opacity', 0.8);
     grp.append('circle').attr('cx', xy[0]).attr('cy', xy[1]).attr('r', 4.6)
-      .attr('fill', '#F43F5E').attr('stroke', '#fff').attr('stroke-width', 1.3);
+      .attr('fill', pal.vip).attr('stroke', '#fff').attr('stroke-width', 1.3);
+  }
+
+  // Crisp Inline Callout Pills on Map for Top 5 Priority Nations (1-Second Visual Scan!)
+  const topCallouts = matchingCountries.slice(0, 5);
+  for (const c of topCallouts) {
+    const xy = projection(c.coords);
+    if (!xy) continue;
+    const label = `${c.name_ko.replace('(UAE)', '')} ${c.opportunity_score}`;
+    const boxW = Math.max(44, label.length * 6.8 + 10);
+    const cg = g.append('g').attr('transform', `translate(${xy[0] - boxW / 2}, ${xy[1] + 10})`).style('cursor', 'pointer')
+      .on('click', () => { state.selectedIso = c.iso3; renderCountrySpec(c.iso3, 'countryDrawer'); });
+    cg.append('rect').attr('class', 'map-callout-bg').attr('width', boxW).attr('height', 15);
+    cg.append('text').attr('class', 'map-callout-txt').attr('x', boxW / 2).attr('y', 10.5).attr('text-anchor', 'middle').text(label);
   }
 }
 
