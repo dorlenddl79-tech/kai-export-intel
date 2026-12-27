@@ -709,8 +709,8 @@ async function renderCountrySpec(iso, mountId) {
         </div>
         <div class="seg" id="chronFilter_${mountId}">
           <button class="active" data-tr="ALL" type="button">전체</button>
-          <button data-tr="A" type="button">직접</button>
-          <button data-tr="B" type="button">경쟁</button>
+          <button data-tr="A" type="button">자사</button>
+          <button data-tr="B" type="button">경쟁사</button>
           <button data-tr="C" type="button">VIP</button>
         </div>
       </div>
@@ -861,124 +861,80 @@ function renderDailyTab() {
     srcNoteEl.textContent = `※ 집계 출처: Defense News · Breaking Defense · Airforce Tech · Naval News · Google News(EN/KR) RSS 수집 아카이브 (집계 기준: 2024-01-01 ~ ${briefingsIndex.latest_date || '2026-12-27'})`;
   }
 
-  // Use 1-request 3-year synthesisArchive (2024-01-01 ~ present!)
   const cumItems = (synthesisArchive.items || []).filter(it => synthItemMatches(it, p, per));
   const cA = cumItems.filter(x => x.t === 'A');
   const cB = cumItems.filter(x => x.t === 'B');
   const cC = cumItems.filter(x => x.t === 'C');
 
   document.getElementById('synthTitle').textContent =
-    `${p === 'ALL' ? '전체 4기종' : p} · 누적 3트랙 통합 분석 (직접수요 · 경쟁기종 · VIP외교)`;
+    `${p === 'ALL' ? '전체 4기종' : p} · 수출시장 동향 요약`;
   document.getElementById('synthSub').textContent =
-    `${perLbl} · 상단 기간 필터 기준 실시간 집계`;
+    `${perLbl} · 타겟국별 이슈 집중도 및 경쟁사 기종별 활동 현황`;
   document.getElementById('synthCounts').innerHTML =
-    `직접 <b>${cA.length}</b> + 경쟁 <b>${cB.length}</b> + VIP <b>${cC.length}</b> = 총 <b>${cumItems.length}건</b>`;
+    `자사·수출 <b>${cA.length}</b> · 경쟁사 <b>${cB.length}</b> · VIP·외교 <b>${cC.length}</b> (총 <b>${cumItems.length}건</b>)`;
 
-  // Top KPI Ribbon (Exclude generic '글로벌' from Top Target Country!)
+  // Chart 1: Target Country Convergence Ranking (Real target countries, clickable -> jumps to Map!)
   const byCountry = {};
   cumItems.forEach(it => {
     const k = it.c || '글로벌';
     if (k === '글로벌') return;
-    if (!byCountry[k]) byCountry[k] = { name: k, A: 0, B: 0, C: 0, total: 0 };
+    if (!byCountry[k]) byCountry[k] = { name: k, iso: it.iso, A: 0, B: 0, C: 0, total: 0 };
     byCountry[k][it.t]++;
     byCountry[k].total++;
   });
-  const topCountry = Object.values(byCountry).sort((a, b) => b.total - a.total)[0] || { name: '-', total: 0, C: 0 };
-
-  const compCount = {};
-  cumItems.forEach(it => (it.cp || []).forEach(cp => { compCount[cp] = (compCount[cp] || 0) + 1; }));
-  const topComp = Object.entries(compCount).sort((a, b) => b[1] - a[1])[0] || ['-', 0];
-
-  const platDirectCount = { 'FA-50': 0, 'KF-21': 0, 'KUH': 0, 'LAH': 0 };
-  const platCompCount = { 'FA-50': 0, 'KF-21': 0, 'KUH': 0, 'LAH': 0 };
-  cA.forEach(it => (it.p || []).forEach(pl => { if (platDirectCount[pl] !== undefined) platDirectCount[pl]++; }));
-  cB.forEach(it => {
-    const matched = new Set();
-    (it.cp || []).forEach(cp => { if (COMP_CLASS_MAP[cp]) matched.add(COMP_CLASS_MAP[cp]); });
-    if (!matched.size && it.p?.[0]) matched.add(it.p[0]);
-    matched.forEach(pl => { if (platCompCount[pl] !== undefined) platCompCount[pl]++; });
+  const rankedC = Object.values(byCountry).sort((a, b) => b.total - a.total).slice(0, 8).reverse();
+  const chCountry = getOrInitChart('dailyCountry', 'dailyCountryChart');
+  chCountry.setOption({
+    animationDuration: 150,
+    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+    legend: { top: 0, textStyle: { fontSize: 12, color: '#3F4650' } },
+    grid: { top: 30, right: 20, bottom: 22, left: 90 },
+    xAxis: { type: 'value', minInterval: 1, axisLabel: { color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
+    yAxis: { type: 'category', data: rankedC.map(x => x.name), axisLabel: { fontWeight: 700, color: '#1C2026', fontSize: 12 } },
+    series: [
+      { name: '자사·수출', type: 'bar', stack: 's', barMaxWidth: 18, itemStyle: { color: '#3A5A8C' }, data: rankedC.map(x => x.A) },
+      { name: '경쟁사',   type: 'bar', stack: 's', barMaxWidth: 18, itemStyle: { color: '#8C3B48' }, data: rankedC.map(x => x.B) },
+      { name: 'VIP·외교', type: 'bar', stack: 's', barMaxWidth: 18, itemStyle: { color: '#2E6668' }, data: rankedC.map(x => x.C) }
+    ]
+  }, true);
+  chCountry.off('click');
+  chCountry.on('click', params => {
+    const hit = rankedC[params.dataIndex];
+    if (hit && hit.iso && byIso[hit.iso]) {
+      document.querySelector('.nav-tab[data-tab="map"]')?.click();
+      setTimeout(() => selectCountryOnMap(hit.iso), 60);
+    }
   });
-  const topPlat = Object.entries(platDirectCount).sort((a, b) => b[1] - a[1])[0] || ['FA-50', 0];
+  chCountry.resize();
 
-  document.getElementById('dailyKpiRibbon').innerHTML = `
-    <div class="kr-box"><span>3트랙 누적 총량 (${per === 'ALL' ? '24~26' : per})</span><strong class="mono">${cumItems.length}건</strong><small>직접 ${cA.length} · 경쟁 ${cB.length} · VIP ${cC.length}</small></div>
-    <div class="kr-box"><span>최다 시그널 집중 타겟국</span><strong>${esc(topCountry.name)}</strong><small>3트랙 합산 ${topCountry.total}건 (VIP ${topCountry.C}건)</small></div>
-    <div class="kr-box"><span>최다 포착 경쟁기종</span><strong style="color:var(--c-comp)">${esc(topComp[0])}</strong><small>누적 ${topComp[1]}건 언급</small></div>
-    <div class="kr-box"><span>핵심 활성 기종</span><strong style="color:${PLAT_COLORS[p === 'ALL' ? topPlat[0] : p]}">${p === 'ALL' ? topPlat[0] : p}</strong><small>직접수요 ${platDirectCount[p === 'ALL' ? topPlat[0] : p]}건 · 경쟁 ${platCompCount[p === 'ALL' ? topPlat[0] : p]}건</small></div>
-  `;
-
-  const comparePane = document.getElementById('dailyComparePane');
-  const timelinePane = document.getElementById('dailyTimelinePane');
-  const isTimeline = state.dailyChartMode === 'timeline';
-  comparePane.style.display = isTimeline ? 'none' : 'grid';
-  timelinePane.style.display = isTimeline ? 'block' : 'none';
-
-  if (isTimeline) {
-    // Full-Width 36-Month Monthly Multi-Track Time-Series Chart (Reuses live ECharts instance!)
-    const monthBuckets = {};
-    cumItems.forEach(it => {
-      const ym = it.m;
-      if (!ym || ym < '2024-01') return;
-      if (!monthBuckets[ym]) monthBuckets[ym] = { A: 0, B: 0, C: 0 };
-      monthBuckets[ym][it.t]++;
+  // Chart 2: Top Rival Aircraft Activity (Concrete actionable competitor intelligence!)
+  const compMap = {};
+  cumItems.forEach(it => {
+    (it.cp || []).forEach(cp => {
+      if (p !== 'ALL' && COMP_CLASS_MAP[cp] && COMP_CLASS_MAP[cp] !== p) return;
+      compMap[cp] = (compMap[cp] || 0) + 1;
     });
-    const months = Object.keys(monthBuckets).sort();
-    document.getElementById('dailyTimelineTitle').textContent =
-      `${p === 'ALL' ? '전체 4기종' : p} · 월별 3트랙 시그널 추이 (${months[0] || '2024-01'} ~ ${months[months.length - 1] || '2026-12'})`;
-    const chM = getOrInitChart('dailyMonthly', 'dailyMonthlyChart');
-    chM.setOption({
-      animationDuration: 160,
-      tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
-      legend: { top: 0, textStyle: { fontSize: 12, color: '#3F4650' } },
-      grid: { top: 34, right: 20, bottom: 28, left: 38 },
-      xAxis: { type: 'category', data: months.map(m => m.slice(2)), axisLabel: { color: '#6C737E', fontSize: 11 } },
-      yAxis: { type: 'value', minInterval: 1, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
-      series: [
-        { name: 'Track A · 직접수요', type: 'bar', stack: 'm', barMaxWidth: 20, itemStyle: { color: '#3A5A8C' }, data: months.map(m => monthBuckets[m].A) },
-        { name: 'Track B · 경쟁기종', type: 'bar', stack: 'm', barMaxWidth: 20, itemStyle: { color: '#8C3B48' }, data: months.map(m => monthBuckets[m].B) },
-        { name: 'Track C · VIP외교',  type: 'bar', stack: 'm', barMaxWidth: 20, itemStyle: { color: '#2E6668' }, data: months.map(m => monthBuckets[m].C) },
-        { name: '월별 합계 추이', type: 'line', smooth: 0.3, symbolSize: 5, lineStyle: { width: 2, color: '#1C2026' }, itemStyle: { color: '#1C2026' }, data: months.map(m => monthBuckets[m].A + monthBuckets[m].B + monthBuckets[m].C) }
-      ]
-    }, true);
-    chM.resize();
-  } else {
-    // Chart 1: Mirror Butterfly Chart (Reuses live ECharts instance — 10x faster!)
-    const mirrorPlats = p === 'ALL' ? ['LAH', 'KUH', 'KF-21', 'FA-50'] : [p];
-    const ch1 = getOrInitChart('dailyMirror', 'dailyMirrorChart');
-    ch1.setOption({
-      animationDuration: 160,
-      tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: params => params.map(x => `${x.seriesName}: <b>${Math.abs(x.value)}건</b>`).join('<br/>') },
-      legend: { top: 0, textStyle: { fontSize: 12, color: '#3F4650' } },
-      grid: { top: 32, right: 24, bottom: 24, left: 68 },
-      xAxis: { type: 'value', minInterval: 1, axisLabel: { formatter: v => Math.abs(v), color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
-      yAxis: { type: 'category', data: mirrorPlats.map(x => `${x}급`), axisLabel: { fontWeight: 700, color: '#1C2026', fontSize: 12 } },
-      series: [
-        { name: 'KAI 직접 수요', type: 'bar', stack: 'vs', barMaxWidth: 24, itemStyle: { color: '#3A5A8C', borderRadius: [3, 0, 0, 3] }, data: mirrorPlats.map(pl => -platDirectCount[pl]) },
-        { name: '경쟁기종 공세', type: 'bar', stack: 'vs', barMaxWidth: 24, itemStyle: { color: '#8C3B48', borderRadius: [0, 3, 3, 0] }, data: mirrorPlats.map(pl => platCompCount[pl]) }
-      ]
-    }, true);
-    ch1.resize();
+  });
+  const rankedComp = Object.entries(compMap).sort((a, b) => b[1] - a[1]).slice(0, 8).reverse();
+  const chComp = getOrInitChart('dailyComp', 'dailyCompChart');
+  chComp.setOption({
+    animationDuration: 150,
+    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, valueFormatter: v => `${v}건` },
+    grid: { top: 14, right: 42, bottom: 22, left: 96 },
+    xAxis: { type: 'value', minInterval: 1, axisLabel: { color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
+    yAxis: { type: 'category', data: rankedComp.map(x => x[0]), axisLabel: { fontWeight: 700, color: '#1C2026', fontSize: 12 } },
+    series: [{
+      name: '경쟁사 언급',
+      type: 'bar',
+      barMaxWidth: 18,
+      itemStyle: { color: '#8C3B48', borderRadius: [0, 3, 3, 0] },
+      label: { show: true, position: 'right', fontWeight: 700, color: '#3F4650', formatter: '{c}건' },
+      data: rankedComp.map(x => x[1])
+    }]
+  }, true);
+  chComp.resize();
 
-    // Chart 2: Target Country 3-Track Stacked Convergence Ranking
-    const rankedC = Object.values(byCountry).sort((a, b) => b.total - a.total).slice(0, 8).reverse();
-    const ch2 = getOrInitChart('dailyCountry', 'dailyCountryChart');
-    ch2.setOption({
-      animationDuration: 160,
-      tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
-      legend: { top: 0, textStyle: { fontSize: 12, color: '#3F4650' } },
-      grid: { top: 32, right: 20, bottom: 24, left: 90 },
-      xAxis: { type: 'value', minInterval: 1, axisLabel: { color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
-      yAxis: { type: 'category', data: rankedC.map(x => x.name), axisLabel: { fontWeight: 700, color: '#1C2026', fontSize: 12 } },
-      series: [
-        { name: '직접수요', type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#3A5A8C' }, data: rankedC.map(x => x.A) },
-        { name: '경쟁위협', type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#8C3B48' }, data: rankedC.map(x => x.B) },
-        { name: 'VIP외교',  type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#2E6668' }, data: rankedC.map(x => x.C) }
-      ]
-    }, true);
-    ch2.resize();
-  }
-
-  // Bottom: Selected Day/Month 3-Track Cards (Filtered by Platform!)
+  // Bottom: Selected Day/Month 3-Column News Cards (Filtered by Platform!)
   const renderCol = (items, listId, countId) => {
     const filtered = (items || []).filter(it => itemMatchesPlatform(it, p));
     document.getElementById(countId).textContent = `${filtered.length}건`;
@@ -1033,9 +989,11 @@ function getFilteredCountries() {
   const mult = state.ctSortAsc ? 1 : -1;
   list.sort((a, b) => {
     if (state.ctSortKey === 'name') return a.name_ko.localeCompare(b.name_ko) * mult;
+    if (state.ctSortKey === 'continent') return (a.continent || '').localeCompare(b.continent || '') * mult;
     if (state.ctSortKey === 'stage') return ((a.stage_tier || 0) - (b.stage_tier || 0)) * mult;
     if (state.ctSortKey === 'exported') return ((a.kai_export_total || 0) - (b.kai_export_total || 0)) * mult;
     if (state.ctSortKey === 'count') return ((a.total_legacy_count || 0) - (b.total_legacy_count || 0)) * mult;
+    if (state.ctSortKey === 'age') return ((a.avg_fleet_age || 0) - (b.avg_fleet_age || 0)) * mult;
     if (state.ctSortKey === 'budget') return ((a.budget_usd_b || 0) - (b.budget_usd_b || 0)) * mult;
     const pm = { fa50: 'FA-50', kf21: 'KF-21', kuh: 'KUH', lah: 'LAH' }[state.ctSortKey];
     if (pm) return ((a.platform_scores?.[pm] || 0) - (b.platform_scores?.[pm] || 0)) * mult;
@@ -1087,16 +1045,12 @@ function renderCountriesTable() {
     };
 
     return `<tr data-iso="${esc(c.iso3)}" class="${c.iso3 === state.ctSelectedIso ? 'selected' : ''}">
-      <td>
-        <div class="ct-name">${esc(c.name_ko)}</div>
-        <div class="ct-cont">${contKo[c.continent] || esc(c.continent)}</div>
-      </td>
+      <td><div class="ct-name">${esc(c.name_ko)}</div></td>
+      <td><div class="ct-cont" style="margin-top:0">${contKo[c.continent] || esc(c.continent)}</div></td>
       <td><span class="ct-stage" style="color:${STAGE_BADGE_LIGHT[c.stage_tier || 2]}">${esc(c.stage_label)}</span></td>
       <td>${expHtml}</td>
-      <td>
-        <div class="ct-cnt">${c.total_legacy_count}대</div>
-        <div class="ct-age">평균 ${c.avg_fleet_age}년</div>
-      </td>
+      <td style="text-align:right"><div class="ct-cnt">${c.total_legacy_count}대</div></td>
+      <td style="text-align:right"><div class="ct-age" style="margin-top:0;font-weight:700;color:var(--ink-2)">${c.avg_fleet_age}년</div></td>
       <td>
         <div class="ft-breakdown">
           ${fls.map(f => `<div class="ft-line"><span class="ptag ptag-${f.kai.toLowerCase().replace('-', '')}">${f.kai}</span><span class="ft-cnt">${f.count}대</span><span class="ft-model">${esc(f.model)}</span><span class="ft-age">(${f.age}년)</span></div>`).join('')}
@@ -1105,7 +1059,7 @@ function renderCountriesTable() {
       <td class="mono" style="text-align:right;font-weight:700;white-space:nowrap">$${c.budget_usd_b}B</td>
       ${scCell('FA-50')}${scCell('KF-21')}${scCell('KUH')}${scCell('LAH')}
     </tr>`;
-  }).join('') : `<tr><td colspan="10" style="text-align:center;padding:28px;color:var(--muted)">현재 엑셀 필터 조건에 일치하는 국가가 없습니다. [필터 초기화]를 눌러주세요.</td></tr>`;
+  }).join('') : `<tr><td colspan="12" style="text-align:center;padding:28px;color:var(--muted)">현재 엑셀 필터 조건에 일치하는 국가가 없습니다. [필터 초기화]를 눌러주세요.</td></tr>`;
 
   // Delegated listeners handle row click & score hover once on boot (zero per-render listener churn!)
 }
@@ -1182,17 +1136,17 @@ function exportDailyWordReport() {
 </head>
 <body>
   <div style="background:#1C2026;color:#FFFFFF;padding:14pt 16pt;margin-bottom:12pt">
-    <div style="font-size:9pt;color:#D08163;font-weight:bold;letter-spacing:1pt">K-AERO MARKET DESK · EXECUTIVE BRIEFING</div>
-    <div style="font-size:17pt;font-weight:bold;margin-top:3pt">KAI 글로벌 수출기획 일일 동향 보고서</div>
+    <div style="font-size:9pt;color:#2FA4CE;font-weight:bold;letter-spacing:1pt">KAI · 한국항공우주산업 수출기획팀</div>
+    <div style="font-size:17pt;font-weight:bold;margin-top:3pt">글로벌 수출시장 일일 동향 보고서</div>
     <div style="font-size:9.5pt;color:#CBD5E1;margin-top:4pt">기준일자: ${esc(currentDaily.date)} &nbsp;|&nbsp; 조회 범위: ${esc(pLabel)} &nbsp;|&nbsp; 스캔 원문: ${(currentDaily.stats?.raw_scanned || currentDaily.total_raw_scanned || 0).toLocaleString()}건</div>
   </div>
 
   <table border="1" cellspacing="0" cellpadding="7" style="width:100%;margin-bottom:12pt;font-size:9.5pt;text-align:center">
     <tr style="background:#F8FAFC">
       <th style="width:25%">금일 핵심 선별</th>
-      <th style="width:25%">Track A · 직접수요</th>
-      <th style="width:25%">Track B · 경쟁기종</th>
-      <th style="width:25%">Track C · VIP·G2G</th>
+      <th style="width:25%">자사기종 · 수출 동향</th>
+      <th style="width:25%">경쟁사 동향</th>
+      <th style="width:25%">VIP · G2G 외교</th>
     </tr>
     <tr style="font-size:13pt;font-weight:bold">
       <td>${allToday.length}건</td>
@@ -1202,9 +1156,9 @@ function exportDailyWordReport() {
     </tr>
   </table>
 
-  ${makeTrackTable('1. Track A · 우리 기종(FA-50·KF-21·KUH·LAH) 및 직접수요 동향', '#3A5A8C', fA)}
-  ${makeTrackTable('2. Track B · 해외 경쟁기종 체급 매칭 동향', '#8C3B48', fB)}
-  ${makeTrackTable('3. Track C · VIP · G2G 방산 및 정상외교 동향', '#2E6668', fC)}
+  ${makeTrackTable('1. 자사기종(FA-50·KF-21·KUH·LAH) · 수출 동향', '#3A5A8C', fA)}
+  ${makeTrackTable('2. 경쟁사 동향', '#8C3B48', fB)}
+  ${makeTrackTable('3. VIP · G2G 외교 동향', '#2E6668', fC)}
 
   ${mentionedIsos.length ? `
     <h2 style="font-size:12pt;color:#1C2026;border-bottom:2pt solid #1C2026;padding-bottom:4pt;margin-top:18pt;margin-bottom:8pt">4. 금일 언급 타겟국 기단·기수출 및 적합도 요약</h2>
@@ -1230,7 +1184,7 @@ function exportDailyWordReport() {
   const blob = new Blob(['\uFEFF' + htmlDoc], { type: 'application/msword;charset=utf-8' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = `K-Aero_일일동향보고서_${currentDaily.date}${p === 'ALL' ? '' : '_' + p}.doc`;
+  a.download = `KAI_수출기획팀_일일동향보고서_${currentDaily.date}${p === 'ALL' ? '' : '_' + p}.doc`;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
@@ -1503,12 +1457,6 @@ function resizeAllCharts() {
       document.querySelectorAll('#dailyPeriodGroup button').forEach(x => x.classList.toggle('active', x === b));
       renderDailyTab();
     });
-    document.getElementById('dailyChartModeGroup').addEventListener('click', e => {
-      const b = e.target.closest('button'); if (!b) return;
-      state.dailyChartMode = b.dataset.cmode;
-      document.querySelectorAll('#dailyChartModeGroup button').forEach(x => x.classList.toggle('active', x === b));
-      renderDailyTab();
-    });
     document.getElementById('exportWordBtn').addEventListener('click', exportDailyWordReport);
     document.getElementById('openScoreGuideBtn').addEventListener('click', () => {
       document.getElementById('scoreGuideModal').style.display = 'flex';
@@ -1522,8 +1470,8 @@ function resizeAllCharts() {
 
     document.getElementById('copyDailyMdBtn').addEventListener('click', async () => {
       if (!currentDaily) return;
-      const lines = [`# K-Aero 일일 브리핑 (${currentDaily.date})`, ''];
-      [['Track A · 직접수요', currentDaily.tracks?.A_kai_direct], ['Track B · 경쟁기종', currentDaily.tracks?.B_competitors], ['Track C · VIP외교', currentDaily.tracks?.C_vip_diplomacy]]
+      const lines = [`# KAI 수출기획팀 일일 동향 (${currentDaily.date})`, ''];
+      [['자사기종 · 수출 동향', currentDaily.tracks?.A_kai_direct], ['경쟁사 동향', currentDaily.tracks?.B_competitors], ['VIP · G2G 외교', currentDaily.tracks?.C_vip_diplomacy]]
         .forEach(([h, arr]) => {
           lines.push(`## ${h}`);
           (arr || []).filter(it => itemMatchesPlatform(it, state.dailyPlatform)).forEach(it => lines.push(`- [${it.country_name_ko}] ${it.title_ko || it.title} — ${it.kai_implication}`));
@@ -1556,7 +1504,7 @@ function resizeAllCharts() {
       const csv = '\uFEFF' + rows.map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(',')).join('\n');
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8;' }));
-      a.download = `K-Aero_Fleet_Filtered_${briefingsIndex.latest_date || 'latest'}.csv`;
+      a.download = `KAI_수출기획팀_기단현황_${briefingsIndex.latest_date || 'latest'}.csv`;
       a.click();
     });
 

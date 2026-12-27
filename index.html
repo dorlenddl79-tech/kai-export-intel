@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#1C2026" />
-  <title>K-Aero Market Desk — KAI 글로벌 수출기획 인텔리전스</title>
+  <title>KAI 수출기획팀 — 글로벌 시장 동향</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=6.8" />
+  <link rel="stylesheet" href="./style.css?v=7.0" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -18,8 +18,12 @@
   <header class="masthead">
     <div class="mh-top">
       <div class="brand">
-        <span class="brand-mark"></span>
-        <span class="brand-title">K-AERO MARKET DESK</span>
+        <svg class="kai-ci-svg" viewBox="0 0 88 28" aria-label="KAI">
+          <path d="M5 10.5 C16 2.2, 37 1.2, 54 6.2" fill="none" stroke="#2FA4CE" stroke-width="2.3" stroke-linecap="round"/>
+          <path d="M9 12.2 C19 6.0, 36 5.2, 49 8.2" fill="none" stroke="#7CCCE8" stroke-width="1.1" stroke-linecap="round" opacity="0.85"/>
+          <text x="6" y="24" font-family="Inter, Arial, sans-serif" font-weight="900" font-style="italic" font-size="21" letter-spacing="1.2" fill="#FFFFFF">KAI</text>
+        </svg>
+        <span class="brand-title">수출기획팀</span>
         <span class="brand-sub">FA-50 · KF-21 · KUH · LAH</span>
       </div>
       <div class="mh-right">
@@ -118,12 +122,12 @@
       </div>
     </section>
 
-    <!-- ==================== TAB 02: DAILY BRIEFING (STRICTLY SEPARATED SECTION CONTROLS!) ==================== -->
+    <!-- ==================== TAB 02: DAILY BRIEFING (CLEAN TERMINOLOGY + ACTIONABLE VISUALS) ==================== -->
     <section id="tab-daily" class="tab-view">
-      <!-- TOP COMMON BAR: Platform Filter ONLY (Applies to Both Upper Charts & Lower Daily Briefing) -->
+      <!-- TOP COMMON BAR: Platform Filter ONLY -->
       <div class="sub-toolbar">
         <div class="st-grp">
-          <span class="st-lbl">공통 기종 필터</span>
+          <span class="st-lbl">기종 선택</span>
           <div class="seg" id="dailyPlatformGroup">
             <button class="active" data-platform="ALL" type="button">전체</button>
             <button class="p-fa50" data-platform="FA-50" type="button">FA-50</button>
@@ -131,73 +135,59 @@
             <button class="p-kuh" data-platform="KUH" type="button">KUH</button>
             <button class="p-lah" data-platform="LAH" type="button">LAH</button>
           </div>
-          <span class="st-muted">상단 누적 분석 그래프와 하단 일일 브리핑·Word 보고서에 공통 적용</span>
+          <span class="st-muted">상단 요약 도식과 하단 일일 브리핑·Word 보고서에 공통 적용</span>
         </div>
       </div>
 
       <div class="daily-wrap">
-        <!-- SECTION A (UPPER): CUMULATIVE 3-TRACK ANALYTICS — OWNS PERIOD & CHART MODE CONTROLS -->
+        <!-- UPPER: ACTIONABLE MARKET SUMMARY (OWNED PERIOD FILTER) -->
         <div class="synth-bridge">
           <div class="sb-left">
             <div>
-              <div class="sb-title" id="synthTitle">누적 3트랙 통합 분석 (직접수요 · 경쟁기종 · VIP외교)</div>
-              <div class="sb-sub" id="synthSub">2024-01-01 ~ 현재 축적 아카이브 집계</div>
+              <div class="sb-title" id="synthTitle">수출시장 동향 요약</div>
+              <div class="sb-sub" id="synthSub">2024-01-01 ~ 현재 축적 기사 기준 타겟국 집중도 및 경쟁사 활동 현황</div>
             </div>
           </div>
           <div class="sb-right">
-            <div class="seg seg-dark" id="dailyPeriodGroup" title="상단 누적 KPI·그래프 전용 기간 필터">
+            <div class="seg seg-dark" id="dailyPeriodGroup" title="상단 요약 도식 전용 기간 선택">
               <button class="active" data-period="ALL" type="button">전체 (24.01~)</button>
               <button data-period="2026" type="button">2026년</button>
               <button data-period="2025" type="button">2025년</button>
               <button data-period="2024" type="button">2024년</button>
             </div>
-            <div class="seg seg-dark" id="dailyChartModeGroup">
-              <button class="active" data-cmode="compare" type="button">요약 비교</button>
-              <button data-cmode="timeline" type="button">36개월 월별 추이</button>
-            </div>
             <div class="mono sb-counts" id="synthCounts"></div>
           </div>
         </div>
 
-        <div class="kpi-ribbon" id="dailyKpiRibbon"></div>
-
-        <div class="synth-v2" id="dailyComparePane">
+        <div class="synth-v2">
           <div class="card-box">
             <div class="cb-head">
-              <h4>우리 4기종 수요 vs 경쟁기종 위협 대칭 비교</h4>
-              <span>호재(좌) · 위협(우)</span>
+              <h4>주요 타겟국별 이슈 집중도</h4>
+              <span>자사·수출 · 경쟁사 · VIP·외교 합산 (클릭 시 국가 이동)</span>
             </div>
-            <div id="dailyMirrorChart" class="chart-box-270"></div>
+            <div id="dailyCountryChart" class="chart-box-240"></div>
           </div>
           <div class="card-box">
             <div class="cb-head">
-              <h4>타겟국별 3트랙 종합 누적 랭킹</h4>
-              <span>직접 · 경쟁 · VIP 합산</span>
+              <h4>주요 경쟁사 기종별 동향</h4>
+              <span>선택 기간 내 언론 언급·수주 활동량</span>
             </div>
-            <div id="dailyCountryChart" class="chart-box-270"></div>
+            <div id="dailyCompChart" class="chart-box-240"></div>
           </div>
-        </div>
-
-        <div class="card-box" id="dailyTimelinePane" style="display:none">
-          <div class="cb-head">
-            <h4 id="dailyTimelineTitle">2024.01 ~ 2026.12 월별 3트랙 시그널 추이</h4>
-            <span>직접수요 · 경쟁기종 · VIP외교 월별 누적</span>
-          </div>
-          <div id="dailyMonthlyChart" class="chart-box-300"></div>
         </div>
 
         <div class="src-note" id="dailyChartSourceNote">※ 집계 출처: Defense News · Breaking Defense · Airforce Tech · Google News(EN/KR) RSS 수집 아카이브</div>
 
-        <!-- SECTION B (LOWER): DAILY / MONTHLY BRIEFING CARDS — OWNS DATE SELECTOR & WORD EXPORT -->
+        <!-- LOWER: DAILY / MONTHLY BRIEFING CARDS (OWNED DATE SELECTOR & WORD EXPORT) -->
         <div class="daily-sec-bar">
           <div class="st-grp">
-            <strong class="dsb-title">일일 · 월간 브리핑 상세</strong>
-            <select id="dailyMonthSelect" class="sel-inp" title="하단 브리핑 연·월 선택"></select>
-            <select id="dailyDateSelect" class="sel-inp" title="하단 브리핑 일자 선택"></select>
+            <strong class="dsb-title">일일 · 월간 브리핑</strong>
+            <select id="dailyMonthSelect" class="sel-inp" title="연·월 선택"></select>
+            <select id="dailyDateSelect" class="sel-inp" title="일자 선택"></select>
             <span id="dailyScanStat" class="st-muted"></span>
           </div>
           <div class="st-grp">
-            <button id="exportWordBtn" class="btn-outline btn-excel" type="button">Word 보고서 출력 (.doc)</button>
+            <button id="exportWordBtn" class="btn-outline btn-excel" type="button">Word 보고서 (.doc)</button>
             <button id="copyDailyMdBtn" class="btn-outline" type="button">텍스트 복사</button>
           </div>
         </div>
@@ -205,21 +195,21 @@
         <section class="grid-3" id="dailyTracksGrid">
           <div class="track-panel">
             <div class="th">
-              <h3><i class="th-dot" style="background:var(--c-fa50)"></i>Track A · 우리기종 &amp; 직접수요</h3>
+              <h3><i class="th-dot" style="background:var(--c-fa50)"></i>자사기종 · 수출 동향</h3>
               <span id="trackACount">0건</span>
             </div>
             <div id="trackAList" class="card-stack"></div>
           </div>
           <div class="track-panel">
             <div class="th">
-              <h3><i class="th-dot" style="background:var(--c-comp)"></i>Track B · 해외 경쟁기종 체급 매칭</h3>
+              <h3><i class="th-dot" style="background:var(--c-comp)"></i>경쟁사 동향</h3>
               <span id="trackBCount">0건</span>
             </div>
             <div id="trackBList" class="card-stack"></div>
           </div>
           <div class="track-panel">
             <div class="th">
-              <h3><i class="th-dot" style="background:var(--c-vip-d)"></i>Track C · VIP · G2G 외교</h3>
+              <h3><i class="th-dot" style="background:var(--c-vip-d)"></i>VIP · G2G 외교</h3>
               <span id="trackCCount">0건</span>
             </div>
             <div id="trackCList" class="card-stack"></div>
@@ -228,11 +218,11 @@
       </div>
     </section>
 
-    <!-- ==================== TAB 03: COUNTRY FLEET EXCEL-FILTER TABLE + KAI EXPORT TRACK RECORD ==================== -->
+    <!-- ==================== TAB 03: COUNTRY FLEET 1-ROW EXCEL-FILTER TABLE ==================== -->
     <section id="tab-countries" class="tab-view">
       <div class="sub-toolbar">
         <div class="st-grp">
-          <span class="st-lbl">빠른 뷰</span>
+          <span class="st-lbl">빠른 필터</span>
           <div class="seg" id="ctPresetGroup">
             <button class="active" data-preset="ALL" type="button">전체 44개국</button>
             <button data-preset="EXPORTED" type="button">KAI 기수출국 (9)</button>
@@ -242,9 +232,9 @@
           <span id="ctCountLabel" class="excel-stat-pill"></span>
         </div>
         <div class="st-grp">
-          <button id="openScoreGuideBtn" class="btn-outline" type="button">점수 산출 기준</button>
+          <button id="openScoreGuideBtn" class="btn-outline" type="button">점수 산출 공식</button>
           <button id="resetExcelFiltersBtn" class="btn-outline" type="button">필터 초기화</button>
-          <button id="exportCsvBtn" class="btn-outline btn-excel" type="button">필터 결과 엑셀(CSV)</button>
+          <button id="exportCsvBtn" class="btn-outline btn-excel" type="button">엑셀(CSV) 다운로드</button>
         </div>
       </div>
 
@@ -254,36 +244,36 @@
             <table class="master-tbl excel-tbl">
               <thead>
                 <tr class="th-sort-row">
-                  <th class="sortable" data-sort="name" style="min-width:132px">국가 / 대륙 <span class="sort-ind"></span></th>
-                  <th class="sortable" data-sort="stage" style="min-width:102px">사업 단계 <span class="sort-ind"></span></th>
-                  <th class="sortable" data-sort="exported" style="min-width:154px">KAI 기수출 실적 <span class="sort-ind"></span></th>
-                  <th class="sortable" data-sort="count" style="min-width:100px">총 노후기 <span class="sort-ind"></span></th>
-                  <th style="min-width:340px">보유 기종별 1:1 대수 · 기령 · 대체 KAI</th>
-                  <th class="sortable num" data-sort="budget" style="min-width:86px">국방비 <span class="sort-ind"></span></th>
-                  <th class="sortable center" data-sort="fa50" data-plat-hdr="FA-50" style="min-width:60px">FA-50 <span class="sort-ind"></span></th>
-                  <th class="sortable center" data-sort="kf21" data-plat-hdr="KF-21" style="min-width:60px">KF-21 <span class="sort-ind"></span></th>
-                  <th class="sortable center" data-sort="kuh" data-plat-hdr="KUH" style="min-width:60px">KUH <span class="sort-ind"></span></th>
-                  <th class="sortable center" data-sort="lah" data-plat-hdr="LAH" style="min-width:60px">LAH <span class="sort-ind"></span></th>
+                  <th class="sortable" data-sort="name" style="min-width:110px">국가 <span class="sort-ind"></span></th>
+                  <th class="sortable" data-sort="continent" style="min-width:96px">대륙 <span class="sort-ind"></span></th>
+                  <th class="sortable" data-sort="stage" style="min-width:98px">사업 단계 <span class="sort-ind"></span></th>
+                  <th class="sortable" data-sort="exported" style="min-width:146px">KAI 기수출 <span class="sort-ind"></span></th>
+                  <th class="sortable num" data-sort="count" style="min-width:78px">노후 대수 <span class="sort-ind"></span></th>
+                  <th class="sortable num" data-sort="age" style="min-width:78px">평균 기령 <span class="sort-ind"></span></th>
+                  <th style="min-width:330px">보유 기종별 1:1 내역 (대체 KAI)</th>
+                  <th class="sortable num" data-sort="budget" style="min-width:82px">국방비 <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="fa50" data-plat-hdr="FA-50" style="min-width:58px">FA-50 <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="kf21" data-plat-hdr="KF-21" style="min-width:58px">KF-21 <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="kuh" data-plat-hdr="KUH" style="min-width:58px">KUH <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="lah" data-plat-hdr="LAH" style="min-width:58px">LAH <span class="sort-ind"></span></th>
                 </tr>
                 <tr class="excel-filter-row">
+                  <th><input id="efCountry" class="ef-inp" type="search" placeholder="국가 검색" /></th>
                   <th>
-                    <div class="ef-stack">
-                      <input id="efCountry" class="ef-inp" type="search" placeholder="국가 검색..." />
-                      <select id="efContinent" class="ef-sel">
-                        <option value="ALL">전체 대륙</option>
-                        <option value="APAC">아시아·태평양</option>
-                        <option value="MENA">중동·북아프리카</option>
-                        <option value="Europe">유럽</option>
-                        <option value="Latin America">중남미</option>
-                        <option value="North America">북미</option>
-                        <option value="Africa">아프리카</option>
-                        <option value="Oceania">오세아니아</option>
-                      </select>
-                    </div>
+                    <select id="efContinent" class="ef-sel">
+                      <option value="ALL">전체</option>
+                      <option value="APAC">아시아·태평양</option>
+                      <option value="MENA">중동·북아프리카</option>
+                      <option value="Europe">유럽</option>
+                      <option value="Latin America">중남미</option>
+                      <option value="North America">북미</option>
+                      <option value="Africa">아프리카</option>
+                      <option value="Oceania">오세아니아</option>
+                    </select>
                   </th>
                   <th>
                     <select id="efStage" class="ef-sel">
-                      <option value="ALL">전체 단계</option>
+                      <option value="ALL">전체</option>
                       <option value="5">기존 운용국</option>
                       <option value="4">입찰·경쟁 중</option>
                       <option value="3">소요 제기·검토</option>
@@ -293,41 +283,41 @@
                   </th>
                   <th>
                     <select id="efExport" class="ef-sel">
-                      <option value="ALL">전체 (실적 무관)</option>
-                      <option value="YES">기수출국만 (9개국)</option>
-                      <option value="NO">미수출국만</option>
-                      <option value="FA-50">FA-50·T-50 수출</option>
-                      <option value="KT-1">KT-1 계열 수출</option>
-                      <option value="KUH">KUH 수리온 수출</option>
+                      <option value="ALL">전체</option>
+                      <option value="YES">기수출국(9)</option>
+                      <option value="NO">미수출국</option>
+                      <option value="FA-50">FA-50·T-50</option>
+                      <option value="KT-1">KT-1 계열</option>
+                      <option value="KUH">KUH 수리온</option>
                     </select>
                   </th>
                   <th>
-                    <div class="ef-stack">
-                      <select id="efMinCount" class="ef-sel">
-                        <option value="0">전체 대수</option>
-                        <option value="30">30대 이상</option>
-                        <option value="50">50대 이상</option>
-                        <option value="100">100대 이상</option>
-                        <option value="200">200대 이상</option>
-                      </select>
-                      <select id="efMinAge" class="ef-sel">
-                        <option value="0">전체 기령</option>
-                        <option value="30">30년 이상</option>
-                        <option value="35">35년 이상</option>
-                        <option value="40">40년 이상</option>
-                      </select>
-                    </div>
+                    <select id="efMinCount" class="ef-sel">
+                      <option value="0">전체</option>
+                      <option value="30">30대+</option>
+                      <option value="50">50대+</option>
+                      <option value="100">100대+</option>
+                      <option value="200">200대+</option>
+                    </select>
+                  </th>
+                  <th>
+                    <select id="efMinAge" class="ef-sel">
+                      <option value="0">전체</option>
+                      <option value="30">30년+</option>
+                      <option value="35">35년+</option>
+                      <option value="40">40년+</option>
+                    </select>
                   </th>
                   <th>
                     <div class="ef-inline">
-                      <select id="efKaiPlat" class="ef-sel" style="width:110px;flex-shrink:0">
+                      <select id="efKaiPlat" class="ef-sel" style="width:94px;flex-shrink:0">
                         <option value="ALL">대체 전체</option>
                         <option value="FA-50">FA-50</option>
                         <option value="KF-21">KF-21</option>
                         <option value="KUH">KUH</option>
                         <option value="LAH">LAH</option>
                       </select>
-                      <input id="efModel" class="ef-inp" type="search" placeholder="보유기종 검색 (예: F-5, Hawk, Tornado, Mi-17)..." />
+                      <input id="efModel" class="ef-inp" type="search" placeholder="기종 검색 (F-5, Hawk, Tornado...)" />
                     </div>
                   </th>
                   <th>
@@ -413,6 +403,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=6.8"></script>
+  <script src="./app.js?v=7.0"></script>
 </body>
 </html>
