@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:10:13.818Z",
+  "updated_at": "2026-12-27T03:22:28.367Z",
   "continents": [
     {
       "continent": "North America",
@@ -7,7 +7,7 @@
       "legacy_aircraft": 500,
       "total_budget_b": 991.9,
       "signals": 1,
-      "avg_opp": 65
+      "avg_opp": 64
     },
     {
       "continent": "APAC",
@@ -15,7 +15,7 @@
       "legacy_aircraft": 851,
       "total_budget_b": 138.7,
       "signals": 3,
-      "avg_opp": 57
+      "avg_opp": 56
     },
     {
       "continent": "Latin America",
@@ -23,7 +23,7 @@
       "legacy_aircraft": 512,
       "total_budget_b": 66.7,
       "signals": 4,
-      "avg_opp": 56
+      "avg_opp": 55
     },
     {
       "continent": "MENA",
@@ -31,7 +31,7 @@
       "legacy_aircraft": 1085,
       "total_budget_b": 154,
       "signals": 5,
-      "avg_opp": 53
+      "avg_opp": 52
     },
     {
       "continent": "Europe",
@@ -129,18 +129,18 @@
       ],
       "items": [
         {
-          "title": "Brazil orders 16 additional Gripen E fighters from Saab",
+          "title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문",
           "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
           "country": "브라질",
           "date": "2026-12-27",
-          "implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요"
+          "implication": "경쟁 기종 그리펜의 시장 점유율 확대에 따른 FA-50/KF-21 입지 위축 우려"
         },
         {
-          "title": "Czech Republic Buys $61M in IRIS-T Missiles to Replace Gripen Sidewinders",
+          "title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
           "country": "체코",
           "date": "2026-12-27",
-          "implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요"
+          "implication": "그리펜 무장 체계 강화 위협 대응 위해 FA-50 무장 국산화 및 통합 시급"
         }
       ]
     },
@@ -157,18 +157,18 @@
       ],
       "items": [
         {
-          "title": "Singapore’s first F-35B fighter jet rolled out at Lockheed Martin plant",
+          "title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속",
           "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
           "country": "미국",
           "date": "2026-12-27",
-          "implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검"
+          "implication": "하이급 시장 F-35 독주 체제 강화, KF-21의 가성비 및 틈새 전략 중요성 증대"
         },
         {
-          "title": "Saudi Arabia Clears Last Hurdle Before Lockheed F-35 Contract Talks: Report",
+          "title": "사우디, F-35 도입 협상 최종 관문 통과 임박",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pa1pIVmxXNUFQNlktdHpILWlYcHd0NG1sdThqS00zcXZhTDNrWU1oMkNQUUoyODZhbzd4Z3RyWFY5OTRJaW1TR3JKOUlvNWZRMU45Ukk3amZYbXlfSk9LWGlsNUZGV21lcGh5d3p4NlFoamU1LVduaQ?oc=5",
           "country": "사우디아라비아",
           "date": "2026-12-27",
-          "implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검"
+          "implication": "미-사우디 안보 협력 복원에 따른 KF-21 공동개발 및 수출 변수 관리 필요"
         }
       ]
     },
@@ -181,11 +181,11 @@
       ],
       "items": [
         {
-          "title": "Airbus Offers Eurofighter Typhoon to Replace Portugal’s Aging F-16 Fleet",
+          "title": "에어버스, 포르투갈 F-16 대체기로 유로파이터 제안",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1hCTEZGTXRhVGxTVnc4QUtac1RQcGpIaEZKRXBJenJwb3dieXd4Ykt1ZU5uWkJRTFEtSy01V2trY2JqVnRYUHRYT04xYWxOSVU2akx3MkRHdHdpenNNQ2xYWjFDd1dJdERPbzRWQktEOVJxQkMwc0NZZEVOYXRxbHMwMlBaMFZ1NnRnRFc5d2x1X21hNnFfR0JvZGFkQloyTHQzWW1Lc1Q0QjJiYk1V?oc=5",
           "country": "글로벌",
           "date": "2026-12-27",
-          "implication": "Eurofighter 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요"
+          "implication": "유럽 내 유로파이터 마케팅 강화에 따른 FA-50 가격 경쟁력 소구 필요"
         }
       ]
     }
@@ -207,7 +207,7 @@
       "budget_usd_b": 83.18,
       "budget_5y_cagr": 5.2,
       "expected_window": "2026-2032",
-      "opportunity_score": 100,
+      "opportunity_score": 97,
       "vip_count": 2
     },
     {
@@ -226,7 +226,7 @@
       "budget_usd_b": 2.6,
       "budget_5y_cagr": -0.4,
       "expected_window": "2026-2029",
-      "opportunity_score": 86,
+      "opportunity_score": 89,
       "vip_count": 2
     },
     {
@@ -242,7 +242,7 @@
       "budget_usd_b": 954.39,
       "budget_5y_cagr": 4.2,
       "expected_window": "2026-2031",
-      "opportunity_score": 80,
+      "opportunity_score": 78,
       "vip_count": 0
     },
     {
@@ -265,22 +265,6 @@
       "vip_count": 0
     },
     {
-      "iso3": "ESP",
-      "name_ko": "스페인",
-      "continent": "Europe",
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50"
-      ],
-      "total_legacy_count": 19,
-      "avg_fleet_age": 54,
-      "budget_usd_b": 40.21,
-      "budget_5y_cagr": 18.2,
-      "expected_window": "2026-2029",
-      "opportunity_score": 66,
-      "vip_count": 0
-    },
-    {
       "iso3": "PHL",
       "name_ko": "필리핀",
       "continent": "APAC",
@@ -296,7 +280,23 @@
       "budget_usd_b": 6.38,
       "budget_5y_cagr": 6.3,
       "expected_window": "2026-2029",
-      "opportunity_score": 65,
+      "opportunity_score": 67,
+      "vip_count": 0
+    },
+    {
+      "iso3": "ESP",
+      "name_ko": "스페인",
+      "continent": "Europe",
+      "kai_status": "유력잠재국",
+      "target_platforms": [
+        "FA-50"
+      ],
+      "total_legacy_count": 19,
+      "avg_fleet_age": 54,
+      "budget_usd_b": 40.21,
+      "budget_5y_cagr": 18.2,
+      "expected_window": "2026-2029",
+      "opportunity_score": 66,
       "vip_count": 0
     },
     {
@@ -315,7 +315,7 @@
       "budget_usd_b": 23.5,
       "budget_5y_cagr": 3.8,
       "expected_window": "2026-2031",
-      "opportunity_score": 64,
+      "opportunity_score": 63,
       "vip_count": 1
     },
     {
@@ -446,20 +446,20 @@
       "vip_count": 0
     },
     {
-      "iso3": "BRA",
-      "name_ko": "브라질",
-      "continent": "Latin America",
-      "kai_status": "전략모니터링",
+      "iso3": "BGR",
+      "name_ko": "불가리아",
+      "continent": "Europe",
+      "kai_status": "유력잠재국",
       "target_platforms": [
         "FA-50",
-        "LAH"
+        "KUH"
       ],
-      "total_legacy_count": 58,
-      "avg_fleet_age": 38,
-      "budget_usd_b": 23.95,
-      "budget_5y_cagr": 4.1,
-      "expected_window": "2028-2033",
-      "opportunity_score": 59,
+      "total_legacy_count": 38,
+      "avg_fleet_age": 38.7,
+      "budget_usd_b": 2.59,
+      "budget_5y_cagr": 18.3,
+      "expected_window": "2026-2030",
+      "opportunity_score": 57,
       "vip_count": 0
     }
   ]

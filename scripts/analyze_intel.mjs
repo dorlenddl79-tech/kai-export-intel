@@ -26,9 +26,9 @@ async function enrichWithGemini(items, baselineByIso) {
 
   const candidateModels = [
     process.env.GEMINI_MODEL,
-    'gemini-2.5-flash',
-    'gemini-2.0-flash',
-    'gemini-2.5-flash-lite'
+    'gemini-3-flash-preview',
+    'gemini-3.1-flash-lite',
+    'gemini-3.1-flash-lite-preview'
   ].filter(Boolean);
   const models = [...new Set(candidateModels)];
 
@@ -67,10 +67,13 @@ async function enrichWithGemini(items, baselineByIso) {
 ${JSON.stringify(compactInput)}`;
 
   for (const model of models) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), 45000);
     try {
-      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+      const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${encodeURIComponent(apiKey)}`;
       const res = await fetch(url, {
         method: 'POST',
+        signal: controller.signal,
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           contents: [{ parts: [{ text: prompt }] }],
@@ -99,7 +102,7 @@ ${JSON.stringify(compactInput)}`;
           title_ko: ai.title_ko || it.title,
           summary_ko: ai.summary_ko || it.summary_ko,
           kai_implication: ai.kai_implication || it.kai_implication,
-          fleet_bridge: ai.fleet_bridge || it.fleet_bridge,
+          fleet_bridge: ai.fleet_bridge !== undefined ? ai.fleet_bridge : it.fleet_bridge,
           impact_score: Number(ai.impact_score) >= 1 && Number(ai.impact_score) <= 5 ? Number(ai.impact_score) : it.impact_score
         };
       });
@@ -107,6 +110,8 @@ ${JSON.stringify(compactInput)}`;
       return { mode: `gemini:${model}`, reason: 'ok', items: merged };
     } catch (err) {
       console.log(`[Gemini] Model ${model} failed: ${err.message}`);
+    } finally {
+      clearTimeout(timer);
     }
   }
 
