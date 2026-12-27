@@ -1,0 +1,679 @@
+{
+  "updated_at": "2026-12-27T02:50:14.460Z",
+  "snapshots": [
+    {
+      "label": "기준 베이스라인 (노후기단)",
+      "date": "BASELINE",
+      "values": {
+        "SAU": {
+          "opportunity": 75,
+          "aging": 89,
+          "news_heat": 0,
+          "budget_growth": 21
+        },
+        "USA": {
+          "opportunity": 75,
+          "aging": 99,
+          "news_heat": 0,
+          "budget_growth": 17
+        },
+        "POL": {
+          "opportunity": 81,
+          "aging": 83,
+          "news_heat": 0,
+          "budget_growth": 111
+        },
+        "PER": {
+          "opportunity": 67,
+          "aging": 86,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
+        "IDN": {
+          "opportunity": 60,
+          "aging": 78,
+          "news_heat": 0,
+          "budget_growth": 40
+        },
+        "EGY": {
+          "opportunity": 61,
+          "aging": 86,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
+        "ESP": {
+          "opportunity": 66,
+          "aging": 83,
+          "news_heat": 0,
+          "budget_growth": 73
+        },
+        "PHL": {
+          "opportunity": 51,
+          "aging": 70,
+          "news_heat": 0,
+          "budget_growth": 25
+        },
+        "ARE": {
+          "opportunity": 59,
+          "aging": 62,
+          "news_heat": 0,
+          "budget_growth": 15
+        },
+        "MAR": {
+          "opportunity": 61,
+          "aging": 98,
+          "news_heat": 0,
+          "budget_growth": 22
+        },
+        "COL": {
+          "opportunity": 61,
+          "aging": 89,
+          "news_heat": 0,
+          "budget_growth": 35
+        },
+        "ROU": {
+          "opportunity": 61,
+          "aging": 87,
+          "news_heat": 0,
+          "budget_growth": 56
+        },
+        "THA": {
+          "opportunity": 60,
+          "aging": 93,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
+        "IND": {
+          "opportunity": 60,
+          "aging": 91,
+          "news_heat": 0,
+          "budget_growth": 19
+        },
+        "VNM": {
+          "opportunity": 59,
+          "aging": 89,
+          "news_heat": 0,
+          "budget_growth": 32
+        },
+        "BRA": {
+          "opportunity": 50,
+          "aging": 82,
+          "news_heat": 0,
+          "budget_growth": 16
+        },
+        "BGR": {
+          "opportunity": 57,
+          "aging": 81,
+          "news_heat": 0,
+          "budget_growth": 73
+        },
+        "MEX": {
+          "opportunity": 56,
+          "aging": 76,
+          "news_heat": 0,
+          "budget_growth": 44
+        },
+        "GRC": {
+          "opportunity": 56,
+          "aging": 97,
+          "news_heat": 0,
+          "budget_growth": 31
+        },
+        "FIN": {
+          "opportunity": 55,
+          "aging": 86,
+          "news_heat": 0,
+          "budget_growth": 63
+        },
+        "KEN": {
+          "opportunity": 54,
+          "aging": 91,
+          "news_heat": 0,
+          "budget_growth": 23
+        },
+        "SVK": {
+          "opportunity": 52,
+          "aging": 78,
+          "news_heat": 0,
+          "budget_growth": 38
+        },
+        "MYS": {
+          "opportunity": 50,
+          "aging": 63,
+          "news_heat": 0,
+          "budget_growth": 32
+        },
+        "CAN": {
+          "opportunity": 50,
+          "aging": 69,
+          "news_heat": 0,
+          "budget_growth": 39
+        },
+        "KWT": {
+          "opportunity": 46,
+          "aging": 80,
+          "news_heat": 0,
+          "budget_growth": 12
+        },
+        "CHL": {
+          "opportunity": 46,
+          "aging": 85,
+          "news_heat": 0,
+          "budget_growth": 1
+        },
+        "AUS": {
+          "opportunity": 46,
+          "aging": 50,
+          "news_heat": 0,
+          "budget_growth": 21
+        },
+        "JOR": {
+          "opportunity": 44,
+          "aging": 81,
+          "news_heat": 0,
+          "budget_growth": 18
+        },
+        "QAT": {
+          "opportunity": 43,
+          "aging": 41,
+          "news_heat": 0,
+          "budget_growth": 132
+        },
+        "ECU": {
+          "opportunity": 43,
+          "aging": 79,
+          "news_heat": 0,
+          "budget_growth": 12
+        },
+        "CZE": {
+          "opportunity": 34,
+          "aging": 37,
+          "news_heat": 0,
+          "budget_growth": 68
+        },
+        "BGD": {
+          "opportunity": 34,
+          "aging": 60,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
+        "NGA": {
+          "opportunity": 40,
+          "aging": 63,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
+        "ARG": {
+          "opportunity": 39,
+          "aging": 63,
+          "news_heat": 0,
+          "budget_growth": 26
+        },
+        "IRQ": {
+          "opportunity": 38,
+          "aging": 38,
+          "news_heat": 0,
+          "budget_growth": 10
+        },
+        "BWA": {
+          "opportunity": 38,
+          "aging": 72,
+          "news_heat": 0,
+          "budget_growth": 17
+        },
+        "TUR": {
+          "opportunity": 27,
+          "aging": 15,
+          "news_heat": 0,
+          "budget_growth": 55
+        },
+        "ZAF": {
+          "opportunity": 37,
+          "aging": 68,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
+        "HRV": {
+          "opportunity": 35,
+          "aging": 45,
+          "news_heat": 0,
+          "budget_growth": 66
+        },
+        "HUN": {
+          "opportunity": 30,
+          "aging": 32,
+          "news_heat": 0,
+          "budget_growth": 50
+        },
+        "SEN": {
+          "opportunity": 30,
+          "aging": 22,
+          "news_heat": 0,
+          "budget_growth": 42
+        },
+        "OMN": {
+          "opportunity": 28,
+          "aging": 41,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
+        "NZL": {
+          "opportunity": 27,
+          "aging": 43,
+          "news_heat": 0,
+          "budget_growth": 1
+        }
+      }
+    },
+    {
+      "label": "2026-12-27",
+      "date": "2026-12-27",
+      "values": {
+        "SAU": {
+          "opportunity": 100,
+          "aging": 89,
+          "news_heat": 100,
+          "budget_growth": 21
+        },
+        "USA": {
+          "opportunity": 100,
+          "aging": 99,
+          "news_heat": 100,
+          "budget_growth": 17
+        },
+        "POL": {
+          "opportunity": 86,
+          "aging": 83,
+          "news_heat": 42,
+          "budget_growth": 111
+        },
+        "PER": {
+          "opportunity": 86,
+          "aging": 86,
+          "news_heat": 100,
+          "budget_growth": 0
+        },
+        "IDN": {
+          "opportunity": 67,
+          "aging": 78,
+          "news_heat": 56,
+          "budget_growth": 40
+        },
+        "EGY": {
+          "opportunity": 66,
+          "aging": 86,
+          "news_heat": 42,
+          "budget_growth": 0
+        },
+        "ESP": {
+          "opportunity": 66,
+          "aging": 83,
+          "news_heat": 0,
+          "budget_growth": 73
+        },
+        "PHL": {
+          "opportunity": 65,
+          "aging": 70,
+          "news_heat": 100,
+          "budget_growth": 25
+        },
+        "ARE": {
+          "opportunity": 64,
+          "aging": 62,
+          "news_heat": 42,
+          "budget_growth": 15
+        },
+        "MAR": {
+          "opportunity": 61,
+          "aging": 98,
+          "news_heat": 0,
+          "budget_growth": 22
+        },
+        "COL": {
+          "opportunity": 61,
+          "aging": 89,
+          "news_heat": 0,
+          "budget_growth": 35
+        },
+        "ROU": {
+          "opportunity": 61,
+          "aging": 87,
+          "news_heat": 0,
+          "budget_growth": 56
+        },
+        "THA": {
+          "opportunity": 60,
+          "aging": 93,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
+        "IND": {
+          "opportunity": 60,
+          "aging": 91,
+          "news_heat": 0,
+          "budget_growth": 19
+        },
+        "VNM": {
+          "opportunity": 59,
+          "aging": 89,
+          "news_heat": 0,
+          "budget_growth": 32
+        },
+        "BRA": {
+          "opportunity": 59,
+          "aging": 82,
+          "news_heat": 70,
+          "budget_growth": 16
+        },
+        "BGR": {
+          "opportunity": 57,
+          "aging": 81,
+          "news_heat": 0,
+          "budget_growth": 73
+        },
+        "MEX": {
+          "opportunity": 56,
+          "aging": 76,
+          "news_heat": 0,
+          "budget_growth": 44
+        },
+        "GRC": {
+          "opportunity": 56,
+          "aging": 97,
+          "news_heat": 0,
+          "budget_growth": 31
+        },
+        "FIN": {
+          "opportunity": 55,
+          "aging": 86,
+          "news_heat": 0,
+          "budget_growth": 63
+        },
+        "KEN": {
+          "opportunity": 54,
+          "aging": 91,
+          "news_heat": 0,
+          "budget_growth": 23
+        },
+        "SVK": {
+          "opportunity": 52,
+          "aging": 78,
+          "news_heat": 0,
+          "budget_growth": 38
+        },
+        "MYS": {
+          "opportunity": 50,
+          "aging": 63,
+          "news_heat": 0,
+          "budget_growth": 32
+        },
+        "CAN": {
+          "opportunity": 50,
+          "aging": 69,
+          "news_heat": 0,
+          "budget_growth": 39
+        },
+        "KWT": {
+          "opportunity": 46,
+          "aging": 80,
+          "news_heat": 0,
+          "budget_growth": 12
+        },
+        "CHL": {
+          "opportunity": 46,
+          "aging": 85,
+          "news_heat": 0,
+          "budget_growth": 1
+        },
+        "AUS": {
+          "opportunity": 46,
+          "aging": 50,
+          "news_heat": 0,
+          "budget_growth": 21
+        },
+        "JOR": {
+          "opportunity": 44,
+          "aging": 81,
+          "news_heat": 0,
+          "budget_growth": 18
+        },
+        "QAT": {
+          "opportunity": 43,
+          "aging": 41,
+          "news_heat": 0,
+          "budget_growth": 132
+        },
+        "ECU": {
+          "opportunity": 43,
+          "aging": 79,
+          "news_heat": 0,
+          "budget_growth": 12
+        },
+        "CZE": {
+          "opportunity": 41,
+          "aging": 37,
+          "news_heat": 56,
+          "budget_growth": 68
+        },
+        "BGD": {
+          "opportunity": 41,
+          "aging": 60,
+          "news_heat": 56,
+          "budget_growth": 0
+        },
+        "NGA": {
+          "opportunity": 40,
+          "aging": 63,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
+        "ARG": {
+          "opportunity": 39,
+          "aging": 63,
+          "news_heat": 0,
+          "budget_growth": 26
+        },
+        "IRQ": {
+          "opportunity": 38,
+          "aging": 38,
+          "news_heat": 0,
+          "budget_growth": 10
+        },
+        "BWA": {
+          "opportunity": 38,
+          "aging": 72,
+          "news_heat": 0,
+          "budget_growth": 17
+        },
+        "TUR": {
+          "opportunity": 38,
+          "aging": 15,
+          "news_heat": 84,
+          "budget_growth": 55
+        },
+        "ZAF": {
+          "opportunity": 37,
+          "aging": 68,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
+        "HRV": {
+          "opportunity": 35,
+          "aging": 45,
+          "news_heat": 0,
+          "budget_growth": 66
+        },
+        "HUN": {
+          "opportunity": 30,
+          "aging": 32,
+          "news_heat": 0,
+          "budget_growth": 50
+        },
+        "SEN": {
+          "opportunity": 30,
+          "aging": 22,
+          "news_heat": 0,
+          "budget_growth": 42
+        },
+        "OMN": {
+          "opportunity": 28,
+          "aging": 41,
+          "news_heat": 0,
+          "budget_growth": 0
+        },
+        "NZL": {
+          "opportunity": 27,
+          "aging": 43,
+          "news_heat": 0,
+          "budget_growth": 1
+        }
+      }
+    }
+  ],
+  "vip_pins": [
+    {
+      "iso3": "SAU",
+      "name": "사우디아라비아",
+      "continent": "MENA",
+      "coords": [
+        45.08,
+        23.89
+      ],
+      "vip_count": 2,
+      "kr_vip": 2,
+      "latest_title": "사우디 국방장관, 중국서 국왕 친서 전달·항행의 자유 협력 확인 - 글로벌이코노믹"
+    },
+    {
+      "iso3": "USA",
+      "name": "미국",
+      "continent": "North America",
+      "coords": [
+        -98.58,
+        39.83
+      ],
+      "vip_count": 1,
+      "kr_vip": 1,
+      "latest_title": "한미 국방장관, 15일 미국서 회담…전작권 전환 해법 논의 주목(종합) - 연합뉴스"
+    },
+    {
+      "iso3": "POL",
+      "name": "폴란드",
+      "continent": "Europe",
+      "coords": [
+        19.14,
+        51.92
+      ],
+      "vip_count": 1,
+      "kr_vip": 1,
+      "latest_title": "이 대통령, 伊·폴란드 정상과 약식회담…\"협력 확대\" - 연합뉴스"
+    },
+    {
+      "iso3": "PER",
+      "name": "페루",
+      "continent": "Latin America",
+      "coords": [
+        -75.02,
+        -9.19
+      ],
+      "vip_count": 2,
+      "kr_vip": 2,
+      "latest_title": "이 대통령, 미·페루 순방 마치고 귀국……공항엔 한준호 대신 행안차관 참석 - 연합뉴스TV"
+    },
+    {
+      "iso3": "EGY",
+      "name": "이집트",
+      "continent": "MENA",
+      "coords": [
+        30.8,
+        26.82
+      ],
+      "vip_count": 1,
+      "kr_vip": 1,
+      "latest_title": "李 대통령 \"한-이집트 CEPA 협상 시작…국방·방산 협력 강화\"(종합) - 더팩트"
+    },
+    {
+      "iso3": "ARE",
+      "name": "아랍에미리트(UAE)",
+      "continent": "MENA",
+      "coords": [
+        53.85,
+        23.42
+      ],
+      "vip_count": 1,
+      "kr_vip": 1,
+      "latest_title": "(뉴스 번역) 이스라엘 총리, UAE 대통령과 통화...\"양국 관계 심화할 것\"-Xinhua - 신화망"
+    }
+  ],
+  "competitor_pins": [
+    {
+      "iso3": "SAU",
+      "name": "사우디아라비아",
+      "continent": "MENA",
+      "coords": [
+        45.08,
+        23.89
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "F-35A"
+      ],
+      "latest_title": "Saudi Arabia Clears Last Hurdle Before Lockheed F-35 Contract Talks: Report - The Defense Post"
+    },
+    {
+      "iso3": "USA",
+      "name": "미국",
+      "continent": "North America",
+      "coords": [
+        -98.58,
+        39.83
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "F-35A"
+      ],
+      "latest_title": "Singapore’s first F-35B fighter jet rolled out at Lockheed Martin plant"
+    },
+    {
+      "iso3": "BRA",
+      "name": "브라질",
+      "continent": "Latin America",
+      "coords": [
+        -51.93,
+        -14.24
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "Gripen"
+      ],
+      "latest_title": "Brazil orders 16 additional Gripen E fighters from Saab"
+    },
+    {
+      "iso3": "CZE",
+      "name": "체코",
+      "continent": "Europe",
+      "coords": [
+        15.47,
+        49.82
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "Gripen"
+      ],
+      "latest_title": "Czech Republic Buys $61M in IRIS-T Missiles to Replace Gripen Sidewinders - The Defense Post"
+    },
+    {
+      "iso3": "TUR",
+      "name": "튀르키예",
+      "continent": "Europe",
+      "coords": [
+        35.24,
+        38.96
+      ],
+      "comp_count": 2,
+      "competitors": [
+        "KAAN"
+      ],
+      "latest_title": "President Erdogan hails Türkiye's KAAN fighter jet as it takes to skies - TRT World"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+name: Daily KAI Export Intelligence Update
+
+on:
+  schedule:
+    # GitHub Actions 무료 cron 혼잡 회피 + 2중 안전망 (06:17 KST 1차 / 07:43 KST 2차)
+    - cron: '17 21 * * *'
+    - cron: '43 22 * * *'
+  workflow_dispatch:
+    inputs:
+      force:
+        description: '당일 브리핑 강제 재생성 여부'
+        required: false
+        default: 'true'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+      sync_budget:
+        description: 'World Bank 국방예산 동시 동기화 여부'
+        required: false
+        default: 'false'
+        type: choice
+        options:
+          - 'false'
+          - 'true'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-kai-export-intel
+  cancel-in-progress: false
+
+jobs:
+  update-intel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Run daily OSINT collection, AI analysis & map aggregation
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-2.5-flash' }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
+        run: |
+          ARGS=""
+          if [ "${{ github.event.inputs.force }}" = "true" ]; then
+            ARGS="$ARGS --force"
+          fi
+          if [ "${{ github.event.inputs.sync_budget }}" = "true" ]; then
+            ARGS="$ARGS --sync-budget"
+          fi
+          node scripts/run_daily.mjs $ARGS
+
+      - name: Commit and push updated intelligence JSONs
+        id: push_step
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "chore(intel): update daily export intelligence ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push origin HEAD:main
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Send optional morning notification (Telegram / Slack / Discord)
+        if: steps.push_step.outputs.changed == 'true'
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          PAGES_URL: ${{ vars.PAGES_URL || 'https://dorlenddl79-tech.github.io/kai-export-intel/' }}
+        run: node scripts/notify_channels.mjs

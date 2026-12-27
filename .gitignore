@@ -1,0 +1,6 @@
+node_modules/
+data/_raw_fetched.json
+K-Aero_Market_Desk_Preview.html
+.env
+.DS_Store
+Thumbs.db

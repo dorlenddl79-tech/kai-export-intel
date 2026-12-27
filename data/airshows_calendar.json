@@ -1,0 +1,127 @@
+{
+  "meta": {
+    "description": "글로벌 주요 방산 전시회 · 에어쇼 캘린더 (VIP 집결 및 수출기획 이벤트)"
+  },
+  "events": [
+    {
+      "id": "idex-2027",
+      "name": "IDEX & NAVDEX 2027",
+      "location": "아부다비, UAE",
+      "iso3": "ARE",
+      "continent": "MENA",
+      "start_date": "2027-02-22",
+      "end_date": "2027-02-26",
+      "tier": "S",
+      "focus_platforms": ["KF-21", "KUH", "LAH", "FA-50"],
+      "vip_opportunity": "중동·아프리카 국방장관·공군참모총장 대규모 집결 — 사우디·UAE·이집트·이라크 G2G 면담 골든타임"
+    },
+    {
+      "id": "avalon-2027",
+      "name": "Avalon Australian International Airshow 2027",
+      "location": "질롱, 호주",
+      "iso3": "AUS",
+      "continent": "Oceania",
+      "start_date": "2027-03-23",
+      "end_date": "2027-03-28",
+      "tier": "A",
+      "focus_platforms": ["FA-50", "KF-21", "KUH"],
+      "vip_opportunity": "호주 공군 LIFT(Hawk 대체) 및 인도-태평양 공군지휘관 네트워킹"
+    },
+    {
+      "id": "sitdef-2027",
+      "name": "SITDEF Peru 2027",
+      "location": "리마, 페루",
+      "iso3": "PER",
+      "continent": "Latin America",
+      "start_date": "2027-04-22",
+      "end_date": "2027-04-25",
+      "tier": "S",
+      "focus_platforms": ["FA-50", "KF-21", "KUH"],
+      "vip_opportunity": "페루 차기전투기·FA-50 부품 공동생산 및 중남미(콜롬비아·에콰도르) VIP 접점"
+    },
+    {
+      "id": "lima-2027",
+      "name": "LIMA 2027 (Langkawi Maritime & Aerospace)",
+      "location": "랑카위, 말레이시아",
+      "iso3": "MYS",
+      "continent": "APAC",
+      "start_date": "2027-05-18",
+      "end_date": "2027-05-22",
+      "tier": "S",
+      "focus_platforms": ["FA-50", "KF-21", "KUH"],
+      "vip_opportunity": "말레이시아 FA-50M 2차 18대 물량 및 ASEAN(필리핀·태국·인니·베트남) 공군 VIP 집결"
+    },
+    {
+      "id": "paris-2027",
+      "name": "Paris Air Show 2027 (Le Bourget)",
+      "location": "파리, 프랑스",
+      "iso3": "FRA",
+      "continent": "Europe",
+      "start_date": "2027-06-21",
+      "end_date": "2027-06-27",
+      "tier": "S",
+      "focus_platforms": ["KF-21", "FA-50", "KUH", "LAH"],
+      "vip_opportunity": "세계 최대 에어쇼 — 유럽·중동·중남미 정상급 및 전 세계 경쟁사 신기종 공개 대응"
+    },
+    {
+      "id": "mspo-2027",
+      "name": "MSPO 2027 (International Defence Industry Exhibition)",
+      "location": "키엘체, 폴란드",
+      "iso3": "POL",
+      "continent": "Europe",
+      "start_date": "2027-09-07",
+      "end_date": "2027-09-10",
+      "tier": "S",
+      "focus_platforms": ["FA-50", "KF-21", "KUH", "LAH"],
+      "vip_opportunity": "폴란드 후속사업 + 슬로바키아·루마니아·불가리아 동유럽 NATO 벨트 총력전"
+    },
+    {
+      "id": "adex-2027",
+      "name": "Seoul ADEX 2027",
+      "location": "성남/고양, 대한민국",
+      "iso3": "KOR",
+      "continent": "APAC",
+      "start_date": "2027-10-19",
+      "end_date": "2027-10-24",
+      "tier": "S",
+      "focus_platforms": ["KF-21", "FA-50", "KUH", "LAH"],
+      "vip_opportunity": "해외 VIP 대규모 방한 초청 — KF-21·LAH 시범비행 및 정상·장관급 G2G 체결 메인 무대"
+    },
+    {
+      "id": "dubai-2027",
+      "name": "Dubai Airshow 2027",
+      "location": "두바이, UAE",
+      "iso3": "ARE",
+      "continent": "MENA",
+      "start_date": "2027-11-15",
+      "end_date": "2027-11-19",
+      "tier": "S",
+      "focus_platforms": ["KF-21", "FA-50", "KUH", "LAH"],
+      "vip_opportunity": "GCC(사우디·UAE·카타르·쿠웨이트) + 이집트·모로코·아프리카 공군 수뇌부 핵심 무대"
+    },
+    {
+      "id": "expodefensa-2027",
+      "name": "Expodefensa 2027",
+      "location": "보고타, 콜롬비아",
+      "iso3": "COL",
+      "continent": "Latin America",
+      "start_date": "2027-12-01",
+      "end_date": "2027-12-03",
+      "tier": "A",
+      "focus_platforms": ["FA-50", "KF-21", "KUH"],
+      "vip_opportunity": "콜롬비아·멕시코·페루·에콰도르 중남미 안보·항공기 조달 담당자 집결"
+    },
+    {
+      "id": "singapore-2028",
+      "name": "Singapore Airshow 2028",
+      "location": "싱가포르",
+      "iso3": "SGP",
+      "continent": "APAC",
+      "start_date": "2028-02-15",
+      "end_date": "2028-02-20",
+      "tier": "S",
+      "focus_platforms": ["FA-50", "KF-21", "KUH", "LAH"],
+      "vip_opportunity": "아태 최대 에어쇼 — 동남아·오세아니아 공군 사령관 집중 네트워킹"
+    }
+  ]
+}

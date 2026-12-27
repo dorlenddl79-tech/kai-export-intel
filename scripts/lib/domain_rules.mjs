@@ -1,0 +1,272 @@
+// KAI Export Planning Domain Intelligence Rules (100% Free OSINT)
+// Covers: 46+ Target Countries (EN+KO), KAI 4 Platforms (FA-50, KF-21, KUH, LAH),
+// Legacy Fleet Triggers, Global Competitors, Korean & Foreign VIP Diplomacy, Defense vs Non-Defense Agenda
+
+export const COUNTRY_ALIASES = {
+  POL: ['poland', 'polish', 'warsaw', '폴란드', '바르샤바'],
+  PHL: ['philippines', 'philippine', 'manila', '필리핀', '마닐라'],
+  MYS: ['malaysia', 'malaysian', 'kuala lumpur', '말레이시아', '쿠알라룸푸르'],
+  IDN: ['indonesia', 'indonesian', 'jakarta', '인도네시아', '인니', '자카르타'],
+  THA: ['thailand', 'thai', 'bangkok', '태국', '방콕'],
+  VNM: ['vietnam', 'vietnamese', 'hanoi', '베트남', '하노이'],
+  SAU: ['saudi arabia', 'saudi', 'riyadh', '사우디아라비아', '사우디', '리야드'],
+  ARE: ['united arab emirates', 'uae', 'abu dhabi', 'dubai', '아랍에미리트', '아부다비', '두바이'],
+  EGY: ['egypt', 'egyptian', 'cairo', '이집트', '카이로'],
+  IRQ: ['iraq', 'iraqi', 'baghdad', '이라크', '바그다드'],
+  MAR: ['morocco', 'moroccan', 'rabat', '모로코', '라바트'],
+  QAT: ['qatar', 'qatari', 'doha', '카타르', '도하'],
+  KWT: ['kuwait', 'kuwaiti', '쿠웨이트'],
+  OMN: ['oman', 'omani', 'muscat', '오만', '무스카트'],
+  JOR: ['jordan', 'jordanian', 'amman', '요르단', '암만'],
+  PER: ['peru', 'peruvian', 'lima', '페루', '리마'],
+  COL: ['colombia', 'colombian', 'bogota', '콜롬비아', '보고타'],
+  MEX: ['mexico', 'mexican', 'sheinbaum', '멕시코', '셰인바움', '멕시코시티'],
+  BRA: ['brazil', 'brazilian', 'brasilia', '브라질', '브라질리아'],
+  CHL: ['chile', 'chilean', 'santiago', '칠레', '산티아고'],
+  ARG: ['argentina', 'argentine', 'buenos aires', '아르헨티나'],
+  ECU: ['ecuador', 'ecuadorian', 'quito', '에콰도르', '키토'],
+  SVK: ['slovakia', 'slovak', 'bratislava', '슬로바키아'],
+  ROU: ['romania', 'romanian', 'bucharest', '루마니아', '부쿠레슈티'],
+  BGR: ['bulgaria', 'bulgarian', 'sofia', '불가리아'],
+  HRV: ['croatia', 'croatian', 'zagreb', '크로아티아'],
+  ESP: ['spain', 'spanish', 'madrid', '스페인', '마드리드'],
+  GRC: ['greece', 'greek', 'athens', '그리스', '아테네'],
+  CZE: ['czechia', 'czech republic', 'czech', 'prague', '체코', '프라하'],
+  HUN: ['hungary', 'hungarian', 'budapest', '헝가리'],
+  FIN: ['finland', 'finnish', 'helsinki', '핀란드', '헬싱키'],
+  NGA: ['nigeria', 'nigerian', 'abuja', '나이지리아'],
+  SEN: ['senegal', 'senegalese', 'dakar', '세네갈'],
+  KEN: ['kenya', 'kenyan', 'nairobi', '케냐'],
+  BWA: ['botswana', '보츠와나'],
+  ZAF: ['south africa', '남아프리카공화국', '남아공'],
+  IND: ['india', 'indian', 'new delhi', '인도', '뉴델리'],
+  BGD: ['bangladesh', 'dhaka', '방글라데시'],
+  USA: ['united states', 'u.s.', 'us navy', 'us air force', 'pentagon', 'lockheed', '미국', '미 해군', '미 공군', '펜타곤', '트럼프'],
+  CAN: ['canada', 'canadian', 'ottawa', '캐나다', '오타와'],
+  AUS: ['australia', 'australian', 'canberra', '호주', '캔버라'],
+  NZL: ['new zealand', 'wellington', '뉴질랜드'],
+  TUR: ['turkey', 'turkiye', 'türkiye', 'ankara', '튀르키예', '터키', '앙카라']
+};
+
+export const KAI_DIRECT_TERMS = {
+  'FA-50': ['fa-50', 't-50', 'tf-50', 'ta-50', 'fa50', 't50', '골든이글', '경공격기 fa'],
+  'KF-21': ['kf-21', 'kf21', 'boramae', '보라매', '한국형 전투기'],
+  'KUH': ['kuh-1', 'kuh', 'surion', '수리온', '마린온', '한국형 기동헬기'],
+  'LAH': ['lah', 'miron', '미르온', '소형무장헬기', 'light armed helicopter']
+};
+
+export const KAI_ORG_TERMS = ['korea aerospace industries', '한국항공우주산업', '한국항공우주', ' kai ', 'kai(', '강구영', 'dapa', '방위사업청', '방사청'];
+
+// Legacy fleets -> KAI target platform reverse-mapping (captures demand even when KAI is NOT mentioned!)
+export const LEGACY_TRIGGERS = [
+  { terms: ['mig-21', 'f-5', 'alpha jet', 'l-39', 'hawk', 'a-37', 'mb-339', 'su-22', 'su-25', 't-45', 't-38', 'ujts', 'lead-in fighter', 'jet trainer', '고등훈련기', '경공격기', '노후 전투기'], platforms: ['FA-50'] },
+  { terms: ['kfir', 'mirage 2000', 'tornado', 'f-15c', 'f-16a', 'f-16b', 'mig-29', 'su-27', 'su-30', 'mrf', 'mrca', 'next-generation fighter', '차세대 전투기', '다목적 전투기'], platforms: ['KF-21', 'FA-50'] },
+  { terms: ['uh-1h', 'uh-1n', 'huey', 'mi-8', 'mi-17', 'mi-171', 'bell 212', 'bell 412', 'puma', 'super puma', 'utility helicopter', 'transport helicopter', '기동헬기', '소방헬기', '해상작전헬기'], platforms: ['KUH'] },
+  { terms: ['md500', 'md-500', 'bo-105', 'gazelle', 'sa342', 'ah-1', 'cobra', 'oh-58', 'armed helicopter', 'scout helicopter', 'attack helicopter', '무장헬기', '공격헬기'], platforms: ['LAH'] }
+];
+
+export const COMPETITOR_PLATFORMS = [
+  { name: 'F-35A', terms: ['f-35', 'f35', 'lightning ii'], kai_impact: ['KF-21', 'FA-50'], verdict: '위협·파생기회 혼재', note: '5세대 하이엔드 슬롯 잠식 위협이 있으나, F-35 전환훈련기(FA-50) 및 저비용 4.5세대 워크호스(KF-21) 보완 수요 파생 가능' },
+  { name: 'Rafale', terms: ['rafale', '라팔'], kai_impact: ['KF-21'], verdict: '위협', note: '중동·인니·중남미 4.5세대 전투기 시장에서 KF-21의 직접 경쟁 기종 — 단가·납기·기술이전(ToT) 비교 포인트 점검 필요' },
+  { name: 'Gripen', terms: ['gripen', '그리펜'], kai_impact: ['KF-21', 'FA-50'], verdict: '위협', note: '필리핀·콜롬비아·페루·태국 등 중저가 다목적전투기 시장의 핵심 경쟁기종' },
+  { name: 'Eurofighter', terms: ['eurofighter', 'typhoon', '유로파이터'], kai_impact: ['KF-21'], verdict: '위협', note: '사우디·폴란드·중동 대형 전투기 사업 경쟁 — KF-21의 운용유지비·납기 우위 부각 필요' },
+  { name: 'F-16V', terms: ['f-16v', 'f-16 block 70', 'f-16 viper'], kai_impact: ['FA-50', 'KF-21'], verdict: '위협·파생기회 혼재', note: '필리핀·중남미 경쟁 압박이 있으나, F-16 도입국은 높은 호환성의 FA-50 LIFT 추가 수요 발생 가능' },
+  { name: 'M-346', terms: ['m-346', 'm346', 'leonardo trainer'], kai_impact: ['FA-50'], verdict: '직접위협', note: '이집트·스페인·유럽·나이지리아·미 해군 UJTS에서 FA-50의 최대 직접 경쟁기종' },
+  { name: 'Hurjet', terms: ['hurjet', 'hürjet', '휘르제트'], kai_impact: ['FA-50'], verdict: '직접위협', note: '튀르키예 TAI의 초음속 훈련·경공격기 — 스페인·중동 시장에서 공격적 단가·공동개발 제안 경계' },
+  { name: 'KAAN', terms: ['kaan', 'tf-x', '칸 전투기'], kai_impact: ['KF-21'], verdict: '직접위협', note: '튀르키예 차세대 전투기 — 사우디·인니·이슬람권 공동개발 파트너십에서 KF-21 직접 경쟁' },
+  { name: 'Tejas', terms: ['tejas', '테자스'], kai_impact: ['FA-50'], verdict: '직접위협', note: '인도 HAL 경전투기 — 동남아·중남미·아프리카 저가 경전투기 시장 경쟁' },
+  { name: 'JF-17', terms: ['jf-17', 'jf17', 'thunder fighter'], kai_impact: ['FA-50'], verdict: '직접위협', note: '중국·파키스탄 합작 저가 전투기 — 이라크·아프리카·개도국 저가 입찰 경쟁' },
+  { name: 'L-15 / L-39NG', terms: ['l-15', 'l-39ng', 'yak-130'], kai_impact: ['FA-50'], verdict: '직접위협', note: 'UAE·동유럽·베트남 훈련기 시장 경쟁 기종' },
+  { name: 'H145M / H225M', terms: ['h145m', 'h225m', 'caracal', 'airbus helicopter'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '에어버스 군용 헬기 — 중동·동남아·유럽 기동/경공격 헬기 시장에서 KUH·LAH 핵심 경쟁사' },
+  { name: 'AW139 / AW149', terms: ['aw139', 'aw149', 'aw109', 'aw159'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '레오나르도 헬기 — 폴란드·이집트·중동·동남아 시장에서 KUH·LAH와 직접 경합' },
+  { name: 'UH-60 / S-70i', terms: ['uh-60', 'black hawk', 's-70i', 's-70m', '블랙호크'], kai_impact: ['KUH'], verdict: '직접위협', note: '필리핀·폴란드·중동·호주 기동헬기 시장 절대 강자 — KUH의 가격·신속납기·맞춤형 개조 차별화 필요' },
+  { name: 'T129 / AH-6i', terms: ['t129', 'atak', 'ah-6i', 'md530f'], kai_impact: ['LAH'], verdict: '직접위협', note: '필리핀·나이지리아·중동 경공격헬기 시장에서 LAH 직접 경쟁' }
+];
+
+export const KOREAN_VIP_TERMS = [
+  '대통령', '이재명', '국무총리', '총리', '국방부 장관', '국방장관', '외교부 장관', '외교장관',
+  '방위사업청장', '방사청장', '공군참모총장', '육군참모총장', '합참의장', 'kai 사장', '산업부 장관',
+  'south korean president', 'korean president', 'south korea defense minister', 'dapa chief', 'rokaf chief', 'seoul summit'
+];
+
+export const FOREIGN_VIP_TERMS = [
+  '정상회담', '정상 회담', '대통령과 회담', '총리와 회담', '국왕', '왕세자', '국방장관', '공군참모총장', '사령관',
+  '방한', '순방', 'g20', 'apec', 'asean', 'nato 정상', '양자회담', '외교장관 회담', 'mou 체결', '방산협력',
+  'summit', 'bilateral meeting', 'president meets', 'defense minister', 'defence minister', 'air force chief',
+  'crown prince', 'prime minister visits', 'state visit', 'official visit'
+];
+
+export const DEFENSE_AGENDA_TERMS = [
+  '방산', '무기', '전투기', '항공기', '헬기', '군사', '국방', '안보', '방위', '훈련기', '공군', '육군', '해군', '수출',
+  'defense', 'defence', 'fighter', 'aircraft', 'jet', 'helicopter', 'air force', 'military', 'arms', 'procurement',
+  'loa', 'rfi', 'rfp', 'contract', 'deal', 'squadron', 'trainer', 'airshow', 'dapa', 'lockheed', 'boeing', 'airbus', 'leonardo', 'dassault', 'saab'
+];
+
+export const PROCUREMENT_SIGNAL_RULES = [
+  { type: 'RFI/RFP·LOA', score: 5, terms: ['letter of offer', 'request for proposal', 'request for information', 'contract signed', 'fms sale', 'tender', '입찰', '제안요청서', '수주', '계약 체결', '구매 승인', '수출 발판', 'orders '] },
+  { type: '노후기교체·현대화', score: 4, terms: ['replace', 'replacement', 'retire', 'retirement', 'aging', 'modernization', 'modernisation', 'upgrade', '교체', '퇴역', '노후', '현대화', '성능개량'] },
+  { type: '국방예산·도입계획', score: 4, terms: ['budget', 'defense spending', 'funding', 'billion', 'acquisition', 'procure', '예산', '증액', '도입 계획', '소요'] },
+  { type: '경쟁사동향', score: 4, terms: ['lockheed', 'dassault', 'saab', 'leonardo', 'airbus', 'turkish aerospace', 'hal tejas', '경쟁', '수주전'] },
+  { type: 'G2G·외교협력', score: 3, terms: ['summit', 'mou', 'bilateral', 'cooperation', 'visit', '정상회담', '양자회담', '방한', '순방', '협력', '관세', 'fta', '경제협력'] }
+];
+
+export function detectCountries(text) {
+  const lower = ` ${text.toLowerCase()} `;
+  const found = [];
+  for (const [iso3, aliases] of Object.entries(COUNTRY_ALIASES)) {
+    for (const alias of aliases) {
+      // Short ascii terms require boundary check to avoid false positives
+      if (/^[a-z0-9.\- ]+$/.test(alias) && alias.length <= 4) {
+        const re = new RegExp(`(^|[^a-z])${alias.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}([^a-z]|$)`, 'i');
+        if (re.test(lower)) { found.push(iso3); break; }
+      } else if (lower.includes(alias.toLowerCase())) {
+        found.push(iso3);
+        break;
+      }
+    }
+  }
+  return [...new Set(found)];
+}
+
+export function classifyArticleHeuristic(article, baselineByIso) {
+  // Strip trailing publisher suffix (e.g. " - RFI", " - Reuters") so outlet acronyms never trigger rules
+  const cleanTitle = (article.title || '').replace(/\s+[-|]\s+[^-|]{2,32}$/, '').trim();
+  const fullText = `${cleanTitle} ${article.snippet || ''}`;
+  const lower = ` ${fullText.toLowerCase()} `;
+
+  const countries = detectCountries(fullText);
+  const primaryIso = countries.find((c) => c !== 'USA' && baselineByIso[c]) || countries.find((c) => baselineByIso[c]) || null;
+  const baseline = primaryIso ? baselineByIso[primaryIso] : null;
+
+  // 1. Detect KAI direct platforms
+  const directPlatforms = [];
+  for (const [plat, terms] of Object.entries(KAI_DIRECT_TERMS)) {
+    if (terms.some((t) => lower.includes(t))) directPlatforms.push(plat);
+  }
+  const hasKaiOrg = KAI_ORG_TERMS.some((t) => lower.includes(t));
+
+  // 2. Detect Legacy Fleet triggers
+  const inferredPlatforms = new Set(directPlatforms);
+  for (const trig of LEGACY_TRIGGERS) {
+    if (trig.terms.some((t) => lower.includes(t))) {
+      trig.platforms.forEach((p) => inferredPlatforms.add(p));
+    }
+  }
+
+  // 3. Detect Competitors
+  const matchedCompetitors = COMPETITOR_PLATFORMS.filter((c) => c.terms.some((t) => lower.includes(t)));
+  matchedCompetitors.forEach((c) => c.kai_impact.forEach((p) => inferredPlatforms.add(p)));
+
+  // 4. Detect VIP & Agenda type
+  const hasKoreanVip = KOREAN_VIP_TERMS.some((t) => lower.includes(t));
+  const hasForeignVip = FOREIGN_VIP_TERMS.some((t) => lower.includes(t));
+  const isDefenseAgenda = DEFENSE_AGENDA_TERMS.some((t) => lower.includes(t)) || directPlatforms.length > 0 || matchedCompetitors.length > 0;
+  const isVipEvent = (hasKoreanVip && hasForeignVip) || (article.feed_hint === 'vip_kr' && hasKoreanVip && primaryIso) || (article.feed_hint === 'vip_global' && hasForeignVip && primaryIso);
+
+  // 5. Determine Track (A: KAI Direct & Target Demand | B: Competitor & Market Shift | C: VIP & G2G Diplomacy)
+  let track = 'A';
+  let vipSubtype = null;
+  if (isVipEvent && (!isDefenseAgenda || article.feed_hint === 'vip_kr' || (hasKoreanVip && !matchedCompetitors.length && !directPlatforms.length))) {
+    track = 'C';
+    vipSubtype = isDefenseAgenda ? '방산·안보 의제' : '비방산(경제·정상외교)';
+  } else if (matchedCompetitors.length > 0 && directPlatforms.length === 0 && !hasKaiOrg) {
+    track = 'B';
+  } else if (isVipEvent && primaryIso && !directPlatforms.length && !matchedCompetitors.length) {
+    track = 'C';
+    vipSubtype = isDefenseAgenda ? '방산·안보 의제' : '비방산(경제·정상외교)';
+  }
+
+  // Filter out pure non-defense domestic noise (must be either defense-relevant OR Korean VIP meeting a target country)
+  if (!isDefenseAgenda && !(track === 'C' && hasKoreanVip && primaryIso)) {
+    return null;
+  }
+
+  // If country has baseline target_platforms and none inferred yet, link baseline platforms
+  if (inferredPlatforms.size === 0 && baseline?.target_platforms) {
+    baseline.target_platforms.slice(0, 2).forEach((p) => inferredPlatforms.add(p));
+  }
+
+  // 6. Signal type & impact score (with strict word-boundary check for LOA/RFP/RFI acronyms)
+  let signalType = track === 'C' ? 'G2G·외교협력' : (track === 'B' ? '경쟁사동향' : '시장동향');
+  let impactScore = 3;
+  if (/\b(loa|rfp|rfi)\b/i.test(cleanTitle)) {
+    signalType = 'RFI/RFP·LOA';
+    impactScore = 5;
+  } else {
+    for (const rule of PROCUREMENT_SIGNAL_RULES) {
+      if (rule.terms.some((t) => lower.includes(t))) {
+        signalType = rule.type;
+        impactScore = rule.score;
+        break;
+      }
+    }
+  }
+  if (directPlatforms.length > 0) impactScore = Math.min(5, impactScore + 1);
+  if (track === 'C' && !isDefenseAgenda) impactScore = baseline ? 3 : 2;
+
+  // 7. Polarity & KAI Strategic Implication (Korean)
+  let polarity = '중립';
+  let kaiImplication = '';
+  let fleetBridge = '';
+
+  const cName = baseline ? baseline.name_ko : (primaryIso || '글로벌');
+  const mainFleet = baseline?.fleets?.[0];
+  const fleetAge = mainFleet ? (2026 - mainFleet.delivery_year) : null;
+
+  if (track === 'C') {
+    polarity = hasKoreanVip ? '기회' : '주시';
+    if (!isDefenseAgenda && baseline && mainFleet) {
+      fleetBridge = `이번 회담에 항공기 언급은 없었으나, ${cName}은(는) ${mainFleet.model}(기령 약 ${fleetAge}년, ${mainFleet.count}대) 노후 기단 보유국입니다. 외교 우호 모멘텀에 맞춰 후속 장관급·실무 협의 시 ${(mainFleet.replacement_kai || []).join('·')} G2G 의제 연계 검토가 유효합니다.`;
+      kaiImplication = `${hasKoreanVip ? '한국 VIP ↔ ' : ''}${cName} 고위급 외교 접점 형성(비방산 의제). 수출기획 관점에서 G2G 후속 의제화 골든타임으로 추적 권고.`;
+    } else if (isDefenseAgenda) {
+      kaiImplication = `${hasKoreanVip ? '한-' : ''}${cName} 고위급 방산·안보 외교 접촉 포착. ${baseline ? `${baseline.target_platforms.join('/')} 공략 모멘텀과 연계 필요.` : '방산 협력 의제 후속 점검 필요.'}`;
+      if (baseline && mainFleet) {
+        fleetBridge = `${cName} 핵심 노후 기단: ${mainFleet.model} (${mainFleet.count}대, 추정 교체기 ${mainFleet.expected_window}).`;
+      }
+    } else {
+      kaiImplication = `${cName} 고위급 외교 동향 포착 — 주요 수출 대상국 외교 지형 변화 모니터링.`;
+    }
+  } else if (track === 'B') {
+    const comp = matchedCompetitors[0];
+    polarity = comp.verdict.includes('파생기회') ? '혼재(위협+기회)' : '위협';
+    kaiImplication = `[경쟁기종 ${comp.name} · ${comp.verdict}] ${cName} 시장 동향 — ${comp.note}`;
+    if (baseline && mainFleet) {
+      fleetBridge = `${cName} 타겟 기종(${baseline.target_platforms.join('·')}) · 추정 교체기 ${baseline.expected_window} 대비 경쟁 구도 점검.`;
+    }
+  } else {
+    polarity = directPlatforms.length > 0 || signalType === '노후기교체·현대화' || signalType === 'RFI/RFP·LOA' ? '기회' : '중립';
+    const plats = [...inferredPlatforms].join('·') || '항공기';
+    kaiImplication = directPlatforms.length > 0
+      ? `[KAI 직접 이슈] ${cName} 대상 ${plats} 관련 핵심 동향(${signalType}). 진행 경과 및 후속 수출기획 액션 점검.`
+      : `[잠재 수요 포착] ${cName}의 ${signalType} 시그널 — ${plats} 대체 수요로 연결 가능성 검토.`;
+    if (baseline && mainFleet) {
+      fleetBridge = `${cName} 보유 노후기: ${mainFleet.model} (${mainFleet.count}대, 평균기령 ${fleetAge}년, 국방비 $${baseline.budget_usd_b}B).`;
+    }
+  }
+
+  return {
+    id: `${(article.published_at || '').slice(0, 10)}_${Buffer.from(article.title).toString('base64').replace(/[^a-zA-Z0-9]/g, '').slice(0, 12)}`,
+    title: article.title,
+    url: article.url,
+    source: article.source,
+    lang: article.lang,
+    published_at: article.published_at,
+    track, // 'A' | 'B' | 'C'
+    vip_subtype: vipSubtype, // null | '방산·안보 의제' | '비방산(경제·정상외교)'
+    has_korean_vip: hasKoreanVip,
+    is_defense_agenda: isDefenseAgenda,
+    country_iso3: primaryIso,
+    country_name_ko: cName,
+    continent: baseline?.continent || 'Global',
+    target_platforms: [...inferredPlatforms].slice(0, 4),
+    competitors: matchedCompetitors.map((c) => c.name),
+    signal_type: signalType,
+    polarity,
+    impact_score: impactScore,
+    summary_ko: article.lang === 'ko'
+      ? (article.snippet || article.title).slice(0, 220)
+      : `${cName} 관련 영문 방산 보도(${article.source}): ${article.title}`,
+    kai_implication: kaiImplication,
+    fleet_bridge: fleetBridge
+  };
+}

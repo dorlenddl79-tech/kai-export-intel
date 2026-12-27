@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0B192C" />
+  <title>K-Aero Market Desk — KAI 글로벌 수출기획 인텔리전스 허브</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
+</head>
+<body>
+  <!-- ==================== MASTHEAD ==================== -->
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand">
+        <div class="brand-badge">K-AERO</div>
+        <div>
+          <h1>K-Aero Market Desk</h1>
+          <p class="brand-sub">FA-50 · KF-21 · KUH · LAH 글로벌 수출시장 자동분석 허브 (100% Free OSINT)</p>
+        </div>
+      </div>
+
+      <nav class="main-nav" id="mainTabs" role="tablist">
+        <button class="nav-tab active" data-tab="map" type="button">01 글로벌 레이더 맵</button>
+        <button class="nav-tab" data-tab="daily" type="button">02 데일리 3트랙 브리핑</button>
+        <button class="nav-tab" data-tab="vip" type="button">03 VIP · 에어쇼 트래커</button>
+        <button class="nav-tab" data-tab="lab" type="button">04 6대지표 시각화 Lab</button>
+        <button class="nav-tab" data-tab="countries" type="button">05 국가별 기단 도감</button>
+      </nav>
+
+      <div class="masthead-meta">
+        <span id="metaSyncBadge" class="sync-badge">데이터 로딩 중...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- ==================== TAB 01: GLOBAL RADAR MAP ==================== -->
+    <section id="tab-map" class="tab-view active">
+      <!-- Top KPI Strip -->
+      <div class="kpi-strip" id="mapKpiStrip"></div>
+
+      <!-- Map Toolbar -->
+      <div class="toolbar-card">
+        <div class="toolbar-row">
+          <div class="toolbar-group">
+            <span class="toolbar-label">지도 레이어</span>
+            <div class="chip-group" id="mapLayerGroup">
+              <button class="chip active" data-layer="opportunity" type="button">🎯 종합 수출기회</button>
+              <button class="chip" data-layer="aging" type="button">⏳ 노후 기단 압력</button>
+              <button class="chip" data-layer="news_heat" type="button">🔥 최근 이슈 열기</button>
+              <button class="chip" data-layer="budget_growth" type="button">💰 국방예산 성장률</button>
+            </div>
+          </div>
+
+          <div class="toolbar-group">
+            <span class="toolbar-label">KAI 기종 필터</span>
+            <div class="chip-group" id="mapPlatformGroup">
+              <button class="chip active" data-platform="ALL" type="button">전체 4기종</button>
+              <button class="chip" data-platform="FA-50" type="button">FA-50</button>
+              <button class="chip" data-platform="KF-21" type="button">KF-21</button>
+              <button class="chip" data-platform="KUH" type="button">KUH 수리온</button>
+              <button class="chip" data-platform="LAH" type="button">LAH 미르온</button>
+            </div>
+          </div>
+
+          <div class="toolbar-group">
+            <span class="toolbar-label">오버레이 핀</span>
+            <div class="chip-group">
+              <button class="chip active" id="toggleVipPins" type="button">🏛️ VIP 접촉국</button>
+              <button class="chip active" id="toggleCompPins" type="button">⚠️ 경쟁기종 활동</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="toolbar-row toolbar-row-sub">
+          <div class="toolbar-group">
+            <span class="toolbar-label">7대륙 퀵 줌</span>
+            <div class="chip-group" id="continentZoomGroup">
+              <button class="chip chip-sm active" data-continent="Global" type="button">🌍 글로벌</button>
+              <button class="chip chip-sm" data-continent="APAC" type="button">아시아·태평양</button>
+              <button class="chip chip-sm" data-continent="MENA" type="button">중동·북아프리카</button>
+              <button class="chip chip-sm" data-continent="Europe" type="button">유럽</button>
+              <button class="chip chip-sm" data-continent="Latin America" type="button">중남미</button>
+              <button class="chip chip-sm" data-continent="Africa" type="button">아프리카</button>
+              <button class="chip chip-sm" data-continent="North America" type="button">북미</button>
+              <button class="chip chip-sm" data-continent="Oceania" type="button">오세아니아</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Map + Country Intelligence Drawer -->
+      <div class="map-layout">
+        <div class="card map-stage-card">
+          <div class="card-head">
+            <div>
+              <h2 id="mapTitle">글로벌 7대륙 수출기회 히트맵</h2>
+              <p class="muted" id="mapSubtitle">국가를 클릭하면 우측에 6대 지표·노후 기단·최신 뉴스·VIP 동향이 표시됩니다.</p>
+            </div>
+            <div class="map-legend-inline">
+              <span class="legend-dot" style="background:#FEF08A"></span>낮음
+              <span class="legend-dot" style="background:#FBBF24"></span>관심
+              <span class="legend-dot" style="background:#F97316"></span>유망
+              <span class="legend-dot" style="background:#EA580C"></span>집중
+              <span class="legend-dot" style="background:#9A3412"></span>최우선
+            </div>
+          </div>
+
+          <div id="worldMapChart" class="world-map-box"></div>
+
+          <!-- Timeline Slider (Comparing Baseline vs Daily Snapshots) -->
+          <div class="timeline-bar">
+            <button id="timelinePlayBtn" class="btn-outline btn-sm" type="button">▶ 추이 재생</button>
+            <input id="timelineSlider" type="range" min="0" max="1" value="1" step="1" />
+            <span id="timelineLabel" class="timeline-label">최신 스냅샷</span>
+          </div>
+        </div>
+
+        <!-- Right Country Intelligence Drawer -->
+        <aside class="card drawer-card" id="countryDrawer">
+          <div class="drawer-empty">
+            <div class="drawer-empty-icon">🌍</div>
+            <h3>국가를 선택하세요</h3>
+            <p>지도에서 관심 국가를 클릭하면 보유 노후 기단, 국방예산 추이, 예상 소요시기, 최신 방산·VIP 동향을 즉시 확인할 수 있습니다.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 02: DAILY 3-TRACK BRIEFING ==================== -->
+    <section id="tab-daily" class="tab-view">
+      <div class="daily-grid">
+        <!-- Left: Date Archive Sidebar -->
+        <aside class="card daily-sidebar">
+          <div class="card-head">
+            <h2>브리핑 아카이브</h2>
+          </div>
+          <div id="dailySummaryBox" class="daily-meta-box"></div>
+          <div class="date-list" id="dailyDateList"></div>
+        </aside>
+
+        <!-- Center: 3-Track Briefing -->
+        <div class="daily-main">
+          <div class="card daily-header-card">
+            <div class="daily-head-top">
+              <div>
+                <span class="eyebrow" id="dailyDateEyebrow">DAILY INTELLIGENCE</span>
+                <h2 id="dailyMainHeading">데일리 수출 인텔리전스 브리핑</h2>
+              </div>
+              <div class="daily-head-actions">
+                <button id="copyDailyMdBtn" class="btn-outline btn-sm" type="button">📋 브리핑 요약 복사</button>
+              </div>
+            </div>
+            <p id="dailyExecSummary" class="exec-summary"></p>
+
+            <div class="track-filter-bar" id="trackFilterBar">
+              <button class="chip active" data-track="ALL" type="button">전체 트랙</button>
+              <button class="chip" data-track="A" type="button">✈️ Track A · 우리기종/직접수요</button>
+              <button class="chip" data-track="B" type="button">⚔️ Track B · 경쟁기종/판도</button>
+              <button class="chip" data-track="C" type="button">🤝 Track C · VIP/G2G 외교</button>
+            </div>
+          </div>
+
+          <div id="dailyTracksContainer" class="tracks-stack"></div>
+        </div>
+
+        <!-- Right: Linked Target Countries Today -->
+        <aside class="card daily-linked-card">
+          <div class="card-head">
+            <h2>오늘 언급된 타겟국</h2>
+          </div>
+          <p class="muted small-note">카드를 클릭하면 세계지도에서 해당 국가의 노후 기단과 예산을 바로 확인합니다.</p>
+          <div id="dailyLinkedCountries" class="linked-countries-list"></div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 03: VIP · G2G & AIRSHOW TRACKER ==================== -->
+    <section id="tab-vip" class="tab-view">
+      <div class="vip-top-grid">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>외교 모멘텀 × 기단 노후화 매트릭스 (4사분면)</h2>
+              <p class="muted">우상단(노후화 시급 + 외교 접점 높음) = G2G 수출기획 골든 윈도우 국가</p>
+            </div>
+          </div>
+          <div id="vipMatrixChart" class="chart-box-md"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>글로벌 주요 방산 전시회 · 에어쇼 캘린더</h2>
+              <p class="muted">해외 정상·국방장관·공군참모총장이 집결하는 핵심 G2G 이벤트</p>
+            </div>
+          </div>
+          <div id="airshowList" class="airshow-list"></div>
+        </div>
+      </div>
+
+      <div class="card vip-feed-card">
+        <div class="card-head">
+          <div>
+            <h2>VIP · G2G 외교 동향 누적 타임라인</h2>
+            <p class="muted">방산 의제 회담뿐 아니라 비방산(경제·통상·정상외교) 회담도 대상국 노후 기단 DB와 자동 교차 매칭해 의제화 포인트를 제안합니다.</p>
+          </div>
+          <div class="chip-group" id="vipFilterGroup">
+            <button class="chip active" data-vfilter="ALL" type="button">전체</button>
+            <button class="chip" data-vfilter="KR" type="button">🇰🇷 한국 VIP 관련</button>
+            <button class="chip" data-vfilter="DEFENSE" type="button">🛡️ 방산·안보 의제</button>
+            <button class="chip" data-vfilter="NON_DEFENSE" type="button">🌐 비방산(경제·정상외교)</button>
+          </div>
+        </div>
+        <div id="vipTimelineList" class="vip-timeline-grid"></div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 04: 6-METRIC VISUALIZATION LAB ==================== -->
+    <section id="tab-lab" class="tab-view">
+      <div class="toolbar-card">
+        <div class="toolbar-row">
+          <div class="toolbar-group">
+            <span class="toolbar-label">분석 대상 기종</span>
+            <div class="chip-group" id="labPlatformGroup">
+              <button class="chip active" data-platform="ALL" type="button">전체 4기종</button>
+              <button class="chip" data-platform="FA-50" type="button">FA-50</button>
+              <button class="chip" data-platform="KF-21" type="button">KF-21</button>
+              <button class="chip" data-platform="KUH" type="button">KUH 수리온</button>
+              <button class="chip" data-platform="LAH" type="button">LAH 미르온</button>
+            </div>
+          </div>
+          <span class="muted small-note">출처: FlightGlobal WAF(공개) · SIPRI Arms Transfers · World Bank Open API · 글로벌 방산 RSS</span>
+        </div>
+      </div>
+
+      <div class="lab-grid-2">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>노후 기령 × 국방예산 × 보유수량 포트폴리오</h2>
+              <p class="muted">X축: 평균 기령(년) · Y축: 국방예산($B, 로그) · 버블 크기: 보유 노후기 수량</p>
+            </div>
+          </div>
+          <div id="labBubbleChart" class="chart-box-lg"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>2026~2035 기종별 예상 교체 웨이브 (Replacement Wave)</h2>
+              <p class="muted">도입연도 + 표준수명 기준 연도별 대체 도래 추정 대수</p>
+            </div>
+          </div>
+          <div id="labWaveChart" class="chart-box-lg"></div>
+        </div>
+      </div>
+
+      <div class="lab-grid-2">
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>7대륙별 시장 규모 & 평균 수출기회 지수</h2>
+              <p class="muted">권역별 노후기단 총량(대) vs 평균 수출기회 점수</p>
+            </div>
+          </div>
+          <div id="labContinentChart" class="chart-box-md"></div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <div>
+              <h2>경쟁 기종 실시간 모멘텀 비교 보드</h2>
+              <p class="muted">최근 글로벌 방산 보도에서 포착된 주요 경쟁기종 동향</p>
+            </div>
+          </div>
+          <div id="competitorBoardList" class="competitor-board"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 05: COUNTRY FLEET DIRECTORY ==================== -->
+    <section id="tab-countries" class="tab-view">
+      <div class="toolbar-card">
+        <div class="toolbar-row">
+          <input id="countrySearchInput" class="search-input" type="search" placeholder="국가명, 보유기종(F-5, Mi-17, Kfir...), 경쟁기종 검색..." />
+
+          <select id="countryContinentSelect" class="select-input">
+            <option value="ALL">전체 7대륙</option>
+            <option value="APAC">아시아·태평양 (APAC)</option>
+            <option value="MENA">중동·북아프리카 (MENA)</option>
+            <option value="Europe">유럽 (Europe)</option>
+            <option value="Latin America">중남미 (Latin America)</option>
+            <option value="Africa">아프리카 (Africa)</option>
+            <option value="North America">북미 (North America)</option>
+            <option value="Oceania">오세아니아 (Oceania)</option>
+          </select>
+
+          <select id="countryPlatformSelect" class="select-input">
+            <option value="ALL">전체 KAI 기종</option>
+            <option value="FA-50">FA-50 타겟</option>
+            <option value="KF-21">KF-21 타겟</option>
+            <option value="KUH">KUH 수리온 타겟</option>
+            <option value="LAH">LAH 미르온 타겟</option>
+          </select>
+
+          <select id="countryAgeSelect" class="select-input">
+            <option value="0">기령 전체</option>
+            <option value="25">평균 25년 이상</option>
+            <option value="30">평균 30년 이상</option>
+            <option value="35">평균 35년 이상 (초노후)</option>
+          </select>
+
+          <button id="exportCsvBtn" class="btn-primary btn-sm" type="button">📥 6대지표 CSV 다운로드</button>
+        </div>
+      </div>
+
+      <div class="directory-layout">
+        <div class="card table-card">
+          <div class="table-wrap">
+            <table class="data-table" id="countriesTable">
+              <thead>
+                <tr>
+                  <th data-sort="name_ko">국가명</th>
+                  <th data-sort="continent">권역</th>
+                  <th>대체 KAI 기종</th>
+                  <th>주요 보유 노후기종</th>
+                  <th data-sort="total_legacy_count" class="num">수량</th>
+                  <th data-sort="avg_fleet_age" class="num">평균기령</th>
+                  <th data-sort="budget_usd_b" class="num">국방예산 ($B)</th>
+                  <th data-sort="expected_window">예상소요시기</th>
+                  <th data-sort="opportunity_score" class="num">기회점수</th>
+                </tr>
+              </thead>
+              <tbody id="countriesTableBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <aside class="card detail-panel" id="countryDetailPanel">
+          <div class="drawer-empty">
+            <div class="drawer-empty-icon">🗂️</div>
+            <h3>국가 행을 클릭하세요</h3>
+            <p>표에서 국가를 선택하면 보유 기단 상세, 최근 6년 국방예산 추이 그래프, 누적 뉴스·VIP 이력과 보고서 복사를 제공합니다.</p>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <div id="toast" class="toast" aria-live="polite"></div>
+
+  <footer class="site-footer">
+    <p>
+      <strong>K-Aero Market Desk</strong> · 100% 공개 출처(OSINT: World Bank Open API, SIPRI, FlightGlobal WAF 공개자료, 글로벌·국내 방산 RSS) 기반 1차 시장 스크리닝 대시보드.
+      유료 DB·사내 비공개 정보 미포함.
+    </p>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>
