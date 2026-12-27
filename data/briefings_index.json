@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-27T13:50:59.413Z",
-  "latest_date": "2026-12-27",
-  "total_days": 37,
+  "updated_at": "2026-12-27T21:40:30.534Z",
+  "latest_date": "2026-12-28",
+  "total_days": 38,
   "months": [
     "2026-12",
     "2026-11",
@@ -41,6 +41,15 @@
     "2024-01"
   ],
   "dates": [
+    {
+      "date": "2026-12-28",
+      "month": "2026-12",
+      "ai_mode": "gemini:gemini-3-flash-preview",
+      "track_a": 5,
+      "track_b": 5,
+      "track_c": 5,
+      "headline": "한-페루 FTA 현대화, FA-50 수출 가속화"
+    },
     {
       "date": "2026-12-27",
       "month": "2026-12",

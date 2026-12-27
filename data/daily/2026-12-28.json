@@ -1,0 +1,469 @@
+{
+  "date": "2026-12-28",
+  "generated_at": "2026-12-27T21:40:30.522Z",
+  "ai_mode": "gemini:gemini-3-flash-preview",
+  "ai_note": "ok",
+  "stats": {
+    "raw_scanned": 189,
+    "classified_total": 157,
+    "track_a": 5,
+    "track_b": 5,
+    "track_c": 5,
+    "top_countries": [
+      "PER",
+      "PHL",
+      "BGD",
+      "BRA",
+      "USA",
+      "GBR",
+      "CZE",
+      "SAU",
+      "ARE"
+    ]
+  },
+  "executive_summary": "오늘 글로벌·국내 공개 방산·외교 소스 189건을 스캔해 우리기종·직접수요 5건, 경쟁기종·시장변동 5건, VIP·G2G 외교 5건 등 총 15건의 핵심 시그널을 추출했습니다.",
+  "tracks": {
+    "A_kai_direct": [
+      {
+        "id": "2026-12-17_6ZTwrftjpjro",
+        "title": "韓·페루, FTA 현대화 추진…\"FA-50 전투기 수출 발판\"",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13bjhiZTcxSUZad1Y2SFh6aWt3UWc0V3F5TG96dHV0bF91NlhueFlKcjl1OWlZRURwNXZkdlZEMlRQZTk4TWx4cUMwZjhKTGpveENuZ1kzb3NYdw?oc=5",
+        "source": "한국경제",
+        "lang": "ko",
+        "published_at": "2026-12-17T19:30:01.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "PER",
+        "country_name_ko": "페루",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "G2G 협력 강화로 A-37B 교체 사업 내 FA-50 우선협상 지위 확보",
+        "fleet_bridge": "A-37B/Su-25 32대 → FA-50 연계",
+        "title_ko": "한-페루 FTA 현대화, FA-50 수출 가속화"
+      },
+      {
+        "id": "2026-12-14_65swrfspJEg7",
+        "title": "러·중 저가 스텔스 경쟁 본격화…KF-21 수출 전선 변수",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNLXRIMFdqdVhKU1dSREstcHdmQjJkOENMVkJWdlJheXJDUzdodUFhZmlUdFlHUXVJZFkwMDBaNTNDU2FwNWlCNlpYUDBmUUphT1pmOGJjSGRCcnZTU0RWZ2V1Wi1TVkpoWnlvWkNOUEVPNVUwY2ZIZVlHRHhWMUVwODh3?oc=5",
+        "source": "글로벌이코노믹",
+        "lang": "ko",
+        "published_at": "2026-12-14T22:19:40.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "경쟁사동향",
+        "polarity": "기회",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "가격 경쟁력 확보 및 성능 차별화 마케팅 통한 시장 우위 전략 수립 필요",
+        "fleet_bridge": "",
+        "title_ko": "러·중 저가 스텔스기 공세, KF-21 수출 변수"
+      },
+      {
+        "id": "2026-12-27_6ZTIOyghO2Ir",
+        "title": "韓 전투기 24대 계약한 필리핀…이번엔 KF-21까지 사나 [밀리터리+]",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lQkdaZTBTaWJUSjh5NGNia19uZVJwQXZxVU5IMFJQdjh2SUVjbE1yYWNHRFlZZWtGRVo2WGowdkJOZW1DM2ZQRWladVJ5cGl6aVhlS1p5cFY2enZIM1c2Q3ItWDYtWWRNaVN0azdaSkI?oc=5",
+        "source": "나우뉴스",
+        "lang": "ko",
+        "published_at": "2026-12-27T10:30:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "PHL",
+        "country_name_ko": "필리핀",
+        "continent": "APAC",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "FA-50 운용 신뢰 기반 KF-21 기단 확장 및 후속 연계 마케팅 집중",
+        "fleet_bridge": "FA-50PH 12대 → KF-21 확장",
+        "title_ko": "필리핀, FA-50 이어 KF-21 도입 검토 본격화"
+      },
+      {
+        "id": "2026-12-26_U291dGggS29y",
+        "title": "South Korea pushes KF-21 fighter jet for Air Force",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMlhlTTlObDhJUVk2SHZrbHFXQ2MzMk1TVGZQSGNRVmJLWWRRQTVGLXdidkp4YjRENTYwbzNTNkoxU1VKMkRPN3BieEVpdFFTbFlONTBtUHFIRkhKREg4dUlXX2o3eXF1d0lBUzBSemRzS3FPb2hXZmd0b1V2blNJekxZUGJCVW9lbjV5YjUySmp3Qk8tZG0wODJ2Vm9Jc0o2MElra3RHTG1XRFY0RlE0ONIBtgFBVV95cUxPdWNZT3MxazhwSWFvajBlcUtyeVFUVlhvQW9VS0JUV2ZVWlJKeFg0dWtMTzJhOF9VLTIzMTFBeC1zRkNLcWFaV3VCQTlabmZvMkpMdmUxU2xzaFRMSWt2SzRPUTI0Y0RxanVOVktDZVJmLWljNE5DUGd4dDFwQ0V5WGVkMUd5N0RjSnNlVHc0LUJxSmw2cUVWTUhPT0w4Rl9PeGJVSGRrbDZrd1NvTERuaFpfYzZaZw?oc=5",
+        "source": "The Manila Times",
+        "lang": "en",
+        "published_at": "2026-12-26T16:11:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "PHL",
+        "country_name_ko": "필리핀",
+        "continent": "APAC",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "현지 공군 요구사항 선제 반영 및 FA-50 연계 LIFT 패키지 제안",
+        "fleet_bridge": "FA-50PH 12대 → KF-21 확장",
+        "title_ko": "필리핀 공군, 한국 KF-21 도입 적극 추진"
+      },
+      {
+        "id": "2026-12-24_QmFuZ2xhZGVz",
+        "title": "Bangladesh, China sign deal for J-10CE fighter jet procurement",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFFyWXBDTmRmcnNxaV9RbkdJcHNmNlN1Tkl6cjNLSXhSRmNwSlZmcDZocl9WWVJVa3dfSWZsejFZNi1Ganpfb3JxSmw0VnBxdmN4WUZjWXpYc0N5U1FvRXF5eWZOVGI5dHZpWmdkQ3ItTWRzNzU4XzZzaGNqVGZaZDNoaWdzSWFtbG1LOVBuc1M5ZTFFMkF1TVhXYTnSAaIBQVVfeXFMT2x4N0JicG1QU1A0Z2s4Vm1EVUk4aXBxNlQteXhiSU13UngxYnoyY0lBMWVJeUhyYWpYeERmRjJnbHdRX1BBeGUtTGx4NkY0S0gtT2Vjd1JkRGR4R2MwbjF0bV8wWk9GZVFsTUNBR3NTNmRSZlMwbGVYNkNHSHlVaXNOV3pDWExhMnVwSjc5NGEzODlGRktTUzczYU1GRGpuWFpR?oc=5",
+        "source": "Dhaka Tribune",
+        "lang": "en",
+        "published_at": "2026-12-24T16:53:17.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BGD",
+        "country_name_ko": "방글라데시",
+        "continent": "APAC",
+        "target_platforms": [
+          "FA-50",
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "국방예산·도입계획",
+        "polarity": "중립",
+        "impact_score": 2,
+        "summary_ko": "",
+        "kai_implication": "중국산 저가 기종 선점으로 FA-50/KF-21 진입 장벽 상승 위협",
+        "fleet_bridge": "F-7BG/MiG-29 44대 → 시장 잠식",
+        "title_ko": "방글라데시, 中 J-10CE 도입 계약 체결"
+      }
+    ],
+    "B_competitors": [
+      {
+        "id": "2026-12-21_QnJhemlsIG9y",
+        "title": "Brazil orders 16 additional Gripen E fighters from Saab",
+        "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
+        "source": "Airforce Technology",
+        "lang": "en",
+        "published_at": "2026-12-21T15:23:28.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BRA",
+        "country_name_ko": "브라질",
+        "continent": "Latin America",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Gripen"
+        ],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "위협",
+        "impact_score": 2,
+        "summary_ko": "",
+        "kai_implication": "경쟁 기종 기단 선점 위협, F-5EM 대체 잔여 물량 대응 전략 필요",
+        "fleet_bridge": "F-5EM/AMX 58대 → 그리펜 확장",
+        "title_ko": "브라질, 그리펜E 16대 추가 주문 확정"
+      },
+      {
+        "id": "2026-12-22_U2luZ2Fwb3Jl",
+        "title": "Singapore’s first F-35B fighter jet rolled out at Lockheed Martin plant",
+        "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
+        "source": "Airforce Technology",
+        "lang": "en",
+        "published_at": "2026-12-22T16:18:41.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "USA",
+        "country_name_ko": "미국",
+        "continent": "North America",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "미 해군 UJTS/ATT 사업 내 KF-21/FA-50 입지 강화 및 차별화 필요",
+        "fleet_bridge": "T-45/T-38 400대 → UJTS 연계",
+        "title_ko": "싱가포르 F-35B 출고, 하이급 시장 선점"
+      },
+      {
+        "id": "2026-12-17_TGVvbmFyZG8g",
+        "title": "Leonardo teams with Babcock to propose M-346 jet trainer for Britain",
+        "url": "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain/",
+        "source": "Defense News (Air)",
+        "lang": "en",
+        "published_at": "2026-12-17T14:01:39.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "GBR",
+        "country_name_ko": "영국",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [
+          "M-346"
+        ],
+        "signal_type": "노후기교체·현대화",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "Hawk T2 가동률 위기 틈탄 M-346 공세 대응 및 FA-50 우위 강조",
+        "fleet_bridge": "Hawk T2 28대 → FA-50 경쟁",
+        "title_ko": "레오나르도, 英 훈련기 사업 M-346 제안"
+      },
+      {
+        "id": "2026-12-15_Q3plY2ggUmVw",
+        "title": "Czech Republic Buys $61M in IRIS-T Missiles to Replace Gripen Sidewinders",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
+        "source": "The Defense Post",
+        "lang": "en",
+        "published_at": "2026-12-15T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "CZE",
+        "country_name_ko": "체코",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Gripen"
+        ],
+        "signal_type": "노후기교체·현대화",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "그리펜 무장 강화로 KF-21/FA-50 동유럽 시장 경쟁 심화 우려",
+        "fleet_bridge": "Mi-17 20대 → 기종 교체 경쟁",
+        "title_ko": "체코, 그리펜용 IRIS-T 미사일 도입"
+      },
+      {
+        "id": "2026-12-15_U2F1ZGkgQXJh",
+        "title": "Saudi Arabia Clears Last Hurdle Before Lockheed F-35 Contract Talks: Report",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pa1pIVmxXNUFQNlktdHpILWlYcHd0NG1sdThqS00zcXZhTDNrWU1oMkNQUUoyODZhbzd4Z3RyWFY5OTRJaW1TR3JKOUlvNWZRMU45Ukk3amZYbXlfSk9LWGlsNUZGV21lcGh5d3p4NlFoamU1LVduaQ?oc=5",
+        "source": "The Defense Post",
+        "lang": "en",
+        "published_at": "2026-12-15T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "SAU",
+        "country_name_ko": "사우디아라비아",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "하이급 F-35 도입 시 KF-21 미들급 보완 수요 공략 및 G2G 강화",
+        "fleet_bridge": "Tornado/F-15 140대 → KF-21 연계",
+        "title_ko": "사우디, 美 F-35 도입 협상 최종 관문 통과"
+      }
+    ],
+    "C_vip_diplomacy": [
+      {
+        "id": "2026-12-25_7IKs7Jqw65SU",
+        "title": "사우디 국방장관, 중국서 국왕 친서 전달·항행의 자유 협력 확인",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2dVNURNQUNiaUNvRk1BbjRQZ1lsaUpraDhJZFp2Y0xrcWxBUVFOci10WGNMLWUtUEp3eklKNDlwbGNKUEtuTExCUU82WFIwRnhrdHVwMTRJdnJKV1YxSUd5by0yQkp2SGFjQmcya1cwdU9mSjZfdHJTcExkUjhoakVR?oc=5",
+        "source": "글로벌이코노믹",
+        "lang": "ko",
+        "published_at": "2026-12-25T18:30:36.000Z",
+        "track": "C",
+        "vip_subtype": "방산·안보 의제",
+        "vip_roles": [
+          "대통령·정상",
+          "국방장관"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "SAU",
+        "country_name_ko": "사우디아라비아",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "기회",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "중동 내 중국 영향력 확대 경계 및 한-사우디 방산 의제화 강화 필요",
+        "fleet_bridge": "Tornado/F-15 140대 → G2G 대응",
+        "title_ko": "사우디 국방장관 방중, 中-사우디 국방 협력"
+      },
+      {
+        "id": "2026-12-25_KOuJtOyKpCDr",
+        "title": "(뉴스 번역) 이스라엘 총리, UAE 대통령과 통화...\"양국 관계 심화할 것\"-Xinhua",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBocVR1ZWpLUWRTaWNaMnZaYmZ5ZTJYbm43VnlScUJlTkViQmRSUTNYT2lkVlU3TnhWUXVJZEg3TUw5VVdFcWgtZzdZN2VwZFM3LVR3UlhSRmZNVi0wcXlPS1JUVGNLOC1LeXZFWkozRlNyQ2dGU0E?oc=5",
+        "source": "신화망",
+        "lang": "ko",
+        "published_at": "2026-12-25T02:25:17.000Z",
+        "track": "C",
+        "vip_subtype": "비방산(경제·정상외교)",
+        "vip_roles": [
+          "대통령·정상"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": false,
+        "country_iso3": "ARE",
+        "country_name_ko": "아랍에미리트(UAE)",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "기회",
+        "impact_score": 2,
+        "summary_ko": "",
+        "kai_implication": "지역 안보 구도 변화 모니터링 및 비방산 경제 협력 연계 기회 포착",
+        "fleet_bridge": "Mirage/F-16 136대 → 협력 모색",
+        "title_ko": "이스라엘-UAE 관계 심화, 중동 정세 변화"
+      },
+      {
+        "id": "2026-12-21_7J20IOuMgO2G",
+        "title": "이 대통령, 미·페루 순방 마치고 귀국……공항엔 한준호 대신 행안차관 참석",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySzRycVlhbzlsLVBoVVFwT2M5NGNwdVhObUtoM05lVmxNTkZnOVBpbUdScUtzUUROMHdIajB1OVV0cDE0cGdWekRnTnJtSi00QWdCdEVKckFHWm1mZGNIQmxlRlRIekk?oc=5",
+        "source": "연합뉴스TV",
+        "lang": "ko",
+        "published_at": "2026-12-21T01:20:00.000Z",
+        "track": "C",
+        "vip_subtype": "비방산(경제·정상외교)",
+        "vip_roles": [
+          "대통령·정상"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": false,
+        "country_iso3": "PER",
+        "country_name_ko": "페루",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50",
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "APEC 계기 G2G 의제화된 FA-50 수출 사업 최종 승인 동력 확보",
+        "fleet_bridge": "A-37B/Su-25 32대 → G2G 의제",
+        "title_ko": "대통령 페루 순방 귀국, 정상외교 성과 가시화"
+      },
+      {
+        "id": "2026-12-20_5p2O64yA7Ya1",
+        "title": "李대통령, 서울공항 도착… G20·페루·한미 정상회담 마치고 귀국",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbzh2SXZFQnl3RUNQSkhlM1dpS29wbi1QczhtTGVhbGo5bVdCeVJiVGFuNmhobzhzRnpYUVk1NGs2bWJRdWVEa1hrZnFFcWV3QXBFZEFvT2EyMUkxVXpBdA?oc=5",
+        "source": "KBC광주방송",
+        "lang": "ko",
+        "published_at": "2026-12-20T22:29:52.000Z",
+        "track": "C",
+        "vip_subtype": "비방산(경제·정상외교)",
+        "vip_roles": [
+          "대통령·정상"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": false,
+        "country_iso3": "PER",
+        "country_name_ko": "페루",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50",
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "정상급 외교 채널을 통한 FA-50/KF-21 중남미 거점 확보 기반 마련",
+        "fleet_bridge": "A-37B/Su-25 32대 → G2G 의제",
+        "title_ko": "대통령 귀국, 페루·한미 정상회담 마무리"
+      },
+      {
+        "id": "2026-12-18_Rzcg7Jm46rWQ",
+        "title": "G7 외교장관회의 계기 한-사우디 외교장관회담 개최 상세보기|장관 외교활동(전 조현 장관) 열린장관실",
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOeXYyZlhYMzM5RnU3YUJ0aEtMUkcxQVRDLVJGY2FObXpNTl9XUHdxak5ZSThMdHFSSzdzMWFFTkVMQ0VXRTdLUzZuVEk5bUhieFcweDYwT3V1cFZTcGl6SDFKUzlWQXdpdVBqSlFUSFdjamVyWDctREFtZ1BYcDI2dHNRTDlPaVJVWUlaVV9VdmM5OWhBckpWZkkzRXRLd25rVVRjcGtZSjhTMFpBcEVvRzlqYmUzYzI5eEc0R1VZYzI1empINDhCazZRSUtZamlIN28tWnNIWURZMFVIQ3F1N2g0dXA2VHBGZUFPRVNCQnJZTlg1eldqTDJzWjZqRUhVNmJmcVp2cXV0amZpY0NBNWhjQm5kN2piZWlaemJBeGxBUWFZMS1od2VqTlF5QQ?oc=5",
+        "source": "Mofa.go.kr",
+        "lang": "ko",
+        "published_at": "2026-12-18T22:57:40.000Z",
+        "track": "C",
+        "vip_subtype": "비방산(경제·정상외교)",
+        "vip_roles": [
+          "외교장관"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": false,
+        "country_iso3": "SAU",
+        "country_name_ko": "사우디아라비아",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "G7 계기 고위급 채널 가동, KF-21/FA-50 수출 의제화 지속 추진",
+        "fleet_bridge": "Tornado/F-15 140대 → 외교 의제",
+        "title_ko": "한-사우디 외교장관회담, 방산 협력 논의"
+      }
+    ]
+  }
+}

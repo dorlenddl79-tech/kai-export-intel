@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:50:59.434Z",
+  "updated_at": "2026-12-27T21:40:30.556Z",
   "continents": [
     {
       "continent": "MENA",
@@ -149,13 +149,13 @@
       ],
       "items": [
         {
-          "title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속",
+          "title": "싱가포르 F-35B 출고, 하이급 시장 선점",
           "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
           "country": "미국",
           "date": "2026-12-22"
         },
         {
-          "title": "사우디, F-35 도입 협상 최종 관문 통과 임박",
+          "title": "사우디, 美 F-35 도입 협상 최종 관문 통과",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pa1pIVmxXNUFQNlktdHpILWlYcHd0NG1sdThqS00zcXZhTDNrWU1oMkNQUUoyODZhbzd4Z3RyWFY5OTRJaW1TR3JKOUlvNWZRMU45Ukk3amZYbXlfSk9LWGlsNUZGV21lcGh5d3p4NlFoamU1LVduaQ?oc=5",
           "country": "사우디아라비아",
           "date": "2026-12-15"
@@ -246,13 +246,13 @@
       ],
       "items": [
         {
-          "title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문",
+          "title": "브라질, 그리펜E 16대 추가 주문 확정",
           "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
           "country": "브라질",
           "date": "2026-12-21"
         },
         {
-          "title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
+          "title": "체코, 그리펜용 IRIS-T 미사일 도입",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
           "country": "체코",
           "date": "2026-12-15"
@@ -351,7 +351,7 @@
     },
     {
       "name": "M-346",
-      "mentions": 4,
+      "mentions": 5,
       "countries": [
         "영국",
         "인도네시아",
@@ -362,6 +362,12 @@
         "KF-21"
       ],
       "items": [
+        {
+          "title": "레오나르도, 英 훈련기 사업 M-346 제안",
+          "url": "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain/",
+          "country": "영국",
+          "date": "2026-12-17"
+        },
         {
           "title": "레오나르도·밥콕, 영국 훈련기 사업에 M-346 제안",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBYTkJIWWlVTUZSRm0yQ1ZrU1ZuaFAxV1YzRHk4T0YwdUtUTm9rQUJEckNqbnkzQXpZWm11aHY0SEtCcVRXaGt1TlJpYWhfX0xoOUV1SV91c2wtZG4wRFNxa25KNzg2aHJJLUpJeUdWTEhRZEFvSFlCWVdraEtWdW1Ia3djdVBmYk1udkttb280MFZSdzMwZ25aNDBXVEJXa2VFNkl6WC02MGRDZmVXREZmZ1ZNaTJ5emJ3RTNVNA?oc=5",
@@ -379,12 +385,6 @@
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPanRBOXRuaGI2TXB2aDVDM2xSV0ZHdEdJdVpTOHdqb0NhWllGZ3hpTUZyZDg1eVY4TTJseGFxdjFIR05RS1p4QmQycWxOWmtLcWNqRUt3UWt3QkFMWGZ2TFJSaWFlSU9UX08wYnBkeC1QQ3owUU5nd01lY0NEY0lXc05JcE5fNEdtUng3S3pmdEpORENSdEFEaVFzNHZSSmRXVDRVTUlFcGUzbkp0dkNWRjJhY1Z4X3pGaVlQcjU0VTBlcjdXTXdPNg?oc=5",
           "country": "나이지리아",
           "date": "2025-12-16"
-        },
-        {
-          "title": "나이지리아, 연내 레오나르도 M-346 초도 물량 인수",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0hVNFdwYVRMenR3eXNmTWhmSVdoNHFGUlFXbDQ4V0lzMm9kOHpyV21lWkYzenVKbFlEWXNtNlpZcW90TVZWLWJBX2dZZmIxTk9JU0NnUXhDaURvWDZRTFhBOUdjb0c3a1hsT2VIRW5jdW5MbS1KMHl1Vncyb1RhR0tZWEthVVprSkpIdWh4VDAxV1RLbmlKSmFJYkgzLVV1ejlBRl9ZX0tRclFhWGtuVmhjLW1SY3REWUVVTmpmUQ?oc=5",
-          "country": "나이지리아",
-          "date": "2024-04-19"
         }
       ]
     },

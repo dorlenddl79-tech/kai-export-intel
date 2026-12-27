@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T13:50:59.435Z",
+  "updated_at": "2026-12-27T21:40:30.557Z",
   "countries": [
     {
       "iso3": "POL",
@@ -1032,10 +1032,10 @@
         {
           "id": "2026-12-21_7J20IOuMgO2G",
           "track": "C",
-          "title_ko": "尹 대통령, 페루 순방 마치고 귀국… 방산 외교 성과 기대",
+          "title_ko": "대통령 페루 순방 귀국, 정상외교 성과 가시화",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySzRycVlhbzlsLVBoVVFwT2M5NGNwdVhObUtoM05lVmxNTkZnOVBpbUdScUtzUUROMHdIajB1OVV0cDE0cGdWekRnTnJtSi00QWdCdEVKckFHWm1mZGNIQmxlRlRIekk?oc=5",
           "published_at": "2026-12-21T01:20:00.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-28",
           "target_platforms": [
             "FA-50",
             "KF-21"
@@ -1080,10 +1080,10 @@
         {
           "id": "2026-12-20_5p2O64yA7Ya1",
           "track": "C",
-          "title_ko": "尹 대통령 귀국, 페루·G20 정상외교 일정 마무리",
+          "title_ko": "대통령 귀국, 페루·한미 정상회담 마무리",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbzh2SXZFQnl3RUNQSkhlM1dpS29wbi1QczhtTGVhbGo5bVdCeVJiVGFuNmhobzhzRnpYUVk1NGs2bWJRdWVEa1hrZnFFcWV3QXBFZEFvT2EyMUkxVXpBdA?oc=5",
           "published_at": "2026-12-20T22:29:52.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-28",
           "target_platforms": [
             "FA-50",
             "KF-21"
@@ -1248,7 +1248,7 @@
             "Gripen C/D"
           ],
           "comp_news": 0,
-          "direct_news": 25,
+          "direct_news": 26,
           "vip_news": 27,
           "avg_age": 31,
           "count": 24
@@ -1296,13 +1296,26 @@
       },
       "opportunity_score": 65,
       "signal_counts": {
-        "total": 62,
-        "direct": 35,
+        "total": 63,
+        "direct": 36,
         "competitor": 0,
         "vip": 27,
         "kr_vip": 23
       },
       "recent_signals": [
+        {
+          "id": "2026-12-27_6ZTIOyghO2Ir",
+          "track": "A",
+          "title_ko": "필리핀, FA-50 이어 KF-21 도입 검토 본격화",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5lQkdaZTBTaWJUSjh5NGNia19uZVJwQXZxVU5IMFJQdjh2SUVjbE1yYWNHRFlZZWtGRVo2WGowdkJOZW1DM2ZQRWladVJ5cGl6aVhlS1p5cFY2enZIM1c2Q3ItWDYtWWRNaVN0azdaSkI?oc=5",
+          "published_at": "2026-12-27T10:30:00.000Z",
+          "briefing_date": "2026-12-28",
+          "target_platforms": [
+            "KF-21"
+          ],
+          "competitors": [],
+          "vip_roles": []
+        },
         {
           "id": "2026-12-26_7ZWE66as7ZWA",
           "track": "A",
@@ -1319,10 +1332,10 @@
         {
           "id": "2026-12-26_U291dGggS29y",
           "track": "A",
-          "title_ko": "한국 정부, 필리핀 공군 차세대 전투기로 KF-21 제안",
+          "title_ko": "필리핀 공군, 한국 KF-21 도입 적극 추진",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMlhlTTlObDhJUVk2SHZrbHFXQ2MzMk1TVGZQSGNRVmJLWWRRQTVGLXdidkp4YjRENTYwbzNTNkoxU1VKMkRPN3BieEVpdFFTbFlONTBtUHFIRkhKREg4dUlXX2o3eXF1d0lBUzBSemRzS3FPb2hXZmd0b1V2blNJekxZUGJCVW9lbjV5YjUySmp3Qk8tZG0wODJ2Vm9Jc0o2MElra3RHTG1XRFY0RlE0ONIBtgFBVV95cUxPdWNZT3MxazhwSWFvajBlcUtyeVFUVlhvQW9VS0JUV2ZVWlJKeFg0dWtMTzJhOF9VLTIzMTFBeC1zRkNLcWFaV3VCQTlabmZvMkpMdmUxU2xzaFRMSWt2SzRPUTI0Y0RxanVOVktDZVJmLWljNE5DUGd4dDFwQ0V5WGVkMUd5N0RjSnNlVHc0LUJxSmw2cUVWTUhPT0w4Rl9PeGJVSGRrbDZrd1NvTERuaFpfYzZaZw?oc=5",
           "published_at": "2026-12-26T16:11:00.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-28",
           "target_platforms": [
             "KF-21"
           ],
@@ -1338,19 +1351,6 @@
           "briefing_date": "2026-12-26",
           "target_platforms": [
             "KF-21"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-12-08_S0FJLCDtlYTr",
-          "track": "A",
-          "title_ko": "KAI, 필리핀 FA-50 '2차 계약' 초도물량 2대 내년 제작 완료",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52aEJDM0NIZTJ4WnQ3dUFqelR1SHNnOWdtR2gySFlmSm52RXl0bHhhLUZtdEREOGNndndDSTBWWjhSSjZ3OE51akI5OG5DbDMySWNFUWwxS1hRYjZBREc2TFk2RQ?oc=5",
-          "published_at": "2026-12-08T08:00:00.000Z",
-          "briefing_date": "2026-12-26",
-          "target_platforms": [
-            "FA-50"
           ],
           "competitors": [],
           "vip_roles": []
@@ -2166,7 +2166,7 @@
           ],
           "comp_news": 0,
           "direct_news": 9,
-          "vip_news": 21,
+          "vip_news": 22,
           "avg_age": 36,
           "count": 40
         },
@@ -2186,7 +2186,7 @@
           ],
           "comp_news": 12,
           "direct_news": 11,
-          "vip_news": 21,
+          "vip_news": 22,
           "avg_age": 40,
           "count": 140
         },
@@ -2203,7 +2203,7 @@
           ],
           "comp_news": 0,
           "direct_news": 0,
-          "vip_news": 21,
+          "vip_news": 22,
           "avg_age": 31,
           "count": 28
         },
@@ -2221,7 +2221,7 @@
           ],
           "comp_news": 0,
           "direct_news": 0,
-          "vip_news": 21,
+          "vip_news": 22,
           "avg_age": 31,
           "count": 16
         }
@@ -2234,20 +2234,20 @@
       },
       "opportunity_score": 82,
       "signal_counts": {
-        "total": 44,
+        "total": 45,
         "direct": 11,
         "competitor": 12,
-        "vip": 21,
-        "kr_vip": 18
+        "vip": 22,
+        "kr_vip": 19
       },
       "recent_signals": [
         {
           "id": "2026-12-25_7IKs7Jqw65SU",
           "track": "C",
-          "title_ko": "사우디 국방장관 방중, 중국과 안보 및 항행 협력 논의",
+          "title_ko": "사우디 국방장관 방중, 中-사우디 국방 협력",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ2dVNURNQUNiaUNvRk1BbjRQZ1lsaUpraDhJZFp2Y0xrcWxBUVFOci10WGNMLWUtUEp3eklKNDlwbGNKUEtuTExCUU82WFIwRnhrdHVwMTRJdnJKV1YxSUd5by0yQkp2SGFjQmcya1cwdU9mSjZfdHJTcExkUjhoakVR?oc=5",
           "published_at": "2026-12-25T18:30:36.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-28",
           "target_platforms": [
             "KF-21",
             "FA-50"
@@ -2420,10 +2420,10 @@
         {
           "id": "2026-12-22_U2luZ2Fwb3Jl",
           "track": "B",
-          "title_ko": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속",
+          "title_ko": "싱가포르 F-35B 출고, 하이급 시장 선점",
           "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
           "published_at": "2026-12-22T16:18:41.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-28",
           "target_platforms": [
             "KF-21",
             "FA-50"
@@ -3216,25 +3216,25 @@
       "avg_fleet_age": 26.8,
       "oldest_fleet_age": 36,
       "platform_scores": {
-        "FA-50": 50,
+        "FA-50": 49,
         "KF-21": null,
         "KUH": 56,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 50,
+          "net": 49,
           "age": 5,
           "vol": 12,
           "budget": 20,
           "stage": 14,
           "momentum": 7,
-          "comp_penalty": -8,
+          "comp_penalty": -9,
           "rivals": [
             "M-346",
             "T-7A"
           ],
-          "comp_news": 1,
+          "comp_news": 2,
           "direct_news": 4,
           "vip_news": 0,
           "avg_age": 17,
@@ -3269,13 +3269,28 @@
       },
       "opportunity_score": 56,
       "signal_counts": {
-        "total": 8,
+        "total": 9,
         "direct": 5,
-        "competitor": 3,
+        "competitor": 4,
         "vip": 0,
         "kr_vip": 0
       },
       "recent_signals": [
+        {
+          "id": "2026-12-17_TGVvbmFyZG8g",
+          "track": "B",
+          "title_ko": "레오나르도, 英 훈련기 사업 M-346 제안",
+          "url": "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain/",
+          "published_at": "2026-12-17T14:01:39.000Z",
+          "briefing_date": "2026-12-28",
+          "target_platforms": [
+            "FA-50"
+          ],
+          "competitors": [
+            "M-346"
+          ],
+          "vip_roles": []
+        },
         {
           "id": "2026-12-17_TGVvbmFyZG8g",
           "track": "B",
@@ -3318,17 +3333,6 @@
           "competitors": [
             "AW139 / AW149"
           ],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-03-02_TGVvbmFyZG8g",
-          "track": "A",
-          "title_ko": "레오나르도, 10억 파운드 규모 영국 중형헬기 사업 수주",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlEzNTZiajhyc0NlQV8xM05GemlFMjYzT2xDZXZrbTBSeVdoS185UnpBS0J2X3pwUU50a3lUVG1GVXdHNkoxMFdqS0syOUt3bjkxdHE3YkRZVEVvbkc4cGpIcW1acGJKQ05ERzJyUHBDbXF4VHpETFdqMHFIU0h1bUFhTjBCOEU?oc=5",
-          "published_at": "2026-03-02T08:00:00.000Z",
-          "briefing_date": "2026-03-31",
-          "target_platforms": [],
-          "competitors": [],
           "vip_roles": []
         }
       ]
@@ -4038,7 +4042,7 @@
           ],
           "comp_news": 0,
           "direct_news": 7,
-          "vip_news": 12,
+          "vip_news": 13,
           "avg_age": 25,
           "count": 0
         },
@@ -4055,7 +4059,7 @@
           ],
           "comp_news": 1,
           "direct_news": 15,
-          "vip_news": 12,
+          "vip_news": 13,
           "avg_age": 23,
           "count": 136
         },
@@ -4072,7 +4076,7 @@
           ],
           "comp_news": 0,
           "direct_news": 1,
-          "vip_news": 12,
+          "vip_news": 13,
           "avg_age": 34,
           "count": 20
         },
@@ -4090,7 +4094,7 @@
           ],
           "comp_news": 0,
           "direct_news": 0,
-          "vip_news": 12,
+          "vip_news": 13,
           "avg_age": 28,
           "count": 28
         }
@@ -4103,13 +4107,29 @@
       },
       "opportunity_score": 61,
       "signal_counts": {
-        "total": 30,
+        "total": 31,
         "direct": 17,
         "competitor": 1,
-        "vip": 12,
-        "kr_vip": 12
+        "vip": 13,
+        "kr_vip": 13
       },
       "recent_signals": [
+        {
+          "id": "2026-12-25_KOuJtOyKpCDr",
+          "track": "C",
+          "title_ko": "이스라엘-UAE 관계 심화, 중동 정세 변화",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBocVR1ZWpLUWRTaWNaMnZaYmZ5ZTJYbm43VnlScUJlTkViQmRSUTNYT2lkVlU3TnhWUXVJZEg3TUw5VVdFcWgtZzdZN2VwZFM3LVR3UlhSRmZNVi0wcXlPS1JUVGNLOC1LeXZFWkozRlNyQ2dGU0E?oc=5",
+          "published_at": "2026-12-25T02:25:17.000Z",
+          "briefing_date": "2026-12-28",
+          "target_platforms": [
+            "KF-21",
+            "FA-50"
+          ],
+          "competitors": [],
+          "vip_roles": [
+            "대통령·정상"
+          ]
+        },
         {
           "id": "2026-12-25_KOuJtOyKpCDr",
           "track": "C",
@@ -4152,21 +4172,6 @@
             "KF-21"
           ],
           "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-10-25_64F7J286rO8I",
-          "track": "B",
-          "title_ko": "독일과 갈라선 프랑스, 재정난 뚫고 UAE와 라팔 전투기 다시 키운다",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHFVS0pVeFZ5VzVJaXJZdktaRVI5SGdBMVZZV0lLX3l3MEZKMUMxaTBtYV9MNi1iLXBNUDB6N2FtTU1KcjlJb0NXUkJiNWt4ejdUY1NsN1NYcjFmZFEwZW1ZaGpBNV95amd5WTVzOHVPdW0tNWFfZi03aUk4aHRlOGgxSU1ra2h3?oc=5",
-          "published_at": "2026-10-25T07:00:00.000Z",
-          "briefing_date": "2026-10-31",
-          "target_platforms": [
-            "KF-21"
-          ],
-          "competitors": [
-            "Rafale"
-          ],
           "vip_roles": []
         }
       ]
@@ -5324,10 +5329,10 @@
         {
           "id": "2026-12-24_QmFuZ2xhZGVz",
           "track": "A",
-          "title_ko": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결",
+          "title_ko": "방글라데시, 中 J-10CE 도입 계약 체결",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFFyWXBDTmRmcnNxaV9RbkdJcHNmNlN1Tkl6cjNLSXhSRmNwSlZmcDZocl9WWVJVa3dfSWZsejFZNi1Ganpfb3JxSmw0VnBxdmN4WUZjWXpYc0N5U1FvRXF5eWZOVGI5dHZpWmdkQ3ItTWRzNzU4XzZzaGNqVGZaZDNoaWdzSWFtbG1LOVBuc1M5ZTFFMkF1TVhXYTnSAaIBQVVfeXFMT2x4N0JicG1QU1A0Z2s4Vm1EVUk4aXBxNlQteXhiSU13UngxYnoyY0lBMWVJeUhyYWpYeERmRjJnbHdRX1BBeGUtTGx4NkY0S0gtT2Vjd1JkRGR4R2MwbjF0bV8wWk9GZVFsTUNBR3NTNmRSZlMwbGVYNkNHSHlVaXNOV3pDWExhMnVwSjc5NGEzODlGRktTUzczYU1GRGpuWFpR?oc=5",
           "published_at": "2026-12-24T16:53:17.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-28",
           "target_platforms": [
             "FA-50",
             "KF-21"
@@ -7527,10 +7532,10 @@
         {
           "id": "2026-12-21_QnJhemlsIG9y",
           "track": "B",
-          "title_ko": "브라질, 사브 그리펜 E 전투기 16대 추가 주문",
+          "title_ko": "브라질, 그리펜E 16대 추가 주문 확정",
           "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
           "published_at": "2026-12-21T15:23:28.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-28",
           "target_platforms": [
             "KF-21",
             "FA-50"
@@ -8684,10 +8689,10 @@
         {
           "id": "2026-12-15_Q3plY2ggUmVw",
           "track": "B",
-          "title_ko": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
+          "title_ko": "체코, 그리펜용 IRIS-T 미사일 도입",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
-          "published_at": "2026-12-15T14:15:42.000Z",
-          "briefing_date": "2026-12-27",
+          "published_at": "2026-12-15T08:00:00.000Z",
+          "briefing_date": "2026-12-28",
           "target_platforms": [
             "KF-21",
             "FA-50"

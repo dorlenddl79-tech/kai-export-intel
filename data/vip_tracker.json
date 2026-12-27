@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T13:50:59.433Z",
-  "total_events": 189,
+  "updated_at": "2026-12-27T21:40:30.555Z",
+  "total_events": 191,
   "months": [
     "2026-12",
     "2026-11",
@@ -46,6 +46,10 @@
       "published_at": "2026-12-25T18:30:36.000Z",
       "track": "C",
       "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "대통령·정상",
+        "국방장관"
+      ],
       "has_korean_vip": true,
       "is_defense_agenda": true,
       "country_iso3": "SAU",
@@ -60,14 +64,41 @@
       "polarity": "기회",
       "impact_score": 3,
       "summary_ko": "",
-      "kai_implication": "사우디-중국 밀착 경계 및 G2G 채널 통한 방산 협력 의제화 포인트 선점",
-      "fleet_bridge": "Tornado 등 140대(86년) → KF-21/FA-50",
-      "title_ko": "사우디 국방장관 방중, 중국과 안보 및 항행 협력 논의",
+      "kai_implication": "중동 내 중국 영향력 확대 경계 및 한-사우디 방산 의제화 강화 필요",
+      "fleet_bridge": "Tornado/F-15 140대 → G2G 대응",
+      "title_ko": "사우디 국방장관 방중, 中-사우디 국방 협력",
+      "briefing_date": "2026-12-28"
+    },
+    {
+      "id": "2026-12-25_KOuJtOyKpCDr",
+      "title": "(뉴스 번역) 이스라엘 총리, UAE 대통령과 통화...\"양국 관계 심화할 것\"-Xinhua",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBocVR1ZWpLUWRTaWNaMnZaYmZ5ZTJYbm43VnlScUJlTkViQmRSUTNYT2lkVlU3TnhWUXVJZEg3TUw5VVdFcWgtZzdZN2VwZFM3LVR3UlhSRmZNVi0wcXlPS1JUVGNLOC1LeXZFWkozRlNyQ2dGU0E?oc=5",
+      "source": "신화망",
+      "lang": "ko",
+      "published_at": "2026-12-25T02:25:17.000Z",
+      "track": "C",
+      "vip_subtype": "비방산(경제·정상외교)",
       "vip_roles": [
-        "대통령·정상",
-        "국방장관"
+        "대통령·정상"
       ],
-      "briefing_date": "2026-12-27"
+      "has_korean_vip": true,
+      "is_defense_agenda": false,
+      "country_iso3": "ARE",
+      "country_name_ko": "아랍에미리트(UAE)",
+      "continent": "MENA",
+      "target_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 2,
+      "summary_ko": "",
+      "kai_implication": "지역 안보 구도 변화 모니터링 및 비방산 경제 협력 연계 기회 포착",
+      "fleet_bridge": "Mirage/F-16 136대 → 협력 모색",
+      "title_ko": "이스라엘-UAE 관계 심화, 중동 정세 변화",
+      "briefing_date": "2026-12-28"
     },
     {
       "id": "2026-12-25_KOuJtOyKpCDr",
@@ -140,6 +171,9 @@
       "published_at": "2026-12-21T01:20:00.000Z",
       "track": "C",
       "vip_subtype": "비방산(경제·정상외교)",
+      "vip_roles": [
+        "대통령·정상"
+      ],
       "has_korean_vip": true,
       "is_defense_agenda": false,
       "country_iso3": "PER",
@@ -152,15 +186,12 @@
       "competitors": [],
       "signal_type": "G2G·외교협력",
       "polarity": "기회",
-      "impact_score": 4,
+      "impact_score": 5,
       "summary_ko": "",
-      "kai_implication": "정상회담 후속 조치로 페루 FA-50 수출 계약의 최종 승인 동력 유지 필요",
-      "fleet_bridge": "Mirage 등 56대(88년) → FA-50/KF-21",
-      "title_ko": "尹 대통령, 페루 순방 마치고 귀국… 방산 외교 성과 기대",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "briefing_date": "2026-12-27"
+      "kai_implication": "APEC 계기 G2G 의제화된 FA-50 수출 사업 최종 승인 동력 확보",
+      "fleet_bridge": "A-37B/Su-25 32대 → G2G 의제",
+      "title_ko": "대통령 페루 순방 귀국, 정상외교 성과 가시화",
+      "briefing_date": "2026-12-28"
     },
     {
       "id": "2026-12-21_7J207J6s66qF",
@@ -233,6 +264,9 @@
       "published_at": "2026-12-20T22:29:52.000Z",
       "track": "C",
       "vip_subtype": "비방산(경제·정상외교)",
+      "vip_roles": [
+        "대통령·정상"
+      ],
       "has_korean_vip": true,
       "is_defense_agenda": false,
       "country_iso3": "PER",
@@ -245,15 +279,43 @@
       "competitors": [],
       "signal_type": "G2G·외교협력",
       "polarity": "기회",
+      "impact_score": 5,
+      "summary_ko": "",
+      "kai_implication": "정상급 외교 채널을 통한 FA-50/KF-21 중남미 거점 확보 기반 마련",
+      "fleet_bridge": "A-37B/Su-25 32대 → G2G 의제",
+      "title_ko": "대통령 귀국, 페루·한미 정상회담 마무리",
+      "briefing_date": "2026-12-28"
+    },
+    {
+      "id": "2026-12-18_Rzcg7Jm46rWQ",
+      "title": "G7 외교장관회의 계기 한-사우디 외교장관회담 개최 상세보기|장관 외교활동(전 조현 장관) 열린장관실",
+      "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOeXYyZlhYMzM5RnU3YUJ0aEtMUkcxQVRDLVJGY2FObXpNTl9XUHdxak5ZSThMdHFSSzdzMWFFTkVMQ0VXRTdLUzZuVEk5bUhieFcweDYwT3V1cFZTcGl6SDFKUzlWQXdpdVBqSlFUSFdjamVyWDctREFtZ1BYcDI2dHNRTDlPaVJVWUlaVV9VdmM5OWhBckpWZkkzRXRLd25rVVRjcGtZSjhTMFpBcEVvRzlqYmUzYzI5eEc0R1VZYzI1empINDhCazZRSUtZamlIN28tWnNIWURZMFVIQ3F1N2g0dXA2VHBGZUFPRVNCQnJZTlg1eldqTDJzWjZqRUhVNmJmcVp2cXV0amZpY0NBNWhjQm5kN2piZWlaemJBeGxBUWFZMS1od2VqTlF5QQ?oc=5",
+      "source": "Mofa.go.kr",
+      "lang": "ko",
+      "published_at": "2026-12-18T22:57:40.000Z",
+      "track": "C",
+      "vip_subtype": "비방산(경제·정상외교)",
+      "vip_roles": [
+        "외교장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": false,
+      "country_iso3": "SAU",
+      "country_name_ko": "사우디아라비아",
+      "continent": "MENA",
+      "target_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "중남미 거점 국가인 페루와의 G2G 협력 기반 FA-50 수출 가시화 주력",
-      "fleet_bridge": "Mirage 등 56대(88년) → FA-50/KF-21",
-      "title_ko": "尹 대통령 귀국, 페루·G20 정상외교 일정 마무리",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "briefing_date": "2026-12-27"
+      "kai_implication": "G7 계기 고위급 채널 가동, KF-21/FA-50 수출 의제화 지속 추진",
+      "fleet_bridge": "Tornado/F-15 140대 → 외교 의제",
+      "title_ko": "한-사우디 외교장관회담, 방산 협력 논의",
+      "briefing_date": "2026-12-28"
     },
     {
       "id": "2026-12-16_7J20IOuMgO2G",
@@ -2446,68 +2508,6 @@
       "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
       "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
       "title_ko": "이 대통령 \"한-UAE 100년 동행…더 높은 단계로 새롭게 도약할 것\"",
-      "briefing_date": "2025-11-30"
-    },
-    {
-      "id": "2025-11-18_7ZWcwrdVQUUg",
-      "title": "한·UAE 정상회담 마친 이재명 대통령: “두 나라 100년 동행, 놓치지 않을 거예요” 🤝",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zbks1MnZscUpJZ1RPaFZRR1BUR0g1X0taenhET284eXlNS3BOcTcwSVlZZDFXT1dKb2JJQTZVOFp2UnFGUTliRnFqNjVXUTVUYVlF?oc=5",
-      "source": "뉴닉",
-      "lang": "ko",
-      "published_at": "2025-11-18T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "ARE",
-      "country_name_ko": "아랍에미리트(UAE)",
-      "continent": "MENA",
-      "target_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 3,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
-      "title_ko": "한·UAE 정상회담 마친 이재명 대통령: “두 나라 100년 동행, 놓치지 않을 거예요” 🤝",
-      "briefing_date": "2025-11-30"
-    },
-    {
-      "id": "2025-11-17_7J207J6s66qF",
-      "title": "이재명 대통령 G20 정상회의 참석, UAE·이집트·튀르키예 방문",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1RNllHeGNIeVY4cFByM0pyX2xqakd6bFp5NVVidExZamN4cVFvdHJCMl9pMkhScUNFVnprbmpBSExZMnlLQlF1QVV5bjZ5QU15OU55Tk12X0dyanVBN3IyQ1VGeVVjN0pLTjRmZQ?oc=5",
-      "source": "대한민국 정책브리핑",
-      "lang": "ko",
-      "published_at": "2025-11-17T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "ARE",
-      "country_name_ko": "아랍에미리트(UAE)",
-      "continent": "MENA",
-      "target_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 3,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
-      "title_ko": "이재명 대통령 G20 정상회의 참석, UAE·이집트·튀르키예 방문",
       "briefing_date": "2025-11-30"
     }
   ]
