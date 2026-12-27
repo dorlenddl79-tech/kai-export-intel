@@ -251,6 +251,62 @@
         "kai_implication": "필리핀 시장동향 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "미·일·필리핀 첫 정상회의…“모든 남중국해 상호방위조약 적용”"
+      },
+      {
+        "id": "2024-04-20_TmlnZXJpYSB0",
+        "title": "Nigeria to acquire 24 fighter jets from Italy’s Leonardo",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUlCdEJYZ1ZVdGtLRDlKbTJHdEROWlBZLXZvVU9SSG1LU1M1eUhWczB2ak5OWDAwUlVBLXNMQUhCa2pmQjFXLWRGZFBDb3pCSmxtY2ZJNnlPb3BLVUlITS1oc01INU05Z0NwYjE1YU11eTUxSlhtaVlFYXluUTdNR0ZlYjdRY2hsYjJfWEtQeWpkV2tDWjlv?oc=5",
+        "source": "Business News Nigeria",
+        "lang": "en",
+        "published_at": "2024-04-20T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "NGA",
+        "country_name_ko": "나이지리아",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "LAH"
+        ],
+        "competitors": [],
+        "signal_type": "경쟁사동향",
+        "polarity": "중립",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "M-346의 서아프리카 시장 선점에 따른 FA-50 수출 전략 재점검 시급",
+        "fleet_bridge": "Alpha Jet 외 21대(41년) → FA-50",
+        "title_ko": "나이지리아, 이탈리아 레오나르도 전투기 24대 도입"
+      },
+      {
+        "id": "2024-04-13_RGVmZW5zZSBN",
+        "title": "Defense Minister hails Kuwait Air Force modernization efforts",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZkkwVUxfZ1FDczJMWU1ubzV1LXE0V09sWi0tUlFDS0lGQXpIUDZUVDYxUG9ILUduMVREZXlKRk5kR0wtcmxsMkJfWHZIaUtKQlFzc0xLYjE3VVhCWmZfUWx0UFpjYnhMY3FBR0IwQ1RKUFdETC1iakNacFBUbzlCSmlncm1UTFJxdS1LYldHRQ?oc=5",
+        "source": "Times Kuwait",
+        "lang": "en",
+        "published_at": "2024-04-13T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "KWT",
+        "country_name_ko": "쿠웨이트",
+        "continent": "MENA",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "노후기교체·현대화",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "쿠웨이트 공군 현대화 사업 본격화에 따른 FA-50 및 수리온 마케팅 강화",
+        "fleet_bridge": "Hawk Mk.64 훈련기 외 10대(40년) → FA-50",
+        "title_ko": "쿠웨이트 국방장관, 공군 현대화 추진 의지 표명"
       }
     ],
     "B_competitors": [
@@ -491,6 +547,35 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
         "title_ko": "\"전술핵 배치 없이 F-35 '핵무기 탑재' 개조해 북한 압박\""
+      },
+      {
+        "id": "2024-04-19_TmlnZXJpYSBl",
+        "title": "Nigeria expects first batch of Leonardo M-346 fighter jets this year",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0hVNFdwYVRMenR3eXNmTWhmSVdoNHFGUlFXbDQ4V0lzMm9kOHpyV21lWkYzenVKbFlEWXNtNlpZcW90TVZWLWJBX2dZZmIxTk9JU0NnUXhDaURvWDZRTFhBOUdjb0c3a1hsT2VIRW5jdW5MbS1KMHl1Vncyb1RhR0tZWEthVVprSkpIdWh4VDAxV1RLbmlKSmFJYkgzLVV1ejlBRl9ZX0tRclFhWGtuVmhjLW1SY3REWUVVTmpmUQ?oc=5",
+        "source": "Defense News",
+        "lang": "en",
+        "published_at": "2024-04-19T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "NGA",
+        "country_name_ko": "나이지리아",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [
+          "M-346"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "경쟁 기종의 실전 배치 가속화에 대응한 FA-50만의 차별화된 성능 강조 필요",
+        "fleet_bridge": "Alpha Jet 외 21대(41년) → FA-50",
+        "title_ko": "나이지리아, 연내 레오나르도 M-346 초도 물량 인수"
       }
     ],
     "C_vip_diplomacy": [

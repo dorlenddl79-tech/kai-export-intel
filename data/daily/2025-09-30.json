@@ -314,6 +314,35 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
         "title_ko": "‘악 소리’ 나게 오르는 F-35 전투기 비용, 일본 스위스 멘붕"
+      },
+      {
+        "id": "2025-09-25_TGVvbmFyZG8g",
+        "title": "Leonardo signs multi-year in-service support contract extension for the Kuwait air force's EUROFIGHTER fleet programme - EDR Magazine",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV19CZ2F5cUEtU3ZkWjZUZmEzM3c2RVVTcWtGY0UwQnppRnpUSmtpUlQwQnR2ZjlrWlo3ckdWdGtNcEg0SlVwSGFGMUxFQ3Jwak5XZE5aU041bGZ6N3Y1ZnJraG5qZzZXck96QUZ1YWJDWGhGanh1SU9aX1I0eGJuR0NmMXBlSWNTR2xNSnFRZVRnZDQtVFprbHdSM2hCSnpyQnJzQ3U2d3k2V05RM2dYR01tcktva1ZIX2JTQVItVmFjWXlXUHA0cGdsdDZFYTJrMjBWaVppWEhWNi0x?oc=5",
+        "source": "EDR Magazine - European Defence Review",
+        "lang": "en",
+        "published_at": "2025-09-25T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "KWT",
+        "country_name_ko": "쿠웨이트",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [
+          "Eurofighter"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "쿠웨이트 내 유럽 기종 영향력 지속에 대응한 KF-21의 장기 운영 유지비 우위 강조",
+        "fleet_bridge": "Hawk Mk.64 훈련기 외 10대(40년) → FA-50",
+        "title_ko": "레오나르도, 쿠웨이트 유로파이터 후속 군수지원 계약 연장"
       }
     ],
     "C_vip_diplomacy": [

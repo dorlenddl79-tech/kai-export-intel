@@ -283,6 +283,34 @@
         "kai_implication": "폴란드 시장동향 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "유럽산 'K2전차'가 뜬다…현대로템, 폴란드 방산 거점화 시동"
+      },
+      {
+        "id": "2025-08-11_U2VuZWdhbOKA",
+        "title": "Senegal’s Air Force School Trains Technicians to Boost Aviation Industry",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORmlYcEpzR1Z5R3NKZWhBWDZLTUdJMzAyZW8xTUY3Q2Fza09tYW41Wm5Wb1BVMEdwSVdwM0pDcWhUaGV5T3JEUmdIc0NDRGlXdjBFVl9JbjVBRzJwak9EZTBBUHU5aWxSWmV4NkxSQ2VDUWd6WlpKa01lV2wzbGdUTGFzZWRfTjNibFJQVlFFVDdoUW1zSXBtNFh6VTFncGxkX0Z5Xzl5dzM?oc=5",
+        "source": "Africa Defense Forum",
+        "lang": "en",
+        "published_at": "2025-08-11T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "SEN",
+        "country_name_ko": "세네갈",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "서아프리카 항공 인프라 구축 지원을 통한 FA-50 잠재 고객군 교육 마케팅 연계",
+        "fleet_bridge": "KA-1S (기존) 후속 경전투 외 4대(6년) → FA-50",
+        "title_ko": "세네갈 공군 학교, 항공 산업 육성 위한 기술 인력 양성"
       }
     ],
     "B_competitors": [
@@ -583,6 +611,36 @@
         "kai_implication": "KAAN 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
         "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
         "title_ko": "튀르키예, 칸 전투기 6번째 시제기 이제서야 발주 결국 스케쥴 지체"
+      },
+      {
+        "id": "2025-08-05_SHVuZ2FyaWFu",
+        "title": "Hungarian Defence Forces get new Airbus H225M helicopters completing the fleet – VIDEO",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZEhqdUVvbkc4WWw4aHZPM3hJMUZXc3NFSVJtOWtYS3hDQXJuMFJ4SHlYR3JZMjN5TURTa2VRTmstV24yaVExRTNGVXVJazJoSXQ4RFBEcUh4dV8wRW5DNHZGNFZ2LXFhU0xNUWVQaUN1LWFtOUFOS19CeXNhYVY3aA?oc=5",
+        "source": "Daily News Hungary",
+        "lang": "en",
+        "published_at": "2025-08-05T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "HUN",
+        "country_name_ko": "헝가리",
+        "continent": "Europe",
+        "target_platforms": [
+          "KUH",
+          "LAH"
+        ],
+        "competitors": [
+          "H145M / H225M"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "헝가리 내 대형 헬기 시장 선점 완료에 따른 소형 무장헬기(LAH) 틈새 공략 필요",
+        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
+        "title_ko": "헝가리군, 에어버스 H225M 헬기 도입으로 기단 현대화 완료"
       }
     ],
     "C_vip_diplomacy": [

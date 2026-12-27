@@ -281,7 +281,68 @@
         "title_ko": "군사력 약하고 자원도 없는 요르단, 어떻게 세 번째로 美 정상회담 했나"
       }
     ],
-    "B_competitors": [],
+    "B_competitors": [
+      {
+        "id": "2025-02-05_TG9ja2hlZWQg",
+        "title": "Lockheed Martin Delivers 1st F-16 Block 70 Fighter Jet To Bulgaria",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yWl9OdEtqU2ttOXp1Q1NEaGNuQXZ1QXlYX0tNazJHeU5VSHRCaWpkYXZYTHdwSXZOV1RMY0lNRFk4MkZtazJYdEsyQjd2c0xKcDU1TThzdzNxQy1pamNIZ19JOHZEam1aelRPNVFCUnpMalI5QWpz?oc=5",
+        "source": "Simple Flying",
+        "lang": "en",
+        "published_at": "2025-02-05T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BGR",
+        "country_name_ko": "불가리아",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50",
+          "KF-21"
+        ],
+        "competitors": [
+          "F-16V"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "동유럽 내 F-16 생태계 확장에 따른 FA-50의 상호운용성 및 틈새시장 공략",
+        "fleet_bridge": "Su-25 외 24대(38년) → FA-50",
+        "title_ko": "록히드마틴, 불가리아에 F-16 블록 70 초도기 인도"
+      },
+      {
+        "id": "2025-02-03_TG9ja2hlZWQg",
+        "title": "Lockheed Martin Delivers First F-16 Block 70 Jet to Bulgaria",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQekVZRV80MVlUZExhcmE2MXM1ZnZuQ0pGWk9oUjg2S0NkQUNUOHpyR3dvVjhmaFU3c2dRM3VxbnFiWGxROHRONlFKYW9ibWwzT2lWS3AtOGszZ0Z0LXRaWldsaDBWWEhaeHhMdS1FYWF5T1NDQkczR0tEbkdHVFJ4LWpMUHh6azFQVGVHY1loZjB2NV8xQ2ZkeTQ3WW9LbGpIdkgwMXdn?oc=5",
+        "source": "Lockheed Martin",
+        "lang": "en",
+        "published_at": "2025-02-03T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BGR",
+        "country_name_ko": "불가리아",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50",
+          "KF-21"
+        ],
+        "competitors": [
+          "F-16V"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "F-16 도입국 대상 로우급 기종으로서 FA-50의 보완적 가치 제안 강화",
+        "fleet_bridge": "Su-25 외 24대(38년) → FA-50",
+        "title_ko": "록히드마틴, 불가리아향 F-16 블록 70 1호기 인도 완료"
+      }
+    ],
     "C_vip_diplomacy": [
       {
         "id": "2025-02-19_7Y0656A65OcI",

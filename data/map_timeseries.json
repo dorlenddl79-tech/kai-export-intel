@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:10:09.382Z",
+  "updated_at": "2026-12-27T07:05:44.497Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -12,13 +12,13 @@
       "vip_count": 27,
       "kr_vip": 26,
       "vip_roles": [
+        "대통령·정상",
         "국방장관",
         "방사청장",
-        "대통령·정상",
         "외교장관",
         "참모총장"
       ],
-      "latest_title": "Poland suspects assassination attempts on PM, defense minister"
+      "latest_title": "폴란드 총리 및 국방장관 대상 암살 시도 정황 포착"
     },
     {
       "iso3": "IDN",
@@ -192,7 +192,7 @@
         "대통령·정상",
         "외교장관"
       ],
-      "latest_title": "(LEAD) Defense minister to visit U.S. this week for talks with Hegseth, U.S. Pacific commander"
+      "latest_title": "국방장관 방미, 미 국방부와 한미 방산 협력 강화 논의"
     },
     {
       "iso3": "SVK",
@@ -317,7 +317,7 @@
       "vip_roles": [
         "국방장관"
       ],
-      "latest_title": "Defense minister heads to Croatia for landmark Chunmoo rocket launcher export deal"
+      "latest_title": "국방장관 크로아티아 방문, 천무 수출 계약 논의"
     },
     {
       "iso3": "IND",
@@ -350,7 +350,7 @@
         "Gripen",
         "F-35A"
       ],
-      "latest_title": "Sweden’s Gripens Are Doing Big Things With A Tiny Footprint In Poland"
+      "latest_title": "스웨덴 그리펜, 폴란드 내 작전 수행 능력 입증"
     },
     {
       "iso3": "IDN",
@@ -395,7 +395,7 @@
         "Rafale",
         "Gripen"
       ],
-      "latest_title": "F-16 Beats Gripen and Rafale: Peru Commits to 24 Vipers to Replace MiG-29 & Mirage-2000 Fighter Jets"
+      "latest_title": "페루, 그리펜·라팔 제치고 F-16 24대 도입 결정"
     },
     {
       "iso3": "SAU",
@@ -411,7 +411,7 @@
         "Eurofighter",
         "KAAN"
       ],
-      "latest_title": "Saudi Arabia negotiates $24.3 billion deal for 48 F-35A fighter jets"
+      "latest_title": "사우디, 243억 달러 규모 F-35A 48대 도입 협상 진행"
     },
     {
       "iso3": "EGY",
@@ -439,7 +439,7 @@
       "competitors": [
         "Gripen"
       ],
-      "latest_title": "Colombia selects camouflage scheme for its future Gripen E/F aircraft"
+      "latest_title": "콜롬비아, 차세대 전투기 그리펜 E/F 위장 도색 선정"
     },
     {
       "iso3": "ESP",
@@ -516,6 +516,20 @@
       "latest_title": "독일과 갈라선 프랑스, 재정난 뚫고 UAE와 라팔 전투기 다시 키운다"
     },
     {
+      "iso3": "BGR",
+      "name": "불가리아",
+      "continent": "Europe",
+      "coords": [
+        25.49,
+        42.73
+      ],
+      "comp_count": 2,
+      "competitors": [
+        "F-16V"
+      ],
+      "latest_title": "록히드마틴, 불가리아에 F-16 블록 70 초도기 인도"
+    },
+    {
       "iso3": "VNM",
       "name": "베트남",
       "continent": "APAC",
@@ -529,6 +543,21 @@
         "F-35A"
       ],
       "latest_title": "\"베트남에도 도입\" 라팔 수출 확대하는 프랑스, FCAS 등진 독일과 경쟁 심화 전망"
+    },
+    {
+      "iso3": "NGA",
+      "name": "나이지리아",
+      "continent": "Africa",
+      "coords": [
+        8.68,
+        9.08
+      ],
+      "comp_count": 3,
+      "competitors": [
+        "T129 / AH-6i",
+        "M-346"
+      ],
+      "latest_title": "나이지리아 공군, T129 공격헬기 6대 추가 도입 확인"
     },
     {
       "iso3": "BGD",
@@ -545,6 +574,20 @@
       "latest_title": "중국산 전투기 택한 방글라데시, 라팔 제치고 23억 달러 계약"
     },
     {
+      "iso3": "FIN",
+      "name": "핀란드",
+      "continent": "Europe",
+      "coords": [
+        25.75,
+        61.92
+      ],
+      "comp_count": 7,
+      "competitors": [
+        "F-35A"
+      ],
+      "latest_title": "핀란드, 첫 F-35 전투기 인도 및 역사적 도착 기념"
+    },
+    {
       "iso3": "BRA",
       "name": "브라질",
       "continent": "Latin America",
@@ -557,6 +600,34 @@
         "Gripen"
       ],
       "latest_title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문"
+    },
+    {
+      "iso3": "CHL",
+      "name": "칠레",
+      "continent": "Latin America",
+      "coords": [
+        -71.54,
+        -35.68
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "H145M / H225M"
+      ],
+      "latest_title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
+    },
+    {
+      "iso3": "KWT",
+      "name": "쿠웨이트",
+      "continent": "MENA",
+      "coords": [
+        47.48,
+        29.31
+      ],
+      "comp_count": 3,
+      "competitors": [
+        "Eurofighter"
+      ],
+      "latest_title": "레오나르도, 쿠웨이트 유로파이터 프로그램 관리 지속"
     },
     {
       "iso3": "GRC",
@@ -599,6 +670,21 @@
         "Rafale"
       ],
       "latest_title": "크로아티아 6대의 Rafale F3-R 인수"
+    },
+    {
+      "iso3": "HUN",
+      "name": "헝가리",
+      "continent": "Europe",
+      "coords": [
+        19.5,
+        47.16
+      ],
+      "comp_count": 8,
+      "competitors": [
+        "Gripen",
+        "H145M / H225M"
+      ],
+      "latest_title": "헝가리 그리펜 추락 사고 발생 및 제작사 지원 착수"
     },
     {
       "iso3": "CZE",

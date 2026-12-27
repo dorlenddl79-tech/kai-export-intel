@@ -281,6 +281,34 @@
         "kai_implication": "필리핀 시장동향 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "일본, 구축함으로 동남아 안보망 짠다…호주·필리핀 이어 인도네시아까지"
+      },
+      {
+        "id": "2026-06-03_Q2hpbGUgQWly",
+        "title": "Chile Air Force plane in huge fireball crash as search for pilots launched",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1ekt3WXNSSFZTNE9LZjE4TW82TWxKTU5ZaXEwLWw5WW5yZ0ZHdmtUakx1RlJ1UC1HV1Z0RmY2WW5lWHIzV2p5alZYWXNKSTJlZVNtci1KT3lYT0p3UUo5SVZpaUZwVXBYOGxZSG5OMzNyYUFtYW9UTUtfN2vSAYIBQVVfeXFMTktTV2gwRno5WGZrV3N3UUdZSGZjb0FydllFYVpUc1BIQVo1SDQtZWtCYnVUdXFHRDdmQnMwRkNUY0xEampaOWlvSnpvSWl5Wlo3YkF0SFF3Zjc1cVF0MElSWHpNSnJzS2pnWU5ndkxqcWVzMnpmbWZxYU1lTUYwX1FtUQ?oc=5",
+        "source": "Daily Express",
+        "lang": "en",
+        "published_at": "2026-06-03T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "CHL",
+        "country_name_ko": "칠레",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "노후 기종 안전 문제 부각에 따른 신규 기체 교체 수요 모니터링 강화",
+        "fleet_bridge": "F-5E 외 28대(40년) → FA-50",
+        "title_ko": "칠레 공군기 추락 사고 발생 및 조종사 수색"
       }
     ],
     "B_competitors": [
@@ -583,6 +611,96 @@
         "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "\"佛 라팔 전투기 곧 우크라에 인도\"…서방 기종이 공군 주력으로"
+      },
+      {
+        "id": "2026-06-25_SHVuZ2FyeSBS",
+        "title": "Hungary Receives Final Gripen C Fighter Jets From Saab",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LaW1pOTRDSUlCV1c3aFhNMlVjS3BkT3dNZjdOTS1WeXNLRzlmRmdvazFXcURvbkFDckhrbnU5S1JnTGNJdnZHd3MwZWZlZ0xmVUtWNXNlSW1rUzVrOWxPOURES3VMT3JRQVlvRDhR?oc=5",
+        "source": "The Defense Post",
+        "lang": "en",
+        "published_at": "2026-06-25T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "HUN",
+        "country_name_ko": "헝가리",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Gripen"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "그리펜 추가 도입 완료에 따른 차세대 전투기(KF-21) 장기 교체 수요 선점",
+        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
+        "title_ko": "헝가리, 그리펜 C 전투기 최종 인도 완료"
+      },
+      {
+        "id": "2026-06-24_U2FhYiBkZWxp",
+        "title": "Saab delivers last two defense contracted Gripen fighters to Hungary",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONzd2NlV5aWdJZzMyZFE0LVdGOGdhR3RmVnJnazdLZUhnU3MzRFd4VDJwZ3lOMHJMS1hPd0FBUmNRWExLbnh5ZXBYMUZHSWFHUkdSSHdqYTZiTlh4dkdSN011b3lRMjBZMWl6anZJTV9QVVdzamVWT29fbWJ2eFZENjRBY3RRR0VyeVEyRjVfd0VNNVdfaTNPbWdEOTBwNXB3REpMV2FB0gGrAUFVX3lxTE9WN0ZPdzBzYk5YNTJ6WW4yZ211TmViV2FJZWs4eHhiblZzdGJiTzVoY2FWdXN1ZEhuanNkb05ZckNPM2gwa3ZvR1htdjBoZ1E3aXJ1TWZmNmRWQ0tLX1NJNFllSXJnalhIYkF0VzhNNmtDX0daZkdGaGVNZy16MjlQSE9jOFctQXIwS0xSSG1OWVN1bk81LVRxQ25Xc0VnejZDNDE3SzZ3akxhQQ?oc=5",
+        "source": "AeroTime",
+        "lang": "en",
+        "published_at": "2026-06-24T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "HUN",
+        "country_name_ko": "헝가리",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Gripen"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "경쟁 기종 인도 완료 후 헝가리 공군 차기 전력 증강 계획 내 KF-21 포지셔닝",
+        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
+        "title_ko": "사브, 헝가리에 그리펜 전투기 마지막 2대 인도"
+      },
+      {
+        "id": "2026-06-24_U2FhYiBjb21w",
+        "title": "Saab completes final Gripen C deliveries to Hungary, expanding fleet to 18 aircraft for national and NATO air policing",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYjdpQnRfcE8yeUJyVHVKUHpPUC1GOXdZUl80LWswSVBaLXd3emt2ZVdieWcxU1pWbEwzcGtsWGFQSlc3YmcxdHdTcEtsQ0Z3M1NDQ2pCMzQtb0l4d2dRRHhiaks3N2xkRXNXeGc4aEh2RVc5a0dNc2NRajdvbkV4dWR1eEdqbVE?oc=5",
+        "source": "Defence Industry Europe",
+        "lang": "en",
+        "published_at": "2026-06-24T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "HUN",
+        "country_name_ko": "헝가리",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Gripen"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "나토 공중치안 임무 확대에 따른 추가 기종 수요 발생 시 FA-50 연계 제안",
+        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
+        "title_ko": "헝가리 그리펜 C 인도 완료, 총 18대 운용"
       }
     ],
     "C_vip_diplomacy": [

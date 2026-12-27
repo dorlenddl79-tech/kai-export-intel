@@ -31,9 +31,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "필리핀 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "필리핀 다목적 전투기 사업 선점을 위한 KF-21 기술 이전 및 금융 지원 검토",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "South Korea pushes KF-21 fighter jet for Air Force"
+        "title_ko": "한국, 필리핀 공군 대상 KF-21 전투기 수출 추진 가속"
       },
       {
         "id": "2026-12-26_U291dGggS29y",
@@ -58,9 +58,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "필리핀 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "대형 전시회 연계 마케팅을 통한 KF-21 동남아시아 시장 거점 확보 추진",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "South Korea pushes KF-21 fighter jet for Philippine Air Force ahead of 2027 expo"
+        "title_ko": "필리핀 공군, 2027년 엑스포 앞두고 KF-21 도입 논의"
       },
       {
         "id": "2026-12-25_RnJvbSBGLTQg",
@@ -86,9 +86,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21·FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "국내 운용 실적을 바탕으로 노후 기종 교체 수요가 있는 글로벌 시장 공략",
         "fleet_bridge": "",
-        "title_ko": "From F-4 and F-5 to KF-21 Boramae: South Korea’s Fighter Transition"
+        "title_ko": "F-4·F-5에서 KF-21로, 한국 공군 전투기 세대교체 본격화"
       },
       {
         "id": "2026-12-22_S0FJIEZsaWVz",
@@ -113,9 +113,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "MUM-T 기술 우위 확보를 통해 FA-50의 차세대 수출 경쟁력 극대화",
         "fleet_bridge": "",
-        "title_ko": "KAI Flies AI Pilot on Jet Drone Teamed With FA-50 Fighter"
+        "title_ko": "KAI, FA-50 연계 AI 무인 전투기 유무인 복합체계 비행"
       },
       {
         "id": "2026-12-21_S0FJLCBBSSDt",
@@ -195,9 +195,9 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "사우디아라비아 시장동향 시그널 포착 — KF-21·FA-50 잠재 수요 연결 검토",
+        "kai_implication": "중동 내 현지 생산 요구 증대에 대응한 KAI형 유연한 협력 모델 수립 필요",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "Turkiye and Saudi Arabia Explore Joint Production of Fighters, Drones"
+        "title_ko": "사우디-튀르키예, 전투기 및 무인기 공동 생산 협력 논의"
       },
       {
         "id": "2026-12-24_VHVya2V5LCBT",
@@ -223,9 +223,9 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "사우디아라비아 시장동향 시그널 포착 — KF-21·FA-50 잠재 수요 연결 검토",
+        "kai_implication": "경쟁국 파트너십 강화 주시 및 KF-21 기반의 전략적 기술 협력 제안 검토",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "Turkey, Saudi Arabia Explore Joint Production of Fighter Jets, Drones"
+        "title_ko": "튀르키예·사우디, 차세대 전투기 공동 생산 가능성 타진"
       },
       {
         "id": "2026-12-23_VHVya2V5IGFu",
@@ -251,9 +251,9 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "사우디아라비아 시장동향 시그널 포착 — KF-21·FA-50 잠재 수요 연결 검토",
+        "kai_implication": "중동 시장 내 경쟁 구도 변화에 따른 KF-21 수출 타겟팅 고도화",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "Turkey and Saudi Arabia Discuss Joint Production of Fighter Jets and Drones - POLITIS"
+        "title_ko": "사우디-튀르키예, 전투기 공동 생산 논의로 방산 협력 강화"
       },
       {
         "id": "2026-12-18_6ZTwrftjpjro",
@@ -282,6 +282,279 @@
         "kai_implication": "페루 G2G·외교협력 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
         "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
         "title_ko": "韓·페루 정상회담 \"방산·조선·자원 협력\""
+      },
+      {
+        "id": "2026-12-04_T2lsIFRhbmtl",
+        "title": "Oil Tanker Kairos Left Without Crew After Helicopter Evacuates Last 2 Seafarers Off Bulgaria",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVHNSYldjUzdyLTRtSUVoT3hlOFRabXJhbUd1VTFUYk9uUVJMVVlzSGU5blV5U3RYdTBoMnBQN1hMVjhnSWJCWnNNWWFEaENxaU9NcF9RWGlUbDlET3RNenMzRVVTOUt5dkVxTHRXcEJlNllvSUdmemVfaFNfSUNqaFg0dUM?oc=5",
+        "source": "Marine Insight",
+        "lang": "en",
+        "published_at": "2026-12-04T12:25:11.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BGR",
+        "country_name_ko": "불가리아",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "해상 구조 임무 내 수리온(KUH)의 특수 임무 수행 능력 홍보 자료로 활용",
+        "fleet_bridge": "Su-25 외 24대(38년) → FA-50",
+        "title_ko": "불가리아 인근 유조선 선원, 헬기로 긴급 구조 성공"
+      },
+      {
+        "id": "2026-12-14_MjAyNyBlbGVj",
+        "title": "2027 elections: Nigeria Air Force airlifts INEC sensitive materials to states",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOcmVMOHMxbHhVZHNmNzIyMGV4d0JRVVpsdFZRcVNBRk5LR3hYV2hCZXoxWERnekJuUDhiRE4wV2dZTXBhaXVQNWlzV1R2WTJiR0c4bTY4RnhQZ0NfZkFuUy1QN3BNekNORVpwVm9yQkVocElzQjR3VWpkNFB5WUpzWkgwMUhQMlZpazkwVS0zS0o4UEJ5X3JnNnBWbDRCNFk?oc=5",
+        "source": "Blueprint Newspapers",
+        "lang": "en",
+        "published_at": "2026-12-14T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "NGA",
+        "country_name_ko": "나이지리아",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "LAH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "아프리카 시장 내 FA-50 및 LAH의 다목적 활용성 및 군수 지원 역량 강조",
+        "fleet_bridge": "Alpha Jet 외 21대(41년) → FA-50",
+        "title_ko": "나이지리아 공군, 2027년 대선 물자 수송 작전 수행"
+      },
+      {
+        "id": "2026-12-14_TmlnZXJpYTog",
+        "title": "Nigeria: Air Force Flies Sensitive Electoral Materials To 15 Destinations Ahead Of 2027 Polls",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTHNzQXhjTVMyMmRIYTU4S0t6b2VrWExDZWxuOWhBX0UzUHVac0pLZHdLaXdpUUxJOGROaXJ0b0xCRjJsQUIwN2xfcmZLd3VPZEZZYVFCTExJMkp3YjdUOVVVRzlfQWxHamlxVERwTG1HZ2dYNEpTU1htNVJQb2lLd2J1Z1VFWUhUUmxoQUhqQjhzZFEzZzk5Yk1hUTZNckNDVG1QN0szV0hhM0FzQjJDNC1RS18wSUc0aElWWnZwVXNjTlVL?oc=5",
+        "source": "Heritage Times",
+        "lang": "en",
+        "published_at": "2026-12-14T06:22:40.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "NGA",
+        "country_name_ko": "나이지리아",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "LAH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "치안 유지 및 수송 임무를 위한 국산 헬기 및 경공격기 패키지 수출 제안",
+        "fleet_bridge": "Alpha Jet 외 21대(41년) → FA-50",
+        "title_ko": "나이지리아 공군, 대선 앞두고 15개 지역에 선거 물자 수송"
+      },
+      {
+        "id": "2026-12-02_RmlubGFuZCBQ",
+        "title": "Finland Picks Textron Bizjet As Air Force’s Learjet Replacement",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTmtfZGZxd3gyMk90cEFfT1NvVWJ6NVRYMnBpWXdyOElHWVlHQ3MwaFliQmVIaVRnTmpTbzR1RXB6bGo1cjJ2d0NiRmJtU2FzM29qQVRJTE9mVlBOdGRrclI3TklmanF4SF9fcldPU2FjbkR4R3pzZUh1X1lVQUNEU211Zi1yNjNSdXN3YWEtaGpvcjY1VVg3U3VYZGVHM0UyWl9tQnhETUhoOC02N2MyTUt3?oc=5",
+        "source": "Aviation Week",
+        "lang": "en",
+        "published_at": "2026-12-02T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "FIN",
+        "country_name_ko": "핀란드",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "노후기교체·현대화",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "특수임무기 교체 시장 동향 주시 및 FA-50 기반 파생형 제안 가능성 검토",
+        "fleet_bridge": "Hawk Mk.51 외 31대(42년) → FA-50",
+        "title_ko": "핀란드 공군, 노후 리어젯 대체기로 텍스트론 기종 선정"
+      },
+      {
+        "id": "2026-12-16_TmlrZSBCcmlu",
+        "title": "Nike Brings Multi-Colored Star Patches to the Air Force 1 '07 LV8",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPVTRaNU9jeHBKSVFaWTBZbEhfeXpqZm5hYktndzNYZW5FOU5INlU5SmVIZWlrUXZmY0syRTlpaWdCTm9odmNmMFA2bXUzeHNCdXdPbURlV1hxOG83TnFxMEVqclRtOEVuclFqR0FjcjFtNFRGNXRrR25mV1BORlJxMHFRclZsRzg4?oc=5",
+        "source": "House of Heat°",
+        "lang": "en",
+        "published_at": "2026-12-16T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "CHL",
+        "country_name_ko": "칠레",
+        "continent": "Latin America",
+        "target_platforms": [],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "항공기 사업과 무관한 소비재 뉴스이나 브랜드 키워드 모니터링 차원 관리",
+        "fleet_bridge": "",
+        "title_ko": "나이키, 별 패치 적용 '에어포스 1' 신제품 출시"
+      },
+      {
+        "id": "2026-12-20_S2VueWEgQWly",
+        "title": "Kenya Air Force Embraces Artificial Intelligence for Future Readiness",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnlxMXpYREZHSU1UQU44SnBxdWxYY3haWG5mVEI0TVA2eWNvbFV5bmM5MXZFTHNScGpZZ0M3THREb2NUNzBfNG9TUnlpRlVERXVLalp3VE5rbUtxNnpyWmRtU2w5UUg5MDJaV1dkaWJvZXY1V2pQZGU1bl9jNXlKV2hVemNwOW5LVE1rMW1nQUNMUXFnMGtv?oc=5",
+        "source": "Africa.com",
+        "lang": "en",
+        "published_at": "2026-12-20T11:21:09.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "KEN",
+        "country_name_ko": "케냐",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "LAH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "아프리카 신흥 시장 대상 AI 기반 훈련 체계 및 FA-50 연계 제안",
+        "fleet_bridge": "F-5E 외 21대(45년) → FA-50",
+        "title_ko": "케냐 공군, 미래 전력 강화를 위한 AI 기술 도입 추진"
+      },
+      {
+        "id": "2026-12-18_Qm90c3dhbmEg",
+        "title": "Botswana Defence Force XI - Agent & contracts (Detailed view)",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcm5RNmNvZXlIU0swYVBEMVZycnFEN3ByaHl1M3JxRFQ2OUFGSEdNd09TaXJMNUZFRHNEUS15Rm94MHhMR3B3dm9SUmZiRG1aazJsT0hJQmJXWm9vUzRncGoxd29NdVRIbGJGNnpQZHNTbzZldkZCSXZnYjJGaHpXc0pyejh3MWs4d1lvOWlZVXI2ZlpJdG84TU41NVBMem9sQTI2d0NVSlhlLTdwWGMwQXQwOWMyUQ?oc=5",
+        "source": "Transfermarkt",
+        "lang": "en",
+        "published_at": "2026-12-18T17:00:31.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BWA",
+        "country_name_ko": "보츠와나",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "군 관련 스포츠 마케팅 동향 파악 및 현지 네트워크 유지 관리",
+        "fleet_bridge": "CF-5A 외 14대(38년) → FA-50",
+        "title_ko": "보츠와나 국방군 축구팀, 선수 계약 및 이적 현황 업데이트"
+      },
+      {
+        "id": "2026-12-16_Qm90c3dhbmEg",
+        "title": "Botswana Defence Force XI - Record arrivals (Gallery) | Page 46",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQeENPeXFRU1VIUl84R0ZfR3I5U1JOWFcyS0tlajdaV19SRXRkVDMxNUlvbzNQV0YwVEhFelZ2RHdGYnJTTEZGdE1lbnNZRWZxdzdsVW9PbE9hc3Q3cEI3TC0yS0M5cFZvekl2RFVRTlJ5N2RyLXVNRVRqMDl6R19fM0tzOHRvMGFxYmhJeWVUYjJia0hUR3NJZEtSRWZ4dHlPbjZ0S252ODlVd1liWWZnLU4tMXhHYnZXU2o3QjJJc01rdmFzVlJHMndQTnpHQWY1QjU1Y2QxNWVJa0xWSjR4M0dsRQ?oc=5",
+        "source": "Transfermarkt",
+        "lang": "en",
+        "published_at": "2026-12-16T10:05:33.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BWA",
+        "country_name_ko": "보츠와나",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "직접적인 항공기 수출과는 무관하나 보츠와나 군 관계자 접점 지속 모니터링",
+        "fleet_bridge": "CF-5A 외 14대(38년) → FA-50",
+        "title_ko": "보츠와나 국방군 축구팀, 신규 선수 영입 기록 공개"
+      },
+      {
+        "id": "2026-12-16_Qm90c3dhbmEg",
+        "title": "Botswana Defence Force XI - Transfers 27/28 (Detailed view)",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNcHd6MlNiNVRKZmlXZnZIV19uZDBCUWIyNHMzd3RmVFROVXRqQXBZT3VEbHlQMHVTZzJBTkVkS05LVUdKYnNRU1A3YUxuY1FUZ3hQZ04wNEhSME02STdSOUQ1WHRTTTNLaldBUS1weWNrNnVUMUJFNDJmVUJISzRMMGhwNnE5X2JMN0ZMVkVxRi1MT0NzSEZvWm5DWlJOQlNvWGx6RUN2blJCWjhJZkhpMUEyT1o4cUhmYk5kUThBZWhheTRjb3lOR3hxWVppR3l0a0VBRDBYbmV4Umw0bDhv?oc=5",
+        "source": "Transfermarkt",
+        "lang": "en",
+        "published_at": "2026-12-16T07:54:29.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BWA",
+        "country_name_ko": "보츠와나",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "보츠와나 내 FA-50 및 KUH 추가 수출을 위한 우호적 분위기 조성 주력",
+        "fleet_bridge": "CF-5A 외 14대(38년) → FA-50",
+        "title_ko": "보츠와나 국방군 축구팀, 27/28 시즌 이적 시장 상세 정보"
+      },
+      {
+        "id": "2026-12-05_Q2FwZSBUb3du",
+        "title": "Cape Town Helicopter Tour Review: The Two Oceans Flight [2026] - UponArriving -",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5GN3c3VWZMS29hRzlIYlBoOVJleldxMm11NGNTRnNfYXowek1NalcwX1Q5VnZsRm83bUlBWktvZm1BWk5jZjRFUzR1QTBJaGZ5b0FQZkNRektEUDhKb2ZmYmlLRTEydG1oWnR1eHVvTEJ2c0Y2U2hDclV6Wk4zdw?oc=5",
+        "source": "UponArriving -",
+        "lang": "en",
+        "published_at": "2026-12-05T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ZAF",
+        "country_name_ko": "남아프리카공화국",
+        "continent": "Africa",
+        "target_platforms": [],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "민수 헬기 시장 수요 파악 및 수리온(KUH) 민수형 수출 가능성 타진",
+        "fleet_bridge": "",
+        "title_ko": "남아공 케이프타운 헬기 투어 서비스 리뷰 및 전망"
       }
     ],
     "B_competitors": [
@@ -311,9 +584,9 @@
         "polarity": "혼재",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "하이급 기종 도입 확정에 따른 KF-21과의 하이-로우 믹스 구성 제안 기회",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "Saudi Arabia Signs Letter of Offer for 48 F-35A Fighters"
+        "title_ko": "사우디, F-35A 전투기 48대 도입 위한 구매의향서 체결"
       },
       {
         "id": "2026-12-18_U2F1ZGkgQXJh",
@@ -341,9 +614,9 @@
         "polarity": "혼재",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "대규모 예산 투입에 따른 보완 기종으로서 FA-50의 가성비 및 효율성 강조",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "Saudi Arabia negotiates $24.3 billion deal for 48 F-35A fighter jets"
+        "title_ko": "사우디, 243억 달러 규모 F-35A 48대 도입 협상 진행"
       },
       {
         "id": "2026-12-15_U2F1ZGkgQXJh",
@@ -371,9 +644,9 @@
         "polarity": "혼재",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "미국산 하이급 기종 도입 시점과 연계한 KF-21 수출 로드맵 최적화",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "Saudi Arabia Clears Last Hurdle Before Lockheed F-35 Contract Talks: Report"
+        "title_ko": "사우디, 록히드마틴 F-35 계약 전 최종 장애물 제거"
       },
       {
         "id": "2026-12-09_Ri0xNiBCZWF0",
@@ -402,9 +675,9 @@
         "polarity": "위협",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "경쟁 기종 탈락 요인 분석 및 FA-50·KF-21의 단계적 도입 전략 수립",
         "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
-        "title_ko": "F-16 Beats Gripen and Rafale: Peru Commits to 24 Vipers to Replace MiG-29 & Mirage-2000 Fighter Jets"
+        "title_ko": "페루, 그리펜·라팔 제치고 F-16 24대 도입 결정"
       },
       {
         "id": "2026-12-25_7YqA66W07YKk",
@@ -763,9 +1036,9 @@
         "polarity": "주시",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "미국 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검",
+        "kai_implication": "미 해군·공군 훈련기 사업 대응을 위한 FA-50 수출 동력 및 정책 지원 확보",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
-        "title_ko": "(LEAD) Defense minister to visit U.S. this week for talks with Hegseth, U.S. Pacific commander"
+        "title_ko": "국방장관 방미, 미 국방부와 한미 방산 협력 강화 논의"
       },
       {
         "id": "2026-12-09_RGVmZW5zZSBN",
@@ -793,9 +1066,9 @@
         "polarity": "주시",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "사우디아라비아 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검",
+        "kai_implication": "정부 주도 세일즈 외교와 연계한 KF-21 및 FA-50 중동 수출 가시화",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "Defense Minister Kang Shin-chul Holds Series of Meetings with Top Saudi and Kuwaiti Defense Officials... Strengthening Middle East Security Alliance and Defense Industry Foothold"
+        "title_ko": "국방장관, 사우디·쿠웨이트와 중동 방산 협력 강화 논의"
       },
       {
         "id": "2026-12-09_RGVmZW5zZSBN",
@@ -823,9 +1096,9 @@
         "polarity": "주시",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "사우디아라비아 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검",
+        "kai_implication": "신규 시장(아제르바이잔 등) 대상 FA-50 및 수리온 수출 가능성 타진",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "Defense Minister Kang Shin-chul Holds Series of Meetings With Saudi Arabia, Kuwait, Azerbaijan and Others"
+        "title_ko": "국방장관, 사우디·쿠웨이트·아제르바이잔과 연쇄 회담"
       }
     ]
   }

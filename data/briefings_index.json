@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:10:09.357Z",
+  "updated_at": "2026-12-27T07:05:44.470Z",
   "latest_date": "2026-12-27",
   "total_days": 37,
   "months": [
@@ -54,16 +54,16 @@
       "date": "2026-12-26",
       "month": "2026-12",
       "ai_mode": "historical-osint",
-      "track_a": 10,
+      "track_a": 20,
       "track_b": 10,
       "track_c": 8,
-      "headline": "South Korea pushes KF-21 fighter jet for Air Force"
+      "headline": "한국, 필리핀 공군 대상 KF-21 전투기 수출 추진 가속"
     },
     {
       "date": "2026-11-30",
       "month": "2026-11",
       "ai_mode": "historical-osint",
-      "track_a": 10,
+      "track_a": 24,
       "track_b": 10,
       "track_c": 6,
       "headline": "KAI, KF-21 잠재 수출 ‘200대+α’ 전망…6세대 개발 경쟁 속 4.5세대 시장 노린다"
@@ -72,26 +72,26 @@
       "date": "2026-10-31",
       "month": "2026-10",
       "ai_mode": "historical-osint",
-      "track_a": 10,
-      "track_b": 10,
+      "track_a": 17,
+      "track_b": 12,
       "track_c": 6,
-      "headline": "S.Korea bans LIG D&A from defense tenders for 2 years over bribery scandal; shares plummet"
+      "headline": "LIG넥스원, 뇌물 스캔들로 2년간 방산 입찰 금지"
     },
     {
       "date": "2026-09-30",
       "month": "2026-09",
       "ai_mode": "historical-osint",
-      "track_a": 10,
+      "track_a": 15,
       "track_b": 8,
       "track_c": 8,
-      "headline": "𝗣𝗛𝗜𝗟𝗜𝗣𝗣𝗜𝗡𝗘𝗦–𝗦𝗢𝗨𝗧𝗛 𝗞𝗢𝗥𝗘𝗔 𝗖𝗢-𝗣𝗥𝗢𝗗𝗨𝗖𝗧𝗜𝗢𝗡 𝗢𝗙 𝗗𝗘𝗙𝗘𝗡𝗦𝗘 𝗔𝗦𝗦𝗘𝗧𝗦 #PTVExclusive: Defense Secretary Gilberto Teodoro Jr. said South Korea remains as the Philippines’ preferred defense supplier. Sec. Teodoro held a bilateral meeting today, Sept. 7, with South Korean Minister of National Defense Ahn Gyu-back, during which they also discussed the possibility of co-producing defense assets between the two countries. Among the defense assets procured from South Korea are the Philippine Air Force’s FA-50 fighter jets, as well as the Philippine Navy’s newly acquired Malvar-class frigates and Sulayman-class offshore patrol vessel. | via Patrick de Jesus"
+      "headline": "필리핀-한국 방산 자산 공동 생산 및 협력 논의"
     },
     {
       "date": "2026-08-31",
       "month": "2026-08",
       "ai_mode": "historical-osint",
-      "track_a": 10,
-      "track_b": 10,
+      "track_a": 24,
+      "track_b": 12,
       "track_c": 2,
       "headline": "공정위 문턱 넘은 한화-KAI···KF-21은 동맹, 위성은 경쟁"
     },
@@ -99,17 +99,17 @@
       "date": "2026-07-31",
       "month": "2026-07",
       "ai_mode": "historical-osint",
-      "track_a": 4,
+      "track_a": 8,
       "track_b": 9,
       "track_c": 3,
-      "headline": "KF-21 Boramae: South Korea Finishes Its Fighter"
+      "headline": "한국형 전투기 KF-21 보라매 체계 개발 완료"
     },
     {
       "date": "2026-06-30",
       "month": "2026-06",
       "ai_mode": "historical-osint",
-      "track_a": 10,
-      "track_b": 10,
+      "track_a": 11,
+      "track_b": 13,
       "track_c": 7,
       "headline": "한·캐나다 정상회담서 방산협력 강조…한화오션 60조원 잠수함 수주전 '청신호' 주목"
     },
@@ -117,17 +117,17 @@
       "date": "2026-05-31",
       "month": "2026-05",
       "ai_mode": "historical-osint",
-      "track_a": 7,
+      "track_a": 8,
       "track_b": 10,
       "track_c": 6,
-      "headline": "LOOK: Defense Secretary Gilberto Teodoro meets with South Korean Defense Minister Ahn Gyu-Back in a bilateral meeting at the Shangri-La Dialogues in Singapore. Korea pledges more support toward the AFP modernization and defense capabilities. | via Chino Gaston/GMA News Visit gmanetwork.com/news for more updates."
+      "headline": "한-필리핀 국방장관 회담, 군 현대화 협력 강화"
     },
     {
       "date": "2026-04-30",
       "month": "2026-04",
       "ai_mode": "historical-osint",
-      "track_a": 10,
-      "track_b": 7,
+      "track_a": 12,
+      "track_b": 8,
       "track_c": 6,
       "headline": "'국산화 성공' 수리온 기어박스, 공격헬기에 적용할 수 있을까"
     },
@@ -145,7 +145,7 @@
       "month": "2026-02",
       "ai_mode": "historical-osint",
       "track_a": 10,
-      "track_b": 7,
+      "track_b": 8,
       "track_c": 8,
       "headline": "韓 외교·국방 장관, 캐나다 60조 잠수함 사업 수주 ‘총력전’"
     },
@@ -154,7 +154,7 @@
       "month": "2026-01",
       "ai_mode": "historical-osint",
       "track_a": 7,
-      "track_b": 9,
+      "track_b": 10,
       "track_c": 3,
       "headline": "말레이시아, 신형 전투기 확보 총력 공식화…한국산 FA-50 도입 유력"
     },
@@ -163,7 +163,7 @@
       "month": "2025-12",
       "ai_mode": "historical-osint",
       "track_a": 6,
-      "track_b": 5,
+      "track_b": 11,
       "track_c": 1,
       "headline": "KAI, KF-21 추가무장시험 사업 계약 체결"
     },
@@ -181,7 +181,7 @@
       "month": "2025-10",
       "ai_mode": "historical-osint",
       "track_a": 8,
-      "track_b": 7,
+      "track_b": 8,
       "track_c": 8,
       "headline": "60조 잠수함 수주전 앞…한-캐나다 ‘국방·안보 전략적 동반자’로"
     },
@@ -190,7 +190,7 @@
       "month": "2025-09",
       "ai_mode": "historical-osint",
       "track_a": 10,
-      "track_b": 1,
+      "track_b": 2,
       "track_c": 8,
       "headline": "폴란드 국방부 \"FA-50 전투기 예정대로 인도…한국과 협력 차질없어\""
     },
@@ -198,8 +198,8 @@
       "date": "2025-08-31",
       "month": "2025-08",
       "ai_mode": "historical-osint",
-      "track_a": 10,
-      "track_b": 10,
+      "track_a": 11,
+      "track_b": 11,
       "track_c": 5,
       "headline": "‘FA-50’ 앞세운 KAI, 수주잔고 26조 돌파… 민영화 숙제로"
     },
@@ -253,7 +253,7 @@
       "month": "2025-02",
       "ai_mode": "historical-osint",
       "track_a": 10,
-      "track_b": 0,
+      "track_b": 2,
       "track_c": 5,
       "headline": "말레이시아 공군총장, FA-50 개발 상황 점검 KAI 실무 방문"
     },
@@ -279,7 +279,7 @@
       "date": "2024-11-30",
       "month": "2024-11",
       "ai_mode": "historical-osint",
-      "track_a": 8,
+      "track_a": 9,
       "track_b": 4,
       "track_c": 6,
       "headline": "KF-21, 무사고 비행 ‘1000소티’ 달성…2026년 전력화 순항"
@@ -288,7 +288,7 @@
       "date": "2024-10-31",
       "month": "2024-10",
       "ai_mode": "historical-osint",
-      "track_a": 9,
+      "track_a": 10,
       "track_b": 5,
       "track_c": 8,
       "headline": "FA-50 성능 진화… 수출 경쟁력 훨훨"
@@ -307,7 +307,7 @@
       "month": "2024-08",
       "ai_mode": "historical-osint",
       "track_a": 4,
-      "track_b": 4,
+      "track_b": 5,
       "track_c": 0,
       "headline": "KAI FA-50, 호주 피치블랙 훈련서 스웨덴 그리펜에 완승...공중전 능력 '또' 과시"
     },
@@ -315,7 +315,7 @@
       "date": "2024-07-31",
       "month": "2024-07",
       "ai_mode": "historical-osint",
-      "track_a": 9,
+      "track_a": 10,
       "track_b": 6,
       "track_c": 1,
       "headline": "국산 신형 4.5세대 전투기 KF-21, 佛 라팔 위상 넘본다"
@@ -342,8 +342,8 @@
       "date": "2024-04-30",
       "month": "2024-04",
       "ai_mode": "historical-osint",
-      "track_a": 9,
-      "track_b": 8,
+      "track_a": 11,
+      "track_b": 9,
       "track_c": 7,
       "headline": "KF-21, '극한 강우·결빙' 환경서도 정상 작동 확인…올해 첫 양산"
     },
@@ -352,7 +352,7 @@
       "month": "2024-03",
       "ai_mode": "historical-osint",
       "track_a": 10,
-      "track_b": 0,
+      "track_b": 1,
       "track_c": 4,
       "headline": "올해 KF-21 양산 20대만 계약…무장 검증 후 내년에 추가"
     },

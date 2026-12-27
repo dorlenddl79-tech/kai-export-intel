@@ -167,9 +167,9 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "폴란드 시장동향 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
+        "kai_implication": "현지화 요구 및 금융 지원 조건 강화 추세에 맞춘 FA-50·KF-21 패키지 전략 고도화",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-        "title_ko": "Poland submarine bid loss offers lessons for Korea’s defense industry"
+        "title_ko": "폴란드 잠수함 수주 실패, 한국 방산에 주는 교훈"
       }
     ],
     "B_competitors": [
@@ -323,6 +323,185 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
         "title_ko": "[심층분석] 러시아 SU-57은 과연 지구최강 전투기 F-35를 위협할 수 있을까"
+      },
+      {
+        "id": "2025-12-16_TmlnZXJpYSB0",
+        "title": "Nigeria to receive 24 M-346 fighter jets from Italy — 'largest' military aircraft acquisition in West Africa",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPanRBOXRuaGI2TXB2aDVDM2xSV0ZHdEdJdVpTOHdqb0NhWllGZ3hpTUZyZDg1eVY4TTJseGFxdjFIR05RS1p4QmQycWxOWmtLcWNqRUt3UWt3QkFMWGZ2TFJSaWFlSU9UX08wYnBkeC1QQ3owUU5nd01lY0NEY0lXc05JcE5fNEdtUng3S3pmdEpORENSdEFEaVFzNHZSSmRXVDRVTUlFcGUzbkp0dkNWRjJhY1Z4X3pGaVlQcjU0VTBlcjdXTXdPNg?oc=5",
+        "source": "TheCable",
+        "lang": "en",
+        "published_at": "2025-12-16T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "NGA",
+        "country_name_ko": "나이지리아",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [
+          "M-346"
+        ],
+        "signal_type": "국방예산·도입계획",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "경쟁 기종의 대규모 시장 선점에 대응하여 FA-50의 다목적 성능 및 무장 확장성 부각",
+        "fleet_bridge": "Alpha Jet 외 21대(41년) → FA-50",
+        "title_ko": "나이지리아, 이탈리아 M-346 24대 도입…서아프리카 최대 규모"
+      },
+      {
+        "id": "2025-12-17_TG9ja2hlZWQg",
+        "title": "Lockheed Martin rolls out first F-35A for Finland",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbUV2YkE4MG5KVzZCaGlucVVuUC1lU1hMZDBpTEJTbnQ0Y05ROXpBRTd5OEVMc3BsWkFMbVVwd0N4ZE5PQ2NSU2NRSjYxci1kSXA3VWNyR0FaMk9IMFBuWkpBTGhiMUdKdTZJc3ZqYXhmZ2JpOEh4eTdxeUY0X2FUSFdLXzNBOEF3RmVWa3VsY1RuaUp1SnkyaW9ZajNUaHpGc18yOHJNYkJwVG0wd3RHdk5CTms5MHVjVUxTOTNsVQ?oc=5",
+        "source": "Janes Defence Intelligence",
+        "lang": "en",
+        "published_at": "2025-12-17T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "FIN",
+        "country_name_ko": "핀란드",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "북유럽 하이급 시장 F-35 점유에 따른 KF-21의 로우-미들급 보완 기종 포지셔닝 검토",
+        "fleet_bridge": "Hawk Mk.51 외 31대(42년) → FA-50",
+        "title_ko": "록히드마틴, 핀란드용 F-35A 1호기 출고"
+      },
+      {
+        "id": "2025-12-17_TG9ja2hlZWQg",
+        "title": "Lockheed Martin Rolls Out First F-35A Jet for Finland",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA2Y2xIbmt0YUNndnJfRkszc3hOUEVvNVRER2JZYjFrblZMcTdRREhUcVRHTTVjeVFCQjRYYXhnT2VZaHdQTEl0TW9BZDNVUmJ1RDlnTkRMUE5TWElzVEJmQVBMNTlieXZTaW1QN3FjalRidVlCY2c?oc=5",
+        "source": "The Defense Post",
+        "lang": "en",
+        "published_at": "2025-12-17T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "FIN",
+        "country_name_ko": "핀란드",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "F-35 도입국 내 훈련 및 경공격 수요를 겨냥한 FA-50 연계 마케팅 기회 탐색",
+        "fleet_bridge": "Hawk Mk.51 외 31대(42년) → FA-50",
+        "title_ko": "록히드마틴, 핀란드향 첫 F-35A 전투기 공개"
+      },
+      {
+        "id": "2025-12-16_TG9ja2hlZWQg",
+        "title": "Lockheed Shows Off Finland’s First F-35",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtbWNBNEtCbW44Sm1FZFRiS1ZpblJjT3c0T1BDSEN6MmwtVUNmajBnUVNLd0syRjV2UlQ3ZVpORWxaUFppb0dra3h3WUJnUzFBYVM3Zi10QXIwM3ZSVXVwWm1rZGlyWXBLVXFRWVNRZmZQN2s?oc=5",
+        "source": "FLYING Magazine",
+        "lang": "en",
+        "published_at": "2025-12-16T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "FIN",
+        "country_name_ko": "핀란드",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "유럽 내 5세대 전투기 확산 추세에 맞춘 KF-21의 가격 및 납기 경쟁력 홍보",
+        "fleet_bridge": "Hawk Mk.51 외 31대(42년) → FA-50",
+        "title_ko": "록히드마틴, 핀란드 공군용 첫 F-35 인도 준비 완료"
+      },
+      {
+        "id": "2025-12-16_RmlubGFuZCBh",
+        "title": "Finland and Lockheed Martin Celebrate Finland's First F-35",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMHJFVDVFeEhjcEx1MGZtZGpPX2pYYnBkX0RlelZaR1F6bHVFZXVTellFd1ZjWDF5bW1uWHlMUjRxQS1MdkVTVXk4QXFFVGhtbWV5dHg1cVhlMGlKYjN1dXYwOFRHdEp3WTUtYXpubkJvWVlNUElWY1hmSUN0SnBmakxlYzM3WHZRcS1rU0VPdERMNWt5UlRMRUNTMWlMZlFUTFJZejl2b1FaeWZUWmk4enA0aw?oc=5",
+        "source": "F35.com",
+        "lang": "en",
+        "published_at": "2025-12-16T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "FIN",
+        "country_name_ko": "핀란드",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "북유럽 안보 환경 변화에 따른 한국형 항공 플랫폼의 전략적 가치 재정립 필요",
+        "fleet_bridge": "Hawk Mk.51 외 31대(42년) → FA-50",
+        "title_ko": "핀란드-록히드마틴, 핀란드 1호 F-35 출고 기념식 개최"
+      },
+      {
+        "id": "2025-12-16_RmlubGFuZCBS",
+        "title": "Finland Rolls Out First F-35A Fighter Jet at Lockheed Martin Facility",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMF9HSldwMkNuUG16cUtBaFVzN05BVnZjVjRKbEJRRlF5bENIcWQ1Q1F5dHNIMmJQeUl6QW9hN2txaUNwVFNPQjVqN1VEejdFSllNZW5nMTVnNGU1ZEF1OEhYSG1Rcy0wT19ISW84dEwyYlRmNW1EZmxvUUxWZjhsSUpFa20zd0ZCTE9XbWd6aTExRzlRanc?oc=5",
+        "source": "Fort Worth Inc.",
+        "lang": "en",
+        "published_at": "2025-12-16T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "FIN",
+        "country_name_ko": "핀란드",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "글로벌 F-35 공급망 흐름을 주시하며 KF-21의 독자적 공급망 안정성 강조",
+        "fleet_bridge": "Hawk Mk.51 외 31대(42년) → FA-50",
+        "title_ko": "핀란드, 록히드마틴 시설에서 첫 F-35A 전투기 출고"
       }
     ],
     "C_vip_diplomacy": [

@@ -494,6 +494,35 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
         "title_ko": "400억 달러 들인 중국 ‘짝퉁 F-35’ 전투기… 고작 7분 기동?"
+      },
+      {
+        "id": "2026-02-06_TGVvbmFyZG8g",
+        "title": "Leonardo Aviation Services, managing Kuwait Eurofighter programme - EDR Magazine",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRHF6aDd5aWYyQThXSUxhZGZNaVdzaWRCUnF6c3hZUjdqQ3ZES0FMZEYydVR0cUp1YW0xeVZpMXZvNURTSHNGdWJ3X2Mxa1RjTU1WdjVnalRjOFpnSmRCNHVGT0tvVU5zOURJbVNRYWFBaVhDUHRBNC1mVXpsSE5rRkw4OUh5VkFkOVJGZUJaUWZVdGUtZEE?oc=5",
+        "source": "EDR Magazine - European Defence Review",
+        "lang": "en",
+        "published_at": "2026-02-06T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "KWT",
+        "country_name_ko": "쿠웨이트",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [
+          "Eurofighter"
+        ],
+        "signal_type": "노후기교체·현대화",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "중동 내 레오나르도 입지 강화에 대응한 KAI 현지 서비스 센터 구축 검토",
+        "fleet_bridge": "Hawk Mk.64 훈련기 외 10대(40년) → FA-50",
+        "title_ko": "레오나르도, 쿠웨이트 유로파이터 프로그램 관리 지속"
       }
     ],
     "C_vip_diplomacy": [

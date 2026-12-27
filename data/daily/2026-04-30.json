@@ -289,6 +289,62 @@
         "kai_implication": "인도네시아 G2G·외교협력 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "한-인니, '특별 포괄적 전략동반자 관계' 격상···방산·광물 등 MOU 16건 체결"
+      },
+      {
+        "id": "2026-04-13_VS5TLiBBaXIg",
+        "title": "U.S. Air Force Wings of Blue showcase parachute excellence in Chile [Image 5 of 12]",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTUlvbHRxQnJVenZMMEoyNXYxbVpXc2d4WFVoaUVGaWNBMHFVWjhlMWdhT0pfOHl6RWpPcFhnQmNWUVpCdUYzNm1VbmxMZTdjdFJ3TmVvUEVtb3lUeTZZR3F1Q0kzS3VkV19SWWZOSHZMUnctSmFQb2ZrZXhOX011SHZlVFM3dzlCaUpTT2ZiaTJROEhjQWNUajJoYzZXSU0?oc=5",
+        "source": "DVIDS",
+        "lang": "en",
+        "published_at": "2026-04-13T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "CHL",
+        "country_name_ko": "칠레",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "칠레 내 미국 영향력 활용 및 한-미 동맹 기반의 FA-50 남미 공동 마케팅 기회 모색",
+        "fleet_bridge": "F-5E 외 28대(40년) → FA-50",
+        "title_ko": "미 공군 낙하산팀, 칠레에서 고난도 강하 시연"
+      },
+      {
+        "id": "2026-04-10_VS5TLiBhbmQg",
+        "title": "U.S. and Chilean Air Force crews complete historic refueling",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSEw4UFl2aVlzNEZ3T3Fza0dPYklyVUk4TEVsOC1POFAxc3V5UHZ5bzZxaFNwaUV1VmViR2t4WFJLajVXd2cwN3ZKSTVpYlAtNU03LW5QOTZENnNGS05TVnV2dVo2cWk4dG5hOXRyMm1SdUgwMzlmckZjbEFYdEJacERNQmlqY0s0RFdzUWNETi1wVnNFYnMxdHZYWE5sMXRXQ1AtLW1NRDNoNkEtcUNycTR4YzhpZk45aXZ3Tw?oc=5",
+        "source": "U.S. Southern Command (.mil)",
+        "lang": "en",
+        "published_at": "2026-04-10T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "CHL",
+        "country_name_ko": "칠레",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "FA-50의 미군 자산 호환성 및 상호운용성 강조를 통한 칠레 시장 공략 가속화",
+        "fleet_bridge": "F-5E 외 28대(40년) → FA-50",
+        "title_ko": "미-칠레 공군 역사적 공중급유 훈련 실시"
       }
     ],
     "B_competitors": [
@@ -499,6 +555,36 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
         "title_ko": "F-35 기관포의 4초…스텔스 전투기의 마지막 한 방"
+      },
+      {
+        "id": "2026-04-10_RmlubGFuZCBm",
+        "title": "Finland faces costly F-35 upgrades as Block 4 delays persist",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XaWVTRmcwd1g5bTdlNlVKa3RwTElFSlhYTVZ2ZkoteVpKX0VVUXlHS3E2RHVwS0RyZGlZeks0bTAtYXpyVWZwZXVlOGhVZUFxRzFCd0VRQ0ZJMmhmaW8zY2JybEtzRE0xVlZMX2gtRlRtcjBSc2dZ0gF8QVVfeXFMUGpkTFVUNTV3Mi10WDNBdmxILWtfdkl3S2xmNXN6SFJrdXNvNmFOdmRWVzVWUGo1NTFaTkZEV1B4QkZvOUR5VnFFOFlEQXJ6XzZqZFFKdXh4RldkMEJxbmdKWjk2aWZiOEMtR0NyS1JPNC1WcDBxUDBRdjFGOA?oc=5",
+        "source": "AeroTime",
+        "lang": "en",
+        "published_at": "2026-04-10T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "FIN",
+        "country_name_ko": "핀란드",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "노후기교체·현대화",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "F-35 도입 지연 및 비용 부담에 따른 KF-21 등 대안 기종의 틈새 시장 기회 포착",
+        "fleet_bridge": "Hawk Mk.51 외 31대(42년) → FA-50",
+        "title_ko": "핀란드 F-35 성능개량 비용 상승 및 지연 직면"
       }
     ],
     "C_vip_diplomacy": [

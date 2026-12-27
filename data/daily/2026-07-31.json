@@ -31,9 +31,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "개발 완료에 따른 대외 신뢰도 상승 및 글로벌 수출 마케팅 본격화",
         "fleet_bridge": "",
-        "title_ko": "KF-21 Boramae: South Korea Finishes Its Fighter"
+        "title_ko": "한국형 전투기 KF-21 보라매 체계 개발 완료"
       },
       {
         "id": "2026-07-30_U291dGggS29y",
@@ -58,9 +58,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "양산 단계 진입에 따른 가격 경쟁력 확보 및 잠재 수출국 대상 시연 계획 수립",
         "fleet_bridge": "",
-        "title_ko": "South Korea completes development of KF-21 fighter"
+        "title_ko": "대한민국, KF-21 전투기 개발 성공적 마무리"
       },
       {
         "id": "2026-07-30_65287YyUwrdG",
@@ -114,9 +114,121 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "국산 전투기 기술력 입증을 통한 동남아 및 중동 시장 타겟 마케팅 강화",
         "fleet_bridge": "",
-        "title_ko": "S. Korea formally completes development of homegrown KF-21 fighter jet"
+        "title_ko": "KF-21 전투기 개발 공식 완료, 양산 체제 돌입"
+      },
+      {
+        "id": "2026-07-29_S3V3YWl0IGFp",
+        "title": "Kuwait air force delegation visits Jordan to bolster military cooperation",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeW15MzMyd3F1ZEU1Rm9PMlRqSklOS1NuNC1jR29xc0NhR3JRWVZsd3JaaFF3V1o0V0lTa2VuNDNtYVI3d1I2blJIbm1kMk5LWmxKYS1WSXkxVGwzY2lULVBUZkd6eThNZ1Z4WHNNQ3Itak1SVUpPcU1hZmplX1RTb0hkVURqcXpYbEY1VDNuRDJhY2t0RXNXZVMtQkJMVk9LUGlrdFZQa3picEFMUTFwUFVDQU00RlFsR29n0gG_AUFVX3lxTFBVYUV4NFA4c2dSUUdXVVowVEFha2IxYkxIWnVWYk5aS2RscG1oQ1VpNk1mdnBtM0RqLWp6SGZhelZMTGdvWHp0RWZiajFwWUZRN1JITkZkOHk2RXlYVzE5RDlCWXhONWJ1MWNwUWt2cG1jTXdFQjdmWHhmeTVKcjhIVkcyNzdYQndEQkU0dzVERTQ0N21aRWwyZFRlbEhnWFN6MWhzTnJSSlM1NXFUSXZ5SVNRdXdnSzA2V3o1d19F?oc=5",
+        "source": "Kuwait Times",
+        "lang": "en",
+        "published_at": "2026-07-29T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "KWT",
+        "country_name_ko": "쿠웨이트",
+        "continent": "MENA",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "중동 내 FA-50 운용국(요르단)과의 협력을 통한 쿠웨이트 시장 진입 모색",
+        "fleet_bridge": "Hawk Mk.64 훈련기 외 10대(40년) → FA-50",
+        "title_ko": "쿠웨이트 공군 대표단, 요르단 방문 및 협력 강화"
+      },
+      {
+        "id": "2026-07-15_QXJnZW50aW5h",
+        "title": "Argentina's Second F-16 Batch Arrives September Instead of December, Full 24-Aircraft Delivery From Denmark May Complete by 2027 Instead of 2028",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeTZJbm1BMzJud0JRQjVyaUtiakNOcFBuVDlDTDNXS1B1bzY2VlJFcjJJWnNIbzVqUzVGRDItU09rOWRGc1huMVh4Mlk1NFQ5UGI2czYzd1RoMDJYNmNhR0FSN0xPbVlqOEdaX0VhV0VUM3ZvQWtwTUtBVWtJTDZQSkFzN2tJUGF5bzFoOEJFaUZrNjAxMWczZHpuQ2dqOGtiLUNHaEpHamliaWo0RzBWaUQwTWIxS2I3aWh1VlZ6cWtQVWxOLXFVSWZ1c1hmQlZNN3lfeW82ZDlRcW14ZzNpWUs4MmJHZmZZSFpkN1ZQT1l2WUdZZFFnZUs2WllMcTlQT0R1b2FnOXJVbFhyaW0zcHl3?oc=5",
+        "source": "Defense Express",
+        "lang": "en",
+        "published_at": "2026-07-15T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ARG",
+        "country_name_ko": "아르헨티나",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "중고 F-16 도입 지연에 따른 전력 공백기 FA-50 보완 기종 제안 검토",
+        "fleet_bridge": "A-4AR Fightinghawk 외 18대(29년) → FA-50",
+        "title_ko": "아르헨티나 F-16 도입 일정 변경, 2027년 완료"
+      },
+      {
+        "id": "2026-07-10_RW1tYW51ZWwg",
+        "title": "Emmanuel Mwamba. . Former South African Air Force brigadier general Portia Anyamba was sentenced to six months in a U.S. federal prison on June 17, 2026, for acting as an unregistered foreign agent for South Africa and lying on a U.S. security clearance application. Anyamba, 59, was working at the Oak Ridge National Laboratory in Tennessee when it was discovered she was taking instructions and cash payments from a South African State Security Agency (SSA) official at the Washington, D.C. embassy. She was tasked with attending think-tank events and writing intelligence reports for the South African government, all while concealing her foreign contacts on her U.S. background forms. In addition to her six-month incarceration, a federal judge ordered Anyamba to serve two years of supervised release and pay a fine of $9,500.",
+        "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPbm92aDFvLVlSaEo1VzI5a2RsN0VJd0ZvdHZyVlZOOUtQdnM0TWNfN0x5ZzVfbWhuUHlfTHhDMERHN3JZaUI0dmZCelVQSFdITXBPYU95ME4zaGJ1NG5MWHplQl9Id2EwLXZOcHozQUx6NUxWWm1xd3l5dU5ZRWFkS2traDdyY2hMU3VNNklxM2JHZXhCRFhZSUp3cFBfWk83MmhOcWVKLUI1U2FkcDRpbFJ0MW9ZS2d0bzFvWEpjaWdjSFVFcERVaFhPcnY5OHlwVEkxMm1uYmFqLXJ1SFZvWTRhSQ?oc=5",
+        "source": "Facebook",
+        "lang": "en",
+        "published_at": "2026-07-10T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ZAF",
+        "country_name_ko": "남아프리카공화국",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "남아공 내 군 인사 변동 및 보안 이슈에 따른 수출 환경 리스크 관리",
+        "fleet_bridge": "Hawk Mk.120 고등훈련기 외 24대(21년) → FA-50",
+        "title_ko": "남아공 전직 공군 준장, 미국 내 간첩 혐의 징역형"
+      },
+      {
+        "id": "2026-07-07_TW9hdHNoZSBw",
+        "title": "Moatshe plots a path to renew the South African Air Force",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcERqTVppLWJqcFdWbHFjUUhLM08yMmc2SFZOQ05PSjBLeFlXSDVfS2NhWW5xRTE5amtvUWNHMXJWWlZzRnQxeEh0VDhDYUloeE1WZlNjWTliQ0hQZllrcWt1b0N1Q2JaU2d5Z29xRjJ4RmdqN2FPalBFQTFfQ29DNlBQNmxwZU1KMjJzNGpBbWhsVnFFcW1xbXB0UFdQeHpvakV0NnVvbFZIMXdiXzhmeG9wWQ?oc=5",
+        "source": "DefenceWeb",
+        "lang": "en",
+        "published_at": "2026-07-07T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ZAF",
+        "country_name_ko": "남아프리카공화국",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "남아공 공군 재건 사업에 맞춘 FA-50 및 수리온 수출 가능성 타진",
+        "fleet_bridge": "Hawk Mk.120 고등훈련기 외 24대(21년) → FA-50",
+        "title_ko": "남아공 공군, 전력 현대화 및 쇄신 계획 수립"
       }
     ],
     "B_competitors": [

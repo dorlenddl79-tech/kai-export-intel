@@ -59,6 +59,11 @@
                   <button class="active" data-engine="2d" type="button">2D</button>
                   <button data-engine="3d" type="button">3D 지구본</button>
                 </div>
+                <div class="seg" id="mapPeriodGroup" title="동향(건) 및 VIP 말판 집계 기간">
+                  <button class="active" data-mperiod="ALL" type="button">24~26 전체</button>
+                  <button data-mperiod="2026" type="button">2026년</button>
+                  <button data-mperiod="90D" type="button">최근 90일</button>
+                </div>
               </div>
               <div class="dock-grp" id="vipPieceBar"></div>
             </div>
@@ -150,12 +155,18 @@
               <div class="sb-sub" id="synthSub">누적 수집 데이터 기반 우리 4기종 수요 대비 경쟁기종 위협 및 타겟국 집중도</div>
             </div>
           </div>
-          <div class="mono sb-counts" id="synthCounts"></div>
+          <div class="sb-right">
+            <div class="seg seg-dark" id="dailyChartModeGroup">
+              <button class="active" data-cmode="compare" type="button">요약 비교 (공수대결·국가랭킹)</button>
+              <button data-cmode="timeline" type="button">36개월 월별 시계열 추이</button>
+            </div>
+            <div class="mono sb-counts" id="synthCounts"></div>
+          </div>
         </div>
 
         <div class="kpi-ribbon" id="dailyKpiRibbon"></div>
 
-        <div class="synth-v2">
+        <div class="synth-v2" id="dailyComparePane">
           <div class="card-box">
             <div class="cb-head">
               <h4>우리 4기종 수요 vs 경쟁기종 위협 대칭 비교</h4>
@@ -170,6 +181,14 @@
             </div>
             <div id="dailyCountryChart" class="chart-box-270"></div>
           </div>
+        </div>
+
+        <div class="card-box" id="dailyTimelinePane" style="display:none">
+          <div class="cb-head">
+            <h4 id="dailyTimelineTitle">2024.01 ~ 2026.12 월별 3트랙 시그널 추이</h4>
+            <span>직접수요 · 경쟁기종 · VIP외교 월별 누적</span>
+          </div>
+          <div id="dailyMonthlyChart" class="chart-box-300"></div>
         </div>
 
         <!-- BOTTOM: 3-TRACK DAILY NEWS CARDS (MUTED EDITORIAL LEFT-STAMP) -->

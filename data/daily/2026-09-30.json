@@ -31,9 +31,9 @@
         "polarity": "기회",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "필리핀 FA-50 핵심 진행 동향(국방예산·도입계획) — 후속 액션 점검",
+        "kai_implication": "FA-50 현지 생산 협력 검토를 통한 필리핀 시장 지배력 공고화 추진",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "𝗣𝗛𝗜𝗟𝗜𝗣𝗣𝗜𝗡𝗘𝗦–𝗦𝗢𝗨𝗧𝗛 𝗞𝗢𝗥𝗘𝗔 𝗖𝗢-𝗣𝗥𝗢𝗗𝗨𝗖𝗧𝗜𝗢𝗡 𝗢𝗙 𝗗𝗘𝗙𝗘𝗡𝗦𝗘 𝗔𝗦𝗦𝗘𝗧𝗦 #PTVExclusive: Defense Secretary Gilberto Teodoro Jr. said South Korea remains as the Philippines’ preferred defense supplier. Sec. Teodoro held a bilateral meeting today, Sept. 7, with South Korean Minister of National Defense Ahn Gyu-back, during which they also discussed the possibility of co-producing defense assets between the two countries. Among the defense assets procured from South Korea are the Philippine Air Force’s FA-50 fighter jets, as well as the Philippine Navy’s newly acquired Malvar-class frigates and Sulayman-class offshore patrol vessel. | via Patrick de Jesus"
+        "title_ko": "필리핀-한국 방산 자산 공동 생산 및 협력 논의"
       },
       {
         "id": "2026-09-30_6rmA7KKF7Lac",
@@ -85,9 +85,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "양산 본격화에 따른 대외 신뢰도 상승 및 글로벌 수출 마케팅 가속화",
         "fleet_bridge": "",
-        "title_ko": "South Korean Air Force Receives First KF-21 Fighter"
+        "title_ko": "한국 공군, 최초의 KF-21 전투기 인도 개시"
       },
       {
         "id": "2026-09-28_S0FJLCAnS0Yt",
@@ -275,9 +275,149 @@
         "polarity": "중립",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 국방예산·도입계획 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
+        "kai_implication": "폴란드 거점 FA-50·KF-21 인근 유럽 국가 수출 확대 및 네트워크 강화",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-        "title_ko": "Korea’s defense procurement chief courts European buyers at Poland arms fair"
+        "title_ko": "방사청장, 폴란드 방산전시회서 유럽 시장 공략"
+      },
+      {
+        "id": "2026-09-04_VS5TLiBBaXIg",
+        "title": "U.S. Air Force joins international partners at FIDAE 2026 in Chile [Image 7 of 8]",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObmxTcHVRM0hMM0JKbnZ3d290QVdEUGpVVHZGNS1iMUVQYUNkNGhILUc0Zjd1UE9mVnB4V1paWnpSc2V5UlJzSFBHTldtdWZuaHQ0aVFsWE9KQTlKZllGQzczWDZlTmFubjZyQ2RCckpRVjhRdlZwTlN2ZTRiMkpGXzgwUHE4d01NR2p0ZVY0TlZUcENBSE5OR3NPNXNndw?oc=5",
+        "source": "DVIDS",
+        "lang": "en",
+        "published_at": "2026-09-04T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "CHL",
+        "country_name_ko": "칠레",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "남미 최대 에어쇼 활용 FA-50·KUH 마케팅 및 미 전략적 협력 강화",
+        "fleet_bridge": "F-5E 외 28대(40년) → FA-50",
+        "title_ko": "미 공군, 칠레 FIDAE 2026 국제 에어쇼 참가"
+      },
+      {
+        "id": "2026-09-30_QXJnZW50aW5h",
+        "title": "Argentina receives six more F-16 fighter jets, may accelerate remaining deliveries",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjg1UnMwaUxXRWlvYTd1eVBrOGNSTU01WjBhbEo1RjZ6VDQ2Q3pHNHJTQS1BZkJ0UTBNWTNWb0VBUlpFRUo2cWZLbmNqSl8wNGVhS1lKRVB4eHNHb2lWXzBsVEIwY29McW9lVUE4NlV3QllXUF9reFpCX2d1bkxFRGRMUHhWbC0zMjQ0T3FfNzc4TlB0VEt0LXVRR3JYTklDUlc3RGxsLXI5TXdmbFhB?oc=5",
+        "source": "Air Data News",
+        "lang": "en",
+        "published_at": "2026-09-30T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ARG",
+        "country_name_ko": "아르헨티나",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "중고 F-16 도입에 따른 FA-50 진입 장벽 분석 및 후속 수요 대응",
+        "fleet_bridge": "A-4AR Fightinghawk 외 18대(29년) → FA-50",
+        "title_ko": "아르헨티나, F-16 전투기 6대 추가 도입 및 인도 가속"
+      },
+      {
+        "id": "2026-09-23_QXJnZW50aW5h",
+        "title": "Argentina's second batch of F-16 fighters begins journey from Europe",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOEJheWNPb2dPM3lBQWFZRk1IY2oybkYzUFFvdmZmUXFHMUxoOTBWby1fS3dDSHcwOWpGMkFBQ3FaMHVJV1dsY1JoeThobnJ4eDYxTm1iT2drUXpveGg5UkRkN1lQVDFINVQtYnRZYXpyX3NCRTFicFBjcGVKNko1MTlWdkhyTFBRQzBQbHRtTWVWOVlacWRHdnQ1a0k?oc=5",
+        "source": "Air Data News",
+        "lang": "en",
+        "published_at": "2026-09-23T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ARG",
+        "country_name_ko": "아르헨티나",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "경쟁 기종 전력화 동향 주시 및 훈련기·경공격기 틈새 시장 공략",
+        "fleet_bridge": "A-4AR Fightinghawk 외 18대(29년) → FA-50",
+        "title_ko": "아르헨티나행 두 번째 F-16 전투기 유럽서 출발"
+      },
+      {
+        "id": "2026-09-22_QWlyIEZvcmNl",
+        "title": "Air Forces In Focus: Botswana's Air Arm Faces Fighter Replacement Challenge",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSkV0QWNGbTB4YktKMS1BVXBJSUk2eXJGczBuVExpOWRDUmtfNUp5NDdScFhjRndmWFJCVzY3UXdlTlIxMmtMNG1XNzBwakdMRGY5c3N4RkZmSElZQjNLS2NkQXZHdGhoSU1Xekp5UzNuNkcwN1ZmaFdCZWtQeFowcjJaR0h0VUt4dEl4SDYwY2VIemozdWhyZ3NFVFNzQTZhcFBGU01kZEdNSjhBWnQ4RnZIYnR6czhk?oc=5",
+        "source": "Aviation Week",
+        "lang": "en",
+        "published_at": "2026-09-22T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BWA",
+        "country_name_ko": "보츠와나",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "노후기교체·현대화",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "가성비 높은 FA-50 제안을 통한 아프리카 시장 교두보 확보 기회",
+        "fleet_bridge": "CF-5A 외 14대(38년) → FA-50",
+        "title_ko": "보츠와나 공군, 노후 전투기 교체 사업 추진 난항"
+      },
+      {
+        "id": "2026-09-29_VGhpcyAkMTUg",
+        "title": "This $15 Million Villa on a 40,000-Acre South African Game Reserve Comes With a Helicopter",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaEpyUDd5empYeVhET2ljVklQOFdPS1VhNXJyQTA4UDBHV2lQdWZUVWlaMzVfN1l4dm1WRGZGa3dCTHAwTHhJSDBWdmFUTk9hTjBlOXN0Z2hiZGFSd0FBek5YdXFjZWlVN000Y2Fjakdrd0dPYW1yLW9LUU9IMlJ3b2FJZUFTaTdHV0xnVmtGVENNbzlTM2g3RFROa21pRWp3UWQ0M0tsWkhGb1lfdzN1bA?oc=5",
+        "source": "Robb Report",
+        "lang": "en",
+        "published_at": "2026-09-29T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ZAF",
+        "country_name_ko": "남아프리카공화국",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "지역 내 민수 헬기 수요 확인 및 KUH 수리온 인지도 확산 필요",
+        "fleet_bridge": "Hawk Mk.120 고등훈련기 외 24대(21년) → FA-50",
+        "title_ko": "남아공 4만 에이커 규모 대저택, 헬기 포함 매물 등장"
       }
     ],
     "B_competitors": [
@@ -459,9 +599,9 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "경쟁 기종 칸(KAAN) 견제 및 KF-21 공동개발 제안 경쟁력 고도화",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "Saudi Arabia joins Egypt in exploring Türkiye’s fifth-generation KAAN fighter jet programme as US and Israeli concerns delay its F-35 ambitions"
+        "title_ko": "사우디, 터키 5세대 전투기 칸(KAAN) 프로그램 참여 검토"
       },
       {
         "id": "2026-09-03_7J207KeR7Yq4",
@@ -639,9 +779,9 @@
         "polarity": "주시",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "필리핀 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검",
+        "kai_implication": "남중국해 긴장 고조에 따른 필리핀 공군력 증강 및 FA-50 추가 수요",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "Philippines defense minister reads private note from China to live audience"
+        "title_ko": "필리핀 국방장관, 중국의 비공개 서신 대중 공개"
       },
       {
         "id": "2026-09-10_67Cp7IKs7LKt",
@@ -759,9 +899,9 @@
         "polarity": "주시",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "크로아티아 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검",
+        "kai_implication": "지상무기 수출과 연계한 FA-50 및 KUH 패키지 수출 가능성 타진",
         "fleet_bridge": "PC-9M 훈련기 (LIFT 확대) 외 14대(29년) → FA-50",
-        "title_ko": "Defense minister heads to Croatia for landmark Chunmoo rocket launcher export deal"
+        "title_ko": "국방장관 크로아티아 방문, 천무 수출 계약 논의"
       }
     ]
   }

@@ -437,6 +437,35 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
         "title_ko": "러 드론 격추했다고…최신예 F-35 전투기에 ‘킬 마크’ 새겨졌다"
+      },
+      {
+        "id": "2025-10-01_TGVvbmFyZG8g",
+        "title": "Leonardo to Continue Eurofighter Typhoon Support Services for Kuwait",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LUGROSEhOSlBvYjBORXgwMVdncDVueDdmakZkNjRWdWJ5R2xIZ0tfcnpwM3kxYlFzS0dpczBDRDRoa1k5YzQ0aXg3cEs5aWhFZDdEUmFkeEk4YTd5OTVxbklSWnFzdUludXNCTTA3VVI5aFZabDRIcUhtVFAyTlE?oc=5",
+        "source": "The Defense Post",
+        "lang": "en",
+        "published_at": "2025-10-01T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "KWT",
+        "country_name_ko": "쿠웨이트",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [
+          "Eurofighter"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "기존 플랫폼 유지보수 시장의 견고함을 확인하고 KF-21의 서비스 차별화 전략 수립",
+        "fleet_bridge": "Hawk Mk.64 훈련기 외 10대(40년) → FA-50",
+        "title_ko": "레오나르도, 쿠웨이트 유로파이터 지원 서비스 지속 수행"
       }
     ],
     "C_vip_diplomacy": [

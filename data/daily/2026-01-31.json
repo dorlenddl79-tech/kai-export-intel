@@ -87,9 +87,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "KF-21 개발 리스크 해소 및 신뢰성 확보를 통한 글로벌 잠재 고객 대상 마케팅 본격화",
         "fleet_bridge": "",
-        "title_ko": "S. Korea’s KF-21 Boramae completes flight test programme"
+        "title_ko": "한국형 전투기 KF-21 보라매, 비행 시험 프로그램 완료"
       },
       {
         "id": "2026-01-14_S0YtMjEg6rCc",
@@ -469,6 +469,36 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
         "title_ko": "라팔, 추력 20% 높인 '슈퍼 라팔'로 美 F-35에 반격"
+      },
+      {
+        "id": "2026-01-16_SHVuZ2FyeSBy",
+        "title": "Hungary reveals first additional Gripen fighter assembled by Saab",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV2tPTmRzaWt0aWtRVnFwNmhsU3NqdnpDbFF4VEdvRnlxOWxkTmVRbWlqZS1XcE9VZUotM2hwUVlDY0ZyUVpMN24zR3JRZTJ5TGVzS09CUE9DNGUtWmxVREtDV1Axdjd5T0RtVmJUQUFiSGZuUHpqMk8yejJJdzc0cjU3S1ctYW4tV2NmOVNoTHBqN2hXTXB1azV3?oc=5",
+        "source": "Air Data News",
+        "lang": "en",
+        "published_at": "2026-01-16T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "HUN",
+        "country_name_ko": "헝가리",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Gripen"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "헝가리-스웨덴 밀착 행보 주시 및 FA-50의 유럽 내 추가 거점 확보 전략 수립 필요",
+        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
+        "title_ko": "헝가리, 사브에서 조립된 추가 도입 그리펜 전투기 공개"
       }
     ],
     "C_vip_diplomacy": [

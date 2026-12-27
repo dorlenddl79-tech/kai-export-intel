@@ -29,9 +29,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 노후기교체·현대화 시그널 포착 — 항공기 잠재 수요 연결 검토",
+        "kai_implication": "필리핀 공군 현대화 사업 내 FA-50 추가 수출 및 KF-21 제안 동력 확보",
         "fleet_bridge": "",
-        "title_ko": "LOOK: Defense Secretary Gilberto Teodoro meets with South Korean Defense Minister Ahn Gyu-Back in a bilateral meeting at the Shangri-La Dialogues in Singapore. Korea pledges more support toward the AFP modernization and defense capabilities. | via Chino Gaston/GMA News Visit gmanetwork.com/news for more updates."
+        "title_ko": "한-필리핀 국방장관 회담, 군 현대화 협력 강화"
       },
       {
         "id": "2026-05-28_576OIOu2gO2S",
@@ -202,6 +202,33 @@
         "kai_implication": "필리핀 시장동향 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "살상무기 수출 빗장 푼 일본, 필리핀서 군함 격침 훈련"
+      },
+      {
+        "id": "2026-05-15_QXJnZW50aW5h",
+        "title": "Argentina Retires A-4AR Fightinghawk Attack Aircraft: What Kind of Aircraft Are They?",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40NzZJb3k3Z3dHM09JSlRWVjVTRUZxTW55UzIxWFZObjgwaWQtRlQwc3ZobjIyWVIzRVRCUmI0U0NEQTBTUVJneEthRnZBS2RwbGlYRC05VXZVVFlNaXJmT1dQOVlzRmVKdmxYa1R0cGZSaURNRng2Mg?oc=5",
+        "source": "Мілітарний",
+        "lang": "en",
+        "published_at": "2026-05-15T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ARG",
+        "country_name_ko": "아르헨티나",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "노후기교체·현대화",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "노후 기종 대체 수요를 겨냥한 FA-50 마케팅 및 금융 지원 패키지 검토",
+        "fleet_bridge": "A-4AR Fightinghawk 외 18대(29년) → FA-50",
+        "title_ko": "아르헨티나 A-4AR 공격기 퇴역, 전력 공백 발생"
       }
     ],
     "B_competitors": [

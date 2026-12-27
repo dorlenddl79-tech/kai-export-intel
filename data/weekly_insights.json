@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T06:10:09.407Z",
+  "updated_at": "2026-12-27T07:05:44.510Z",
   "continents": [
     {
       "continent": "MENA",
@@ -128,12 +128,13 @@
   "competitor_board": [
     {
       "name": "F-35A",
-      "mentions": 137,
+      "mentions": 144,
       "countries": [
         "미국",
         "사우디아라비아",
         "튀르키예",
         "인도",
+        "핀란드",
         "요르단",
         "폴란드",
         "스페인",
@@ -160,13 +161,13 @@
           "date": "2026-12-15"
         },
         {
-          "title": "Saudi Arabia Signs Letter of Offer for 48 F-35A Fighters",
+          "title": "사우디, F-35A 전투기 48대 도입 위한 구매의향서 체결",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVU4R1RtVDFCcW5xaHBlOTlTVTVKc0dqVGVVb19yWkR6M0dhWXowdV9uTVplRC1PMzZOb3loNnBzRFlHcV9GamNlVUdMNndRUGMzTm0xQ0J5NHlmVU8tOVZfTkdBQXRQa2xMYTFMdERkMlBoY1I5ekpmX2lJV1ZaOXNGT2tHdDVTWV8wT1duWEZodzhWekVjWUJvWEh5WnRiNWc?oc=5",
           "country": "사우디아라비아",
           "date": "2026-12-15"
         },
         {
-          "title": "Saudi Arabia negotiates $24.3 billion deal for 48 F-35A fighter jets",
+          "title": "사우디, 243억 달러 규모 F-35A 48대 도입 협상 진행",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDVnSl9MX0pKbG5VSEo5d05ZZ1pTNWQ0eU82ZTZ4VmNuQ0dlOWVEbkJGNFNvdll5cXEyNzdIc2NjYjZBZm1La3NmS3FaR1hRRDdVRkpkTk9NYlNtWG1iamJtcU1WTnl2RTlQMTJXTHQ1ZUZiN2lNNWwxcUxQMF9KSUFsanp6QzJLRXFpSlNfalM0S2FabG5EYzJxQi0xTWlwcTlrQm1HN1h1dm5oZnI2TmxGeTBFQW5rT1MxQzV5dFJOUQ?oc=5",
           "country": "사우디아라비아",
           "date": "2026-12-18"
@@ -197,7 +198,7 @@
       ],
       "items": [
         {
-          "title": "F-16 Beats Gripen and Rafale: Peru Commits to 24 Vipers to Replace MiG-29 & Mirage-2000 Fighter Jets",
+          "title": "페루, 그리펜·라팔 제치고 F-16 24대 도입 결정",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGFtcUtfaURWS3BFdXlJTFV6bzVoM2dkeFB1UDN6aVlkUE9iX29tUGpLTVNPeEJ1dzJ1YTFTM3haQXFJZjlHcjJhcEhScGRBVHI1MUtCMEgxcThsLW0zcWwtSzRiS3p5eTdqVEVXQWdNMGJVODFVczkzdEZJZGEtdTRHd2NvTVNKOUxMSE9DOVVwTGRyLXlzdUM5dmlFUGloR3BFajhsNEU1SGctc3g3RDcyOHcxUVJkZzRjd0I0YnA1NEIxNUxR0gHHAUFVX3lxTE5wYW1xS19pRFZLcEV1eUlMVXpvNWgzZ2R4UHVQM3ppWWRQT2Jfb21QaktNU094QnV3MnVhMVMzeFpBcUlmOUdyMmFwSFJwZEFUcjUxS0IwSDFxOGwtbTNxbC1LNGJLenl5N2pURVdBZ00wYlU4MVVzOTN0RklkYS11NEd3Y29NU0o5TExIT0M5VXBMZHIteXN1Qzl2aUVQaWhHcEVqOGw0RTVIZy1zeDdENzI4dzFRUmRnNGN3QjRicDU0QjE1TFE?oc=5",
           "country": "페루",
           "date": "2026-12-09"
@@ -224,13 +225,14 @@
     },
     {
       "name": "Gripen",
-      "mentions": 35,
+      "mentions": 42,
       "countries": [
         "브라질",
         "체코",
         "페루",
         "폴란드",
         "콜롬비아",
+        "헝가리",
         "미국",
         "인도",
         "태국",
@@ -255,7 +257,7 @@
           "date": "2026-12-15"
         },
         {
-          "title": "F-16 Beats Gripen and Rafale: Peru Commits to 24 Vipers to Replace MiG-29 & Mirage-2000 Fighter Jets",
+          "title": "페루, 그리펜·라팔 제치고 F-16 24대 도입 결정",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGFtcUtfaURWS3BFdXlJTFV6bzVoM2dkeFB1UDN6aVlkUE9iX29tUGpLTVNPeEJ1dzJ1YTFTM3haQXFJZjlHcjJhcEhScGRBVHI1MUtCMEgxcThsLW0zcWwtSzRiS3p5eTdqVEVXQWdNMGJVODFVczkzdEZJZGEtdTRHd2NvTVNKOUxMSE9DOVVwTGRyLXlzdUM5dmlFUGloR3BFajhsNEU1SGctc3g3RDcyOHcxUVJkZzRjd0I0YnA1NEIxNUxR0gHHAUFVX3lxTE5wYW1xS19pRFZLcEV1eUlMVXpvNWgzZ2R4UHVQM3ppWWRQT2Jfb21QaktNU094QnV3MnVhMVMzeFpBcUlmOUdyMmFwSFJwZEFUcjUxS0IwSDFxOGwtbTNxbC1LNGJLenl5N2pURVdBZ00wYlU4MVVzOTN0RklkYS11NEd3Y29NU0o5TExIT0M5VXBMZHIteXN1Qzl2aUVQaWhHcEVqOGw0RTVIZy1zeDdENzI4dzFRUmRnNGN3QjRicDU0QjE1TFE?oc=5",
           "country": "페루",
           "date": "2026-12-09"
@@ -270,9 +272,10 @@
     },
     {
       "name": "Eurofighter",
-      "mentions": 14,
+      "mentions": 17,
       "countries": [
         "사우디아라비아",
+        "쿠웨이트",
         "튀르키예"
       ],
       "kai_platforms": [
@@ -298,7 +301,7 @@
           "date": "2026-12-22"
         },
         {
-          "title": "F-15 Jets Outscore Eurofighter Typhoons: Why Saudi Arabia Prefers U.S. Fighter Jets as it Fights Houthis?",
+          "title": "사우디, 유로파이터보다 실전 검증된 미국산 F-15 선호",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMjQ0WFlKR2tZd21jWHE3WHFVSV84MVZmdkt0N2Z4U2drbGZzeVpDRldReWo2eURTSFR5LXNqbm94cWticUxSZHBYemEtVFNkTjhxWmZnNjBFOThuNDl0ZkxqWUZubFlXZ3JSbGwwcjBLb0xhdmxjQlVjUzJkNUNpR3YyYjJGZHp3UkNhWHlRamJuVXJqUVHSAZYBQVVfeXFMTTI0NFhZSkdrWXdtY1hxN1hxVUlfODFWZnZLdDdmeFNna2xmc3laQ0ZXUXlqNnlEU0hUeS1zam5veHFrYnFMUmRwWHphLVRTZE44cVpmZzYwRTk4bjQ5dGZMallGbmxZV2dyUmxsMHIwS29MYXZsY0JVY1MyZDVDaUd2MmIyRmR6d1JDYVh5UWpiblVyalFR?oc=5",
           "country": "사우디아라비아",
           "date": "2026-11-07"
@@ -326,7 +329,7 @@
           "date": "2026-11-16"
         },
         {
-          "title": "Saudi Arabia joins Egypt in exploring Türkiye’s fifth-generation KAAN fighter jet programme as US and Israeli concerns delay its F-35 ambitions",
+          "title": "사우디, 터키 5세대 전투기 칸(KAAN) 프로그램 참여 검토",
           "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbHl4aXJHdk1pRlNraVI3V0pNSExlQzlWNXFUVnJxcHU0alJXbGVLT3pXNXBEZjFUQ0R2dFMtUUk5WWcyUGZ0NlZnYS1RNVBQSkRhaWRLalVyV3ZxNFNfakE4ZkhqS3JfQ0pHTVk4Q2hfM0ZhNzlaaWVpWE5MLUloN0tmazdHNDFRZkxzOTdXZEpRb0tyUUNrdTZGUnVscDA3dWdLb1VraWR2c1REY2NWaGFmZ0IxdzJobS1aeklUZTNEZ0NWNGJHUTk3NE92MlNUOTF1bDh3?oc=5",
           "country": "사우디아라비아",
           "date": "2026-09-08"
@@ -347,9 +350,10 @@
     },
     {
       "name": "M-346",
-      "mentions": 1,
+      "mentions": 3,
       "countries": [
-        "인도네시아"
+        "인도네시아",
+        "나이지리아"
       ],
       "kai_platforms": [
         "KF-21",
@@ -361,6 +365,87 @@
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zVVQ3UTZlMndfVXhOX2tpUmdJejhnMmZpSnRhMndaNWpubWQ5RUhFd3Y3ZzF1TFJJbndlY05BNGJhTWNhczJTZEZiOE95blYzaWxRbEl4M19EV05iUk82MXhjNEdyQ2VoRVZYclIyR21nZw?oc=5",
           "country": "인도네시아",
           "date": "2026-07-25"
+        },
+        {
+          "title": "나이지리아, 이탈리아 M-346 24대 도입…서아프리카 최대 규모",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPanRBOXRuaGI2TXB2aDVDM2xSV0ZHdEdJdVpTOHdqb0NhWllGZ3hpTUZyZDg1eVY4TTJseGFxdjFIR05RS1p4QmQycWxOWmtLcWNqRUt3UWt3QkFMWGZ2TFJSaWFlSU9UX08wYnBkeC1QQ3owUU5nd01lY0NEY0lXc05JcE5fNEdtUng3S3pmdEpORENSdEFEaVFzNHZSSmRXVDRVTUlFcGUzbkp0dkNWRjJhY1Z4X3pGaVlQcjU0VTBlcjdXTXdPNg?oc=5",
+          "country": "나이지리아",
+          "date": "2025-12-16"
+        },
+        {
+          "title": "나이지리아, 연내 레오나르도 M-346 초도 물량 인수",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0hVNFdwYVRMenR3eXNmTWhmSVdoNHFGUlFXbDQ4V0lzMm9kOHpyV21lWkYzenVKbFlEWXNtNlpZcW90TVZWLWJBX2dZZmIxTk9JU0NnUXhDaURvWDZRTFhBOUdjb0c3a1hsT2VIRW5jdW5MbS1KMHl1Vncyb1RhR0tZWEthVVprSkpIdWh4VDAxV1RLbmlKSmFJYkgzLVV1ejlBRl9ZX0tRclFhWGtuVmhjLW1SY3REWUVVTmpmUQ?oc=5",
+          "country": "나이지리아",
+          "date": "2024-04-19"
+        }
+      ]
+    },
+    {
+      "name": "H145M / H225M",
+      "mentions": 2,
+      "countries": [
+        "헝가리",
+        "칠레"
+      ],
+      "kai_platforms": [
+        "KUH",
+        "LAH"
+      ],
+      "items": [
+        {
+          "title": "헝가리군, 에어버스 H225M 헬기 도입으로 기단 현대화 완료",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZEhqdUVvbkc4WWw4aHZPM3hJMUZXc3NFSVJtOWtYS3hDQXJuMFJ4SHlYR3JZMjN5TURTa2VRTmstV24yaVExRTNGVXVJazJoSXQ4RFBEcUh4dV8wRW5DNHZGNFZ2LXFhU0xNUWVQaUN1LWFtOUFOS19CeXNhYVY3aA?oc=5",
+          "country": "헝가리",
+          "date": "2025-08-05"
+        },
+        {
+          "title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토",
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSFpJSnFZOHBfcWtadDhjV01PdXduX2h2cHJzME1SX3pFRUdaMlRrZnZDczlKZklhTko1aXpjZERWQV8wRVBXY1ZIYlI0dS1tcG93TEw0V0Rmb2hUbHlWdDV2elpqbFl4UmMtRWhvYlctcl9nNlg4cGdScTl4dkN0S2EwLVI5dEpFQlFnYzlsZkNhZnlGRVJQUWE4YzFyelBxU09qekc1TFpZV1Z1aklZNFAycFU3bnN6aUxwUlVzdWNyR0ZMZFRaQXJRYXBpaUZvUC01aTJlcm9xbDA?oc=5",
+          "country": "칠레",
+          "date": "2024-08-20"
+        }
+      ]
+    },
+    {
+      "name": "F-16V",
+      "mentions": 2,
+      "countries": [
+        "불가리아"
+      ],
+      "kai_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "items": [
+        {
+          "title": "록히드마틴, 불가리아에 F-16 블록 70 초도기 인도",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yWl9OdEtqU2ttOXp1Q1NEaGNuQXZ1QXlYX0tNazJHeU5VSHRCaWpkYXZYTHdwSXZOV1RMY0lNRFk4MkZtazJYdEsyQjd2c0xKcDU1TThzdzNxQy1pamNIZ19JOHZEam1aelRPNVFCUnpMalI5QWpz?oc=5",
+          "country": "불가리아",
+          "date": "2025-02-05"
+        },
+        {
+          "title": "록히드마틴, 불가리아향 F-16 블록 70 1호기 인도 완료",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQekVZRV80MVlUZExhcmE2MXM1ZnZuQ0pGWk9oUjg2S0NkQUNUOHpyR3dvVjhmaFU3c2dRM3VxbnFiWGxROHRONlFKYW9ibWwzT2lWS3AtOGszZ0Z0LXRaWldsaDBWWEhaeHhMdS1FYWF5T1NDQkczR0tEbkdHVFJ4LWpMUHh6azFQVGVHY1loZjB2NV8xQ2ZkeTQ3WW9LbGpIdkgwMXdn?oc=5",
+          "country": "불가리아",
+          "date": "2025-02-03"
+        }
+      ]
+    },
+    {
+      "name": "T129 / AH-6i",
+      "mentions": 1,
+      "countries": [
+        "나이지리아"
+      ],
+      "kai_platforms": [
+        "LAH"
+      ],
+      "items": [
+        {
+          "title": "나이지리아 공군, T129 공격헬기 6대 추가 도입 확인",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTkxadDZmSXp4UkpvMEJZVmhTVV9lYm9hcFJZVWExYUFBY1hVMWZVemNSMGJ2cTFKaHdkbnVmbXhiNGhYdDFEZHBjY0E1dTJVdWJjWVl3b0hYX2JYSUFocXExS3JNd1JScmI2R0o2U2c3a2JKNnRPeFVFUGVicW9XY2JNWjd4TzRHeDFzYTFQWXRpWlJfTmhPdG1wek9DMHJrbXc?oc=5",
+          "country": "나이지리아",
+          "date": "2026-10-26"
         }
       ]
     },

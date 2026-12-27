@@ -73,10 +73,12 @@ const state = {
   mapPlatform: 'ALL',
   mapLayer: 'stage',
   mapEngine: '2d',
+  mapPeriod: 'ALL',
   vipRole: 'ALL',
   selectedIso: 'SAU',
   dailyPlatform: 'ALL',
   dailyPeriod: 'ALL',
+  dailyChartMode: 'compare',
   dailyDate: null,
   ctSortKey: 'count',
   ctSortAsc: false,
@@ -149,8 +151,48 @@ function buildVisualStamp(it) {
   return `<div class="vstamp ${it.is_defense_agenda ? 'st-vipd' : 'st-vipn'}">${SVG_G2G}<div class="vstamp-main">${it.is_defense_agenda ? 'G2G 방산' : 'G2G 외교'}</div><div class="vstamp-sub">${roleShort} · ${p}</div></div>`;
 }
 
-// ==================== MAP COLOR & LEGEND (1:1 SYNCED, ENLARGED!) ====================
-function getMapFill(c) {
+// ==================== MAP PERIOD FILTER + COLOR & LEGEND (1:1 SYNCED!) ====================
+function getMapPeriodItems() {
+  const all = synthesisArchive.items || [];
+  if (state.mapPeriod === 'ALL') return all;
+  if (state.mapPeriod === '2026') return all.filter(x => x.y === '2026');
+  // 90D relative to latest briefing date
+  const latest = briefingsIndex.latest_date ? new Date(briefingsIndex.latest_date + 'T00:00:00Z') : new Date();
+  const cutoff = new Date(latest.getTime() - 90 * 86400000).toISOString().slice(0, 10);
+  return all.filter(x => (x.d || '') >= cutoff);
+}
+
+function getMapPeriodStats() {
+  const items = getMapPeriodItems();
+  const activityByIso = {};
+  const vipByIso = {};
+  const vipRoleCounts = {};
+  let totalVipEvents = 0;
+
+  for (const it of items) {
+    if (it.iso && it.iso !== 'GLB') {
+      activityByIso[it.iso] = (activityByIso[it.iso] || 0) + 1;
+    }
+    if (it.t === 'C') {
+      totalVipEvents++;
+      const roles = it.vr && it.vr.length ? it.vr : ['대통령·정상'];
+      roles.forEach(r => { vipRoleCounts[r] = (vipRoleCounts[r] || 0) + 1; });
+      if (it.iso && it.iso !== 'GLB' && byIso[it.iso]) {
+        if (!vipByIso[it.iso]) vipByIso[it.iso] = { iso3: it.iso, name: byIso[it.iso].name_ko, coords: byIso[it.iso].coords, vip_count: 0, rolesSet: new Set() };
+        vipByIso[it.iso].vip_count++;
+        roles.forEach(r => vipByIso[it.iso].rolesSet.add(r));
+      }
+    }
+  }
+  const latestTitleMap = Object.fromEntries((mapTs.vip_pins || []).map(p => [p.iso3, p.latest_title]));
+  const vipPins = Object.values(vipByIso).map(v => ({
+    iso3: v.iso3, name: v.name, coords: v.coords, vip_count: v.vip_count,
+    vip_roles: [...v.rolesSet], latest_title: latestTitleMap[v.iso3] || `${v.name} VIP·G2G 외교 동향 (${v.vip_count}건)`
+  }));
+  return { activityByIso, vipPins, vipRoleCounts, totalVipEvents };
+}
+
+function getMapFill(c, actByIso) {
   const pm = getPlatMetrics(c, state.mapPlatform);
   if (state.mapLayer === 'stage' && state.mapPlatform !== 'ALL') {
     const sc = PLAT_SCALES_DARK[state.mapPlatform];
@@ -160,8 +202,9 @@ function getMapFill(c) {
   if (state.mapLayer === 'age') return pm.age >= 40 ? '#C4666E' : pm.age >= 35 ? '#CFA054' : pm.age >= 30 ? '#52998D' : '#8CC4B9';
   if (state.mapLayer === 'volume') return pm.count >= 200 ? '#9BBDF0' : pm.count >= 100 ? '#769ED6' : pm.count >= 50 ? '#5F82B5' : '#4D6A96';
   if (state.mapLayer === 'budget') return c.budget_usd_b >= 30 ? '#B7A7D6' : c.budget_usd_b >= 15 ? '#9582BA' : c.budget_usd_b >= 7 ? '#786699' : '#5C4E78';
-  const v = c.signal_counts?.total || 0;
-  return v >= 3 ? '#D1707A' : v === 2 ? '#B55B65' : v === 1 ? '#8F4D55' : GRAPHITE_THEME.land;
+  const v = actByIso ? (actByIso[c.iso3] || 0) : (c.signal_counts?.total || 0);
+  if (state.mapPeriod === '90D') return v >= 4 ? '#D1707A' : v >= 2 ? '#B55B65' : v >= 1 ? '#8F4D55' : GRAPHITE_THEME.land;
+  return v >= 15 ? '#D1707A' : v >= 6 ? '#B55B65' : v >= 1 ? '#8F4D55' : GRAPHITE_THEME.land;
 }
 
 function renderMapDockLegend() {
@@ -183,8 +226,11 @@ function renderMapDockLegend() {
     title = '국방예산';
     items = [{ col: '#5C4E78', lbl: '$7B 미만' }, { col: '#786699', lbl: '$7~15B' }, { col: '#9582BA', lbl: '$15~30B' }, { col: '#B7A7D6', lbl: '$30B+' }];
   } else {
-    title = '최근 동향';
-    items = [{ col: '#8F4D55', lbl: '1건' }, { col: '#B55B65', lbl: '2건' }, { col: '#D1707A', lbl: '3건+' }];
+    const perTxt = state.mapPeriod === '90D' ? '최근 90일 동향' : state.mapPeriod === '2026' ? '2026년 동향' : '3개년 동향';
+    title = perTxt;
+    items = state.mapPeriod === '90D'
+      ? [{ col: '#8F4D55', lbl: '1건' }, { col: '#B55B65', lbl: '2~3건' }, { col: '#D1707A', lbl: '4건+' }]
+      : [{ col: '#8F4D55', lbl: '1~5건' }, { col: '#B55B65', lbl: '6~14건' }, { col: '#D1707A', lbl: '15건+' }];
   }
   document.getElementById('mapLegendArea').innerHTML = `<span class="lg-title">${title}</span>` +
     items.map(x => `<span class="lg-it"><i style="background:${x.col}"></i>${x.lbl}</span>`).join('');
@@ -198,14 +244,15 @@ function renderMapDockLegend() {
 function renderVipPieceBar() {
   const el = document.getElementById('vipPieceBar');
   const roles = Object.keys(VIP_PIECES);
+  const ps = getMapPeriodStats();
   const miniSvg = r => {
     const vp = VIP_PIECES[r];
     return `<svg class="vip-mini-svg" viewBox="-9 -9 18 18"><circle r="7.5" fill="${vp.fill}" stroke="${vp.rim}" stroke-width="1.4"/>${vp.glyph}</svg>`;
   };
   el.innerHTML = [
-    `<button class="vip-piece-btn ${state.vipRole === 'ALL' ? 'active' : ''}" data-r="ALL" type="button">말판 전체(${vipEvents.length})</button>`,
+    `<button class="vip-piece-btn ${state.vipRole === 'ALL' ? 'active' : ''}" data-r="ALL" type="button">말판 전체(${ps.totalVipEvents})</button>`,
     ...roles.map(r => {
-      const cnt = vipEvents.filter(e => (e.vip_roles || []).includes(r)).length;
+      const cnt = ps.vipRoleCounts[r] || 0;
       return `<button class="vip-piece-btn ${state.vipRole === r ? 'active' : ''}" data-r="${r}" type="button">${miniSvg(r)}${VIP_PIECES[r].short}(${cnt})</button>`;
     }),
     `<button class="vip-piece-btn ${state.vipRole === 'OFF' ? 'active' : ''}" data-r="OFF" type="button">숨김</button>`
@@ -326,12 +373,13 @@ function isPointVisibleOnGlobe(coords) {
 }
 
 function renderMapStyles() {
+  const ps = getMapPeriodStats();
   gWorld.selectAll('path.c-path')
     .transition().duration(160)
     .attr('fill', d => {
       const c = byIso[d.properties.iso3];
       if (!c || (state.mapPlatform !== 'ALL' && !c.target_platforms.includes(state.mapPlatform))) return GRAPHITE_THEME.land;
-      return getMapFill(c);
+      return getMapFill(c, ps.activityByIso);
     })
     .attr('fill-opacity', d => {
       const iso = d.properties.iso3;
@@ -415,7 +463,8 @@ function renderVipPiecesOnMap() {
   const pieces = [];
 
   const ROLE_PRIORITY = ['대통령·정상', '국방장관', '방사청장', '외교장관', '참모총장'];
-  for (const p of (mapTs.vip_pins || [])) {
+  const ps = getMapPeriodStats();
+  for (const p of ps.vipPins) {
     const c = byIso[p.iso3];
     if (!c || (state.mapPlatform !== 'ALL' && !c.target_platforms.includes(state.mapPlatform))) continue;
     if (state.vipRole !== 'ALL' && !(p.vip_roles || []).includes(state.vipRole)) continue;
@@ -764,38 +813,73 @@ function renderDailyTab() {
     <div class="kr-box"><span>핵심 활성 기종</span><strong style="color:${PLAT_COLORS[p === 'ALL' ? topPlat[0] : p]}">${p === 'ALL' ? topPlat[0] : p}</strong><small>직접수요 ${platDirectCount[p === 'ALL' ? topPlat[0] : p]}건 · 경쟁 ${platCompCount[p === 'ALL' ? topPlat[0] : p]}건</small></div>
   `;
 
-  // Chart 1: Mirror Butterfly Chart (KAI Direct vs Competitor Threat)
-  const mirrorPlats = p === 'ALL' ? ['LAH', 'KUH', 'KF-21', 'FA-50'] : [p];
-  if (charts.dailyMirror) charts.dailyMirror.dispose();
-  charts.dailyMirror = echarts.init(document.getElementById('dailyMirrorChart'));
-  charts.dailyMirror.setOption({
-    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: params => params.map(x => `${x.seriesName}: <b>${Math.abs(x.value)}건</b>`).join('<br/>') },
-    legend: { top: 0, textStyle: { fontSize: 11, color: '#3F4650' } },
-    grid: { top: 32, right: 24, bottom: 24, left: 64 },
-    xAxis: { type: 'value', minInterval: 1, axisLabel: { formatter: v => Math.abs(v), color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
-    yAxis: { type: 'category', data: mirrorPlats.map(x => `${x}급`), axisLabel: { fontWeight: 700, color: '#1C2026' } },
-    series: [
-      { name: 'KAI 직접 수요', type: 'bar', stack: 'vs', barMaxWidth: 24, itemStyle: { color: '#3A5A8C', borderRadius: [3, 0, 0, 3] }, data: mirrorPlats.map(pl => -platDirectCount[pl]) },
-      { name: '경쟁기종 공세', type: 'bar', stack: 'vs', barMaxWidth: 24, itemStyle: { color: '#8C3B48', borderRadius: [0, 3, 3, 0] }, data: mirrorPlats.map(pl => platCompCount[pl]) }
-    ]
-  });
+  const comparePane = document.getElementById('dailyComparePane');
+  const timelinePane = document.getElementById('dailyTimelinePane');
+  const isTimeline = state.dailyChartMode === 'timeline';
+  comparePane.style.display = isTimeline ? 'none' : 'grid';
+  timelinePane.style.display = isTimeline ? 'block' : 'none';
 
-  // Chart 2: Target Country 3-Track Stacked Convergence Ranking (Real target countries only!)
-  const rankedC = Object.values(byCountry).sort((a, b) => b.total - a.total).slice(0, 8).reverse();
-  if (charts.dailyCountry) charts.dailyCountry.dispose();
-  charts.dailyCountry = echarts.init(document.getElementById('dailyCountryChart'));
-  charts.dailyCountry.setOption({
-    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
-    legend: { top: 0, textStyle: { fontSize: 11, color: '#3F4650' } },
-    grid: { top: 32, right: 20, bottom: 24, left: 86 },
-    xAxis: { type: 'value', minInterval: 1, axisLabel: { color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
-    yAxis: { type: 'category', data: rankedC.map(x => x.name), axisLabel: { fontWeight: 700, color: '#1C2026' } },
-    series: [
-      { name: '직접수요', type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#3A5A8C' }, data: rankedC.map(x => x.A) },
-      { name: '경쟁위협', type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#8C3B48' }, data: rankedC.map(x => x.B) },
-      { name: 'VIP외교',  type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#2E6668' }, data: rankedC.map(x => x.C) }
-    ]
-  });
+  if (isTimeline) {
+    // Full-Width 36-Month Monthly Multi-Track Time-Series Chart (2024.01 ~ 2026.12!)
+    const monthBuckets = {};
+    cumItems.forEach(it => {
+      const ym = it.m;
+      if (!ym || ym < '2024-01') return;
+      if (!monthBuckets[ym]) monthBuckets[ym] = { A: 0, B: 0, C: 0 };
+      monthBuckets[ym][it.t]++;
+    });
+    const months = Object.keys(monthBuckets).sort();
+    document.getElementById('dailyTimelineTitle').textContent =
+      `${p === 'ALL' ? '전체 4기종' : p} · 월별 3트랙 시그널 추이 (${months[0] || '2024-01'} ~ ${months[months.length - 1] || '2026-12'})`;
+    if (charts.dailyMonthly) charts.dailyMonthly.dispose();
+    charts.dailyMonthly = echarts.init(document.getElementById('dailyMonthlyChart'));
+    charts.dailyMonthly.setOption({
+      tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+      legend: { top: 0, textStyle: { fontSize: 11.5, color: '#3F4650' } },
+      grid: { top: 34, right: 20, bottom: 28, left: 38 },
+      xAxis: { type: 'category', data: months.map(m => m.slice(2)), axisLabel: { color: '#6C737E', fontSize: 10.5 } },
+      yAxis: { type: 'value', minInterval: 1, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
+      series: [
+        { name: 'Track A · 직접수요', type: 'bar', stack: 'm', barMaxWidth: 20, itemStyle: { color: '#3A5A8C' }, data: months.map(m => monthBuckets[m].A) },
+        { name: 'Track B · 경쟁기종', type: 'bar', stack: 'm', barMaxWidth: 20, itemStyle: { color: '#8C3B48' }, data: months.map(m => monthBuckets[m].B) },
+        { name: 'Track C · VIP외교',  type: 'bar', stack: 'm', barMaxWidth: 20, itemStyle: { color: '#2E6668' }, data: months.map(m => monthBuckets[m].C) },
+        { name: '월별 합계 추이', type: 'line', smooth: 0.3, symbolSize: 5, lineStyle: { width: 2, color: '#1C2026' }, itemStyle: { color: '#1C2026' }, data: months.map(m => monthBuckets[m].A + monthBuckets[m].B + monthBuckets[m].C) }
+      ]
+    });
+  } else {
+    // Chart 1: Mirror Butterfly Chart (KAI Direct vs Competitor Threat)
+    const mirrorPlats = p === 'ALL' ? ['LAH', 'KUH', 'KF-21', 'FA-50'] : [p];
+    if (charts.dailyMirror) charts.dailyMirror.dispose();
+    charts.dailyMirror = echarts.init(document.getElementById('dailyMirrorChart'));
+    charts.dailyMirror.setOption({
+      tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, formatter: params => params.map(x => `${x.seriesName}: <b>${Math.abs(x.value)}건</b>`).join('<br/>') },
+      legend: { top: 0, textStyle: { fontSize: 11, color: '#3F4650' } },
+      grid: { top: 32, right: 24, bottom: 24, left: 64 },
+      xAxis: { type: 'value', minInterval: 1, axisLabel: { formatter: v => Math.abs(v), color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
+      yAxis: { type: 'category', data: mirrorPlats.map(x => `${x}급`), axisLabel: { fontWeight: 700, color: '#1C2026' } },
+      series: [
+        { name: 'KAI 직접 수요', type: 'bar', stack: 'vs', barMaxWidth: 24, itemStyle: { color: '#3A5A8C', borderRadius: [3, 0, 0, 3] }, data: mirrorPlats.map(pl => -platDirectCount[pl]) },
+        { name: '경쟁기종 공세', type: 'bar', stack: 'vs', barMaxWidth: 24, itemStyle: { color: '#8C3B48', borderRadius: [0, 3, 3, 0] }, data: mirrorPlats.map(pl => platCompCount[pl]) }
+      ]
+    });
+
+    // Chart 2: Target Country 3-Track Stacked Convergence Ranking (Real target countries only!)
+    const rankedC = Object.values(byCountry).sort((a, b) => b.total - a.total).slice(0, 8).reverse();
+    if (charts.dailyCountry) charts.dailyCountry.dispose();
+    charts.dailyCountry = echarts.init(document.getElementById('dailyCountryChart'));
+    charts.dailyCountry.setOption({
+      tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
+      legend: { top: 0, textStyle: { fontSize: 11, color: '#3F4650' } },
+      grid: { top: 32, right: 20, bottom: 24, left: 86 },
+      xAxis: { type: 'value', minInterval: 1, axisLabel: { color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
+      yAxis: { type: 'category', data: rankedC.map(x => x.name), axisLabel: { fontWeight: 700, color: '#1C2026' } },
+      series: [
+        { name: '직접수요', type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#3A5A8C' }, data: rankedC.map(x => x.A) },
+        { name: '경쟁위협', type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#8C3B48' }, data: rankedC.map(x => x.B) },
+        { name: 'VIP외교',  type: 'bar', stack: 's', barMaxWidth: 20, itemStyle: { color: '#2E6668' }, data: rankedC.map(x => x.C) }
+      ]
+    });
+  }
 
   // Bottom: Selected Day/Month 3-Track Cards (Filtered by Platform!)
   const renderCol = (items, listId, countId) => {
@@ -1120,6 +1204,13 @@ function resizeAllCharts() {
       document.querySelectorAll('#mapEngineGroup button').forEach(x => x.classList.toggle('active', x === b));
       initMap();
     });
+    document.getElementById('mapPeriodGroup').addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      state.mapPeriod = b.dataset.mperiod;
+      document.querySelectorAll('#mapPeriodGroup button').forEach(x => x.classList.toggle('active', x === b));
+      renderVipPieceBar();
+      renderMapStyles();
+    });
     document.getElementById('globeQuickNav').addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
       document.querySelectorAll('#globeQuickNav button').forEach(x => x.classList.toggle('active', x === b));
@@ -1139,6 +1230,12 @@ function resizeAllCharts() {
       const b = e.target.closest('button'); if (!b) return;
       state.dailyPeriod = b.dataset.period;
       document.querySelectorAll('#dailyPeriodGroup button').forEach(x => x.classList.toggle('active', x === b));
+      renderDailyTab();
+    });
+    document.getElementById('dailyChartModeGroup').addEventListener('click', e => {
+      const b = e.target.closest('button'); if (!b) return;
+      state.dailyChartMode = b.dataset.cmode;
+      document.querySelectorAll('#dailyChartModeGroup button').forEach(x => x.classList.toggle('active', x === b));
       renderDailyTab();
     });
     document.getElementById('copyDailyMdBtn').addEventListener('click', async () => {

@@ -29,9 +29,9 @@
         "polarity": "기회",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "글로벌 RFI/RFP·LOA 시그널 포착 — 항공기 잠재 수요 연결 검토",
+        "kai_implication": "협력사 리스크 관리 강화 및 KF-21 무장 통합 일정 영향 점검",
         "fleet_bridge": "",
-        "title_ko": "S.Korea bans LIG D&A from defense tenders for 2 years over bribery scandal; shares plummet"
+        "title_ko": "LIG넥스원, 뇌물 스캔들로 2년간 방산 입찰 금지"
       },
       {
         "id": "2026-10-20_U291dGggS29y",
@@ -56,9 +56,9 @@
         "polarity": "기회",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(국방예산·도입계획) — 후속 액션 점검",
+        "kai_implication": "개발비 상승에 따른 수출 가격 경쟁력 확보 및 원가 절감 방안 마련",
         "fleet_bridge": "",
-        "title_ko": "South Korea's KF-21 fighter program faces $3.15 billion cost surge"
+        "title_ko": "KF-21 전투기 개발 사업, 31.5억 달러 비용 증액 직면"
       },
       {
         "id": "2026-10-30_S0YtMjEsIOej",
@@ -169,9 +169,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "실전 배치 운용 성능 입증을 통한 유럽 내 FA-50 신뢰도 제고",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-        "title_ko": "Poland puts FA-50 jets on QRA alert to counter Russian jet-powered drones"
+        "title_ko": "폴란드 FA-50, 러시아 드론 대응 긴급출격 대기 투입"
       },
       {
         "id": "2026-10-05_UG9sYW5kIGRl",
@@ -196,9 +196,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "조기 전력화 성공 사례 홍보 및 후속 군수지원(MRO) 사업 강화",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-        "title_ko": "Poland declares FA-50 light fighter to be combat ready"
+        "title_ko": "폴란드 공군, FA-50 경공격기 전투 준비 완료 선언"
       },
       {
         "id": "2026-10-02_S29yZWEncyBG",
@@ -223,9 +223,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "멕시코 FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "중남미 핵심 시장 선점을 위한 FA-50의 가격 및 운용 효율성 강조",
         "fleet_bridge": "F-5E 외 10대(44년) → FA-50",
-        "title_ko": "Korea's FA-50 looks to punch above its weight as it challenges U.S.'s F-16 for Mexico contract"
+        "title_ko": "한국 FA-50, 멕시코 시장서 미국 F-16과 정면 대결"
       },
       {
         "id": "2026-10-02_Q29sb21iaWEg",
@@ -251,9 +251,9 @@
         "polarity": "중립",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "콜롬비아 국방예산·도입계획 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
+        "kai_implication": "경쟁 기종 계약 이행 주시 및 장기적 KF-21 전환 수요 관리",
         "fleet_bridge": "IAI Kfir C10 외 18대(37년) → KF-21",
-        "title_ko": "Colombia Has Started Payments on €3.1 Billion Saab Fighter Deal"
+        "title_ko": "콜롬비아, 사브(Saab) 전투기 도입 대금 지급 시작"
       },
       {
         "id": "2026-10-30_U291dGggS29y",
@@ -278,9 +278,201 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "미국 시장동향 시그널 포착 — FA-50 잠재 수요 연결 검토",
+        "kai_implication": "한미 동맹 기반 미 해·공군 훈련기 사업 영향 분석 및 대응책 마련",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
-        "title_ko": "South Korea Excluded from U.S.-Led First Island Chain Defense Talks"
+        "title_ko": "한국, 미국 주도 제1열도선 방어 논의서 제외"
+      },
+      {
+        "id": "2026-10-24_QnVsZ2FyaWHi",
+        "title": "Bulgaria’s Defence Ministry proposes ships, fighter pilots be allowed to shoot down drones without awaiting orders",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1ZzcWRrVl9iNEQ2NkRPekJBRndnbm9CdWJoNFhGcEU2aGRrTEd6MGl6OUZvd0FQdmczSFlXVXRIN29PUERhNjZJQ2VJak1Qbnc4SUZwOGlxNHVtZ1JRUkFKc2FSaHp0RXdrRnVkVUJVOGNfUVhVaWNwVVMwcm9TeXJSUjY2aGd3YmVhY1dNcHNJbXdIeFB5RXRPR2kzWTlIcFZOSEtJbjVtMlJ3MUFncVlnblBqWnk5QnI1UHRqR1Y0SkNkLXpMd01ONU1aSzBMSkxGTDVlOXE0WDdzMUxFQg?oc=5",
+        "source": "The Sofia Globe",
+        "lang": "en",
+        "published_at": "2026-10-24T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BGR",
+        "country_name_ko": "불가리아",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "동유럽 방공 수요 증가에 따른 FA-50 무장 확장성 및 대응력 홍보",
+        "fleet_bridge": "Su-25 외 24대(38년) → FA-50",
+        "title_ko": "불가리아 국방부, 드론 즉각 격추 권한 부여 추진"
+      },
+      {
+        "id": "2026-10-19_QXVzdHJpYW4g",
+        "title": "Austrian Airlines flight from Tel Aviv diverted to Bulgaria after bomb threat, escorted by MiG-29 fighter j...",
+        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPcmE0dE5hNllfS3ZhNDhoNEJIR3FQUUZSZ2U3dW5PVEUzTU1Lc216VWF5MzluTmdsX1U1N0lmTjFXMjNTcVg0ZGlsT0VyRWwzcXFWQmlPc3Uxd29wNHlTSnAzQmFHTHBjUnRfOWt0VmZWLWdmcG53NHNUZXZ1V19EVG51VjJ1VTEzYVZMVjZydXBQaWNXUER0V18wN1pOM21OVkMzOGFXU18xODRnN08tWXAtUExzbjFfUDZZVE9oU09mT1ZqWGfSAcsBQVVfeXFMTWRwTmRFMEtEYTFBaVcyQmFsRUFiTHBzVUpjTWxZRFZiN19uMjNEQndINFpzYTJYM2ZDeVE3Wk90VlJPTkZ0Sl9JMW5HVG5pYV8wOE9kLWJITkJiaUI2UjkybzFLMGdhMUtIZTcxQTZVTS01MXdMU0pMZDlzcFJXbFhuWVRQek80ejJjY0JrdUlpcWdRU1AteXlvQ3NmMmswcnRKekJWc3BDOXVBN2hPQktpVTlxLXZFVlFOMDRWQU9BN3dvOXh5cjNJTmM?oc=5",
+        "source": "Firstpost",
+        "lang": "en",
+        "published_at": "2026-10-19T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BGR",
+        "country_name_ko": "불가리아",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "노후 MiG-29 대체가 시급한 동유럽 시장 대상 FA-50 적기 제안",
+        "fleet_bridge": "Su-25 외 24대(38년) → FA-50",
+        "title_ko": "불가리아 MiG-29, 폭탄 테러 위협 여객기 비상 호위"
+      },
+      {
+        "id": "2026-10-19_Tm8gRi0xNnMg",
+        "title": "No F-16s — Why Bulgaria Scrambled MiG-29 Fulcrum Jets Over Fighting Falcons to Escort Austrian Flight?",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQMHI5ZUFHeU5XMW0taU9HNFF6SGxJRkg3R1dpWmVUOVNicVpsaE5jUml3SUIySE1nQWZEZV90UDFnRmJQSHdyVnNqUTNFWThUbEJsVS1aN1Qxd3JqUjNjd19kaVYwblk4bXVxNHZfNzkwVS01bFVZRVlieDdYVzc0bUZoZnZOUGFNb0Q0U0pSSXAxRW85dEFJYk00T0x3V3BmTERMTWppa0dXWmFiR19NOUNydURVUXFGMHlVbUxSWE1iTndYWmpVX1N4ZXZQaG1f0gHQAUFVX3lxTFAwcjllQUd5TlcxbS1pT0c0UXpIbElGSDdHV2laZVQ5U2JxWmxoTmNSaXdJQjJITWdBZkRlX3RQMWdGYlBId3JWc2pRM0VZOFRsQmxVLVo3VDF3cmpSM2N3X2RpVjBuWThtdXE0dl83OTBVLTVsVVlFWWJ4N1hXNzRtRmhmdk5QYU1vRDRTSlJJcDFFbzl0QUliTTRPTHdXcGZMRExNamlrR1daYWJHX005Q3J1RFVRcUYweVVtTFJYTWJOd1haalVfU3hldlBobV8?oc=5",
+        "source": "EurAsian Times",
+        "lang": "en",
+        "published_at": "2026-10-19T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BGR",
+        "country_name_ko": "불가리아",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-16 인도 지연 공백을 메울 수 있는 FA-50의 신속 인도 강점 부각",
+        "fleet_bridge": "Su-25 외 24대(38년) → FA-50",
+        "title_ko": "불가리아, F-16 대신 MiG-29를 비상 출격시킨 이유"
+      },
+      {
+        "id": "2026-10-26_TmlnZXJpYTog",
+        "title": "Nigeria: Air Force plans to acquire 12 Aksungur drones and 12 AH-1Z helicopters",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVMxUUQxTnpWREJCd3FDR0xDU0J0TlNMdVpCOWdNV3dJOUhyc1JVVzNmS0JQdDk1eUFaSTA5RFV1MmVUM2xsYU1kRk8zSTkwQzA0NTNVU0ZkTGZVbzVKd2ZHQW5oYVBOTXRJdGNuaGhKbEhWcWc2d1JKc0puZFNNNVRnQkNtWWVBZ1dOSW9PZUpJWURKcE1RNjI5ZkxSYVhtOGJOanQ2NA?oc=5",
+        "source": "Bénin Web TV",
+        "lang": "en",
+        "published_at": "2026-10-26T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "NGA",
+        "country_name_ko": "나이지리아",
+        "continent": "Africa",
+        "target_platforms": [
+          "LAH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "공격헬기 수요 확인에 따른 LAH(소형무장헬기) 아프리카 마케팅 강화",
+        "fleet_bridge": "Alpha Jet 외 21대(41년) → FA-50",
+        "title_ko": "나이지리아 공군, 드론 및 AH-1Z 헬기 도입 계획"
+      },
+      {
+        "id": "2026-10-20_VGhlIEtlbnlh",
+        "title": "The Kenya Air Force showcases its skills during the 2026 Mashujaa Day celebrations at Kipchoge Keino Stadium in Eldoret, Uasin Gishu County.",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZzhJSEhfT3RYYlJHYlpLTVg1cXVQZmg0Mmpya3NHMFNSUGhFVU1KZHpNenBOSWktQkhBU21iLU1FMG5xVjlzRGdlMmV0WkxLbVdjSzg1TDRPTjd6XzlGakNKaHNqeGN3SnhMckFoc0JiXzBCZmF4ZlpJd1l2LS1BRHo1WXJHYXNxZXJ5eEpDeDBseWhlcjRnLUhaR21LVm5fTGkyZGJ0cXZRTTRNRjlNVWpDUXVWdkMyNEhUZzMwaGdKZHV0aXV3eW5hdGNTWjlhb3NfRG11WFM2WmViNDhJ?oc=5",
+        "source": "Facebook",
+        "lang": "en",
+        "published_at": "2026-10-20T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "KEN",
+        "country_name_ko": "케냐",
+        "continent": "Africa",
+        "target_platforms": [
+          "FA-50",
+          "LAH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "동아프리카 거점국 케냐 대상 FA-50 및 LAH 마케팅 기회 포착",
+        "fleet_bridge": "F-5E 외 21대(45년) → FA-50",
+        "title_ko": "케냐 공군, 2026 마슈자 데이 기념 에어쇼 진행"
+      },
+      {
+        "id": "2026-10-05_RGVubWFyayBI",
+        "title": "Denmark Hands Six More F-16 Jets to Argentina",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRU53SlNtR2NBbzl0eHl2NERjRzgwN3ZmRGxCcHIxVDhPRHRsdEJab1V1Qmd2bTJLYzE3R0hoeXpMalJDdUV6OTV3MmtoUTVrU1o1ZVRMSHBMYXQ3eE80TkNVOHV1eHpKRW1OMHRNbEJFMGM?oc=5",
+        "source": "The Defense Post",
+        "lang": "en",
+        "published_at": "2026-10-05T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ARG",
+        "country_name_ko": "아르헨티나",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "중고 F-16 도입에 따른 FA-50 도입 지연 가능성 및 보완 수요 점검",
+        "fleet_bridge": "A-4AR Fightinghawk 외 18대(29년) → FA-50",
+        "title_ko": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도"
+      },
+      {
+        "id": "2026-10-26_QWlyYnVzIGFu",
+        "title": "Airbus and Denel Sign Pact to Lift SAAF Helicopter Availability",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0ZGWURyTDctMHVGUmlTVDA4c0R3YThMTUd2SHhHTjVPS25KbmUxOWxfWF9BeGJ6b0Z3QVh4YVM5Tm52VkpLby1uRHBYamwtaWVWSHdPUmNIZzRTYjZiUWJVWEdtN2ZoZU03b0MyVUF0ZEN0a25kUmItb05sbktuV1lZR0tsS250cHFiQ1UzbmowUWxMQXRFNFdwa0E4QXdiUlE?oc=5",
+        "source": "Military Africa",
+        "lang": "en",
+        "published_at": "2026-10-26T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ZAF",
+        "country_name_ko": "남아프리카공화국",
+        "continent": "Africa",
+        "target_platforms": [],
+        "competitors": [],
+        "signal_type": "경쟁사동향",
+        "polarity": "중립",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "남아공 헬기 시장 내 에어버스 영향력 강화 대응 및 KUH 제안 검토",
+        "fleet_bridge": "",
+        "title_ko": "에어버스-데넬, 남아공 공군 헬기 가동률 제고 협력"
       }
     ],
     "B_competitors": [
@@ -487,9 +679,9 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Eurofighter 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "유로파이터 신뢰도 하락 시 KF-21의 사우디 수출 경쟁력 강화 기회",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "Houthis Claim a Missile Hit on a Saudi Eurofighter Typhoon Over Saada"
+        "title_ko": "후티 반군, 사우디 유로파이터 타이푼 격추 주장"
       },
       {
         "id": "2026-10-09_65287YyUIOyV",
@@ -576,9 +768,68 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "폴란드 내 그리펜 입지 강화 경계 및 FA-50 가동률 우위 적극 홍보",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-        "title_ko": "Swedish Gripen jets back Poland during major Russian attack on Ukraine"
+        "title_ko": "스웨덴 그리펜, 러시아 공격 대응 폴란드 영공 지원"
+      },
+      {
+        "id": "2026-10-26_TmlnZXJpYW4g",
+        "title": "Nigerian Air Force Lists Aksungur Drones and Six More T129s",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTkxadDZmSXp4UkpvMEJZVmhTVV9lYm9hcFJZVWExYUFBY1hVMWZVemNSMGJ2cTFKaHdkbnVmbXhiNGhYdDFEZHBjY0E1dTJVdWJjWVl3b0hYX2JYSUFocXExS3JNd1JScmI2R0o2U2c3a2JKNnRPeFVFUGVicW9XY2JNWjd4TzRHeDFzYTFQWXRpWlJfTmhPdG1wek9DMHJrbXc?oc=5",
+        "source": "MiGFlug",
+        "lang": "en",
+        "published_at": "2026-10-26T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "NGA",
+        "country_name_ko": "나이지리아",
+        "continent": "Africa",
+        "target_platforms": [
+          "LAH"
+        ],
+        "competitors": [
+          "T129 / AH-6i"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "경쟁 기종 T129 선점에 대응한 LAH만의 차별화된 성능 및 납기 강조",
+        "fleet_bridge": "Alpha Jet 외 21대(41년) → FA-50",
+        "title_ko": "나이지리아 공군, T129 공격헬기 6대 추가 도입 확인"
+      },
+      {
+        "id": "2026-10-01_RmlubGFuZCBh",
+        "title": "Finland and Lockheed Martin Celebrate Historic Arrival of First Finnish F-35",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPd0tTaVFaSm1oMzR2UC1Edy1TWVV1bGx0RGlDV1J1WnhPRjVIejcxdnZRMGhkR1B4ekt6LVNlVE41aUJhcG11NFR6U3AzbVprcEc2Sjl5MUg0YlA5MkhkTC10VG9BVkF3T3Y1VmY0WXJ4MjhRaUY1N2g5TFp5dEt5WF9lR3Fselh4ZEZQWmtVSHBaTXl4VzhpYmNNSGVBTXJfOFc0SmtMSmROT2YzVzI4dld0TkdaN2U1cnVr?oc=5",
+        "source": "Lockheed Martin",
+        "lang": "en",
+        "published_at": "2026-10-01T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "FIN",
+        "country_name_ko": "핀란드",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "F-35 도입국 대상 KF-21 하이-로우 믹스 전략적 제안 검토 필요",
+        "fleet_bridge": "Hawk Mk.51 외 31대(42년) → FA-50",
+        "title_ko": "핀란드, 첫 F-35 전투기 인도 및 역사적 도착 기념"
       }
     ],
     "C_vip_diplomacy": [
@@ -607,9 +858,9 @@
         "polarity": "주시",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "미국 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검",
+        "kai_implication": "한미 동맹 공고화 기반 FA-50 미 해군 훈련기 사업 추진 동력 유지",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
-        "title_ko": "Hegseth calls talk of shaky S. Korea-U.S. alliance 'fake news:' Seoul's defense minister"
+        "title_ko": "헤그세스 미 국방장관 지명자, 한미동맹 균열설 일축"
       },
       {
         "id": "2026-10-28_UFBQIHNsYW1z",
@@ -636,9 +887,9 @@
         "polarity": "주시",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "미국 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검",
+        "kai_implication": "한미 연합 방위태세 안정성 강조를 통한 대미 수출 환경 리스크 관리",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
-        "title_ko": "PPP slams defense minister over remarks on trusting U.S. forces in event of war with North Korea"
+        "title_ko": "국방장관의 전시 미군 신뢰 발언 관련 정치권 공방"
       },
       {
         "id": "2026-10-27_RGVmZW5zZSBN",
@@ -666,9 +917,9 @@
         "polarity": "주시",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "필리핀 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검",
+        "kai_implication": "필리핀 내 한국산 무기체계 신뢰도 제고 및 KF-21 추가 수출 지원",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "Defense Minister Kang Meets U.S. Defense Secretary in Philippines"
+        "title_ko": "한미 국방수장, 필리핀서 회담 및 안보 협력 논의"
       },
       {
         "id": "2026-10-27_RGVmZW5zZSBj",
@@ -696,9 +947,9 @@
         "polarity": "주시",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "필리핀 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검",
+        "kai_implication": "아세안 지역 내 FA-50 및 KF-21 마케팅을 위한 정부 차원 지원 강화",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "Defense chief heads to Philippines for ASEAN-led defense ministers' meeting"
+        "title_ko": "국방장관, 아세안 확대 국방장관회의 참석차 필리핀 방문"
       },
       {
         "id": "2026-10-27_RGVmZW5zZSBj",
@@ -726,9 +977,9 @@
         "polarity": "주시",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "필리핀 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검",
+        "kai_implication": "필리핀 다목적 전투기 사업 관련 한미 공조 및 KF-21 홍보 기회 활용",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "Defense chiefs of S. Korea, US to hold talks in Philippines ahead of ASEAN meeting"
+        "title_ko": "한미 국방장관, 아세안 회의 전 필리핀서 별도 회담"
       },
       {
         "id": "2026-10-11_UG9sYW5kIHN1",
@@ -756,9 +1007,9 @@
         "polarity": "주시",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "폴란드 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검",
+        "kai_implication": "폴란드 정세 불안정성 모니터링 및 FA-50 현지 후속지원 체계 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-        "title_ko": "Poland suspects assassination attempts on PM, defense minister"
+        "title_ko": "폴란드 총리 및 국방장관 대상 암살 시도 정황 포착"
       }
     ]
   }

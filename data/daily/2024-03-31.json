@@ -283,7 +283,38 @@
         "title_ko": "KAI, 태국공군에 구형 F-16 대체전투기로 KF-21 보라매 전투기 제안"
       }
     ],
-    "B_competitors": [],
+    "B_competitors": [
+      {
+        "id": "2024-03-05_SHVuZ2FyeSBv",
+        "title": "Hungary orders four more Gripen Cs",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zR2IxVFJsV3AzZkMtYXJOeVZYVlpjLVJlT0l1WUgzZnFNUGZrcGFEWnROaEFYdWV1OTN4Z3ZjbWxBenF0Zk5NZXRHYmhab0g4ZUpaZXlRclpNbjFZZ3pXb1BOaXpTT0dUU29OdmsxRTA?oc=5",
+        "source": "Key Aero",
+        "lang": "en",
+        "published_at": "2024-03-05T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "HUN",
+        "country_name_ko": "헝가리",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Gripen"
+        ],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "위협",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "동유럽 내 그리펜 점유율 확대에 따른 FA-50 시장 진입 장벽 강화 대비 필요",
+        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
+        "title_ko": "헝가리, 그리펜 C 전투기 4대 추가 주문"
+      }
+    ],
     "C_vip_diplomacy": [
       {
         "id": "2024-03-21_7ZWcLeydtOud",
