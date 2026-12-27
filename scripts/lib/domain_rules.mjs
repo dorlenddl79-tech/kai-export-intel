@@ -83,6 +83,24 @@ export const COMPETITOR_PLATFORMS = [
   { name: 'T129 / AH-6i', terms: ['t129', 'atak', 'ah-6i', 'md530f'], kai_impact: ['LAH'], verdict: '직접위협', note: '필리핀·나이지리아·중동 경공격헬기 시장에서 LAH 직접 경쟁' }
 ];
 
+export const VIP_ROLE_RULES = [
+  { role: '대통령·정상', terms: ['대통령', '이재명', '윤 대통령', '총리', '국무총리', '트럼프', '국왕', '왕세자', '정상회담', '정상 회담', '정상외교', '순방', 'president', 'prime minister', 'crown prince', 'summit', 'head of state'] },
+  { role: '국방장관', terms: ['국방장관', '국방부 장관', 'defense minister', 'defence minister', 'secretary of defense'] },
+  { role: '외교장관', terms: ['외교장관', '외교부 장관', 'foreign minister', 'secretary of state'] },
+  { role: '방사청장', terms: ['방사청장', '방위사업청장', 'dapa chief', 'dapa minister', 'dapa'] },
+  { role: '참모총장', terms: ['공군참모총장', '육군참모총장', '합참의장', '사령관', 'air force chief', 'army chief', 'chief of staff'] },
+  { role: 'KAI 경영진', terms: ['kai 사장', '강구영', 'kai 대표', 'kai ceo', '한국항공우주산업 사장', 'kai executive'] }
+];
+
+export function detectVipRoles(text = '') {
+  const lower = ` ${text.toLowerCase()} `;
+  const roles = [];
+  for (const r of VIP_ROLE_RULES) {
+    if (r.terms.some((t) => lower.includes(t))) roles.push(r.role);
+  }
+  return roles.length ? roles : ['대통령·정상'];
+}
+
 export const KOREAN_VIP_TERMS = [
   '대통령', '이재명', '국무총리', '총리', '국방부 장관', '국방장관', '외교부 장관', '외교장관',
   '방위사업청장', '방사청장', '공군참모총장', '육군참모총장', '합참의장', 'kai 사장', '산업부 장관',
@@ -254,6 +272,7 @@ export function classifyArticleHeuristic(article, baselineByIso) {
     published_at: article.published_at,
     track, // 'A' | 'B' | 'C'
     vip_subtype: vipSubtype, // null | '방산·안보 의제' | '비방산(경제·정상외교)'
+    vip_roles: track === 'C' ? detectVipRoles(fullText) : [],
     has_korean_vip: hasKoreanVip,
     is_defense_agenda: isDefenseAgenda,
     country_iso3: primaryIso,

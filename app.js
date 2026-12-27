@@ -1,15 +1,5 @@
-// K-Aero Market Desk — 5-Tab Aerospace Export Intelligence Dashboard (Vanilla JS + ECharts 5)
-
-const CONTINENT_VIEWS = {
-  'Global': { center: [18, 16], zoom: 1.18 },
-  'APAC': { center: [108, 16], zoom: 3.1 },
-  'MENA': { center: [32, 26], zoom: 3.4 },
-  'Europe': { center: [17, 50], zoom: 4.0 },
-  'Latin America': { center: [-68, -14], zoom: 2.5 },
-  'Africa': { center: [20, 0], zoom: 2.6 },
-  'North America': { center: [-98, 44], zoom: 2.5 },
-  'Oceania': { center: [142, -26], zoom: 3.4 }
-};
+// K-Aero Market Desk — Production Executive Intelligence App
+// D3 Natural Earth Un-squished 7-Continent Map + Explicit VIP Role Filter + Left-Rail 1-Second Platform Stamps
 
 const CONTINENT_KO = {
   'APAC': '아시아·태평양',
@@ -23,11 +13,39 @@ const CONTINENT_KO = {
 };
 
 const LAYER_META = {
-  opportunity: { title: '글로벌 7대륙 종합 수출기회 히트맵', unit: '점', max: 100 },
-  aging: { title: '글로벌 7대륙 노후 기단 압력 히트맵', unit: '점', max: 100 },
-  news_heat: { title: '최근 글로벌 방산·조달 이슈 활성도 히트맵', unit: '점', max: 100 },
-  budget_growth: { title: '글로벌 국방예산 5년 성장 모멘텀 히트맵', unit: '지수', max: 100 }
+  opportunity: { title: '글로벌 7대륙 종합 수출기회 지도', unit: '점' },
+  aging: { title: '글로벌 7대륙 노후 기단 압력 지도', unit: '점' },
+  news_heat: { title: '글로벌 방산·조달 이슈 활성도 지도', unit: '점' },
+  budget_growth: { title: '글로벌 국방예산 5년 성장 모멘텀 지도', unit: '지수' }
 };
+
+const COBALT_SCALE = ['#DBEAFE', '#93C5FD', '#3B82F6', '#1D4ED8', '#1E3A8A'];
+
+// Minimalist aerospace vector silhouettes (zero emojis)
+const SVG_JET = `<svg viewBox="0 0 36 22" fill="currentColor"><path d="M18 1L20.5 8.5L34 13.5V15.8L20.5 13.3L19.8 18.5L24 20.2V21.5L18 20.2L12 21.5V20.2L16.2 18.5L15.5 13.3L2 15.8V13.5L15.5 8.5L18 1Z"/></svg>`;
+const SVG_HELI = `<svg viewBox="0 0 36 22" fill="currentColor"><rect x="4" y="3" width="28" height="2" rx="1"/><rect x="17" y="5" width="2" height="4"/><path d="M10 9h14c3.5 0 6 2.2 6 5s-2.5 4.5-6 4.5H12L4 14.5v-2.2L10 9z"/><rect x="11" y="19.5" width="14" height="1.6" rx="0.8"/></svg>`;
+const SVG_G2G = `<svg viewBox="0 0 36 22" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"><circle cx="12" cy="8" r="3.5"/><circle cx="24" cy="8" r="3.5"/><path d="M5 19c1-4 4-6 7-6s6 2 7 6M17 19c1-4 4-6 7-6s6 2 7 6"/></svg>`;
+
+// Automatic Competitor Weight-Class Matcher (1-Second Visual Judgment)
+const COMP_CLASS_MAP = {
+  'F-35A': { tier: 'KF-21급', cls: 'st-comp-kf21', icon: SVG_JET },
+  'Rafale': { tier: 'KF-21급', cls: 'st-comp-kf21', icon: SVG_JET },
+  'Eurofighter': { tier: 'KF-21급', cls: 'st-comp-kf21', icon: SVG_JET },
+  'Gripen': { tier: 'KF-21급', cls: 'st-comp-kf21', icon: SVG_JET },
+  'KAAN': { tier: 'KF-21급', cls: 'st-comp-kf21', icon: SVG_JET },
+  'F-16V': { tier: 'KF-21급', cls: 'st-comp-kf21', icon: SVG_JET },
+  'M-346': { tier: 'FA-50급', cls: 'st-comp-fa50', icon: SVG_JET },
+  'Hurjet': { tier: 'FA-50급', cls: 'st-comp-fa50', icon: SVG_JET },
+  'Tejas': { tier: 'FA-50급', cls: 'st-comp-fa50', icon: SVG_JET },
+  'JF-17': { tier: 'FA-50급', cls: 'st-comp-fa50', icon: SVG_JET },
+  'L-15 / L-39NG': { tier: 'FA-50급', cls: 'st-comp-fa50', icon: SVG_JET },
+  'UH-60 / S-70i': { tier: 'KUH급', cls: 'st-comp-heli', icon: SVG_HELI },
+  'H145M / H225M': { tier: 'KUH·LAH급', cls: 'st-comp-heli', icon: SVG_HELI },
+  'AW139 / AW149': { tier: 'KUH·LAH급', cls: 'st-comp-heli', icon: SVG_HELI },
+  'T129 / AH-6i': { tier: 'LAH급', cls: 'st-comp-heli', icon: SVG_HELI }
+};
+
+const VIP_ROLES = ['대통령·정상', '국방장관', '외교장관', '방사청장', '참모총장', 'KAI 경영진'];
 
 const state = {
   geo: null,
@@ -44,14 +62,13 @@ const state = {
   activeTab: 'map',
   mapLayer: 'opportunity',
   mapPlatform: 'ALL',
-  mapContinent: 'Global',
-  showVipPins: true,
-  showCompPins: true,
+  mapVipRole: 'ALL', // 'ALL' | role name | 'OFF'
   timelineIdx: 0,
   playTimer: null,
   selectedIso: null,
+  d3Zoom: null,
+  d3Svg: null,
 
-  dailyTrackFilter: 'ALL',
   vipFilter: 'ALL',
   labPlatform: 'ALL',
   dirSortKey: 'opportunity_score',
@@ -73,7 +90,7 @@ function showToast(msg) {
   const el = document.getElementById('toast');
   el.textContent = msg;
   el.classList.add('show');
-  setTimeout(() => el.classList.remove('show'), 2400);
+  setTimeout(() => el.classList.remove('show'), 2200);
 }
 
 async function fetchJson(path) {
@@ -85,10 +102,17 @@ async function fetchJson(path) {
 function getChart(domId) {
   const el = document.getElementById(domId);
   if (!el) return null;
-  if (!charts[domId]) {
-    charts[domId] = echarts.init(el);
-  }
+  if (!charts[domId]) charts[domId] = echarts.init(el);
   return charts[domId];
+}
+
+function scoreToCobalt(val) {
+  if (val === null || val === undefined) return '#E8EEF5';
+  if (val >= 80) return COBALT_SCALE[4];
+  if (val >= 65) return COBALT_SCALE[3];
+  if (val >= 48) return COBALT_SCALE[2];
+  if (val >= 30) return COBALT_SCALE[1];
+  return COBALT_SCALE[0];
 }
 
 // ==================== INITIALIZATION ====================
@@ -114,25 +138,23 @@ async function init() {
     state.airshows = airshows.events || [];
     state.timelineIdx = Math.max(0, (mapTs.snapshots?.length || 1) - 1);
 
-    echarts.registerMap('world', geo);
-
-    // Sync badge
     const latestDate = bIdx.latest_date || '-';
     const aiMode = bIdx.dates?.[0]?.ai_mode || 'rule-engine';
-    document.getElementById('metaSyncBadge').textContent =
-      `최신 갱신: ${latestDate} · ${aiMode.startsWith('gemini') ? 'Gemini AI' : 'OSINT 엔진'}`;
+    document.getElementById('metaSyncBadge').innerHTML =
+      `<i class="live-dot"></i>${latestDate} · ${aiMode.startsWith('gemini') ? 'Gemini AI' : 'OSINT'}`;
 
+    updateVipRoleCounts();
     setupEvents();
-    renderMapKpis();
     setupTimelineSlider();
-    renderWorldMap();
 
-    // Auto-select top opportunity country in map drawer
     if (state.countries[0]) {
-      renderCountryProfile(state.countries[0].iso3, 'countryDrawer');
+      state.selectedIso = state.countries[0].iso3;
+    }
+    renderD3WorldMap();
+    if (state.selectedIso) {
+      renderCountrySpec(state.selectedIso, 'countryDrawer');
     }
 
-    // Load initial daily briefing (support #YYYY-MM-DD hash like ai-briefing-hub)
     const hashDate = (location.hash || '').replace('#', '');
     const targetDate = bIdx.dates?.some((d) => d.date === hashDate) ? hashDate : bIdx.latest_date;
     renderDateList();
@@ -153,18 +175,29 @@ async function init() {
   } catch (err) {
     console.error(err);
     document.getElementById('metaSyncBadge').textContent = '데이터 로드 오류';
-    showToast('데이터 로딩 실패: 로컬 HTTP 서버로 열어주세요.');
   }
 }
 
-// ==================== TAB & CONTROL EVENTS ====================
+function updateVipRoleCounts() {
+  const events = state.vipTracker?.events || [];
+  const counts = {};
+  for (const r of VIP_ROLES) {
+    counts[r] = events.filter((e) => (e.vip_roles || []).includes(r)).length;
+  }
+  document.querySelectorAll('#mapVipRoleGroup .seg-btn').forEach((btn) => {
+    const role = btn.dataset.viprole;
+    if (role === 'ALL') btn.innerHTML = `전체<span class="cnt">${events.length}</span>`;
+    else if (counts[role] !== undefined) btn.innerHTML = `${role}<span class="cnt">${counts[role]}</span>`;
+  });
+}
+
+// ==================== EVENTS ====================
 function switchTab(tabId) {
   state.activeTab = tabId;
   document.querySelectorAll('.nav-tab').forEach((b) => b.classList.toggle('active', b.dataset.tab === tabId));
   document.querySelectorAll('.tab-view').forEach((s) => s.classList.toggle('active', s.id === `tab-${tabId}`));
 
   setTimeout(() => {
-    if (tabId === 'map') renderWorldMap();
     if (tabId === 'vip') renderVipMatrixChart();
     if (tabId === 'lab') renderLabCharts();
     Object.values(charts).forEach((ch) => ch && ch.resize());
@@ -177,50 +210,43 @@ function setupEvents() {
     if (btn) switchTab(btn.dataset.tab);
   });
 
-  // Map Layer
-  document.getElementById('mapLayerGroup').addEventListener('click', (e) => {
-    const btn = e.target.closest('.chip');
-    if (!btn) return;
-    state.mapLayer = btn.dataset.layer;
-    document.querySelectorAll('#mapLayerGroup .chip').forEach((c) => c.classList.toggle('active', c === btn));
-    renderWorldMap();
-  });
-
-  // Map Platform Filter
+  // Tab 01: Platform Filter
   document.getElementById('mapPlatformGroup').addEventListener('click', (e) => {
-    const btn = e.target.closest('.chip');
+    const btn = e.target.closest('.seg-btn');
     if (!btn) return;
     state.mapPlatform = btn.dataset.platform;
-    document.querySelectorAll('#mapPlatformGroup .chip').forEach((c) => c.classList.toggle('active', c === btn));
-    renderWorldMap();
+    document.querySelectorAll('#mapPlatformGroup .seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+    renderD3WorldMap();
   });
 
-  // 7-Continent Quick Zoom
-  document.getElementById('continentZoomGroup').addEventListener('click', (e) => {
-    const btn = e.target.closest('.chip');
+  // Tab 01: Map Metric Select
+  document.getElementById('mapLayerSelect').addEventListener('change', (e) => {
+    state.mapLayer = e.target.value;
+    renderD3WorldMap();
+  });
+
+  // Tab 01: Explicit VIP Role Filter
+  document.getElementById('mapVipRoleGroup').addEventListener('click', (e) => {
+    const btn = e.target.closest('.seg-btn');
     if (!btn) return;
-    state.mapContinent = btn.dataset.continent;
-    document.querySelectorAll('#continentZoomGroup .chip').forEach((c) => c.classList.toggle('active', c === btn));
-    renderWorldMap();
+    state.mapVipRole = btn.dataset.viprole;
+    document.querySelectorAll('#mapVipRoleGroup .seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
+    renderD3WorldMap();
+    if (state.selectedIso) renderCountrySpec(state.selectedIso, 'countryDrawer');
   });
 
-  // Pin Toggles
-  document.getElementById('toggleVipPins').addEventListener('click', (e) => {
-    state.showVipPins = !state.showVipPins;
-    e.currentTarget.classList.toggle('active', state.showVipPins);
-    renderWorldMap();
-  });
-  document.getElementById('toggleCompPins').addEventListener('click', (e) => {
-    state.showCompPins = !state.showCompPins;
-    e.currentTarget.classList.toggle('active', state.showCompPins);
-    renderWorldMap();
+  // Reset Zoom
+  document.getElementById('mapResetZoomBtn').addEventListener('click', () => {
+    if (state.d3Svg && state.d3Zoom) {
+      state.d3Svg.transition().duration(320).call(state.d3Zoom.transform, d3.zoomIdentity);
+    }
   });
 
-  // Timeline Slider & Play
+  // Timeline Slider
   document.getElementById('timelineSlider').addEventListener('input', (e) => {
     state.timelineIdx = Number(e.target.value);
     updateTimelineLabel();
-    renderWorldMap();
+    renderD3WorldMap();
   });
   document.getElementById('timelinePlayBtn').addEventListener('click', () => {
     const snaps = state.mapTimeseries?.snapshots || [];
@@ -228,53 +254,49 @@ function setupEvents() {
     if (state.playTimer) {
       clearInterval(state.playTimer);
       state.playTimer = null;
-      document.getElementById('timelinePlayBtn').textContent = '▶ 추이 재생';
+      document.getElementById('timelinePlayBtn').textContent = '추이 재생';
       return;
     }
     state.timelineIdx = 0;
     document.getElementById('timelineSlider').value = 0;
     updateTimelineLabel();
-    renderWorldMap();
-    document.getElementById('timelinePlayBtn').textContent = '⏹ 정지';
+    renderD3WorldMap();
+    document.getElementById('timelinePlayBtn').textContent = '정지';
     state.playTimer = setInterval(() => {
       state.timelineIdx = (state.timelineIdx + 1) % snaps.length;
       document.getElementById('timelineSlider').value = state.timelineIdx;
       updateTimelineLabel();
-      renderWorldMap();
+      renderD3WorldMap();
     }, 1400);
   });
 
-  // Daily Date Select
-  document.getElementById('dailyDateSelect').addEventListener('change', (e) => {
-    loadDailyDate(e.target.value);
-  });
-
+  // Tab 02: Daily Date Select & Copy
+  document.getElementById('dailyDateSelect').addEventListener('change', (e) => loadDailyDate(e.target.value));
   document.getElementById('copyDailyMdBtn').addEventListener('click', copyDailyMarkdown);
 
-  // VIP Filter
+  // Tab 03: VIP Role Filter
   document.getElementById('vipFilterGroup').addEventListener('click', (e) => {
-    const btn = e.target.closest('.chip');
+    const btn = e.target.closest('.seg-btn');
     if (!btn) return;
     state.vipFilter = btn.dataset.vfilter;
-    document.querySelectorAll('#vipFilterGroup .chip').forEach((c) => c.classList.toggle('active', c === btn));
+    document.querySelectorAll('#vipFilterGroup .seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
     renderVipFeed();
   });
 
-  // Lab Platform Filter
+  // Tab 04: Lab Platform Filter
   document.getElementById('labPlatformGroup').addEventListener('click', (e) => {
-    const btn = e.target.closest('.chip');
+    const btn = e.target.closest('.seg-btn');
     if (!btn) return;
     state.labPlatform = btn.dataset.platform;
-    document.querySelectorAll('#labPlatformGroup .chip').forEach((c) => c.classList.toggle('active', c === btn));
+    document.querySelectorAll('#labPlatformGroup .seg-btn').forEach((b) => b.classList.toggle('active', b === btn));
     renderLabCharts();
   });
 
-  // Directory Filters & Sorting
+  // Tab 05: Directory Filters & Sorting
   ['countrySearchInput', 'countryContinentSelect', 'countryPlatformSelect', 'countryAgeSelect'].forEach((id) => {
     document.getElementById(id).addEventListener('input', renderDirectoryTable);
     document.getElementById(id).addEventListener('change', renderDirectoryTable);
   });
-
   document.querySelectorAll('#countriesTable th[data-sort]').forEach((th) => {
     th.addEventListener('click', () => {
       const k = th.dataset.sort;
@@ -283,43 +305,10 @@ function setupEvents() {
       renderDirectoryTable();
     });
   });
-
   document.getElementById('exportCsvBtn').addEventListener('click', exportDirectoryCsv);
 }
 
-// ==================== TAB 01: WORLD MAP & KPIs ====================
-function renderMapKpis() {
-  const totalCountries = state.countries.length;
-  const totalLegacy = state.countries.reduce((s, c) => s + (c.total_legacy_count || 0), 0);
-  const aging30 = state.countries.filter((c) => c.avg_fleet_age >= 30).length;
-  const latest = state.briefingsIndex?.dates?.[0];
-  const todaySignals = latest ? (latest.track_a + latest.track_b + latest.track_c) : 0;
-  const vipCountries = state.mapTimeseries?.vip_pins?.length || 0;
-
-  document.getElementById('mapKpiStrip').innerHTML = `
-    <div class="kpi-card">
-      <div class="kpi-label">모니터링 타겟 시장</div>
-      <div class="kpi-value">${totalCountries}개국</div>
-      <div class="kpi-sub">7대륙 커버 · 평균기령 30년+ 초노후 ${aging30}개국</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-label">추정 노후 대체 기단</div>
-      <div class="kpi-value">${totalLegacy.toLocaleString()}대</div>
-      <div class="kpi-sub">FA-50 · KF-21 · KUH · LAH 잠재 교체 풀</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-label">최신 일일 포착 시그널</div>
-      <div class="kpi-value">${todaySignals}건</div>
-      <div class="kpi-sub">직접 ${latest?.track_a || 0} · 경쟁 ${latest?.track_b || 0} · VIP ${latest?.track_c || 0}</div>
-    </div>
-    <div class="kpi-card">
-      <div class="kpi-label">최근 VIP 외교 접촉국</div>
-      <div class="kpi-value">${vipCountries}개국</div>
-      <div class="kpi-sub">지도 위 🏛️ 핀으로 골든 윈도우 교차 표시</div>
-    </div>
-  `;
-}
-
+// ==================== TAB 01: D3 NATURAL EARTH MAP ====================
 function setupTimelineSlider() {
   const snaps = state.mapTimeseries?.snapshots || [];
   const slider = document.getElementById('timelineSlider');
@@ -331,294 +320,307 @@ function setupTimelineSlider() {
 
 function updateTimelineLabel() {
   const snaps = state.mapTimeseries?.snapshots || [];
-  const snap = snaps[state.timelineIdx];
-  document.getElementById('timelineLabel').textContent = snap ? snap.label : '-';
+  document.getElementById('timelineLabel').textContent = snaps[state.timelineIdx]?.label || '-';
 }
 
-function renderWorldMap() {
-  const chart = getChart('worldMapChart');
-  if (!chart || !state.mapTimeseries) return;
+function renderD3WorldMap() {
+  const wrap = document.getElementById('d3MapWrap');
+  const tip = document.getElementById('mapTooltip');
+  wrap.querySelectorAll('svg').forEach((el) => el.remove());
 
   const meta = LAYER_META[state.mapLayer] || LAYER_META.opportunity;
-  const snap = state.mapTimeseries.snapshots?.[state.timelineIdx] || state.mapTimeseries.snapshots?.[0];
-  const view = CONTINENT_VIEWS[state.mapContinent] || CONTINENT_VIEWS.Global;
+  const snap = state.mapTimeseries?.snapshots?.[state.timelineIdx] || state.mapTimeseries?.snapshots?.[0];
 
+  const matchingCountries = state.countries.filter((c) => state.mapPlatform === 'ALL' || (c.target_platforms || []).includes(state.mapPlatform));
+  const totalLegacy = matchingCountries.reduce((s, c) => s + (c.total_legacy_count || 0), 0);
   document.getElementById('mapTitle').textContent =
-    `${meta.title}${state.mapPlatform !== 'ALL' ? ` — [${state.mapPlatform}]` : ''}`;
+    `${meta.title}${state.mapPlatform !== 'ALL' ? ` · ${state.mapPlatform}` : ''}`;
+  document.getElementById('mapQuickStats').textContent =
+    `${matchingCountries.length}개국 · 노후기단 ${totalLegacy.toLocaleString()}대`;
 
-  const mapData = state.countries.map((c) => {
-    const matchesPlatform = state.mapPlatform === 'ALL' || (c.target_platforms || []).includes(state.mapPlatform);
-    const valObj = snap?.values?.[c.iso3] || {};
-    const rawVal = valObj[state.mapLayer] ?? c.opportunity_score;
-    return {
-      name: c.iso3,
-      value: matchesPlatform ? rawVal : null,
-      country: c
-    };
-  });
+  const w = 960;
+  const h = 485;
+  const projection = d3.geoNaturalEarth1().fitExtent([[12, 10], [w - 12, h - 10]], { type: 'Sphere' });
+  const path = d3.geoPath(projection);
 
-  const series = [
-    {
-      name: meta.title,
-      type: 'map',
-      map: 'world',
-      geoIndex: 0,
-      data: mapData
-    }
-  ];
+  const svg = d3.select(wrap).insert('svg', ':first-child').attr('viewBox', `0 0 ${w} ${h}`);
+  const g = svg.append('g');
 
-  if (state.showVipPins && state.mapTimeseries.vip_pins?.length) {
-    series.push({
-      name: 'VIP 외교 접촉국',
-      type: 'effectScatter',
-      coordinateSystem: 'geo',
-      rippleEffect: { scale: 3.2, brushType: 'stroke' },
-      symbolSize: 11,
-      itemStyle: { color: '#0D9488', borderColor: '#fff', borderWidth: 1.5 },
-      data: state.mapTimeseries.vip_pins
-        .filter((p) => {
-          const c = state.countryByIso[p.iso3];
-          return state.mapPlatform === 'ALL' || (c?.target_platforms || []).includes(state.mapPlatform);
-        })
-        .map((p) => ({
-          name: p.name,
-          value: [...p.coords, p.vip_count],
-          iso3: p.iso3,
-          pinType: 'VIP',
-          latest_title: p.latest_title
-        }))
+  const zoom = d3.zoom().scaleExtent([1, 6]).on('zoom', (ev) => g.attr('transform', ev.transform));
+  svg.call(zoom);
+  state.d3Svg = svg;
+  state.d3Zoom = zoom;
+
+  g.append('path').datum({ type: 'Sphere' }).attr('class', 'map-sphere').attr('d', path);
+  g.append('path').datum(d3.geoGraticule10()).attr('class', 'map-graticule').attr('d', path);
+
+  g.selectAll('path.map-country')
+    .data(state.geo.features)
+    .join('path')
+    .attr('class', (d) => `map-country ${(d.properties.iso3 || d.id) === state.selectedIso ? 'selected' : ''}`)
+    .attr('d', path)
+    .attr('fill', (d) => {
+      const iso = d.properties.iso3 || d.id;
+      const c = state.countryByIso[iso];
+      if (!c) return '#E8EEF5';
+      if (state.mapPlatform !== 'ALL' && !(c.target_platforms || []).includes(state.mapPlatform)) return '#E8EEF5';
+      const val = snap?.values?.[iso]?.[state.mapLayer] ?? c.opportunity_score;
+      return scoreToCobalt(val);
+    })
+    .on('mousemove', (ev, d) => {
+      const iso = d.properties.iso3 || d.id;
+      const c = state.countryByIso[iso];
+      const rect = wrap.getBoundingClientRect();
+      tip.style.left = Math.min(rect.width - 210, Math.max(8, ev.clientX - rect.left + 14)) + 'px';
+      tip.style.top = Math.max(8, ev.clientY - rect.top - 12) + 'px';
+      tip.style.opacity = '1';
+      if (c) {
+        const val = snap?.values?.[iso]?.[state.mapLayer] ?? c.opportunity_score;
+        tip.innerHTML = `<strong>${esc(c.name_ko)} (${iso})</strong> · ${val}${meta.unit}<br/>${esc((c.target_platforms || []).join(' / '))} · 평균 ${c.avg_fleet_age}년 · $${c.budget_usd_b}B`;
+      } else {
+        tip.innerHTML = `${esc(d.properties.displayName || iso)}`;
+      }
+    })
+    .on('mouseleave', () => { tip.style.opacity = '0'; })
+    .on('click', (_, d) => {
+      const iso = d.properties.iso3 || d.id;
+      if (state.countryByIso[iso]) {
+        state.selectedIso = iso;
+        g.selectAll('path.map-country').classed('selected', (f) => (f.properties.iso3 || f.id) === iso);
+        renderCountrySpec(iso, 'countryDrawer');
+      }
     });
+
+  // Competitor Pins (Amber)
+  const compPins = (state.mapTimeseries?.competitor_pins || []).filter((p) =>
+    state.mapPlatform === 'ALL' || (state.countryByIso[p.iso3]?.target_platforms || []).includes(state.mapPlatform)
+  );
+  document.getElementById('compPinCount').textContent = compPins.length;
+
+  for (const p of compPins) {
+    const xy = projection(p.coords);
+    if (!xy) continue;
+    g.append('circle')
+      .attr('cx', xy[0] + 4.5).attr('cy', xy[1] - 4.5).attr('r', 4.5)
+      .attr('fill', '#F59E0B').attr('stroke', '#fff').attr('stroke-width', 1.2)
+      .style('cursor', 'pointer')
+      .on('click', () => { state.selectedIso = p.iso3; renderCountrySpec(p.iso3, 'countryDrawer'); });
   }
 
-  if (state.showCompPins && state.mapTimeseries.competitor_pins?.length) {
-    series.push({
-      name: '경쟁기종 활동',
-      type: 'scatter',
-      coordinateSystem: 'geo',
-      symbol: 'triangle',
-      symbolSize: 12,
-      itemStyle: { color: '#DC2626', borderColor: '#fff', borderWidth: 1.2 },
-      data: state.mapTimeseries.competitor_pins
-        .filter((p) => {
-          const c = state.countryByIso[p.iso3];
-          return state.mapPlatform === 'ALL' || (c?.target_platforms || []).includes(state.mapPlatform);
-        })
-        .map((p) => ({
-          name: p.name,
-          value: [p.coords[0] + 1.4, p.coords[1] - 1.1, p.comp_count],
-          iso3: p.iso3,
-          pinType: 'COMP',
-          competitors: p.competitors,
-          latest_title: p.latest_title
-        }))
-    });
-  }
-
-  chart.setOption({
-    backgroundColor: '#DCEAF7',
-    tooltip: {
-      trigger: 'item',
-      backgroundColor: 'rgba(11, 25, 44, 0.95)',
-      borderColor: '#334155',
-      textStyle: { color: '#F8FAFC', fontSize: 12 },
-      formatter: (params) => {
-        if (params.data?.pinType === 'VIP') {
-          return `<b>🏛️ ${esc(params.data.name)} (VIP 외교 접촉 ${params.data.value[2]}건)</b><br/>${esc(params.data.latest_title)}<br/><span style="color:#99F6E4">클릭하여 상세 보기</span>`;
-        }
-        if (params.data?.pinType === 'COMP') {
-          return `<b>⚠️ ${esc(params.data.name)} (경쟁기종: ${esc((params.data.competitors || []).join(', '))})</b><br/>${esc(params.data.latest_title)}`;
-        }
-        const c = state.countryByIso[params.name];
-        if (!c) return `${esc(params.name)} (미등록 국가)`;
-        const val = params.value !== undefined && params.value !== null && !Number.isNaN(params.value) ? `${params.value}${meta.unit}` : '필터 제외';
-        return `
-          <div style="min-width:190px">
-            <div style="font-weight:800;font-size:13px;margin-bottom:4px">${esc(c.name_ko)} (${c.iso3}) · ${esc(c.kai_status)}</div>
-            <div>${esc(meta.title.split(' ')[2] || '지수')}: <b style="color:#FDE047">${val}</b></div>
-            <div>대체 기종: <b>${esc((c.target_platforms || []).join(', '))}</b></div>
-            <div>노후 기단: ${c.total_legacy_count}대 (평균 <b>${c.avg_fleet_age}년</b>)</div>
-            <div>국방예산: <b>$${c.budget_usd_b}B</b> (5Y ${c.budget_5y_cagr >= 0 ? '+' : ''}${c.budget_5y_cagr}%)</div>
-            <div>추정 소요: ${esc(c.expected_window)}</div>
-          </div>`;
-      }
-    },
-    visualMap: {
-      min: 0,
-      max: meta.max,
-      show: false,
-      pieces: [
-        { min: 80, color: '#9A3412' },
-        { min: 65, max: 79.9, color: '#EA580C' },
-        { min: 48, max: 64.9, color: '#F97316' },
-        { min: 30, max: 47.9, color: '#FBBF24' },
-        { min: 1, max: 29.9, color: '#FEF08A' },
-        { value: 0, color: '#FDE68A' }
-      ],
-      outOfRange: { color: '#EAEFF5' }
-    },
-    geo: {
-      map: 'world',
-      roam: true,
-      center: view.center,
-      zoom: view.zoom,
-      scaleLimit: { min: 1.0, max: 9 },
-      itemStyle: {
-        areaColor: '#F2F5F9',
-        borderColor: '#94A3B8',
-        borderWidth: 0.6
-      },
-      emphasis: {
-        label: { show: false },
-        itemStyle: { areaColor: '#1D4ED8', borderColor: '#fff', borderWidth: 1.2 }
-      }
-    },
-    series
-  }, true);
-
-  chart.off('click');
-  chart.on('click', (params) => {
-    const iso = params.data?.iso3 || params.name;
-    if (iso && state.countryByIso[iso]) {
-      state.selectedIso = iso;
-      renderCountryProfile(iso, 'countryDrawer');
-    }
+  // VIP Pins (Coral Red — Filtered by Explicit VIP Role!)
+  const vipPins = state.mapVipRole === 'OFF' ? [] : (state.mapTimeseries?.vip_pins || []).filter((p) => {
+    const platOk = state.mapPlatform === 'ALL' || (state.countryByIso[p.iso3]?.target_platforms || []).includes(state.mapPlatform);
+    const roleOk = state.mapVipRole === 'ALL' || (p.vip_roles || []).includes(state.mapVipRole);
+    return platOk && roleOk;
   });
+  document.getElementById('vipPinCount').textContent = vipPins.length;
+
+  for (const p of vipPins) {
+    const xy = projection(p.coords);
+    if (!xy) continue;
+    const grp = g.append('g').style('cursor', 'pointer')
+      .on('mousemove', (ev) => {
+        const rect = wrap.getBoundingClientRect();
+        tip.style.left = Math.min(rect.width - 230, Math.max(8, ev.clientX - rect.left + 14)) + 'px';
+        tip.style.top = Math.max(8, ev.clientY - rect.top - 12) + 'px';
+        tip.style.opacity = '1';
+        tip.innerHTML = `<strong>VIP 접촉 · ${esc(p.name)}</strong> (${esc((p.vip_roles || []).join(', '))})<br/>${esc(p.latest_title)}`;
+      })
+      .on('mouseleave', () => { tip.style.opacity = '0'; })
+      .on('click', () => { state.selectedIso = p.iso3; renderCountrySpec(p.iso3, 'countryDrawer'); });
+
+    grp.append('circle').attr('cx', xy[0]).attr('cy', xy[1]).attr('r', 9.5)
+      .attr('fill', 'none').attr('stroke', '#F43F5E').attr('stroke-width', 1.6).attr('opacity', 0.75);
+    grp.append('circle').attr('cx', xy[0]).attr('cy', xy[1]).attr('r', 4.6)
+      .attr('fill', '#F43F5E').attr('stroke', '#fff').attr('stroke-width', 1.3);
+  }
 }
 
-function renderCountryProfile(iso3, containerId) {
+// ==================== CLEAN STRUCTURED RIGHT COUNTRY SPEC SHEET ====================
+function renderCountrySpec(iso3, containerId) {
   const c = state.countryByIso[iso3];
   const container = document.getElementById(containerId);
   if (!c || !container) return;
 
   const sparkId = `spark_${containerId}`;
-  const fleetsHtml = (c.fleets || []).map((f) => {
+  const fleetsRows = (c.fleets || []).map((f) => {
     const age = Math.max(0, 2026 - (f.delivery_year || 2026));
+    const shortModel = f.model.length > 26 ? `${f.model.slice(0, 25)}…` : f.model;
     return `
-      <div class="fleet-item">
-        <div><strong>${esc(f.model)}</strong> · ${f.count}대 (${f.delivery_year}년 도입 / 약 ${age}년)</div>
-        <div class="fleet-meta">대체 후보: <b>${esc((f.replacement_kai || []).join(', '))}</b> · 예상소요: <b>${esc(f.expected_window)}</b></div>
-        <div class="fleet-meta">${esc(f.note)}</div>
-      </div>`;
+      <tr>
+        <td><strong>${esc(shortModel)}</strong></td>
+        <td class="num">${f.count}대 · ${age}년</td>
+        <td class="num" style="color:#1D4ED8">${esc((f.replacement_kai || []).slice(0, 2).join('/'))}</td>
+      </tr>`;
   }).join('');
 
-  const signalsHtml = (c.recent_signals || []).length
-    ? c.recent_signals.slice(0, 5).map((s) => `
-      <div class="signal-mini-item">
-        <div class="badge-row" style="margin:0 0 3px">
-          <span class="badge ${s.track === 'C' ? (s.is_defense_agenda ? 'badge-vip-def' : 'badge-vip-non') : (s.track === 'B' ? 'badge-threat' : 'badge-opp')}">
-            ${s.track === 'A' ? '직접수요' : s.track === 'B' ? '경쟁기종' : (s.vip_subtype || 'VIP 외교')}
-          </span>
-          <span class="muted" style="font-size:11px">${esc(s.briefing_date || '')} · ${esc(s.source)}</span>
-        </div>
-        <a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer">${esc(s.title_ko || s.title)} ↗</a>
-        <div class="muted" style="margin-top:2px">${esc(s.kai_implication)}</div>
-      </div>`).join('')
-    : '<p class="muted">최근 수집 기간 내 직접 보도된 기사가 없습니다.</p>';
+  // Filter signals by VIP role if a specific VIP role is active on map
+  let signals = c.recent_signals || [];
+  if (containerId === 'countryDrawer' && state.mapVipRole !== 'ALL' && state.mapVipRole !== 'OFF') {
+    const vipMatched = signals.filter((s) => s.track === 'C' && (s.vip_roles || []).includes(state.mapVipRole));
+    if (vipMatched.length) signals = vipMatched;
+  }
+
+  const signalsHtml = signals.length
+    ? signals.slice(0, 3).map((s) => {
+      const cls = s.track === 'A' ? 'a' : s.track === 'B' ? 'b' : 'c';
+      const lbl = s.track === 'A' ? (s.target_platforms?.[0] || '수요')
+        : s.track === 'B' ? (s.competitors?.[0] || '경쟁')
+        : (s.vip_roles?.[0] || 'VIP');
+      return `
+        <a class="sig-compact-row" href="${esc(s.url)}" target="_blank" rel="noopener">
+          <span class="sig-compact-tag ${cls}">${esc(lbl)}</span>
+          <span class="sig-compact-title">${esc(s.title_ko || s.title)}</span>
+        </a>`;
+    }).join('')
+    : '<div class="muted-sm">최근 수집 기간 내 보도 없음</div>';
+
+  const cagrColor = (c.budget_5y_cagr || 0) >= 0 ? '#047857' : '#BE123C';
+  const compactWindow = (c.expected_window || '-').replace(/^(\d{4})-20(\d{2})$/, '$1-$2');
 
   container.innerHTML = `
-    <div class="profile-head">
+    <div class="spec-head">
       <div>
-        <h3 class="profile-title">${esc(c.name_ko)} <span class="muted">(${c.iso3})</span></h3>
-        <div class="profile-sub">${esc(CONTINENT_KO[c.continent] || c.continent)} · ${esc(c.kai_status)} · ${esc(c.procurement_stage || '')}</div>
+        <div class="spec-country-name">${esc(c.name_ko)} <span class="mono" style="font-size:12px;color:#64748B">${c.iso3}</span></div>
+        <div class="spec-country-sub">${esc(CONTINENT_KO[c.continent] || c.continent)} · ${esc(c.kai_status)} · ${esc(c.procurement_stage || '')}</div>
       </div>
-      <div class="score-pill">기회 ${c.opportunity_score}점</div>
-    </div>
-
-    <div class="badge-row">
-      ${(c.target_platforms || []).map((p) => `<span class="badge badge-plat">${esc(p)}</span>`).join('')}
-      ${(c.competitors || []).slice(0, 4).map((cp) => `<span class="badge badge-status">vs ${esc(cp)}</span>`).join('')}
-    </div>
-
-    <div class="stat-grid-2">
-      <div class="stat-mini">
-        <div class="stat-mini-label">노후 대체 기단 / 평균기령</div>
-        <div class="stat-mini-val">${c.total_legacy_count}대 · ${c.avg_fleet_age}년</div>
-      </div>
-      <div class="stat-mini">
-        <div class="stat-mini-label">국방예산 (World Bank)</div>
-        <div class="stat-mini-val">$${c.budget_usd_b}B <span style="font-size:11px;color:${c.budget_5y_cagr >= 0 ? '#047857' : '#B91C1C'}">(${c.budget_5y_cagr >= 0 ? '+' : ''}${c.budget_5y_cagr}%)</span></div>
-      </div>
-      <div class="stat-mini">
-        <div class="stat-mini-label">GDP 대비 국방비</div>
-        <div class="stat-mini-val">${c.budget_gdp_pct ?? '-'}%</div>
-      </div>
-      <div class="stat-mini">
-        <div class="stat-mini-label">예상 소요시기</div>
-        <div class="stat-mini-val">${esc(c.expected_window)}</div>
+      <div class="spec-score-box">
+        <div class="spec-score-num">${c.opportunity_score}</div>
+        <div class="spec-score-lbl">기회점수</div>
       </div>
     </div>
 
-    <div class="intel-bridge" style="margin-bottom:10px">
-      <strong>G2G · 시장 핵심 포인트:</strong> ${esc(c.g2g_note)}
+    <div class="spec-kpi-4">
+      <div class="sk-cell">
+        <div class="sk-k">노후 기단</div>
+        <div class="sk-v">${c.total_legacy_count}대</div>
+      </div>
+      <div class="sk-cell">
+        <div class="sk-k">평균 기령</div>
+        <div class="sk-v">${c.avg_fleet_age}년</div>
+      </div>
+      <div class="sk-cell">
+        <div class="sk-k">국방예산</div>
+        <div class="sk-v">$${c.budget_usd_b}B</div>
+        <div class="sk-sub" style="color:${cagrColor}">${c.budget_5y_cagr >= 0 ? '+' : ''}${c.budget_5y_cagr}%</div>
+      </div>
+      <div class="sk-cell">
+        <div class="sk-k">예상 소요</div>
+        <div class="sk-v">${esc(compactWindow)}</div>
+      </div>
     </div>
 
-    <div class="section-mini-title">
-      <span>보유 노후 기단 & 대체 대상</span>
-      <button class="btn-outline btn-sm" data-copy-iso="${c.iso3}" type="button">📋 보고서 요약 복사</button>
+    <div class="spec-kv">
+      <div class="kv-row">
+        <span class="kv-k">대체 기종</span>
+        <span class="kv-v" style="color:#1D4ED8">${esc((c.target_platforms || []).join(' · '))}</span>
+      </div>
+      <div class="kv-row">
+        <span class="kv-k">주요 경쟁</span>
+        <span class="kv-v">${esc((c.competitors || []).slice(0, 4).join(' · '))}</span>
+      </div>
+      <div class="kv-row">
+        <span class="kv-k">핵심 포인트</span>
+        <span class="kv-v wrap">${esc(c.g2g_note)}</span>
+      </div>
     </div>
-    ${fleetsHtml}
 
-    <div class="section-mini-title"><span>최근 국방예산 추이 ($B, World Bank)</span></div>
+    <div class="spec-sec-head">
+      <span>보유 노후 기단</span>
+      <button class="btn-ghost btn-xs" data-copy-iso="${c.iso3}" type="button">요약 복사</button>
+    </div>
+    <table class="fleet-table">
+      <thead><tr><th>보유 기종</th><th style="text-align:right">수량·기령</th><th style="text-align:right">대체 후보</th></tr></thead>
+      <tbody>${fleetsRows}</tbody>
+    </table>
+
+    <div class="spec-sec-head">
+      <span>국방예산 추이 ($B)</span>
+      <span class="muted-sm">GDP ${c.budget_gdp_pct ?? '-'}%</span>
+    </div>
     <div id="${sparkId}" class="sparkline-box"></div>
 
-    <div class="section-mini-title"><span>최근 포착 시그널 · VIP 동향 (${c.signal_counts.total}건)</span></div>
-    ${signalsHtml}
+    <div class="spec-sec-head">
+      <span>최근 시그널 (${c.signal_counts.total}건)</span>
+    </div>
+    <div class="sig-compact-list">${signalsHtml}</div>
   `;
 
   const copyBtn = container.querySelector('[data-copy-iso]');
-  if (copyBtn) {
-    copyBtn.addEventListener('click', () => copyCountryReport(c));
-  }
+  if (copyBtn) copyBtn.addEventListener('click', () => copyCountryReport(c));
 
-  // Render budget sparkline
   const hist = c.budget_history || [];
   if (hist.length > 0) {
     const ch = echarts.init(document.getElementById(sparkId));
     charts[sparkId] = ch;
     ch.setOption({
-      grid: { top: 14, right: 12, bottom: 24, left: 40 },
+      grid: { top: 10, right: 8, bottom: 20, left: 38 },
       tooltip: { trigger: 'axis', valueFormatter: (v) => `$${v}B` },
-      xAxis: { type: 'category', data: hist.map((h) => h.year), axisLabel: { fontSize: 10 } },
-      yAxis: { type: 'value', axisLabel: { fontSize: 10, formatter: '${value}B' }, splitLine: { lineStyle: { type: 'dashed' } } },
-      series: [{
-        type: 'bar',
-        data: hist.map((h) => h.usd_b),
-        itemStyle: { color: '#2563EB', borderRadius: [4, 4, 0, 0] },
-        barMaxWidth: 24
-      }]
+      xAxis: { type: 'category', data: hist.map((h) => h.year), axisLabel: { fontSize: 10, color: '#64748B' }, axisLine: { show: false }, axisTick: { show: false } },
+      yAxis: { type: 'value', axisLabel: { fontSize: 9.5, color: '#64748B', formatter: '${value}B' }, splitLine: { lineStyle: { color: '#F1F5F9' } } },
+      series: [{ type: 'bar', data: hist.map((h) => h.usd_b), itemStyle: { color: '#2563EB', borderRadius: [3, 3, 0, 0] }, barMaxWidth: 22 }]
     });
-  } else {
-    document.getElementById(sparkId).innerHTML = '<p class="muted">World Bank 시계열 데이터 없음</p>';
   }
 }
 
 function copyCountryReport(c) {
-  const fleets = (c.fleets || []).map((f) => `- ${f.model}: ${f.count}대 (${f.delivery_year}년 도입, 예상소요 ${f.expected_window}) ➔ 대체후보 ${(f.replacement_kai || []).join('/')}`).join('\n');
+  const fleets = (c.fleets || []).map((f) => `- ${f.model}: ${f.count}대 (${f.delivery_year}년 도입, 예상 ${f.expected_window}) -> ${(f.replacement_kai || []).join('/')}`).join('\n');
   const md = [
-    `## [${c.name_ko} (${c.iso3})] KAI 수출시장 1차 스크리닝 프로파일`,
-    `- **권역 / 상태:** ${CONTINENT_KO[c.continent] || c.continent} / ${c.kai_status} (${c.procurement_stage})`,
-    `- **대체 타겟 KAI 기종:** ${(c.target_platforms || []).join(', ')} (기회점수 ${c.opportunity_score}/100)`,
-    `- **노후 기단 요약:** 총 ${c.total_legacy_count}대 · 평균기령 ${c.avg_fleet_age}년 · 예상소요 ${c.expected_window}`,
-    `- **국방예산 (World Bank):** $${c.budget_usd_b}B (GDP ${c.budget_gdp_pct}%, 최근 연평균 ${c.budget_5y_cagr >= 0 ? '+' : ''}${c.budget_5y_cagr}%)`,
-    `- **주요 경쟁기종:** ${(c.competitors || []).join(', ')}`,
-    `- **G2G 핵심 포인트:** ${c.g2g_note}`,
+    `## ${c.name_ko} (${c.iso3}) — KAI 수출시장 프로파일`,
+    `- 권역/상태: ${CONTINENT_KO[c.continent]} / ${c.kai_status} (기회 ${c.opportunity_score}점)`,
+    `- 대체 기종: ${(c.target_platforms || []).join(', ')} | 경쟁: ${(c.competitors || []).join(', ')}`,
+    `- 노후 기단: ${c.total_legacy_count}대 (평균 ${c.avg_fleet_age}년) | 예상소요: ${c.expected_window}`,
+    `- 국방예산: $${c.budget_usd_b}B (GDP ${c.budget_gdp_pct}%, 5Y ${c.budget_5y_cagr >= 0 ? '+' : ''}${c.budget_5y_cagr}%)`,
+    `- 핵심 포인트: ${c.g2g_note}`,
     '',
-    '### 보유 노후 기단 상세',
     fleets
   ].join('\n');
-
-  navigator.clipboard?.writeText(md).then(() => showToast(`${c.name_ko} 보고서 초안이 클립보드에 복사되었습니다.`));
+  navigator.clipboard?.writeText(md).then(() => showToast(`${c.name_ko} 요약 복사 완료`));
 }
 
-// ==================== TAB 02: DAILY 3-COLUMN EXECUTIVE BOARD ====================
+// ==================== TAB 02: 3-COLUMN BOARD WITH LEFT 1-SECOND VISUAL STAMPS ====================
+function buildLeftStamp(it, trackKey) {
+  if (trackKey === 'A') {
+    const p = it.target_platforms?.[0] || 'FA-50';
+    const isHeli = p === 'KUH' || p === 'LAH';
+    const clsMap = { 'FA-50': 'st-fa50', 'KF-21': 'st-kf21', 'KUH': 'st-kuh', 'LAH': 'st-lah' };
+    const subMap = { 'FA-50': '경전투·훈련', 'KF-21': '4.5세대', 'KUH': '기동헬기', 'LAH': '무장헬기' };
+    return `<div class="vstamp ${clsMap[p] || 'st-fa50'}">${isHeli ? SVG_HELI : SVG_JET}<div class="vstamp-main">${esc(p)}</div><div class="vstamp-sub">${subMap[p] || '직접수요'}</div></div>`;
+  }
+  if (trackKey === 'B') {
+    const comp = it.competitors?.[0] || '경쟁기종';
+    const info = COMP_CLASS_MAP[comp] || { tier: `${it.target_platforms?.[0] || 'FA-50'}급`, cls: 'st-comp-fa50', icon: SVG_JET };
+    return `<div class="vstamp ${info.cls}">${info.icon}<div class="vstamp-main">${esc(info.tier)}</div><div class="vstamp-sub">vs ${esc(comp.split('/')[0].trim())}</div></div>`;
+  }
+  const role = it.vip_roles?.[0] || '정상';
+  const shortRole = role.replace('대통령·정상', '정상');
+  const plat = it.target_platforms?.[0] || 'KAI';
+  return `<div class="vstamp ${it.is_defense_agenda ? 'st-vip-def' : 'st-vip-non'}">${SVG_G2G}<div class="vstamp-main">${it.is_defense_agenda ? 'G2G 방산' : 'G2G 외교'}</div><div class="vstamp-sub">${esc(shortRole)} · ${esc(plat)}</div></div>`;
+}
+
+function renderStampCardHtml(it, trackKey) {
+  const bars = Array.from({ length: 5 }, (_, i) => `<i class="${i < (it.impact_score || 3) ? 'on' : ''}"></i>`).join('');
+  return `
+    <a class="vcard" href="${esc(it.url)}" target="_blank" rel="noopener">
+      ${buildLeftStamp(it, trackKey)}
+      <div class="vbody">
+        <div class="vmeta">
+          <span class="vcountry">${esc(it.country_name_ko)}</span>
+          <span class="vmeter">${bars}</span>
+        </div>
+        <div class="vtitle">${esc(it.title_ko || it.title)}</div>
+        <div class="vverdict">${esc(it.kai_implication)}</div>
+      </div>
+    </a>`;
+}
+
 function renderDateList() {
   const sel = document.getElementById('dailyDateSelect');
   const dates = state.briefingsIndex?.dates || [];
   sel.innerHTML = dates.map((d) => `
     <option value="${d.date}" ${d.date === state.currentDailyDate ? 'selected' : ''}>
-      📅 ${d.date} (${d.track_a + d.track_b + d.track_c}건)
-    </option>
-  `).join('');
+      ${d.date} (${d.track_a + d.track_b + d.track_c}건)
+    </option>`).join('');
 }
 
 async function loadDailyDate(dateStr) {
@@ -636,104 +638,54 @@ function renderDailyView() {
   if (!d) return;
 
   const isGemini = (d.ai_mode || '').startsWith('gemini');
-  document.getElementById('dailyEnginePill').textContent = isGemini ? `✨ Gemini AI` : 'OSINT 엔진';
+  document.getElementById('dailyEnginePill').textContent = isGemini ? 'Gemini 3 Flash' : 'OSINT 엔진';
   document.getElementById('dailyScanStat').textContent = `원문 ${d.stats?.raw_scanned || 0}건 중 핵심 ${(d.stats?.track_a || 0) + (d.stats?.track_b || 0) + (d.stats?.track_c || 0)}건`;
 
-  renderDailyTracks();
+  const container = document.getElementById('dailyTracksContainer');
+  const sections = [
+    { key: 'A', cls: 'track-a', title: 'Track A · 우리기종 & 직접수요', sub: '좌측 = KAI 기종', items: (d.tracks?.A_kai_direct || []).slice(0, 5) },
+    { key: 'B', cls: 'track-b', title: 'Track B · 해외 경쟁기종 체급 매칭', sub: '좌측 = 경쟁 체급', items: (d.tracks?.B_competitors || []).slice(0, 5) },
+    { key: 'C', cls: 'track-c', title: 'Track C · VIP · G2G 외교', sub: '좌측 = 방산/비방산', items: (d.tracks?.C_vip_diplomacy || []).slice(0, 5) }
+  ];
 
-  // Slim top bar: clickable target country jump pills
+  container.innerHTML = sections.map((sec) => `
+    <section class="track-panel ${sec.cls}">
+      <div class="track-head">
+        <h3>${sec.title}</h3>
+        <span>${sec.sub} · ${sec.items.length}건</span>
+      </div>
+      ${sec.items.length ? sec.items.map((it) => renderStampCardHtml(it, sec.key)).join('') : '<div class="muted-sm">선별된 기사 없음</div>'}
+    </section>`).join('');
+
   const isos = d.stats?.top_countries || [];
   const linkedEl = document.getElementById('dailyLinkedCountries');
   linkedEl.innerHTML = isos.slice(0, 9).map((iso) => {
     const c = state.countryByIso[iso];
     if (!c) return '';
-    return `
-      <button class="country-jump-pill" data-jump-iso="${iso}" type="button" title="클릭 시 지도에서 ${esc(c.name_ko)} 상세 보기">
-        📍 ${esc(c.name_ko)} <span class="pill-score">${c.opportunity_score}</span>
-      </button>`;
-  }).join('') || '<span class="muted small-note">매칭 타겟국 없음</span>';
+    return `<button class="country-jump-pill" data-jump-iso="${iso}" type="button">${esc(c.name_ko)}<span class="sc">${c.opportunity_score}</span></button>`;
+  }).join('');
 
   linkedEl.querySelectorAll('[data-jump-iso]').forEach((btn) => {
     btn.addEventListener('click', () => {
-      const iso = btn.dataset.jumpIso;
+      state.selectedIso = btn.dataset.jumpIso;
       switchTab('map');
-      state.selectedIso = iso;
-      renderCountryProfile(iso, 'countryDrawer');
+      renderD3WorldMap();
+      renderCountrySpec(state.selectedIso, 'countryDrawer');
     });
   });
-}
-
-function renderIntelCardHtml(it) {
-  // Ultra-scannable 3-row card: Meta(3 tags max) -> Headline -> 1-Line Insight + Compact Fleet Pill
-  let keyTag = '';
-  if (it.track === 'C') {
-    keyTag = `<span class="badge ${it.is_defense_agenda ? 'badge-vip-def' : 'badge-vip-non'}">${it.is_defense_agenda ? '방산의제' : '비방산'}</span>`;
-  } else if (it.track === 'B' && it.competitors?.[0]) {
-    keyTag = `<span class="badge badge-threat">vs ${esc(it.competitors[0])}</span>`;
-  } else {
-    keyTag = `<span class="badge badge-opp">${esc(it.signal_type)}</span>`;
-  }
-
-  const platBadge = it.target_platforms?.[0]
-    ? `<span class="badge badge-plat">${esc(it.target_platforms.slice(0, 2).join('·'))}</span>`
-    : '';
-
-  return `
-    <article class="intel-card">
-      <div class="intel-card-top">
-        <div class="badge-row" style="margin:0;gap:4px">
-          <span class="badge badge-status">📍 ${esc(it.country_name_ko)}</span>
-          ${keyTag}
-          ${platBadge}
-        </div>
-        <span class="muted" style="font-size:11px;white-space:nowrap">${'★'.repeat(Math.min(5, it.impact_score || 3))}</span>
-      </div>
-      <a class="intel-title" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">${esc(it.title_ko || it.title)} ↗</a>
-      <div class="intel-implication">▶ ${esc(it.kai_implication)}</div>
-      ${it.fleet_bridge ? `<div class="intel-bridge">🔗 ${esc(it.fleet_bridge)}</div>` : ''}
-    </article>
-  `;
-}
-
-function renderDailyTracks() {
-  const d = state.dailyCache[state.currentDailyDate];
-  if (!d) return;
-  const container = document.getElementById('dailyTracksContainer');
-
-  const sections = [
-    { key: 'A', cls: 'track-a', title: '✈️ Track A · 우리기종 & 직접수요', items: (d.tracks?.A_kai_direct || []).slice(0, 5) },
-    { key: 'B', cls: 'track-b', title: '⚔️ Track B · 경쟁기종 & 시장판도', items: (d.tracks?.B_competitors || []).slice(0, 5) },
-    { key: 'C', cls: 'track-c', title: '🤝 Track C · VIP · G2G 외교', items: (d.tracks?.C_vip_diplomacy || []).slice(0, 5) }
-  ];
-
-  container.innerHTML = sections.map((sec) => `
-    <section class="track-section ${sec.cls}">
-      <div class="track-section-head">
-        <h3>${sec.title}</h3>
-        <span class="badge badge-status">${sec.items.length}건</span>
-      </div>
-      ${sec.items.length ? sec.items.map(renderIntelCardHtml).join('') : '<p class="muted">선별된 기사가 없습니다.</p>'}
-    </section>
-  `).join('');
 }
 
 function copyDailyMarkdown() {
   const d = state.dailyCache[state.currentDailyDate];
   if (!d) return;
-  const fmt = (arr) => arr.map((x, i) => `${i + 1}. [${x.country_name_ko}] ${x.title_ko || x.title}\n   - 시사점: ${x.kai_implication}${x.fleet_bridge ? `\n   - 기단연계: ${x.fleet_bridge}` : ''}`).join('\n');
+  const fmt = (arr) => arr.map((x, i) => `${i + 1}. [${x.country_name_ko}] ${x.title_ko || x.title} — ${x.kai_implication}`).join('\n');
   const md = [
-    `# [K-Aero Market Desk] ${d.date} 데일리 수출 인텔리전스`,
-    '',
-    '## 1. 우리기종 & 직접수요',
-    fmt(d.tracks?.A_kai_direct || []),
-    '',
-    '## 2. 경쟁기종 & 시장판도',
-    fmt(d.tracks?.B_competitors || []),
-    '',
-    '## 3. VIP · G2G 외교 동향',
-    fmt(d.tracks?.C_vip_diplomacy || [])
-  ].join('\n');
-  navigator.clipboard?.writeText(md).then(() => showToast(`${d.date} 브리핑 요약이 클립보드에 복사되었습니다.`));
+    `# K-Aero 데일리 브리핑 (${d.date})`,
+    '## 1. 우리기종 & 직접수요', fmt(d.tracks?.A_kai_direct || []),
+    '## 2. 경쟁기종 & 시장판도', fmt(d.tracks?.B_competitors || []),
+    '## 3. VIP · G2G 외교', fmt(d.tracks?.C_vip_diplomacy || [])
+  ].join('\n\n');
+  navigator.clipboard?.writeText(md).then(() => showToast(`${d.date} 브리핑 복사 완료`));
 }
 
 // ==================== TAB 03: VIP & AIRSHOW TRACKER ====================
@@ -743,54 +695,28 @@ function renderVipMatrixChart() {
 
   const pts = state.vipTracker.matrix || [];
   const topLabelIsos = new Set([...pts].sort((a, b) => (b.opportunity_score + b.kr_vip_count * 15) - (a.opportunity_score + a.kr_vip_count * 15)).slice(0, 14).map((m) => m.iso3));
+
   chart.setOption({
-    grid: { top: 40, right: 30, bottom: 44, left: 54 },
+    grid: { top: 36, right: 28, bottom: 42, left: 52 },
     tooltip: {
       formatter: (p) => {
         const d = p.data;
-        return `<b>${esc(d.name_ko)} (${d.iso3})</b><br/>외교 모멘텀: <b>${d.value[0]}</b> / 노후화 압력: <b>${d.value[1]}</b><br/>기회점수: ${d.opportunity_score} · 타겟: ${(d.target_platforms || []).join(', ')}`;
+        return `<b>${esc(d.name_ko)} (${d.iso3})</b><br/>외교 모멘텀 ${d.value[0]} · 노후화 ${d.value[1]}<br/>기회 ${d.opportunity_score}점 · ${(d.target_platforms || []).join(', ')}`;
       }
     },
-    xAxis: {
-      name: '외교·G2G 모멘텀',
-      nameLocation: 'middle',
-      nameGap: 26,
-      min: 0,
-      max: 105,
-      splitLine: { lineStyle: { type: 'dashed' } }
-    },
-    yAxis: {
-      name: '기단 노후화 압력',
-      min: 0,
-      max: 108,
-      splitLine: { lineStyle: { type: 'dashed' } }
-    },
+    xAxis: { name: '외교·G2G 모멘텀', nameLocation: 'middle', nameGap: 25, min: 0, max: 105, splitLine: { lineStyle: { type: 'dashed', color: '#E2E8F0' } } },
+    yAxis: { name: '기단 노후화 압력', min: 0, max: 108, splitLine: { lineStyle: { type: 'dashed', color: '#E2E8F0' } } },
     series: [{
       type: 'scatter',
       symbolSize: (val, params) => Math.max(11, (params.data.opportunity_score || 40) * 0.3),
-      label: {
-        show: true,
-        formatter: (p) => (topLabelIsos.has(p.data.iso3) ? p.data.name_ko : ''),
-        position: 'top',
-        fontSize: 11,
-        fontWeight: 600,
-        color: '#1E293B'
-      },
+      label: { show: true, formatter: (p) => (topLabelIsos.has(p.data.iso3) ? p.data.name_ko : ''), position: 'top', fontSize: 11, fontWeight: 600, color: '#0F172A' },
       labelLayout: { hideOverlap: true, moveOverlap: 'shiftY' },
       emphasis: { label: { show: true, formatter: (p) => p.data.name_ko, fontWeight: 800 } },
-      markLine: {
-        silent: true,
-        lineStyle: { color: '#94A3B8', type: 'dashed' },
-        data: [{ xAxis: 50, label: { show: false } }, { yAxis: 55, label: { show: false } }]
-      },
+      markLine: { silent: true, lineStyle: { color: '#94A3B8', type: 'dashed' }, data: [{ xAxis: 50, label: { show: false } }, { yAxis: 55, label: { show: false } }] },
       data: pts.map((m) => ({
         ...m,
         value: [m.diplomatic_score, m.aging_score],
-        itemStyle: {
-          color: m.diplomatic_score >= 50 && m.aging_score >= 55 ? '#EA580C'
-            : m.kr_vip_count > 0 ? '#0D9488'
-            : '#3B82F6'
-        }
+        itemStyle: { color: m.diplomatic_score >= 50 && m.aging_score >= 55 ? '#F43F5E' : m.kr_vip_count > 0 ? '#0F766E' : '#2563EB' }
       }))
     }]
   });
@@ -798,8 +724,10 @@ function renderVipMatrixChart() {
   chart.off('click');
   chart.on('click', (p) => {
     if (p.data?.iso3) {
+      state.selectedIso = p.data.iso3;
       switchTab('map');
-      renderCountryProfile(p.data.iso3, 'countryDrawer');
+      renderD3WorldMap();
+      renderCountrySpec(state.selectedIso, 'countryDrawer');
     }
   });
 }
@@ -808,8 +736,7 @@ function renderAirshows() {
   const el = document.getElementById('airshowList');
   const today = new Date();
   el.innerHTML = state.airshows.map((ev) => {
-    const start = new Date(ev.start_date);
-    const diffDays = Math.ceil((start - today) / (1000 * 60 * 60 * 24));
+    const diffDays = Math.ceil((new Date(ev.start_date) - today) / (1000 * 60 * 60 * 24));
     const dday = diffDays > 0 ? `D-${diffDays}` : (diffDays >= -7 ? '진행 중' : '종료');
     return `
       <div class="airshow-item">
@@ -817,11 +744,8 @@ function renderAirshows() {
           <strong>${esc(ev.name)}</strong>
           <span class="dday-badge">${dday}</span>
         </div>
-        <div class="muted" style="margin-top:2px">📅 ${ev.start_date} ~ ${ev.end_date} · 📍 ${esc(ev.location)} (Tier ${ev.tier})</div>
-        <div class="badge-row" style="margin:5px 0 4px">
-          ${(ev.focus_platforms || []).map((p) => `<span class="badge badge-plat">${esc(p)}</span>`).join('')}
-        </div>
-        <div style="font-size:12px;color:#334155">${esc(ev.vip_opportunity)}</div>
+        <div class="muted-sm" style="margin-top:2px">${ev.start_date} ~ ${ev.end_date} · ${esc(ev.location)} · ${(ev.focus_platforms || []).join('/')}</div>
+        <div style="font-size:11.5px;color:#334155;margin-top:4px">${esc(ev.vip_opportunity)}</div>
       </div>`;
   }).join('');
 }
@@ -829,101 +753,78 @@ function renderAirshows() {
 function renderVipFeed() {
   const el = document.getElementById('vipTimelineList');
   let events = state.vipTracker?.events || [];
-  if (state.vipFilter === 'KR') events = events.filter((e) => e.has_korean_vip);
   if (state.vipFilter === 'DEFENSE') events = events.filter((e) => e.is_defense_agenda);
-  if (state.vipFilter === 'NON_DEFENSE') events = events.filter((e) => !e.is_defense_agenda);
+  else if (state.vipFilter === 'NON_DEFENSE') events = events.filter((e) => !e.is_defense_agenda);
+  else if (state.vipFilter !== 'ALL') events = events.filter((e) => (e.vip_roles || []).includes(state.vipFilter));
 
   el.innerHTML = events.length
-    ? events.map(renderIntelCardHtml).join('')
-    : '<p class="muted">해당 필터 조건의 VIP 외교 동향이 없습니다.</p>';
+    ? events.map((it) => renderStampCardHtml(it, 'C')).join('')
+    : '<div class="muted-sm" style="padding:16px 0">해당 VIP 직함 조건의 최근 동향이 없습니다.</div>';
 }
 
-// ==================== TAB 04: 6-METRIC VISUALIZATION LAB ====================
+// ==================== TAB 04: 6-METRIC ANALYSIS ====================
 function renderLabCharts() {
   const filtered = state.countries.filter((c) =>
-    c.total_legacy_count > 0 &&
-    (state.labPlatform === 'ALL' || (c.target_platforms || []).includes(state.labPlatform))
+    c.total_legacy_count > 0 && (state.labPlatform === 'ALL' || (c.target_platforms || []).includes(state.labPlatform))
   );
 
-  // 1. Bubble Chart: Avg Age x Defense Budget x Fleet Count
   const bubble = getChart('labBubbleChart');
   if (bubble) {
-    const platColors = { 'FA-50': '#2563EB', 'KF-21': '#EA580C', 'KUH': '#0D9488', 'LAH': '#7C3AED' };
+    const platColors = { 'FA-50': '#1D4ED8', 'KF-21': '#312E81', 'KUH': '#047857', 'LAH': '#6D28D9' };
     const topBubbleIsos = new Set([...filtered].sort((a, b) => b.opportunity_score - a.opportunity_score).slice(0, 14).map((c) => c.iso3));
     bubble.setOption({
-      grid: { top: 42, right: 28, bottom: 44, left: 56 },
+      grid: { top: 38, right: 26, bottom: 42, left: 54 },
       tooltip: {
         formatter: (p) => {
           const c = p.data.country;
-          return `<b>${esc(c.name_ko)}</b> (${esc(CONTINENT_KO[c.continent])})<br/>
-            평균 기령: <b>${c.avg_fleet_age}년</b> · 노후 수량: <b>${c.total_legacy_count}대</b><br/>
-            국방예산: <b>$${c.budget_usd_b}B</b> (5Y ${c.budget_5y_cagr >= 0 ? '+' : ''}${c.budget_5y_cagr}%)<br/>
-            대체 기종: ${esc((c.target_platforms || []).join(', '))} · 예상소요: ${esc(c.expected_window)}`;
+          return `<b>${esc(c.name_ko)}</b> (${esc(CONTINENT_KO[c.continent])})<br/>평균 ${c.avg_fleet_age}년 · ${c.total_legacy_count}대 · $${c.budget_usd_b}B<br/>대체: ${(c.target_platforms || []).join(', ')}`;
         }
       },
-      xAxis: { name: '평균 기령 (년)', nameLocation: 'middle', nameGap: 26, min: 15, max: 56, splitLine: { lineStyle: { type: 'dashed' } } },
-      yAxis: { name: '국방예산 ($B, 로그)', type: 'log', min: 0.4, max: 2500, splitLine: { lineStyle: { type: 'dashed' } } },
+      xAxis: { name: '평균 기령 (년)', nameLocation: 'middle', nameGap: 25, min: 15, max: 56, splitLine: { lineStyle: { type: 'dashed', color: '#E2E8F0' } } },
+      yAxis: { name: '국방예산 ($B)', type: 'log', min: 0.4, max: 2500, splitLine: { lineStyle: { type: 'dashed', color: '#E2E8F0' } } },
       series: [{
         type: 'scatter',
-        label: {
-          show: true,
-          formatter: (p) => (topBubbleIsos.has(p.data.country.iso3) ? p.data.country.name_ko : ''),
-          position: 'top',
-          fontSize: 10.5,
-          fontWeight: 600
-        },
+        label: { show: true, formatter: (p) => (topBubbleIsos.has(p.data.country.iso3) ? p.data.country.name_ko : ''), position: 'top', fontSize: 10.5, fontWeight: 600 },
         labelLayout: { hideOverlap: true, moveOverlap: 'shiftY' },
         emphasis: { label: { show: true, formatter: (p) => p.data.country.name_ko, fontWeight: 800 } },
-        symbolSize: (val) => Math.max(12, Math.min(46, Math.sqrt(val[2]) * 3.0)),
+        symbolSize: (val) => Math.max(12, Math.min(44, Math.sqrt(val[2]) * 2.9)),
         data: filtered.map((c) => ({
           value: [c.avg_fleet_age, Math.max(0.5, c.budget_usd_b || 1), c.total_legacy_count],
           country: c,
-          itemStyle: { color: platColors[c.target_platforms?.[0]] || '#2563EB', opacity: 0.82 }
+          itemStyle: { color: platColors[c.target_platforms?.[0]] || '#1D4ED8', opacity: 0.85 }
         }))
       }]
     }, true);
   }
 
-  // 2. Replacement Wave 2026-2035 Stacked Bar
   const wave = getChart('labWaveChart');
   if (wave && state.weeklyInsights) {
     const years = state.weeklyInsights.replacement_wave_years || [];
     const pw = state.weeklyInsights.platform_wave || {};
     const plats = state.labPlatform === 'ALL' ? ['FA-50', 'KF-21', 'KUH', 'LAH'] : [state.labPlatform];
-    const colors = { 'FA-50': '#2563EB', 'KF-21': '#EA580C', 'KUH': '#0D9488', 'LAH': '#7C3AED' };
-
+    const colors = { 'FA-50': '#1D4ED8', 'KF-21': '#312E81', 'KUH': '#047857', 'LAH': '#6D28D9' };
     wave.setOption({
       tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' } },
       legend: { top: 4 },
-      grid: { top: 38, right: 20, bottom: 32, left: 48 },
+      grid: { top: 38, right: 18, bottom: 30, left: 48 },
       xAxis: { type: 'category', data: years },
-      yAxis: { type: 'value', name: '추정 도래 대수' },
-      series: plats.map((p) => ({
-        name: p,
-        type: 'bar',
-        stack: 'wave',
-        itemStyle: { color: colors[p] },
-        data: years.map((y) => Math.round(pw[p]?.[y] || 0))
-      }))
+      yAxis: { type: 'value', name: '추정 대수' },
+      series: plats.map((p) => ({ name: p, type: 'bar', stack: 'wave', itemStyle: { color: colors[p] }, data: years.map((y) => Math.round(pw[p]?.[y] || 0)) }))
     }, true);
   }
 
-  // 3. 7-Continent Rollup Chart
   const contChart = getChart('labContinentChart');
   if (contChart && state.weeklyInsights) {
     const conts = state.weeklyInsights.continents || [];
     contChart.setOption({
       tooltip: { trigger: 'axis' },
       legend: { top: 4 },
-      grid: { top: 40, right: 48, bottom: 52, left: 52 },
+      grid: { top: 38, right: 46, bottom: 52, left: 50 },
       xAxis: { type: 'category', data: conts.map((c) => CONTINENT_KO[c.continent] || c.continent), axisLabel: { interval: 0, rotate: 20, fontSize: 11 } },
-      yAxis: [
-        { type: 'value', name: '노후기단(대)' },
-        { type: 'value', name: '평균 기회점수', max: 100 }
-      ],
+      yAxis: [{ type: 'value', name: '노후(대)' }, { type: 'value', name: '기회점수', max: 100 }],
       series: [
         { name: '노후 기단(대)', type: 'bar', data: conts.map((c) => c.legacy_aircraft), itemStyle: { color: '#3B82F6', borderRadius: [4, 4, 0, 0] } },
-        { name: '평균 기회점수', type: 'line', yAxisIndex: 1, data: conts.map((c) => c.avg_opp), itemStyle: { color: '#EA580C' }, lineStyle: { width: 3 } }
+        { name: '평균 기회점수', type: 'line', yAxisIndex: 1, data: conts.map((c) => c.avg_opp), itemStyle: { color: '#F43F5E' }, lineStyle: { width: 2.5 } }
       ]
     }, true);
   }
@@ -933,31 +834,31 @@ function renderCompetitorBoard() {
   const el = document.getElementById('competitorBoardList');
   const board = state.weeklyInsights?.competitor_board || [];
   el.innerHTML = board.length
-    ? board.map((cb) => `
-      <div class="comp-card">
-        <div class="comp-card-head">
-          <h4>⚔️ ${esc(cb.name)}</h4>
-          <span class="badge badge-threat">${cb.mentions}건</span>
-        </div>
-        <div class="badge-row" style="margin:0 0 4px">
-          ${(cb.kai_platforms || []).map((p) => `<span class="badge badge-plat">영향: ${esc(p)}</span>`).join('')}
-          ${(cb.countries || []).slice(0, 3).map((cn) => `<span class="badge badge-status">${esc(cn)}</span>`).join('')}
-        </div>
-        ${(cb.items || []).slice(0, 2).map((it) => `
-          <a class="comp-news-link" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer">• [${esc(it.country)}] ${esc(it.title)} ↗</a>
-        `).join('')}
-      </div>`).join('')
-    : '<p class="muted">수집된 경쟁기종 보도가 없습니다.</p>';
+    ? board.map((cb) => {
+      const tier = COMP_CLASS_MAP[cb.name]?.tier || '경쟁기종';
+      return `
+        <div class="comp-card">
+          <div class="comp-card-head">
+            <h4>${esc(cb.name)} <span class="tag tag-vip" style="margin-left:4px">${esc(tier)}</span></h4>
+            <span class="mono" style="font-size:12px;font-weight:700;color:#BE123C">${cb.mentions}건</span>
+          </div>
+          <div class="muted-sm">${esc((cb.countries || []).slice(0, 4).join(' · '))}</div>
+          ${(cb.items || []).slice(0, 2).map((it) => `
+            <a class="comp-news-link" href="${esc(it.url)}" target="_blank" rel="noopener">[${esc(it.country)}] ${esc(it.title)}</a>
+          `).join('')}
+        </div>`;
+    }).join('')
+    : '<div class="muted-sm">수집된 경쟁기종 보도 없음</div>';
 }
 
-// ==================== TAB 05: COUNTRY FLEET DIRECTORY ====================
+// ==================== TAB 05: COUNTRY DIRECTORY ====================
 function getFilteredDirectory() {
   const q = (document.getElementById('countrySearchInput').value || '').toLowerCase().trim();
   const cont = document.getElementById('countryContinentSelect').value;
   const plat = document.getElementById('countryPlatformSelect').value;
   const minAge = Number(document.getElementById('countryAgeSelect').value || 0);
 
-  let rows = state.countries.filter((c) => {
+  const rows = state.countries.filter((c) => {
     if (cont !== 'ALL' && c.continent !== cont) return false;
     if (plat !== 'ALL' && !(c.target_platforms || []).includes(plat)) return false;
     if (c.avg_fleet_age < minAge) return false;
@@ -981,33 +882,30 @@ function renderDirectoryTable() {
   const rows = getFilteredDirectory();
   const tbody = document.getElementById('countriesTableBody');
 
-  tbody.innerHTML = rows.map((c) => {
-    const mainFleet = c.fleets?.[0]?.model || '-';
-    return `
-      <tr data-iso="${c.iso3}" class="${c.iso3 === state.selectedDirIso ? 'selected' : ''}">
-        <td><strong>${esc(c.name_ko)}</strong> <span class="muted">(${c.iso3})</span></td>
-        <td>${esc(CONTINENT_KO[c.continent] || c.continent)}</td>
-        <td>${(c.target_platforms || []).map((p) => `<span class="badge badge-plat">${esc(p)}</span>`).join(' ')}</td>
-        <td>${esc(mainFleet)}</td>
-        <td class="num">${c.total_legacy_count}대</td>
-        <td class="num"><strong>${c.avg_fleet_age}년</strong></td>
-        <td class="num">$${c.budget_usd_b}B <span style="font-size:11px;color:${c.budget_5y_cagr >= 0 ? '#047857' : '#B91C1C'}">(${c.budget_5y_cagr >= 0 ? '+' : ''}${c.budget_5y_cagr}%)</span></td>
-        <td>${esc(c.expected_window)}</td>
-        <td class="num"><span class="badge ${c.opportunity_score >= 70 ? 'badge-threat' : 'badge-opp'}">${c.opportunity_score}</span></td>
-      </tr>`;
-  }).join('');
+  tbody.innerHTML = rows.map((c) => `
+    <tr data-iso="${c.iso3}" class="${c.iso3 === state.selectedDirIso ? 'selected' : ''}">
+      <td><strong>${esc(c.name_ko)}</strong> <span class="muted-sm">${c.iso3}</span></td>
+      <td>${esc(CONTINENT_KO[c.continent] || c.continent)}</td>
+      <td style="color:#1D4ED8;font-weight:700">${esc((c.target_platforms || []).slice(0, 3).join(' · '))}</td>
+      <td>${esc(c.fleets?.[0]?.model || '-')}</td>
+      <td class="num">${c.total_legacy_count}대</td>
+      <td class="num"><strong>${c.avg_fleet_age}년</strong></td>
+      <td class="num">$${c.budget_usd_b}B</td>
+      <td style="white-space:nowrap">${esc(c.expected_window)}</td>
+      <td class="num"><strong style="color:${c.opportunity_score >= 70 ? '#1D4ED8' : '#0F172A'}">${c.opportunity_score}</strong></td>
+    </tr>`).join('');
 
   tbody.querySelectorAll('tr').forEach((tr) => {
     tr.addEventListener('click', () => {
       state.selectedDirIso = tr.dataset.iso;
       tbody.querySelectorAll('tr').forEach((r) => r.classList.toggle('selected', r === tr));
-      renderCountryProfile(state.selectedDirIso, 'countryDetailPanel');
+      renderCountrySpec(state.selectedDirIso, 'countryDetailPanel');
     });
   });
 
   if (!state.selectedDirIso && rows[0]) {
     state.selectedDirIso = rows[0].iso3;
-    renderCountryProfile(rows[0].iso3, 'countryDetailPanel');
+    renderCountrySpec(rows[0].iso3, 'countryDetailPanel');
   }
 }
 
@@ -1017,28 +915,19 @@ function exportDirectoryCsv() {
   const csvRows = [
     headers.join(','),
     ...rows.map((c) => [
-      `"${c.name_ko}"`,
-      c.iso3,
-      `"${CONTINENT_KO[c.continent] || c.continent}"`,
-      `"${c.kai_status}"`,
-      `"${(c.target_platforms || []).join('/')}"`,
-      `"${(c.fleets || []).map((f) => f.model).join(' / ')}"`,
-      c.total_legacy_count,
-      c.avg_fleet_age,
-      c.budget_usd_b,
-      c.budget_5y_cagr,
-      `"${c.expected_window}"`,
-      c.opportunity_score
+      `"${c.name_ko}"`, c.iso3, `"${CONTINENT_KO[c.continent]}"`, `"${c.kai_status}"`,
+      `"${(c.target_platforms || []).join('/')}"`, `"${(c.fleets || []).map((f) => f.model).join(' / ')}"`,
+      c.total_legacy_count, c.avg_fleet_age, c.budget_usd_b, c.budget_5y_cagr, `"${c.expected_window}"`, c.opportunity_score
     ].join(','))
   ];
   const blob = new Blob(['\uFEFF' + csvRows.join('\n')], { type: 'text/csv;charset=utf-8;' });
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a');
   a.href = url;
-  a.download = `KAI_Export_Market_6Metrics_${new Date().toISOString().slice(0, 10)}.csv`;
+  a.download = `KAI_Export_Market_${new Date().toISOString().slice(0, 10)}.csv`;
   a.click();
   URL.revokeObjectURL(url);
-  showToast(`6대 지표 CSV (${rows.length}개국) 다운로드 완료`);
+  showToast(`CSV (${rows.length}개국) 다운로드 완료`);
 }
 
 document.addEventListener('DOMContentLoaded', init);

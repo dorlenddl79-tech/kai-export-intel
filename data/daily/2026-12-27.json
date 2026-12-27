@@ -328,7 +328,11 @@
         "summary_ko": "",
         "kai_implication": "사우디-중국 밀착 경계 및 G2G 채널 통한 방산 협력 의제화 포인트 선점",
         "fleet_bridge": "Tornado 등 140대(86년) → KF-21/FA-50",
-        "title_ko": "사우디 국방장관 방중, 중국과 안보 및 항행 협력 논의"
+        "title_ko": "사우디 국방장관 방중, 중국과 안보 및 항행 협력 논의",
+        "vip_roles": [
+          "대통령·정상",
+          "국방장관"
+        ]
       },
       {
         "id": "2026-12-25_KOuJtOyKpCDr",
@@ -355,7 +359,10 @@
         "summary_ko": "",
         "kai_implication": "중동 정세 변화 모니터링 및 UAE와의 방산 협력 의제 지속 유지 필요",
         "fleet_bridge": "Mirage 등 136대(03년) → KF-21/FA-50",
-        "title_ko": "이스라엘-UAE 정상 통화, 양국 관계 심화 논의"
+        "title_ko": "이스라엘-UAE 정상 통화, 양국 관계 심화 논의",
+        "vip_roles": [
+          "대통령·정상"
+        ]
       },
       {
         "id": "2026-12-21_7Yq46587ZSEw",
@@ -382,7 +389,10 @@
         "summary_ko": "",
         "kai_implication": "미-사우디 관계 정상화 시 미국산 무기 도입 우선 가능성, KF-21 입지 점검",
         "fleet_bridge": "Tornado 등 140대(86년) → KF-21/FA-50",
-        "title_ko": "트럼프-이스라엘 회담 예정, 사우디 수교 논의 주목"
+        "title_ko": "트럼프-이스라엘 회담 예정, 사우디 수교 논의 주목",
+        "vip_roles": [
+          "대통령·정상"
+        ]
       },
       {
         "id": "2026-12-21_7J20IOuMgO2G",
@@ -409,7 +419,10 @@
         "summary_ko": "",
         "kai_implication": "정상회담 후속 조치로 페루 FA-50 수출 계약의 최종 승인 동력 유지 필요",
         "fleet_bridge": "Mirage 등 56대(88년) → FA-50/KF-21",
-        "title_ko": "尹 대통령, 페루 순방 마치고 귀국… 방산 외교 성과 기대"
+        "title_ko": "尹 대통령, 페루 순방 마치고 귀국… 방산 외교 성과 기대",
+        "vip_roles": [
+          "대통령·정상"
+        ]
       },
       {
         "id": "2026-12-20_5p2O64yA7Ya1",
@@ -436,7 +449,10 @@
         "summary_ko": "",
         "kai_implication": "중남미 거점 국가인 페루와의 G2G 협력 기반 FA-50 수출 가시화 주력",
         "fleet_bridge": "Mirage 등 56대(88년) → FA-50/KF-21",
-        "title_ko": "尹 대통령 귀국, 페루·G20 정상외교 일정 마무리"
+        "title_ko": "尹 대통령 귀국, 페루·G20 정상외교 일정 마무리",
+        "vip_roles": [
+          "대통령·정상"
+        ]
       }
     ]
   }

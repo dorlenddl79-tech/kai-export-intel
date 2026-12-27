@@ -8,6 +8,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { detectVipRoles } from './lib/domain_rules.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.resolve(__dirname, '../data');
@@ -87,7 +88,10 @@ export function aggregateAll() {
       ...(d.tracks?.C_vip_diplomacy || [])
     ];
     for (const it of merged) {
-      allItems.push({ ...it, briefing_date: d.date });
+      const roles = it.track === 'C'
+        ? (Array.isArray(it.vip_roles) && it.vip_roles.length ? it.vip_roles : detectVipRoles(`${it.title || ''} ${it.title_ko || ''} ${it.kai_implication || ''}`))
+        : [];
+      allItems.push({ ...it, vip_roles: roles, briefing_date: d.date });
     }
   }
 
@@ -191,15 +195,20 @@ export function aggregateAll() {
 
   const vipPins = countriesSummary
     .filter((c) => c.signal_counts.vip > 0)
-    .map((c) => ({
-      iso3: c.iso3,
-      name: c.name_ko,
-      continent: c.continent,
-      coords: c.coords,
-      vip_count: c.signal_counts.vip,
-      kr_vip: c.signal_counts.kr_vip,
-      latest_title: c.recent_signals.find((s) => s.track === 'C')?.title_ko || c.recent_signals.find((s) => s.track === 'C')?.title || ''
-    }));
+    .map((c) => {
+      const vItems = c.recent_signals.filter((s) => s.track === 'C');
+      const roles = [...new Set(vItems.flatMap((s) => s.vip_roles || []))];
+      return {
+        iso3: c.iso3,
+        name: c.name_ko,
+        continent: c.continent,
+        coords: c.coords,
+        vip_count: c.signal_counts.vip,
+        kr_vip: c.signal_counts.kr_vip,
+        vip_roles: roles.length ? roles : ['대통령·정상'],
+        latest_title: vItems[0]?.title_ko || vItems[0]?.title || ''
+      };
+    });
 
   const competitorPins = countriesSummary
     .filter((c) => c.signal_counts.competitor > 0)

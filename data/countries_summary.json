@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:22:28.367Z",
+  "updated_at": "2026-12-27T03:38:36.288Z",
   "countries": [
     {
       "iso3": "SAU",
@@ -133,6 +133,7 @@
           "kai_implication": "사우디 내 미국산 점유율 확대 경계 및 KF-21 협력 공간 확보 전략 필요",
           "fleet_bridge": "Tornado 등 140대(86년) → KF-21/FA-50",
           "title_ko": "미국, 사우디 등 주요국 대상 무기 판매 승인 가속화",
+          "vip_roles": [],
           "briefing_date": "2026-12-27"
         },
         {
@@ -163,6 +164,7 @@
           "kai_implication": "미-사우디 안보 협력 복원에 따른 KF-21 공동개발 및 수출 변수 관리 필요",
           "fleet_bridge": "Tornado 등 140대(86년) → KF-21/FA-50",
           "title_ko": "사우디, F-35 도입 협상 최종 관문 통과 임박",
+          "vip_roles": [],
           "briefing_date": "2026-12-27"
         },
         {
@@ -191,6 +193,10 @@
           "kai_implication": "사우디-중국 밀착 경계 및 G2G 채널 통한 방산 협력 의제화 포인트 선점",
           "fleet_bridge": "Tornado 등 140대(86년) → KF-21/FA-50",
           "title_ko": "사우디 국방장관 방중, 중국과 안보 및 항행 협력 논의",
+          "vip_roles": [
+            "대통령·정상",
+            "국방장관"
+          ],
           "briefing_date": "2026-12-27"
         },
         {
@@ -219,6 +225,9 @@
           "kai_implication": "미-사우디 관계 정상화 시 미국산 무기 도입 우선 가능성, KF-21 입지 점검",
           "fleet_bridge": "Tornado 등 140대(86년) → KF-21/FA-50",
           "title_ko": "트럼프-이스라엘 회담 예정, 사우디 수교 논의 주목",
+          "vip_roles": [
+            "대통령·정상"
+          ],
           "briefing_date": "2026-12-27"
         }
       ]
@@ -354,6 +363,7 @@
           "kai_implication": "G2G 협력 강화로 FA-50 우선협상 대상 지위 공고화 및 수출 가속화",
           "fleet_bridge": "Mirage 등 56대(88년) → FA-50 연계",
           "title_ko": "한-페루 FTA 현대화 추진, FA-50 수출 동력 확보",
+          "vip_roles": [],
           "briefing_date": "2026-12-27"
         },
         {
@@ -382,6 +392,9 @@
           "kai_implication": "정상회담 후속 조치로 페루 FA-50 수출 계약의 최종 승인 동력 유지 필요",
           "fleet_bridge": "Mirage 등 56대(88년) → FA-50/KF-21",
           "title_ko": "尹 대통령, 페루 순방 마치고 귀국… 방산 외교 성과 기대",
+          "vip_roles": [
+            "대통령·정상"
+          ],
           "briefing_date": "2026-12-27"
         },
         {
@@ -410,6 +423,9 @@
           "kai_implication": "중남미 거점 국가인 페루와의 G2G 협력 기반 FA-50 수출 가시화 주력",
           "fleet_bridge": "Mirage 등 56대(88년) → FA-50/KF-21",
           "title_ko": "尹 대통령 귀국, 페루·G20 정상외교 일정 마무리",
+          "vip_roles": [
+            "대통령·정상"
+          ],
           "briefing_date": "2026-12-27"
         }
       ]
@@ -530,6 +546,7 @@
           "kai_implication": "하이급 시장 F-35 독주 체제 강화, KF-21의 가성비 및 틈새 전략 중요성 증대",
           "fleet_bridge": "T-45/T-38 400대(84년) → KF-21/FA-50",
           "title_ko": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속",
+          "vip_roles": [],
           "briefing_date": "2026-12-27"
         }
       ]
@@ -771,6 +788,7 @@
           "kai_implication": "기존 FA-50PH 성능 개량 사업의 안정적 수행 및 후속 군수지원 매출 확대",
           "fleet_bridge": "FA-50PH(기존) + MRF 12대(16년)",
           "title_ko": "필리핀 FA-50 개량기 11대 계약 및 인도 일정 구체화",
+          "vip_roles": [],
           "briefing_date": "2026-12-27"
         },
         {
@@ -798,6 +816,7 @@
           "kai_implication": "FA-50 운용 신뢰도를 기반으로 KF-21 다목적 전투기(MRF) 시장 선점 추진",
           "fleet_bridge": "FA-50PH(기존) + MRF 12대(16년)",
           "title_ko": "한국 정부, 필리핀 공군 차세대 전투기로 KF-21 제안",
+          "vip_roles": [],
           "briefing_date": "2026-12-27"
         }
       ]
@@ -994,6 +1013,9 @@
           "kai_implication": "중동 정세 변화 모니터링 및 UAE와의 방산 협력 의제 지속 유지 필요",
           "fleet_bridge": "Mirage 등 136대(03년) → KF-21/FA-50",
           "title_ko": "이스라엘-UAE 정상 통화, 양국 관계 심화 논의",
+          "vip_roles": [
+            "대통령·정상"
+          ],
           "briefing_date": "2026-12-27"
         }
       ]
@@ -2224,6 +2246,7 @@
           "kai_implication": "경쟁 기종 그리펜의 시장 점유율 확대에 따른 FA-50/KF-21 입지 위축 우려",
           "fleet_bridge": "F-5EM 등 58대(88년) → KF-21/FA-50",
           "title_ko": "브라질, 사브 그리펜 E 전투기 16대 추가 주문",
+          "vip_roles": [],
           "briefing_date": "2026-12-27"
         }
       ]
@@ -3600,6 +3623,7 @@
           "kai_implication": "그리펜 무장 체계 강화 위협 대응 위해 FA-50 무장 국산화 및 통합 시급",
           "fleet_bridge": "Mi-17 등 20대(05년) → KF-21/FA-50",
           "title_ko": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
+          "vip_roles": [],
           "briefing_date": "2026-12-27"
         }
       ]
@@ -3913,6 +3937,7 @@
           "kai_implication": "중국산 기종 선점으로 FA-50/KF-21 진입 장벽 상승, 틈새 공략 필요",
           "fleet_bridge": "F-7BG 등 72대(99년) → FA-50/KF-21",
           "title_ko": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결",
+          "vip_roles": [],
           "briefing_date": "2026-12-27"
         }
       ]
