@@ -30,29 +30,37 @@ body {
 }
 .mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
 
-/* ==================== MASTHEAD (ZERO OVERLAP AT EVERY SCREEN WIDTH 320px~4K!) ==================== */
+/* ==================== MASTHEAD (STANDARD FLEX — ZERO OVERLAP 320px ~ 4K!) ==================== */
 .masthead {
   background: #1C2026;
   color: #F4F3EF;
+  width: 100%;
+  max-width: 100vw;
   min-height: 52px;
   padding: 0 16px;
   display: flex;
+  flex-wrap: nowrap;
   align-items: center;
   justify-content: space-between;
-  gap: 16px;
+  gap: 14px;
   border-bottom: 1px solid #2D333C;
   position: sticky;
   top: 0;
   z-index: 100;
 }
 .mh-top {
-  display: contents;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex: 1 1 auto;
+  min-width: 0;
 }
-.brand { display: flex; align-items: center; gap: 9px; white-space: nowrap; flex-shrink: 0; order: 1; }
+.brand { display: flex; align-items: center; gap: 9px; white-space: nowrap; flex-shrink: 0; }
 .brand-mark { width: 9px; height: 9px; border-radius: 2px; background: #C27455; flex-shrink: 0; }
 .brand-title { font-size: 14.5px; font-weight: 800; letter-spacing: 0.04em; color: #FFFFFF; }
 .brand-sub { font-size: 12px; color: #8F97A4; font-weight: 500; padding-left: 9px; border-left: 1px solid #343B46; }
-.main-nav { display: flex; gap: 4px; height: 52px; align-items: stretch; order: 2; margin-right: auto; margin-left: 12px; }
+.main-nav { display: flex; gap: 4px; height: 52px; align-items: stretch; flex-shrink: 0; }
 .nav-tab {
   background: transparent; border: none; border-bottom: 2.5px solid transparent;
   color: #A2A9B5; font-family: inherit; font-size: 14px; font-weight: 600;
@@ -60,11 +68,22 @@ body {
 }
 .nav-tab:hover { color: #FFFFFF; }
 .nav-tab.active { color: #FFFFFF; border-bottom-color: #D08163; font-weight: 700; }
-.mh-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; order: 3; }
+.mh-right { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 .sync-badge {
   display: inline-flex; align-items: center; gap: 7px;
   font-size: 12.5px; color: #C5CBD4; background: rgba(255,255,255,0.06);
   border: 1px solid #343B46; padding: 4px 11px; border-radius: 5px; white-space: nowrap;
+}
+
+@media (min-width: 1181px) {
+  .mh-top { flex: 1 1 auto; }
+  .main-nav { order: 2; margin-left: 8px; }
+  .mh-right { order: 3; }
+  .masthead { display: grid; grid-template-columns: auto 1fr auto; }
+  .mh-top { display: contents; }
+  .brand { grid-column: 1; }
+  .main-nav { grid-column: 2; justify-self: start; }
+  .mh-right { grid-column: 3; justify-self: end; }
 }
 
 /* Crisp SVG Map Text (Zero Dark-Mode Halo Inversion!) */
@@ -691,21 +710,31 @@ body {
   .sync-badge { font-size: 10px; padding: 2px 6px; }
   .nav-tab { font-size: 12px; padding: 0 3px; }
 
-  /* Swipeable Compact Map Dock on Mobile */
+  /* Compact 2-Row Swipeable Map Dock on Phone Screens (320px~768px) */
   .map-dock {
-    padding: 8px;
-    gap: 6px;
+    padding: 7px 8px;
+    gap: 5px;
   }
   .dock-row {
-    gap: 6px;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 5px;
+  }
+  .dock-row-legend {
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
   }
   .dock-grp {
     width: 100%;
+    max-width: 100%;
     flex-wrap: nowrap;
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
     scrollbar-width: none;
-    padding-bottom: 2px;
+    gap: 5px;
+    padding-bottom: 1px;
   }
   .dock-grp::-webkit-scrollbar { display: none; }
   .seg {
@@ -713,23 +742,25 @@ body {
     flex-shrink: 0;
   }
   .seg button {
-    font-size: 12px;
-    padding: 5px 9px;
+    font-size: 11.5px;
+    padding: 4px 8px;
   }
   .vip-piece-btn {
     flex-shrink: 0;
-    font-size: 11.5px;
-    padding: 4px 8px 4px 5px;
+    font-size: 11px;
+    padding: 3px 8px 3px 5px;
   }
   .dock-legend {
-    font-size: 12px;
-    gap: 8px 10px;
+    font-size: 11px;
+    gap: 6px 8px;
   }
-  .lg-it i { width: 11px; height: 11px; }
-  .dock-summary { font-size: 12px; }
+  .lg-title { padding-right: 6px; }
+  .lg-it i { width: 10px; height: 10px; }
+  .dock-summary { font-size: 11px; }
   .map-viewport {
-    height: 320px;
-    min-height: 300px;
+    height: 260px;
+    min-height: 240px;
+    width: 100%;
   }
   .globe-quick-nav {
     max-width: 94%;

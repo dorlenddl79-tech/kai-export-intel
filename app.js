@@ -336,8 +336,11 @@ function renderVipPieceBar() {
 // ==================== D3 EDGE-TO-EDGE 2D NATURAL EARTH & 3D ORTHOGRAPHIC GLOBE ====================
 function initMap() {
   const box = document.getElementById('mapViewport');
-  const w = box.clientWidth || 860, h = box.clientHeight || 580;
-  svg = d3.select('#mapSvg').attr('viewBox', `0 0 ${w} ${h}`);
+  if (!box) return;
+  const rect = box.getBoundingClientRect();
+  const w = Math.max(280, Math.round(rect.width || box.clientWidth || 360));
+  const h = Math.max(220, Math.round(rect.height || box.clientHeight || 260));
+  svg = d3.select('#mapSvg').attr('viewBox', `0 0 ${w} ${h}`).attr('preserveAspectRatio', 'xMidYMid meet');
   svg.selectAll('*').remove();
 
   const defs = svg.append('defs');
@@ -414,7 +417,8 @@ function initMap() {
       gRoot.attr('transform', ev.transform);
       gWorld.selectAll('path').attr('stroke-width', d => (d.properties.iso3 === state.selectedIso ? 1.0 : 0.6) / Math.sqrt(currentZoomK));
       gLabels.selectAll('text').attr('font-size', d => (d.sel ? 11.5 : 10) / Math.sqrt(currentZoomK));
-      const ps = ((document.getElementById('mapViewport')?.clientWidth || 900) < 820 ? 0.78 : 1) / Math.sqrt(currentZoomK);
+      const vw = document.getElementById('mapViewport')?.clientWidth || 900;
+      const ps = (vw < 480 ? 0.62 : vw < 820 ? 0.78 : 1) / Math.sqrt(currentZoomK);
       gPieces.selectAll('g.vip-piece').attr('transform', d => `translate(${d.px},${d.py}) scale(${ps})`);
       gFocus.selectAll('g.focus-beacon').attr('transform', d => `translate(${d.px},${d.py}) scale(${1 / Math.sqrt(currentZoomK)})`);
     });
@@ -488,9 +492,9 @@ function renderFocusBeacon() {
 function renderMapLabels() {
   const placed = [];
   const vpW = document.getElementById('mapViewport')?.clientWidth || 900;
-  const compact = vpW < 820;
-  const minDx = compact ? 50 : 42;
-  const minDy = compact ? 19 : 15;
+  const minDx = vpW < 480 ? 58 : vpW < 820 ? 48 : 42;
+  const minDy = vpW < 480 ? 22 : vpW < 820 ? 18 : 15;
+  const baseFont = vpW < 480 ? 8.5 : 10;
 
   const ordered = [...countries].sort((a, b) => {
     const aSel = a.iso3 === state.selectedIso ? 1 : 0, bSel = b.iso3 === state.selectedIso ? 1 : 0;
@@ -522,7 +526,7 @@ function renderMapLabels() {
     .attr('x', d => d.px)
     .attr('y', d => d.py)
     .attr('text-anchor', 'middle')
-    .attr('font-size', d => (d.sel ? 11.5 : 10) / Math.sqrt(currentZoomK))
+    .attr('font-size', d => (d.sel ? baseFont + 1.5 : baseFont) / Math.sqrt(currentZoomK))
     .attr('font-weight', d => d.sel ? 800 : 700)
     .attr('fill', GRAPHITE_THEME.textFill)
     .text(d => d.name);
@@ -557,7 +561,7 @@ function renderVipPiecesOnMap() {
   }
 
   const vpW = box.clientWidth || 900;
-  const basePieceScale = vpW < 820 ? 0.78 : 1;
+  const basePieceScale = vpW < 480 ? 0.62 : vpW < 820 ? 0.78 : 1;
   const grp = gPieces.selectAll('g.vip-piece')
     .data(pieces, d => d.key)
     .join('g')
@@ -1557,13 +1561,32 @@ function resizeAllCharts() {
     });
 
     let resizeTimer = null;
-    window.addEventListener('resize', () => {
+    const scheduleResponsiveRedraw = () => {
       clearTimeout(resizeTimer);
       resizeTimer = setTimeout(() => {
         if (state.tab === 'map') initMap();
         resizeAllCharts();
-      }, 120);
-    });
+      }, 100);
+    };
+    window.addEventListener('resize', scheduleResponsiveRedraw);
+    window.addEventListener('orientationchange', scheduleResponsiveRedraw);
+
+    // ResizeObserver auto-fits D3 Natural Earth map cleanly on fold/unfold, rotate, or any phone size!
+    if (typeof ResizeObserver !== 'undefined') {
+      let lastVpW = 0, lastVpH = 0;
+      const vpEl = document.getElementById('mapViewport');
+      if (vpEl) {
+        const ro = new ResizeObserver(entries => {
+          const cr = entries[0]?.contentRect;
+          if (!cr || cr.width < 100 || cr.height < 100) return;
+          if (Math.abs(cr.width - lastVpW) > 12 || Math.abs(cr.height - lastVpH) > 12) {
+            lastVpW = cr.width; lastVpH = cr.height;
+            scheduleResponsiveRedraw();
+          }
+        });
+        ro.observe(vpEl);
+      }
+    }
   } catch (err) {
     console.error('[K-Aero Boot Error]', err);
     document.getElementById('metaSyncBadge').textContent = '로딩 오류';
