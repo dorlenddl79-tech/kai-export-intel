@@ -24,8 +24,7 @@
       <nav class="main-nav" id="mainTabs" role="tablist">
         <button class="nav-tab active" data-tab="map" type="button">01 글로벌 시장 지도</button>
         <button class="nav-tab" data-tab="daily" type="button">02 데일리 동향</button>
-        <button class="nav-tab" data-tab="lab" type="button">03 교체시기 · 시장분석</button>
-        <button class="nav-tab" data-tab="countries" type="button">04 국가별 기단 현황</button>
+        <button class="nav-tab" data-tab="countries" type="button">03 국가별 기단 현황</button>
       </nav>
     </div>
     <div class="mh-right">
@@ -193,90 +192,147 @@
       </div>
     </section>
 
-    <!-- ==================== TAB 03: REPLACEMENT WAVE & MARKET ANALYSIS ==================== -->
-    <section id="tab-lab" class="tab-view">
-      <div class="sub-toolbar">
-        <div class="st-grp">
-          <span class="st-lbl">분석 기종</span>
-          <div class="seg" id="labPlatformGroup">
-            <button class="active" data-platform="ALL" type="button">전체 4기종</button>
-            <button class="p-fa50" data-platform="FA-50" type="button">FA-50</button>
-            <button class="p-kf21" data-platform="KF-21" type="button">KF-21</button>
-            <button class="p-kuh" data-platform="KUH" type="button">KUH</button>
-            <button class="p-lah" data-platform="LAH" type="button">LAH</button>
-          </div>
-        </div>
-        <span class="st-muted">FlightGlobal WAF · SIPRI · World Bank 공개 데이터 기반 중장기 교체 파도 분석</span>
-      </div>
-
-      <div class="lab-wrap">
-        <div class="lab-grid-2">
-          <div class="card-box">
-            <div class="cb-head"><h4 id="labTop10Title">기종별 유망 타겟국 TOP 10</h4><span>적합도 스코어 기준</span></div>
-            <div id="labTop10Chart" class="chart-box-310"></div>
-          </div>
-          <div class="card-box">
-            <div class="cb-head"><h4>2026~2035 기종별 노후기 교체 파도</h4><span>도래 시기별 물량(대)</span></div>
-            <div id="labWaveChart" class="chart-box-310"></div>
-          </div>
-        </div>
-
-        <div class="lab-grid-2">
-          <div class="card-box">
-            <div class="cb-head"><h4>7대륙 × KAI 4기종 대체 물량 분포</h4><span>권역별 잠재 수요</span></div>
-            <div id="labContinentChart" class="chart-box-300"></div>
-          </div>
-          <div class="card-box">
-            <div class="cb-head"><h4>해외 핵심 경쟁기종 동향 보드</h4><span>체급별 3열 비교</span></div>
-            <div id="competitorBoard" class="comp-3col"></div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== TAB 04: COUNTRY FLEET TABLE (CLEAN FACTUAL INTERIM, NO RATIO BAR) ==================== -->
+    <!-- ==================== TAB 03: COUNTRY FLEET EXCEL-FILTER TABLE + KAI EXPORT TRACK RECORD ==================== -->
     <section id="tab-countries" class="tab-view">
       <div class="sub-toolbar">
         <div class="st-grp">
-          <div class="seg" id="ctPlatformGroup">
-            <button class="active" data-platform="ALL" type="button">전체 43개국</button>
-            <button class="p-fa50" data-platform="FA-50" type="button">FA-50</button>
-            <button class="p-kf21" data-platform="KF-21" type="button">KF-21</button>
-            <button class="p-kuh" data-platform="KUH" type="button">KUH</button>
-            <button class="p-lah" data-platform="LAH" type="button">LAH</button>
+          <span class="st-lbl">빠른 뷰</span>
+          <div class="seg" id="ctPresetGroup">
+            <button class="active" data-preset="ALL" type="button">전체 43개국</button>
+            <button data-preset="EXPORTED" type="button">KAI 기수출국 (9)</button>
+            <button data-preset="BIDDING" type="button">입찰·경쟁 중</button>
+            <button data-preset="LARGE" type="button">100대+ 대형시장</button>
           </div>
-          <select id="ctContinentSelect" class="sel-inp">
-            <option value="ALL">전체 대륙</option>
-            <option value="APAC">아시아·태평양</option>
-            <option value="MENA">중동·북아프리카</option>
-            <option value="Europe">유럽</option>
-            <option value="Latin America">중남미</option>
-            <option value="North America">북미</option>
-            <option value="Africa">아프리카</option>
-            <option value="Oceania">오세아니아</option>
-          </select>
-          <input id="ctSearchInput" class="txt-inp" type="search" placeholder="국가명 · 보유기종 검색..." />
+          <span id="ctCountLabel" class="excel-stat-pill"></span>
         </div>
         <div class="st-grp">
-          <span id="ctCountLabel" class="st-muted"></span>
-          <button id="exportCsvBtn" class="btn-outline" type="button">CSV 내보내기</button>
+          <button id="resetExcelFiltersBtn" class="btn-outline" type="button">필터 초기화</button>
+          <button id="exportCsvBtn" class="btn-outline btn-excel" type="button">필터 결과 엑셀(CSV) 다운로드</button>
         </div>
       </div>
 
       <div class="fleet-shell">
         <div class="ft-left">
           <div class="ft-scroll">
-            <table class="master-tbl">
+            <table class="master-tbl excel-tbl">
               <thead>
-                <tr>
-                  <th class="sortable" data-sort="name">국가 / 단계</th>
-                  <th class="sortable" data-sort="count">총 노후기</th>
-                  <th>보유 기종별 1:1 대수 · 기령 · 대체 KAI</th>
-                  <th class="sortable num" data-sort="budget">국방비</th>
-                  <th class="sortable center" data-sort="fa50">FA-50</th>
-                  <th class="sortable center" data-sort="kf21">KF-21</th>
-                  <th class="sortable center" data-sort="kuh">KUH</th>
-                  <th class="sortable center" data-sort="lah">LAH</th>
+                <tr class="th-sort-row">
+                  <th class="sortable" data-sort="name" style="min-width:132px">국가 / 대륙 <span class="sort-ind"></span></th>
+                  <th class="sortable" data-sort="stage" style="min-width:102px">사업 단계 <span class="sort-ind"></span></th>
+                  <th class="sortable" data-sort="exported" style="min-width:154px">KAI 기수출 실적 <span class="sort-ind"></span></th>
+                  <th class="sortable" data-sort="count" style="min-width:100px">총 노후기 <span class="sort-ind"></span></th>
+                  <th style="min-width:340px">보유 기종별 1:1 대수 · 기령 · 대체 KAI</th>
+                  <th class="sortable num" data-sort="budget" style="min-width:86px">국방비 <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="fa50" style="min-width:60px">FA-50 <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="kf21" style="min-width:60px">KF-21 <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="kuh" style="min-width:60px">KUH <span class="sort-ind"></span></th>
+                  <th class="sortable center" data-sort="lah" style="min-width:60px">LAH <span class="sort-ind"></span></th>
+                </tr>
+                <tr class="excel-filter-row">
+                  <th>
+                    <div class="ef-stack">
+                      <input id="efCountry" class="ef-inp" type="search" placeholder="국가 검색..." />
+                      <select id="efContinent" class="ef-sel">
+                        <option value="ALL">전체 대륙</option>
+                        <option value="APAC">아시아·태평양</option>
+                        <option value="MENA">중동·북아프리카</option>
+                        <option value="Europe">유럽</option>
+                        <option value="Latin America">중남미</option>
+                        <option value="North America">북미</option>
+                        <option value="Africa">아프리카</option>
+                        <option value="Oceania">오세아니아</option>
+                      </select>
+                    </div>
+                  </th>
+                  <th>
+                    <select id="efStage" class="ef-sel">
+                      <option value="ALL">전체 단계</option>
+                      <option value="5">기존 운용국</option>
+                      <option value="4">입찰·경쟁 중</option>
+                      <option value="3">소요 제기·검토</option>
+                      <option value="2">잠재 시장</option>
+                      <option value="1">핵심 경쟁국</option>
+                    </select>
+                  </th>
+                  <th>
+                    <select id="efExport" class="ef-sel">
+                      <option value="ALL">전체 (실적 무관)</option>
+                      <option value="YES">기수출국만 (9개국)</option>
+                      <option value="NO">미수출국만</option>
+                      <option value="FA-50">FA-50·T-50 수출</option>
+                      <option value="KT-1">KT-1 계열 수출</option>
+                      <option value="KUH">KUH 수리온 수출</option>
+                    </select>
+                  </th>
+                  <th>
+                    <div class="ef-stack">
+                      <select id="efMinCount" class="ef-sel">
+                        <option value="0">전체 대수</option>
+                        <option value="30">30대 이상</option>
+                        <option value="50">50대 이상</option>
+                        <option value="100">100대 이상</option>
+                        <option value="200">200대 이상</option>
+                      </select>
+                      <select id="efMinAge" class="ef-sel">
+                        <option value="0">전체 기령</option>
+                        <option value="30">30년 이상</option>
+                        <option value="35">35년 이상</option>
+                        <option value="40">40년 이상</option>
+                      </select>
+                    </div>
+                  </th>
+                  <th>
+                    <div class="ef-inline">
+                      <select id="efKaiPlat" class="ef-sel" style="width:110px;flex-shrink:0">
+                        <option value="ALL">대체 전체</option>
+                        <option value="FA-50">FA-50</option>
+                        <option value="KF-21">KF-21</option>
+                        <option value="KUH">KUH</option>
+                        <option value="LAH">LAH</option>
+                      </select>
+                      <input id="efModel" class="ef-inp" type="search" placeholder="보유기종 검색 (예: F-5, Hawk, Tornado, Mi-17)..." />
+                    </div>
+                  </th>
+                  <th>
+                    <select id="efMinBudget" class="ef-sel">
+                      <option value="0">전체</option>
+                      <option value="5">$5B+</option>
+                      <option value="10">$10B+</option>
+                      <option value="30">$30B+</option>
+                    </select>
+                  </th>
+                  <th>
+                    <select id="efScoreFa50" class="ef-sel">
+                      <option value="0">전체</option>
+                      <option value="70">70+</option>
+                      <option value="80">80+</option>
+                      <option value="90">90+</option>
+                    </select>
+                  </th>
+                  <th>
+                    <select id="efScoreKf21" class="ef-sel">
+                      <option value="0">전체</option>
+                      <option value="70">70+</option>
+                      <option value="80">80+</option>
+                      <option value="90">90+</option>
+                    </select>
+                  </th>
+                  <th>
+                    <select id="efScoreKuh" class="ef-sel">
+                      <option value="0">전체</option>
+                      <option value="70">70+</option>
+                      <option value="80">80+</option>
+                      <option value="90">90+</option>
+                    </select>
+                  </th>
+                  <th>
+                    <select id="efScoreLah" class="ef-sel">
+                      <option value="0">전체</option>
+                      <option value="70">70+</option>
+                      <option value="80">80+</option>
+                      <option value="90">90+</option>
+                    </select>
+                  </th>
                 </tr>
               </thead>
               <tbody id="countriesTableBody"></tbody>

@@ -8,7 +8,8 @@
       "World Bank Military Expenditure Open API (MS.MIL.XPND.CD / MS.MIL.XPND.GD.ZS)"
     ],
     "disclaimer": "100% 공개 출처(OSINT) 기반 1차 시장 스크리닝 베이스라인이며, 도입연도 기준 평균 기령과 기종별 표준수명(고정익 32년, 회전익 28년)으로 교체 도래 구간을 추정합니다.",
-    "budget_synced_at": "2026-12-27T02:43:55.357Z"
+    "budget_synced_at": "2026-12-27T02:43:55.357Z",
+    "kai_export_source": "한국항공우주산업(KAI) 공식 발표 · koreaaero.com 완제기 누적 수출 실적 (9개국 236대)"
   },
   "countries": [
     {
@@ -112,7 +113,17 @@
           "year": 2025,
           "usd_b": 46.76
         }
-      ]
+      ],
+      "kai_exports": [
+        {
+          "model": "FA-50GF/PL",
+          "family": "FA-50",
+          "count": 48,
+          "year": "2022",
+          "note": "유럽 첫 진출·대규모 도입 및 성능개량"
+        }
+      ],
+      "kai_export_total": 48
     },
     {
       "iso3": "PHL",
@@ -214,7 +225,17 @@
           "year": 2025,
           "usd_b": 6.38
         }
-      ]
+      ],
+      "kai_exports": [
+        {
+          "model": "FA-50PH",
+          "family": "FA-50",
+          "count": 24,
+          "year": "2014·2025",
+          "note": "1차 12대 + 2025년 2차 추가 12대 계약"
+        }
+      ],
+      "kai_export_total": 24
     },
     {
       "iso3": "MYS",
@@ -294,7 +315,17 @@
           "year": 2025,
           "usd_b": 4.93
         }
-      ]
+      ],
+      "kai_exports": [
+        {
+          "model": "FA-50M",
+          "family": "FA-50",
+          "count": 18,
+          "year": "2023",
+          "note": "공중급유·무장 확장형 동남아 거점"
+        }
+      ],
+      "kai_export_total": 18
     },
     {
       "iso3": "IDN",
@@ -397,7 +428,24 @@
           "year": 2025,
           "usd_b": 15.03
         }
-      ]
+      ],
+      "kai_exports": [
+        {
+          "model": "KT-1B",
+          "family": "KT-1",
+          "count": 20,
+          "year": "2001~2018",
+          "note": "국산 항공기 최초 수출 및 수명연장"
+        },
+        {
+          "model": "T-50i",
+          "family": "FA-50",
+          "count": 22,
+          "year": "2011·2021",
+          "note": "T-50 계열 최초 수출(16+6대)"
+        }
+      ],
+      "kai_export_total": 42
     },
     {
       "iso3": "THA",
@@ -488,7 +536,17 @@
           "year": 2025,
           "usd_b": 5.98
         }
-      ]
+      ],
+      "kai_exports": [
+        {
+          "model": "T-50TH",
+          "family": "FA-50",
+          "count": 14,
+          "year": "2015~2021",
+          "note": "단계별 반복 추가 도입"
+        }
+      ],
+      "kai_export_total": 14
     },
     {
       "iso3": "VNM",
@@ -566,7 +624,9 @@
           "year": 2025,
           "usd_b": 10.49
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "SAU",
@@ -669,7 +729,9 @@
           "year": 2025,
           "usd_b": 83.18
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "ARE",
@@ -733,7 +795,9 @@
           "note": "노후 중형 기동헬기 대체"
         }
       ],
-      "g2g_note": "천궁-II 수출 성공으로 최고 수준 신뢰 확보, KF-21·수송기 전략 협력국"
+      "g2g_note": "천궁-II 수출 성공으로 최고 수준 신뢰 확보, KF-21·수송기 전략 협력국",
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "EGY",
@@ -824,7 +888,9 @@
           "year": 2025,
           "usd_b": 2.5
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "IRQ",
@@ -914,7 +980,24 @@
           "year": 2025,
           "usd_b": 6.45
         }
-      ]
+      ],
+      "kai_exports": [
+        {
+          "model": "T-50IQ",
+          "family": "FA-50",
+          "count": 24,
+          "year": "2013",
+          "note": "중동 최초 초음속 고등훈련·경공격기 수출"
+        },
+        {
+          "model": "KUH-1 수리온",
+          "family": "KUH",
+          "count": 2,
+          "year": "2024.12",
+          "note": "대한민국 최초 국산 헬기 해외 수출"
+        }
+      ],
+      "kai_export_total": 26
     },
     {
       "iso3": "MAR",
@@ -1004,7 +1087,9 @@
           "year": 2025,
           "usd_b": 6.33
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "QAT",
@@ -1067,7 +1152,9 @@
           "year": 2022,
           "usd_b": 15.41
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "KWT",
@@ -1156,7 +1243,9 @@
           "year": 2025,
           "usd_b": 8.09
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "OMN",
@@ -1233,7 +1322,9 @@
           "year": 2025,
           "usd_b": 5.99
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "JOR",
@@ -1312,7 +1403,9 @@
           "year": 2025,
           "usd_b": 2.56
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "PER",
@@ -1415,7 +1508,17 @@
           "year": 2025,
           "usd_b": 2.6
         }
-      ]
+      ],
+      "kai_exports": [
+        {
+          "model": "KT-1P",
+          "family": "KT-1",
+          "count": 20,
+          "year": "2012",
+          "note": "SEMAN 국영정비창 현지 공동생산"
+        }
+      ],
+      "kai_export_total": 20
     },
     {
       "iso3": "COL",
@@ -1505,7 +1608,9 @@
           "year": 2025,
           "usd_b": 14.5
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "MEX",
@@ -1595,7 +1700,9 @@
           "year": 2025,
           "usd_b": 13.65
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "BRA",
@@ -1662,7 +1769,9 @@
           "year": 2025,
           "usd_b": 23.95
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "CHL",
@@ -1752,7 +1861,9 @@
           "year": 2025,
           "usd_b": 5.33
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "ARG",
@@ -1829,7 +1940,9 @@
           "year": 2025,
           "usd_b": 3.88
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "ECU",
@@ -1918,7 +2031,9 @@
           "year": 2025,
           "usd_b": 2.74
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "SVK",
@@ -1995,7 +2110,9 @@
           "year": 2025,
           "usd_b": 3.12
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "ROU",
@@ -2085,7 +2202,9 @@
           "year": 2025,
           "usd_b": 9.73
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "BGR",
@@ -2173,7 +2292,9 @@
           "year": 2025,
           "usd_b": 2.59
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "HRV",
@@ -2249,7 +2370,9 @@
           "year": 2025,
           "usd_b": 2.1
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "ESP",
@@ -2314,7 +2437,9 @@
           "year": 2025,
           "usd_b": 40.21
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "GRC",
@@ -2393,7 +2518,9 @@
           "year": 2025,
           "usd_b": 8.39
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "CZE",
@@ -2458,7 +2585,9 @@
           "year": 2025,
           "usd_b": 7.05
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "HUN",
@@ -2523,7 +2652,9 @@
           "year": 2025,
           "usd_b": 5
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "FIN",
@@ -2588,7 +2719,9 @@
           "year": 2025,
           "usd_b": 8.08
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "NGA",
@@ -2678,7 +2811,9 @@
           "year": 2025,
           "usd_b": 2.1
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "SEN",
@@ -2756,7 +2891,17 @@
           "year": 2025,
           "usd_b": 0.57
         }
-      ]
+      ],
+      "kai_exports": [
+        {
+          "model": "KA-1S",
+          "family": "KT-1",
+          "count": 4,
+          "year": "2016",
+          "note": "아프리카 최초 국산 항공기 수출"
+        }
+      ],
+      "kai_export_total": 4
     },
     {
       "iso3": "KEN",
@@ -2846,7 +2991,9 @@
           "year": 2025,
           "usd_b": 1.47
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "BWA",
@@ -2912,7 +3059,9 @@
           "year": 2025,
           "usd_b": 0.61
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "ZAF",
@@ -2988,7 +3137,9 @@
           "year": 2025,
           "usd_b": 3.17
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "IND",
@@ -3068,7 +3219,9 @@
           "year": 2025,
           "usd_b": 92.06
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "BGD",
@@ -3147,7 +3300,9 @@
           "year": 2025,
           "usd_b": 3.83
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "USA",
@@ -3212,7 +3367,9 @@
           "year": 2025,
           "usd_b": 954.39
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "CAN",
@@ -3289,7 +3446,9 @@
           "year": 2025,
           "usd_b": 37.49
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "AUS",
@@ -3355,7 +3514,9 @@
           "year": 2025,
           "usd_b": 35.33
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "NZL",
@@ -3432,7 +3593,9 @@
           "year": 2025,
           "usd_b": 2.86
         }
-      ]
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0
     },
     {
       "iso3": "TUR",
@@ -3502,7 +3665,17 @@
           "year": 2025,
           "usd_b": 29.99
         }
-      ]
+      ],
+      "kai_exports": [
+        {
+          "model": "KT-1T",
+          "family": "KT-1",
+          "count": 40,
+          "year": "2007",
+          "note": "기술협력·현지 공동생산"
+        }
+      ],
+      "kai_export_total": 40
     }
   ]
 }

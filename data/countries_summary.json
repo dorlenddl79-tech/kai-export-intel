@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:36:06.640Z",
+  "updated_at": "2026-12-27T05:52:27.405Z",
   "countries": [
     {
       "iso3": "PER",
@@ -103,6 +103,16 @@
           "usd_b": 2.6
         }
       ],
+      "kai_exports": [
+        {
+          "model": "KT-1P",
+          "family": "KT-1",
+          "count": 20,
+          "year": "2012",
+          "note": "SEMAN 국영정비창 현지 공동생산"
+        }
+      ],
+      "kai_export_total": 20,
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 118,
@@ -278,6 +288,16 @@
           "usd_b": 46.76
         }
       ],
+      "kai_exports": [
+        {
+          "model": "FA-50GF/PL",
+          "family": "FA-50",
+          "count": 48,
+          "year": "2022",
+          "note": "유럽 첫 진출·대규모 도입 및 성능개량"
+        }
+      ],
+      "kai_export_total": 48,
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 138,
@@ -407,6 +427,23 @@
           "usd_b": 15.03
         }
       ],
+      "kai_exports": [
+        {
+          "model": "KT-1B",
+          "family": "KT-1",
+          "count": 20,
+          "year": "2001~2018",
+          "note": "국산 항공기 최초 수출 및 수명연장"
+        },
+        {
+          "model": "T-50i",
+          "family": "FA-50",
+          "count": 22,
+          "year": "2011·2021",
+          "note": "T-50 계열 최초 수출(16+6대)"
+        }
+      ],
+      "kai_export_total": 42,
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 118,
@@ -524,6 +561,16 @@
           "usd_b": 5.98
         }
       ],
+      "kai_exports": [
+        {
+          "model": "T-50TH",
+          "family": "FA-50",
+          "count": 14,
+          "year": "2015~2021",
+          "note": "단계별 반복 추가 도입"
+        }
+      ],
+      "kai_export_total": 14,
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 113,
@@ -652,6 +699,16 @@
           "usd_b": 6.38
         }
       ],
+      "kai_exports": [
+        {
+          "model": "FA-50PH",
+          "family": "FA-50",
+          "count": 24,
+          "year": "2014·2025",
+          "note": "1차 12대 + 2025년 2차 추가 12대 계약"
+        }
+      ],
+      "kai_export_total": 24,
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 74,
@@ -785,6 +842,16 @@
           "usd_b": 4.93
         }
       ],
+      "kai_exports": [
+        {
+          "model": "FA-50M",
+          "family": "FA-50",
+          "count": 18,
+          "year": "2023",
+          "note": "공중급유·무장 확장형 동남아 거점"
+        }
+      ],
+      "kai_export_total": 18,
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 44,
@@ -901,6 +968,23 @@
           "usd_b": 6.45
         }
       ],
+      "kai_exports": [
+        {
+          "model": "T-50IQ",
+          "family": "FA-50",
+          "count": 24,
+          "year": "2013",
+          "note": "중동 최초 초음속 고등훈련·경공격기 수출"
+        },
+        {
+          "model": "KUH-1 수리온",
+          "family": "KUH",
+          "count": 2,
+          "year": "2024.12",
+          "note": "대한민국 최초 국산 헬기 해외 수출"
+        }
+      ],
+      "kai_export_total": 26,
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 110,
@@ -1005,6 +1089,16 @@
           "usd_b": 0.57
         }
       ],
+      "kai_exports": [
+        {
+          "model": "KA-1S",
+          "family": "KT-1",
+          "count": 4,
+          "year": "2016",
+          "note": "아프리카 최초 국산 항공기 수출"
+        }
+      ],
+      "kai_export_total": 4,
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 12,
@@ -1134,6 +1228,8 @@
           "usd_b": 83.18
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 224,
@@ -1289,6 +1385,8 @@
           "usd_b": 40.21
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 19,
@@ -1380,6 +1478,8 @@
           "usd_b": 954.39
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 400,
@@ -1514,6 +1614,8 @@
           "usd_b": 2.5
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 265,
@@ -1630,6 +1732,8 @@
           "usd_b": 14.5
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 98,
@@ -1733,6 +1837,8 @@
           "usd_b": 3.12
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 22,
@@ -1837,6 +1943,8 @@
           "usd_b": 10.49
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 134,
@@ -1953,6 +2061,8 @@
           "usd_b": 6.33
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 132,
@@ -2043,6 +2153,8 @@
         }
       ],
       "g2g_note": "천궁-II 수출 성공으로 최고 수준 신뢰 확보, KF-21·수송기 전략 협력국",
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 184,
@@ -2176,6 +2288,8 @@
           "usd_b": 9.73
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 79,
@@ -2290,6 +2404,8 @@
           "usd_b": 2.59
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 38,
@@ -2393,6 +2509,8 @@
           "usd_b": 37.49
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 100,
@@ -2509,6 +2627,8 @@
           "usd_b": 2.1
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 53,
@@ -2601,6 +2721,8 @@
           "usd_b": 35.33
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 33,
@@ -2706,6 +2828,8 @@
           "usd_b": 3.83
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 72,
@@ -2824,6 +2948,8 @@
           "usd_b": 2.86
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 13,
@@ -2917,6 +3043,8 @@
           "usd_b": 23.95
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 58,
@@ -3025,6 +3153,8 @@
           "usd_b": 8.08
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 31,
@@ -3130,6 +3260,8 @@
           "usd_b": 8.39
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 115,
@@ -3246,6 +3378,8 @@
           "usd_b": 13.65
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 98,
@@ -3362,6 +3496,8 @@
           "usd_b": 5.33
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 70,
@@ -3451,6 +3587,8 @@
           "usd_b": 15.41
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 32,
@@ -3566,6 +3704,8 @@
           "usd_b": 8.09
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 58,
@@ -3682,6 +3822,8 @@
           "usd_b": 1.47
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 67,
@@ -3787,6 +3929,8 @@
           "usd_b": 2.56
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 48,
@@ -3890,6 +4034,8 @@
           "usd_b": 3.88
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 32,
@@ -3993,6 +4139,8 @@
           "usd_b": 5.99
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 32,
@@ -4085,6 +4233,8 @@
           "usd_b": 0.61
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 14,
@@ -4187,6 +4337,8 @@
           "usd_b": 3.17
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 62,
@@ -4278,6 +4430,8 @@
           "usd_b": 7.05
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 20,
@@ -4410,6 +4564,8 @@
           "usd_b": 2.74
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 38,
@@ -4512,6 +4668,8 @@
           "usd_b": 2.1
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 24,
@@ -4603,6 +4761,8 @@
           "usd_b": 5
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 18,
@@ -4709,6 +4869,8 @@
           "usd_b": 92.06
         }
       ],
+      "kai_exports": [],
+      "kai_export_total": 0,
       "stage_tier": 1,
       "stage_label": "핵심 경쟁국",
       "total_legacy_count": 320,
@@ -4805,6 +4967,16 @@
           "usd_b": 29.99
         }
       ],
+      "kai_exports": [
+        {
+          "model": "KT-1T",
+          "family": "KT-1",
+          "count": 40,
+          "year": "2007",
+          "note": "기술협력·현지 공동생산"
+        }
+      ],
+      "kai_export_total": 40,
       "stage_tier": 1,
       "stage_label": "핵심 경쟁국",
       "total_legacy_count": 0,
