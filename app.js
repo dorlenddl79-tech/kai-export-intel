@@ -1293,7 +1293,7 @@ function setupSplitter(splitterId, targetEl, minW, maxW, storageKey, onLiveResiz
   const sp = document.getElementById(splitterId);
   if (!sp || !targetEl) return;
   const saved = Number(localStorage.getItem(storageKey));
-  if (saved >= minW && saved <= maxW) targetEl.style.width = `${saved}px`;
+  if (window.innerWidth > 1100 && saved >= minW && saved <= maxW) targetEl.style.width = `${saved}px`;
 
   let startX = 0, startW = 0, active = false, rafPending = false;
   sp.addEventListener('mousedown', e => {
@@ -1382,7 +1382,15 @@ function resizeAllCharts() {
         if (item) showScoreFormulaPopover(e, item.dataset.iso, item.dataset.plat, false);
         else hideScoreFormulaPopover();
       });
+      box.addEventListener('click', e => {
+        if (window.innerWidth > 1100) return;
+        const item = e.target.closest('.sp-item[data-iso][data-plat]');
+        if (item) { showScoreFormulaPopover(e, item.dataset.iso, item.dataset.plat, false); e.stopPropagation(); }
+      });
       box.addEventListener('mouseleave', hideScoreFormulaPopover);
+    });
+    document.addEventListener('click', e => {
+      if (!e.target.closest('.sp-item[data-iso]') && !e.target.closest('.score-mini[data-iso]')) hideScoreFormulaPopover();
     });
 
     // Load only latest day initially (historical months load on demand; synthesis uses 1-request synthesis_archive.json!)
@@ -1406,13 +1414,22 @@ function resizeAllCharts() {
     setupSplitter('splitter2', document.getElementById('airshowRail'), 210, 440, 'kaero_w_airshow', resizeAllCharts, redrawMapAndCharts, true);
     setupSplitter('splitterFleet', document.getElementById('fleetRightSpec'), 340, 680, 'kaero_w_fspec', resizeAllCharts, resizeAllCharts, true);
 
-    // Airshow Rail Collapse / Expand (also hides/shows splitter2!)
+    // Airshow Rail Collapse / Expand (Mobile-friendly horizontal fold too!)
+    const updateAirshowToggleLbl = (collapsed) => {
+      const isMob = window.innerWidth <= 1100;
+      document.getElementById('arToggle').textContent = collapsed ? (isMob ? '펼치기 ▼' : '‹') : (isMob ? '접기 ▲' : '접기 ›');
+    };
+    if (window.innerWidth <= 768) {
+      document.getElementById('airshowRail').classList.add('collapsed');
+      document.getElementById('splitter2').classList.add('hidden');
+      updateAirshowToggleLbl(true);
+    }
     document.getElementById('arToggle').addEventListener('click', () => {
       const rail = document.getElementById('airshowRail');
       const sp2 = document.getElementById('splitter2');
       const collapsed = rail.classList.toggle('collapsed');
       sp2.classList.toggle('hidden', collapsed);
-      document.getElementById('arToggle').textContent = collapsed ? '‹' : '접기 ›';
+      updateAirshowToggleLbl(collapsed);
       setTimeout(redrawMapAndCharts, 60);
     });
 
@@ -1533,9 +1550,13 @@ function resizeAllCharts() {
       a.click();
     });
 
+    let resizeTimer = null;
     window.addEventListener('resize', () => {
-      if (state.tab === 'map') initMap();
-      resizeAllCharts();
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => {
+        if (state.tab === 'map') initMap();
+        resizeAllCharts();
+      }, 120);
     });
   } catch (err) {
     console.error('[K-Aero Boot Error]', err);

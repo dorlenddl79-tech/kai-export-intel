@@ -19,12 +19,13 @@
 }
 
 * { box-sizing: border-box; margin: 0; padding: 0; }
-html, body { height: 100%; }
+html, body { height: 100%; max-width: 100%; overflow-x: clip; }
 body {
   font-family: 'Inter', 'Noto Sans KR', -apple-system, BlinkMacSystemFont, sans-serif;
   background: var(--bg);
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
 }
 .mono { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
 
@@ -566,10 +567,225 @@ body {
 .rubric-tbl tr.rubric-neg td { background: var(--c-comp-bg); color: var(--c-comp); }
 .modal-foot { font-size: 12px; color: var(--muted); }
 
+/* ==================== RESPONSIVE: TABLET & MOBILE (<= 1100px / <= 768px) ==================== */
 @media (max-width: 1100px) {
-  .p1-shell { flex-direction: column; height: auto; }
-  .map-col { min-width: 0; height: 520px; }
-  .spec-col, .airshow-rail, .ft-right { width: 100% !important; max-width: none; }
-  .splitter { display: none; }
-  .grid-3, .synth-v2, .lab-grid-2, .kpi-ribbon { grid-template-columns: 1fr; }
+  .p1-shell {
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+    padding: 8px;
+    gap: 10px;
+  }
+  .map-col {
+    flex: none;
+    min-width: 0;
+    width: 100%;
+    height: auto;
+  }
+  .map-viewport {
+    height: 390px;
+    min-height: 340px;
+  }
+  .spec-col, .airshow-rail, .ft-right {
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    height: auto;
+    overflow-y: visible;
+  }
+  .airshow-rail.collapsed {
+    width: 100% !important;
+    min-width: 0 !important;
+    margin-left: 0 !important;
+    height: auto;
+  }
+  .airshow-rail.collapsed .ar-head {
+    flex-direction: row;
+    padding: 10px 12px;
+    height: auto;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .airshow-rail.collapsed .ar-title {
+    writing-mode: horizontal-tb;
+    letter-spacing: 0;
+  }
+  .airshow-rail.collapsed .ar-dday-vert {
+    writing-mode: horizontal-tb;
+    padding: 2px 7px;
+  }
+  .splitter { display: none !important; }
+
+  /* Tab 03 Fleet Shell vertical stack on tablet/mobile */
+  .fleet-shell {
+    flex-direction: column;
+    height: auto;
+    min-height: 0;
+    padding: 8px;
+    gap: 10px;
+  }
+  .ft-left {
+    width: 100%;
+    max-height: 64vh;
+  }
+  .ft-scroll {
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .grid-3, .synth-v2 { grid-template-columns: 1fr; }
+  .kpi-ribbon { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 768px) {
+  /* Compact 2-Row Mobile Masthead (Zero Horizontal Overflow!) */
+  .masthead {
+    height: auto;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 8px 10px 0;
+    gap: 4px;
+  }
+  .mh-left {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 6px;
+  }
+  .brand {
+    justify-content: space-between;
+  }
+  .brand-title { font-size: 13.5px; }
+  .brand-sub { display: none; }
+  .mh-right {
+    position: absolute;
+    top: 7px;
+    right: 10px;
+  }
+  .sync-badge {
+    font-size: 10.5px;
+    padding: 2px 7px;
+  }
+  .main-nav {
+    height: 38px;
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 2px;
+  }
+  .nav-tab {
+    font-size: 12.5px;
+    padding: 0 4px;
+    text-align: center;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  /* Swipeable Compact Map Dock on Mobile */
+  .map-dock {
+    padding: 8px;
+    gap: 6px;
+  }
+  .dock-row {
+    gap: 6px;
+  }
+  .dock-grp {
+    width: 100%;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 2px;
+  }
+  .dock-grp::-webkit-scrollbar { display: none; }
+  .seg {
+    flex-wrap: nowrap;
+    flex-shrink: 0;
+  }
+  .seg button {
+    font-size: 12px;
+    padding: 5px 9px;
+  }
+  .vip-piece-btn {
+    flex-shrink: 0;
+    font-size: 11.5px;
+    padding: 4px 8px 4px 5px;
+  }
+  .dock-legend {
+    font-size: 12px;
+    gap: 8px 10px;
+  }
+  .lg-it i { width: 11px; height: 11px; }
+  .dock-summary { font-size: 12px; }
+  .map-viewport {
+    height: 320px;
+    min-height: 300px;
+  }
+  .globe-quick-nav {
+    max-width: 94%;
+    overflow-x: auto;
+    white-space: nowrap;
+  }
+
+  /* Clean Mobile Country Spec Sheet */
+  .spec-col, .ft-right { padding: 12px; }
+  .spec-name { font-size: 18px; }
+  .sp-row { grid-template-columns: 48px minmax(0, 1fr) 32px; gap: 6px; }
+  .sp-basis, .sp-math { padding-left: 0; font-size: 11.5px; }
+  .kpi4 { grid-template-columns: repeat(2, 1fr); gap: 6px; }
+
+  /* Mobile Chronicle: Stop squeezing left gutter by 66px! */
+  .vtl { padding-left: 16px; }
+  .vtl::before { left: 5px; }
+  .vtl-dot { left: -14.5px; top: 12px; }
+  .vtl-dt {
+    position: static;
+    width: auto;
+    text-align: left;
+    margin-bottom: 3px;
+    font-size: 10.5px;
+    color: var(--ink-2);
+  }
+  .vtl-card {
+    grid-template-columns: 64px minmax(0, 1fr);
+    gap: 8px;
+  }
+
+  /* Tab 02 Daily Mobile Polish */
+  .sub-toolbar { padding: 8px 10px; }
+  .daily-wrap { padding: 8px 10px 24px; gap: 10px; }
+  .synth-bridge { padding: 10px 12px; gap: 8px; }
+  .sb-right { width: 100%; gap: 6px; }
+  .seg-dark { max-width: 100%; overflow-x: auto; }
+  .kr-box { padding: 9px 10px; }
+  .kr-box strong { font-size: 16px; }
+  .card-box { padding: 11px; }
+  .cb-head { flex-direction: column; gap: 2px; }
+  .chart-box-270 { height: 240px; min-height: 240px; }
+  .chart-box-300 { height: 260px; min-height: 260px; }
+  .daily-sec-bar { padding: 9px 10px; gap: 8px; }
+  .daily-sec-bar .st-grp { width: 100%; }
+  .dsb-title { border-right: none; padding-right: 0; width: 100%; }
+  .dcard { grid-template-columns: 66px minmax(0, 1fr); gap: 8px; }
+  .dtitle, .dverdict {
+    white-space: normal;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+  }
+
+  /* Tab 03 Mobile Excel Controls */
+  .excel-stat-pill { font-size: 11px; padding: 4px 8px; width: 100%; }
+  .btn-outline { font-size: 12px; padding: 5px 10px; }
+  .ft-left { max-height: 58vh; }
+  .ft-source-bar { font-size: 10.5px; padding: 6px 10px; }
+
+  /* Score Popover & Rubric Modal Mobile Fit */
+  .score-pop { max-width: calc(100vw - 20px); width: 270px; font-size: 11.5px; }
+  .modal-backdrop { padding: 10px; }
+  .modal-box { max-height: 90vh; overflow-y: auto; }
+  .modal-head { padding: 11px 13px; }
+  .modal-head h3 { font-size: 13.5px; }
+  .modal-body { padding: 12px 13px; }
+  .rubric-tbl { font-size: 11.5px; }
+  .rubric-tbl th, .rubric-tbl td { padding: 6px 7px; }
 }
