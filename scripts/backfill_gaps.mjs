@@ -24,7 +24,8 @@ const TARGET_QUERIES = [
   { iso: 'BWA', q: '("Botswana" ("air force" OR "defence force" OR "BF-5" OR fighter OR helicopter OR "FA-50"))', hl: 'en-US&gl=US&ceid=US:en', lang: 'en' },
   { iso: 'ZAF', q: '("South Africa" ("Gripen" OR "Hawk" OR "Oryx" OR "SAAF" OR "air force" OR helicopter))', hl: 'en-US&gl=US&ceid=US:en', lang: 'en' },
   { iso: 'ECU', q: '("Ecuador" ("air force" OR "Mi-17" OR "Cheetah" OR helicopter OR fighter OR defense))', hl: 'en-US&gl=US&ceid=US:en', lang: 'en' },
-  { iso: 'HUN', q: '("Hungary" ("Gripen" OR "H225M" OR "H145M" OR "L-39NG" OR "air force" OR fighter))', hl: 'en-US&gl=US&ceid=US:en', lang: 'en' }
+  { iso: 'HUN', q: '("Hungary" ("Gripen" OR "H225M" OR "H145M" OR "L-39NG" OR "air force" OR fighter))', hl: 'en-US&gl=US&ceid=US:en', lang: 'en' },
+  { iso: 'GBR', q: '("Royal Air Force" OR "United Kingdom" OR "Britain") ("Hawk T2" OR "FA-50" OR "New Medium Helicopter" OR "AW149" OR "jet trainer")', hl: 'en-US&gl=US&ceid=US:en', lang: 'en' }
 ];
 
 const WINDOWS = [['2024-01-01', '2024-12-31'], ['2025-01-01', '2025-12-31'], ['2026-01-01', '2026-12-26']];

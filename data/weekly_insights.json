@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:05:44.510Z",
+  "updated_at": "2026-12-27T08:52:46.129Z",
   "continents": [
     {
       "continent": "MENA",
@@ -20,6 +20,15 @@
       "LAH": 36
     },
     {
+      "continent": "Europe",
+      "countries": 12,
+      "total": 562,
+      "FA-50": 181,
+      "KF-21": 32,
+      "KUH": 255,
+      "LAH": 94
+    },
+    {
       "continent": "Latin America",
       "countries": 7,
       "total": 512,
@@ -27,15 +36,6 @@
       "KF-21": 42,
       "KUH": 232,
       "LAH": 66
-    },
-    {
-      "continent": "Europe",
-      "countries": 11,
-      "total": 504,
-      "FA-50": 153,
-      "KF-21": 32,
-      "KUH": 225,
-      "LAH": 94
     },
     {
       "continent": "North America",
@@ -79,11 +79,11 @@
   ],
   "platform_wave": {
     "FA-50": {
-      "2026": 187.4,
-      "2027": 222.4,
-      "2028": 246.6,
-      "2029": 244.5,
-      "2030": 227.2,
+      "2026": 193,
+      "2027": 228,
+      "2028": 252.2,
+      "2029": 250.1,
+      "2030": 232.8,
       "2031": 158.5,
       "2032": 43.7,
       "2033": 14.2,
@@ -103,12 +103,12 @@
       "2035": 4.3
     },
     "KUH": {
-      "2026": 69,
-      "2027": 155.2,
-      "2028": 202.9,
-      "2029": 202.9,
-      "2030": 202.9,
-      "2031": 185.1,
+      "2026": 74,
+      "2027": 160.2,
+      "2028": 207.9,
+      "2029": 207.9,
+      "2030": 207.9,
+      "2031": 190.1,
       "2032": 137.7,
       "2033": 50.6,
       "2034": 26
@@ -225,7 +225,7 @@
     },
     {
       "name": "Gripen",
-      "mentions": 42,
+      "mentions": 43,
       "countries": [
         "브라질",
         "체코",
@@ -236,6 +236,7 @@
         "미국",
         "인도",
         "태국",
+        "남아프리카공화국",
         "호주",
         "필리핀"
       ],
@@ -350,16 +351,23 @@
     },
     {
       "name": "M-346",
-      "mentions": 3,
+      "mentions": 4,
       "countries": [
+        "영국",
         "인도네시아",
         "나이지리아"
       ],
       "kai_platforms": [
-        "KF-21",
-        "FA-50"
+        "FA-50",
+        "KF-21"
       ],
       "items": [
+        {
+          "title": "레오나르도·밥콕, 영국 훈련기 사업에 M-346 제안",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBYTkJIWWlVTUZSRm0yQ1ZrU1ZuaFAxV1YzRHk4T0YwdUtUTm9rQUJEckNqbnkzQXpZWm11aHY0SEtCcVRXaGt1TlJpYWhfX0xoOUV1SV91c2wtZG4wRFNxa25KNzg2aHJJLUpJeUdWTEhRZEFvSFlCWVdraEtWdW1Ia3djdVBmYk1udkttb280MFZSdzMwZ25aNDBXVEJXa2VFNkl6WC02MGRDZmVXREZmZ1ZNaTJ5emJ3RTNVNA?oc=5",
+          "country": "영국",
+          "date": "2026-12-17"
+        },
         {
           "title": "인도네시아, 라팔 도입 4년 만에 伊 레오나르도와 M-346 계약…공군력 재무장 속도",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1zVVQ3UTZlMndfVXhOX2tpUmdJejhnMmZpSnRhMndaNWpubWQ5RUhFd3Y3ZzF1TFJJbndlY05BNGJhTWNhczJTZEZiOE95blYzaWxRbEl4M19EV05iUk82MXhjNEdyQ2VoRVZYclIyR21nZw?oc=5",
@@ -377,6 +385,31 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0hVNFdwYVRMenR3eXNmTWhmSVdoNHFGUlFXbDQ4V0lzMm9kOHpyV21lWkYzenVKbFlEWXNtNlpZcW90TVZWLWJBX2dZZmIxTk9JU0NnUXhDaURvWDZRTFhBOUdjb0c3a1hsT2VIRW5jdW5MbS1KMHl1Vncyb1RhR0tZWEthVVprSkpIdWh4VDAxV1RLbmlKSmFJYkgzLVV1ejlBRl9ZX0tRclFhWGtuVmhjLW1SY3REWUVVTmpmUQ?oc=5",
           "country": "나이지리아",
           "date": "2024-04-19"
+        }
+      ]
+    },
+    {
+      "name": "AW139 / AW149",
+      "mentions": 2,
+      "countries": [
+        "영국"
+      ],
+      "kai_platforms": [
+        "KUH",
+        "LAH"
+      ],
+      "items": [
+        {
+          "title": "영국 NMH 사업용 AW149 헬기에 GE 엔진 채택",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXJOdV8zX0lMZjJNc2NoZXFBS0o3cE9ZcFRFU2UxSE9KWEtDSzZwYmFyMVVkX2RjR1pCb2hIV3ptZDNsRUFEeGF1WHFNVlVzNTRZOXgwZVB3MUswX2RITHlSOFpYOFEycHdfUDRkR0JOWm5iTWQ5aElnSlM1V1FwNVFxVlpfSWRiY1dPcnQ5bmY4LVBrYWhBd3ptNTRLbUhfSFBHRkEwNjEwNjRaSHVtN0FLdUhPbmxDR1BLcElwbVlKNW91aWxLM0pyZVh5b1hPNmhIQU14MUVhV0ZHampRRmRR?oc=5",
+          "country": "영국",
+          "date": "2026-07-20"
+        },
+        {
+          "title": "영국, 레오나르도와 13억 달러 규모 AW149 계약 체결",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVjVsUnVFS21ma1dtTklhSFFrN0syb3drRGl1ckk3aWQyaUFNbWVoOUxfOXl2R2hiZENQX3ZsQlExckU3SWktRk9yTE8tOUxRUXo4d0xvZTloWkVlX2RGdU9MNDhXUUdhSGN0SlNiM2ZhU0hIUUxGNmxWRWJGb0NXLWRVWHI2WklVVW8yN1VwX1d1UDB5eE9fLUIwU1VKZw?oc=5",
+          "country": "영국",
+          "date": "2026-03-02"
         }
       ]
     },

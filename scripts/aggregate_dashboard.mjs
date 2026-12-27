@@ -68,43 +68,100 @@ function computeFleetMetrics(country) {
   return { totalCount, avgAge, oldestAge, agingScore, perPlatCount, perPlatAgeWeighted, perPlatPrimaryCount };
 }
 
+const COMP_CLASS_GROUP = {
+  'FA-50': ['M-346', 'Hurjet', 'Tejas', 'T-7A', 'JF-17', 'L-39NG', 'L-15', 'M-345', 'Gripen'],
+  'KF-21': ['F-35A', 'F-35', 'Rafale', 'Gripen', 'Eurofighter', 'F-16V', 'F-15EX', 'KAAN', 'J-10CE'],
+  'KUH':   ['S-70i', 'UH-60', 'Black Hawk', 'AW149', 'AW139', 'H225M', 'NH90', 'Caracal'],
+  'LAH':   ['T129', 'H145M', 'AH-64E', 'AH-1Z', 'AW249', 'AW109', 'AH-6i', 'MD530F']
+};
+
+const DOMESTIC_BARRIER = {
+  USA: { 'KF-21': 20, 'KUH': 18, 'LAH': 18, 'FA-50': 8 }, // UJTS trainer open to partners, fighters/helis domestic lock-in
+  IND: { 'KF-21': 18, 'FA-50': 16, 'KUH': 12, 'LAH': 14 }, // HAL Tejas / AMCA / Prachand domestic push
+  TUR: { 'FA-50': 20, 'KF-21': 20, 'LAH': 20, 'KUH': 18 }, // TAI Hurjet / KAAN / T129 / Gokbey direct rival
+  GBR: { 'KF-21': 18, 'FA-50': 7, 'KUH': 10, 'LAH': 12 },  // Tempest/GCAP domestic, Hawk T2 replacement & NMH competitive
+  BRA: { 'KF-21': 14, 'FA-50': 8, 'KUH': 10, 'LAH': 10 },  // Gripen E local assembly lock-in
+  ESP: { 'KF-21': 16, 'FA-50': 9, 'KUH': 12, 'LAH': 12 }   // Airbus/Eurofighter & Hurjet MOU competition
+};
+
 function computePlatformScores(country, fm, cItems, stageInfo) {
   const scores = {};
+  const breakdown = {};
   const budgetUsd = country.budget_usd_b || 1;
-  const cagr = Math.max(0, country.budget_5y_cagr || 0);
-  const budgetBase = Math.min(24, Math.round(Math.log10(budgetUsd + 1) * 11 + cagr * 0.45));
-  const stageBonus = stageInfo.code === 5 ? 16 : stageInfo.code === 4 ? 14 : stageInfo.code === 3 ? 9 : stageInfo.code === 2 ? 5 : 2;
-  const vipBoost = Math.min(10, cItems.filter((x) => x.track === 'C').length * 4);
+  const cagr = Math.max(0, Math.min(20, country.budget_5y_cagr || 0));
+
+  // 3. Defense Budget & Purchasing Power (max +20)
+  const rawBudgetPts = Math.min(20, Math.round(Math.log10(budgetUsd + 1) * 9.5 + cagr * 0.25));
+
+  // 4. Procurement Stage & KAI Existing Export Leverage (max +20)
+  const hasKaiExport = (country.kai_export_total || 0) > 0;
+  const baseStagePts = stageInfo.code === 5 ? 16 : stageInfo.code === 4 ? 14 : stageInfo.code === 3 ? 10 : stageInfo.code === 2 ? 6 : 2;
 
   for (const p of PLATFORMS) {
     const isTarget = (country.target_platforms || []).includes(p);
     const pCnt = fm.perPlatCount[p] || 0;
     if (!isTarget && pCnt === 0) {
-      scores[p] = null; // Not applicable for this country
+      scores[p] = null;
+      breakdown[p] = null;
       continue;
     }
 
-    const pAvgAge = pCnt > 0 ? fm.perPlatAgeWeighted[p] / pCnt : fm.avgAge;
-    const agePart = Math.min(34, Math.max(6, Math.round((pAvgAge - 12) * 1.15)));
-    const volPart = Math.min(24, Math.round(Math.log10(pCnt + 1) * 10.5));
-    const platNews = cItems.filter((x) => (x.target_platforms || []).includes(p));
-    const newsPart = Math.min(14, platNews.length * 5);
+    // 1. Fleet Aging Urgency (max +25)
+    const pAvgAge = pCnt > 0 ? Math.round((fm.perPlatAgeWeighted[p] / pCnt) * 10) / 10 : fm.avgAge;
+    const agePts = Math.min(25, Math.max(4, Math.round((pAvgAge - 10) * 0.72)));
 
-    // KF-21 needs higher budget threshold than FA-50/KUH/LAH
-    let affordabilityAdj = 0;
-    if (p === 'KF-21' && budgetUsd < 3.5) affordabilityAdj = -12;
-    if (p === 'KF-21' && budgetUsd >= 15) affordabilityAdj = 6;
-    if (p === 'FA-50' && (country.fleets || []).some((f) => /FA-50|T-50|Hawk|F-5|Alpha Jet|L-39|T-45|T-38/i.test(f.model))) affordabilityAdj += 7;
-    if ((p === 'KUH' || p === 'LAH') && (country.fleets || []).some((f) => /UH-1|Mi-17|Mi-8|Bell|MD500|Gazelle|Puma|Cobra/i.test(f.model))) affordabilityAdj += 6;
+    // 2. Replacement Fleet Volume (max +20)
+    const volPts = pCnt > 0 ? Math.min(20, Math.max(4, Math.round(Math.log10(pCnt + 1) * 8.4))) : 4;
 
-    // Slight priority differentiation by position in target_platforms
-    const rankIdx = (country.target_platforms || []).indexOf(p);
-    const rankAdj = rankIdx === 0 ? 6 : rankIdx === 1 ? 2 : rankIdx === 2 ? -2 : -5;
+    // 3. Budget Affordability (KF-21 requires stronger budget base; max +20)
+    let budgetPts = rawBudgetPts;
+    if (p === 'KF-21' && budgetUsd < 4) budgetPts = Math.max(3, budgetPts - 8);
+    else if (p === 'KF-21' && budgetUsd < 8) budgetPts = Math.max(6, budgetPts - 4);
 
-    const raw = agePart + volPart + budgetBase + stageBonus + newsPart + vipBoost + affordabilityAdj + rankAdj;
-    scores[p] = Math.max(15, Math.min(99, Math.round(raw)));
+    // 4. Stage + Existing KAI Customer Leverage (max +20)
+    const sameFamilyExport = (country.kai_exports || []).some((e) => e.family === p || (p === 'FA-50' && e.family === 'KT-1'));
+    const stagePts = Math.min(20, baseStagePts + (sameFamilyExport ? 4 : hasKaiExport ? 2 : 0));
+
+    // 5. Recent 3-Year Direct Demand & VIP Diplomacy Momentum (max +15)
+    const directNews = cItems.filter((x) => x.track === 'A' && (x.target_platforms || []).includes(p)).length;
+    const vipNews = cItems.filter((x) => x.track === 'C').length;
+    const momentumPts = Math.min(15, Math.min(9, Math.round(Math.log2(directNews + 1) * 3.2)) + Math.min(6, Math.round(Math.log2(vipNews + 1) * 2.2)));
+
+    // 6. Competitor Barrier & Lock-in Deduction (0 to -20)
+    const classComps = COMP_CLASS_GROUP[p] || [];
+    const matchedRivals = (country.competitors || []).filter((cp) =>
+      classComps.some((cc) => cp.toLowerCase().includes(cc.toLowerCase()) || cc.toLowerCase().includes(cp.toLowerCase()))
+    );
+    const compNews = cItems.filter((x) =>
+      x.track === 'B' && (x.competitors || []).some((cp) => classComps.some((cc) => cp.toLowerCase().includes(cc.toLowerCase())))
+    ).length;
+
+    const rivalBasePen = Math.min(10, matchedRivals.length * 3.2);
+    const compNewsPen = Math.min(6, Math.round(Math.log2(compNews + 1) * 2));
+    const domesticPen = DOMESTIC_BARRIER[country.iso3]?.[p] || (stageInfo.code === 1 ? 14 : 0);
+    const compPenalty = Math.min(20, Math.round(Math.max(domesticPen, rivalBasePen + compNewsPen)));
+
+    const gross = agePts + volPts + budgetPts + stagePts + momentumPts;
+    const net = Math.max(15, Math.min(92, gross - compPenalty));
+
+    scores[p] = net;
+    breakdown[p] = {
+      net,
+      age: agePts,
+      vol: volPts,
+      budget: budgetPts,
+      stage: stagePts,
+      momentum: momentumPts,
+      comp_penalty: -compPenalty,
+      rivals: matchedRivals.length ? matchedRivals : (country.competitors || []).slice(0, 2),
+      comp_news: compNews,
+      direct_news: directNews,
+      vip_news: vipNews,
+      avg_age: pAvgAge,
+      count: pCnt
+    };
   }
-  return scores;
+  return { scores, breakdown };
 }
 
 export function aggregateAll() {
@@ -186,7 +243,7 @@ export function aggregateAll() {
     const newsC = cItems.filter((x) => x.track === 'C');
     const krVipCount = newsC.filter((x) => x.has_korean_vip).length;
 
-    const platformScores = computePlatformScores(c, fm, cItems, stageInfo);
+    const { scores: platformScores, breakdown: platformScoreBreakdown } = computePlatformScores(c, fm, cItems, stageInfo);
     const validScores = Object.values(platformScores).filter((v) => v !== null);
     const topPlatformScore = validScores.length ? Math.max(...validScores) : 30;
 
@@ -221,6 +278,7 @@ export function aggregateAll() {
       avg_fleet_age: fm.avgAge,
       oldest_fleet_age: fm.oldestAge,
       platform_scores: platformScores,
+      platform_score_breakdown: platformScoreBreakdown,
       platform_fleet_counts: fm.perPlatPrimaryCount,
       opportunity_score: topPlatformScore,
       signal_counts: {

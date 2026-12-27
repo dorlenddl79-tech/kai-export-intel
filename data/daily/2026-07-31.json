@@ -502,6 +502,36 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
         "title_ko": "나토 정상회의 간 트럼프 \"튀르키예에 F-35 전투기 판매 고려\""
+      },
+      {
+        "id": "2026-07-20_R0UgQWVyb3Nw",
+        "title": "GE Aerospace CT7-2E1 Engines Chosen for Leonardo AW149 Helicopters in the UK's New Medium Helicopter Program - Overt Defense -",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQeXJOdV8zX0lMZjJNc2NoZXFBS0o3cE9ZcFRFU2UxSE9KWEtDSzZwYmFyMVVkX2RjR1pCb2hIV3ptZDNsRUFEeGF1WHFNVlVzNTRZOXgwZVB3MUswX2RITHlSOFpYOFEycHdfUDRkR0JOWm5iTWQ5aElnSlM1V1FwNVFxVlpfSWRiY1dPcnQ5bmY4LVBrYWhBd3ptNTRLbUhfSFBHRkEwNjEwNjRaSHVtN0FLdUhPbmxDR1BLcElwbVlKNW91aWxLM0pyZVh5b1hPNmhIQU14MUVhV0ZHampRRmRR?oc=5",
+        "source": "Overt Defense -",
+        "lang": "en",
+        "published_at": "2026-07-20T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "GBR",
+        "country_name_ko": "영국",
+        "continent": "Europe",
+        "target_platforms": [
+          "KUH",
+          "LAH"
+        ],
+        "competitors": [
+          "AW139 / AW149"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "주요 구성품 공급망 분석을 통한 KUH 수출형 모델의 엔진 및 부품 국산화 전략 강화",
+        "fleet_bridge": "",
+        "title_ko": "영국 NMH 사업용 AW149 헬기에 GE 엔진 채택"
       }
     ],
     "C_vip_diplomacy": [

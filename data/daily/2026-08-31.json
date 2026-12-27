@@ -670,6 +670,33 @@
         "kai_implication": "노후 기종 대체 수요 모니터링 및 FA-50 아프리카 마케팅 기회 발굴",
         "fleet_bridge": "Hawk Mk.120 고등훈련기 외 24대(21년) → FA-50",
         "title_ko": "남아공 공군 세이버 전투기 운용 역사 재조명"
+      },
+      {
+        "id": "2026-08-10_VUsgTGF1bmNo",
+        "title": "UK Launches Jet Trainer Tender",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTHZsTVVRdlBQWVJQVm5BNTFfZVltR2ZITGJDZVc2WDh4NDcxZGdvZVdpZjJBMk4xXzU5b0huWFhLSW41c3RiVTJEX3NscVEzX0FWTmFwejFIRVVlRS1jY1dTcWxET2VoS2FTWTdORDdfNFBFc3l4SHJBM09RdHBDaURuRFV2RXpJRUdwOGNBa25uSUtiamdWRG1n?oc=5",
+        "source": "Aviation Week",
+        "lang": "en",
+        "published_at": "2026-08-10T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "GBR",
+        "country_name_ko": "영국",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "FA-50의 영국 시장 진입을 위한 제안서 최적화 및 현지 파트너십 구축 속도 조절",
+        "fleet_bridge": "",
+        "title_ko": "영국 정부, 차세대 고등훈련기 도입 입찰 공식 개시"
       }
     ],
     "B_competitors": [

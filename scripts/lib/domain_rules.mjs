@@ -30,6 +30,7 @@ export const COUNTRY_ALIASES = {
   BGR: ['bulgaria', 'bulgarian', 'sofia', '불가리아'],
   HRV: ['croatia', 'croatian', 'zagreb', '크로아티아'],
   ESP: ['spain', 'spanish', 'madrid', '스페인', '마드리드'],
+  GBR: ['united kingdom', 'britain', 'british', 'royal air force', 'raf ', 'london', '영국', '영국 공군', '영국군', '런던'],
   GRC: ['greece', 'greek', 'athens', '그리스', '아테네'],
   CZE: ['czechia', 'czech republic', 'czech', 'prague', '체코', '프라하'],
   HUN: ['hungary', 'hungarian', 'budapest', '헝가리'],

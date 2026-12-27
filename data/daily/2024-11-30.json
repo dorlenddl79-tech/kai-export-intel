@@ -375,6 +375,36 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
         "title_ko": "중국 5세대 스텔스 전투기 출현으로 호적수 만난 미국 공군기 F-35"
+      },
+      {
+        "id": "2024-11-06_U2FhYiBGLTM5",
+        "title": "Saab F-39E Gripen Fighter Jet Debuts At Largest Military Exercise In Latin America",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMW4zNU4tM0hjVzFUbHUxVlFTd3BVTkhIV3dYeGxpdzRnRGlMR0FnN2FTLXZZUk5uQzVpamxiUHFvT0c5alk3b21fYVBwaEt6T0h5eUVranBfNzFDVEVJdFpBM1JYZ29NNHdTUk1WOEROR285WHhvb1JqcFAzQ0tONWwxMFNhblU?oc=5",
+        "source": "Simple Flying",
+        "lang": "en",
+        "published_at": "2024-11-06T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ZAF",
+        "country_name_ko": "남아프리카공화국",
+        "continent": "Africa",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Gripen"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "경쟁 기종의 시장 영향력 확대 주시 및 FA-50·KF-21의 성능 우위 마케팅 강화",
+        "fleet_bridge": "",
+        "title_ko": "사브 그리펜, 남미 최대 군사훈련서 실전 능력 과시"
       }
     ],
     "C_vip_diplomacy": [

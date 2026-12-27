@@ -8,7 +8,7 @@
       "World Bank Military Expenditure Open API (MS.MIL.XPND.CD / MS.MIL.XPND.GD.ZS)"
     ],
     "disclaimer": "100% 공개 출처(OSINT) 기반 1차 시장 스크리닝 베이스라인이며, 도입연도 기준 평균 기령과 기종별 표준수명(고정익 32년, 회전익 28년)으로 교체 도래 구간을 추정합니다.",
-    "budget_synced_at": "2026-12-27T02:43:55.357Z",
+    "budget_synced_at": "2026-12-27T08:51:55.194Z",
     "kai_export_source": "한국항공우주산업(KAI) 공식 발표 · koreaaero.com 완제기 누적 수출 실적 (9개국 236대)"
   },
   "countries": [
@@ -3676,6 +3676,86 @@
         }
       ],
       "kai_export_total": 40
+    },
+    {
+      "iso3": "GBR",
+      "name_ko": "영국",
+      "name_en": "United Kingdom",
+      "continent": "Europe",
+      "coords": [
+        -2.5,
+        54
+      ],
+      "kai_status": "잠재타겟",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [
+        "M-346",
+        "T-7A",
+        "AW149",
+        "H225M"
+      ],
+      "budget_usd_b": 88.98,
+      "budget_gdp_pct": 2.4,
+      "budget_5y_cagr": 8.8,
+      "expected_window": "2026-2031",
+      "procurement_stage": "RFI·조기교체검토",
+      "fleets": [
+        {
+          "model": "Hawk T2 고등훈련기 (가동률 위기)",
+          "category": "훈련기",
+          "count": 28,
+          "delivery_year": 2009,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2030",
+          "note": "영국 공군 Hawk T2 엔진 결함·가동률 저하로 조기 대체 기종 검토(FA-50/M-346/T-7A)"
+        },
+        {
+          "model": "Puma HC2 / 중형 기동헬기(NMH)",
+          "category": "기동헬기",
+          "count": 30,
+          "delivery_year": 1990,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2026-2031",
+          "note": "노후 퓨마 대체 신형 중형헬기(NMH) 사업(AW149 등 경합)"
+        }
+      ],
+      "g2g_note": "한-영 방산·안보 전략적 동반자 관계, RAF Hawk T2 조기교체 사업에서 FA-50 유력 후보군",
+      "kai_exports": [],
+      "kai_export_total": 0,
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 58.33
+        },
+        {
+          "year": 2021,
+          "usd_b": 65.15
+        },
+        {
+          "year": 2022,
+          "usd_b": 64.02
+        },
+        {
+          "year": 2023,
+          "usd_b": 73.61
+        },
+        {
+          "year": 2024,
+          "usd_b": 89.81
+        },
+        {
+          "year": 2025,
+          "usd_b": 88.98
+        }
+      ]
     }
   ]
 }

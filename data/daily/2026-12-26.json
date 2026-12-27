@@ -857,6 +857,35 @@
         "kai_implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
         "fleet_bridge": "F-5EM 외 58대(38년) → FA-50",
         "title_ko": "브라질, 스웨덴 그리펜 전투기 16대 구매…총 52대 주문"
+      },
+      {
+        "id": "2026-12-17_TGVvbmFyZG8g",
+        "title": "Leonardo teams with Babcock to propose M-346 jet trainer for Britain",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBYTkJIWWlVTUZSRm0yQ1ZrU1ZuaFAxV1YzRHk4T0YwdUtUTm9rQUJEckNqbnkzQXpZWm11aHY0SEtCcVRXaGt1TlJpYWhfX0xoOUV1SV91c2wtZG4wRFNxa25KNzg2aHJJLUpJeUdWTEhRZEFvSFlCWVdraEtWdW1Ia3djdVBmYk1udkttb280MFZSdzMwZ25aNDBXVEJXa2VFNkl6WC02MGRDZmVXREZmZ1ZNaTJ5emJ3RTNVNA?oc=5",
+        "source": "Defense News",
+        "lang": "en",
+        "published_at": "2026-12-17T14:01:39.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "GBR",
+        "country_name_ko": "영국",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [
+          "M-346"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "경쟁 기종 M-346의 현지 협력 강화 대응, FA-50의 초음속 비행 및 무장 확장성 강조",
+        "fleet_bridge": "Hawk T2 고등훈련기 (가동률 위기) 외 28대(17년) → FA-50",
+        "title_ko": "레오나르도·밥콕, 영국 훈련기 사업에 M-346 제안"
       }
     ],
     "C_vip_diplomacy": [

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:05:44.497Z",
+  "updated_at": "2026-12-27T08:52:46.111Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -69,21 +69,6 @@
       "latest_title": "尹 대통령, 페루 순방 마치고 귀국… 방산 외교 성과 기대"
     },
     {
-      "iso3": "MYS",
-      "name": "말레이시아",
-      "continent": "APAC",
-      "coords": [
-        101.98,
-        4.21
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "vip_roles": [
-        "국방장관"
-      ],
-      "latest_title": "말레이시아 국방장관, 튀르키예산 미사일 도입 부인....\"LIG D&A 해성 등 4개 제품 검토\""
-    },
-    {
       "iso3": "PHL",
       "name": "필리핀",
       "continent": "APAC",
@@ -98,6 +83,21 @@
         "국방장관"
       ],
       "latest_title": "이 대통령, 필리핀 일정 마치고 중국 선전으로 출발…APEC 정상회의 참석"
+    },
+    {
+      "iso3": "MYS",
+      "name": "말레이시아",
+      "continent": "APAC",
+      "coords": [
+        101.98,
+        4.21
+      ],
+      "vip_count": 1,
+      "kr_vip": 1,
+      "vip_roles": [
+        "국방장관"
+      ],
+      "latest_title": "말레이시아 국방장관, 튀르키예산 미사일 도입 부인....\"LIG D&A 해성 등 4개 제품 검토\""
     },
     {
       "iso3": "IRQ",
@@ -133,19 +133,21 @@
       "latest_title": "사우디 국방장관 방중, 중국과 안보 및 항행 협력 논의"
     },
     {
-      "iso3": "EGY",
-      "name": "이집트",
-      "continent": "MENA",
+      "iso3": "USA",
+      "name": "미국",
+      "continent": "North America",
       "coords": [
-        30.8,
-        26.82
+        -98.58,
+        39.83
       ],
-      "vip_count": 2,
-      "kr_vip": 2,
+      "vip_count": 7,
+      "kr_vip": 4,
       "vip_roles": [
-        "대통령·정상"
+        "국방장관",
+        "대통령·정상",
+        "외교장관"
       ],
-      "latest_title": "李대통령, 오늘 이집트 떠나 남아공으로…G20 정상회의 참석"
+      "latest_title": "국방장관 방미, 미 국방부와 한미 방산 협력 강화 논의"
     },
     {
       "iso3": "COL",
@@ -178,21 +180,19 @@
       "latest_title": "스페인총리, 미 이란공격 비판…\"수백만명 걸고 러시안룰렛\""
     },
     {
-      "iso3": "USA",
-      "name": "미국",
-      "continent": "North America",
+      "iso3": "EGY",
+      "name": "이집트",
+      "continent": "MENA",
       "coords": [
-        -98.58,
-        39.83
+        30.8,
+        26.82
       ],
-      "vip_count": 7,
-      "kr_vip": 4,
+      "vip_count": 2,
+      "kr_vip": 2,
       "vip_roles": [
-        "국방장관",
-        "대통령·정상",
-        "외교장관"
+        "대통령·정상"
       ],
-      "latest_title": "국방장관 방미, 미 국방부와 한미 방산 협력 강화 논의"
+      "latest_title": "李대통령, 오늘 이집트 떠나 남아공으로…G20 정상회의 참석"
     },
     {
       "iso3": "SVK",
@@ -208,22 +208,6 @@
         "국방장관"
       ],
       "latest_title": "현대로템 '당혹'…슬로바키아 국방장관 \"K2, 전차 공급 제외\" 뜬금 언급"
-    },
-    {
-      "iso3": "ROU",
-      "name": "루마니아",
-      "continent": "Europe",
-      "coords": [
-        24.97,
-        45.94
-      ],
-      "vip_count": 4,
-      "kr_vip": 4,
-      "vip_roles": [
-        "국방장관",
-        "대통령·정상"
-      ],
-      "latest_title": "악수하는 한-루마니아 국방장관"
     },
     {
       "iso3": "CAN",
@@ -242,6 +226,22 @@
         "외교장관"
       ],
       "latest_title": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대"
+    },
+    {
+      "iso3": "ROU",
+      "name": "루마니아",
+      "continent": "Europe",
+      "coords": [
+        24.97,
+        45.94
+      ],
+      "vip_count": 4,
+      "kr_vip": 4,
+      "vip_roles": [
+        "국방장관",
+        "대통령·정상"
+      ],
+      "latest_title": "악수하는 한-루마니아 국방장관"
     },
     {
       "iso3": "ARE",
@@ -414,18 +414,20 @@
       "latest_title": "사우디, 243억 달러 규모 F-35A 48대 도입 협상 진행"
     },
     {
-      "iso3": "EGY",
-      "name": "이집트",
-      "continent": "MENA",
+      "iso3": "USA",
+      "name": "미국",
+      "continent": "North America",
       "coords": [
-        30.8,
-        26.82
+        -98.58,
+        39.83
       ],
-      "comp_count": 2,
+      "comp_count": 14,
       "competitors": [
+        "F-35A",
+        "Gripen",
         "Rafale"
       ],
-      "latest_title": "이집트, 프랑스 '라팔' 24대 추가 도입 협상…총 78대 중동 최대 편대"
+      "latest_title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속"
     },
     {
       "iso3": "COL",
@@ -458,34 +460,33 @@
       "latest_title": "美 F-35 전투기 능가 꿈꿨는데… 프랑스∙독일∙스페인 공동개발 무산"
     },
     {
-      "iso3": "USA",
-      "name": "미국",
-      "continent": "North America",
+      "iso3": "EGY",
+      "name": "이집트",
+      "continent": "MENA",
       "coords": [
-        -98.58,
-        39.83
+        30.8,
+        26.82
       ],
-      "comp_count": 14,
+      "comp_count": 2,
       "competitors": [
-        "F-35A",
-        "Gripen",
         "Rafale"
       ],
-      "latest_title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속"
+      "latest_title": "이집트, 프랑스 '라팔' 24대 추가 도입 협상…총 78대 중동 최대 편대"
     },
     {
-      "iso3": "ROU",
-      "name": "루마니아",
+      "iso3": "GBR",
+      "name": "영국",
       "continent": "Europe",
       "coords": [
-        24.97,
-        45.94
+        -2.5,
+        54
       ],
-      "comp_count": 1,
+      "comp_count": 3,
       "competitors": [
-        "F-35A"
+        "M-346",
+        "AW139 / AW149"
       ],
-      "latest_title": "“유럽, 미국에 F-35 전투기 루마니아에 배치 요청”"
+      "latest_title": "레오나르도·밥콕, 영국 훈련기 사업에 M-346 제안"
     },
     {
       "iso3": "CAN",
@@ -502,6 +503,20 @@
       "latest_title": "[우주칼럼] 무기시장에서 '애물단지' 된 F-35, 스위스·캐나다·유럽 줄줄이 구매 재검토…관세·가격인상에 흔들리는 '美 전투기'"
     },
     {
+      "iso3": "ROU",
+      "name": "루마니아",
+      "continent": "Europe",
+      "coords": [
+        24.97,
+        45.94
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "F-35A"
+      ],
+      "latest_title": "“유럽, 미국에 F-35 전투기 루마니아에 배치 요청”"
+    },
+    {
       "iso3": "ARE",
       "name": "아랍에미리트(UAE)",
       "continent": "MENA",
@@ -514,20 +529,6 @@
         "Rafale"
       ],
       "latest_title": "독일과 갈라선 프랑스, 재정난 뚫고 UAE와 라팔 전투기 다시 키운다"
-    },
-    {
-      "iso3": "BGR",
-      "name": "불가리아",
-      "continent": "Europe",
-      "coords": [
-        25.49,
-        42.73
-      ],
-      "comp_count": 2,
-      "competitors": [
-        "F-16V"
-      ],
-      "latest_title": "록히드마틴, 불가리아에 F-16 블록 70 초도기 인도"
     },
     {
       "iso3": "VNM",
@@ -543,6 +544,20 @@
         "F-35A"
       ],
       "latest_title": "\"베트남에도 도입\" 라팔 수출 확대하는 프랑스, FCAS 등진 독일과 경쟁 심화 전망"
+    },
+    {
+      "iso3": "BGR",
+      "name": "불가리아",
+      "continent": "Europe",
+      "coords": [
+        25.49,
+        42.73
+      ],
+      "comp_count": 2,
+      "competitors": [
+        "F-16V"
+      ],
+      "latest_title": "록히드마틴, 불가리아에 F-16 블록 70 초도기 인도"
     },
     {
       "iso3": "NGA",
@@ -572,34 +587,6 @@
         "Rafale"
       ],
       "latest_title": "중국산 전투기 택한 방글라데시, 라팔 제치고 23억 달러 계약"
-    },
-    {
-      "iso3": "FIN",
-      "name": "핀란드",
-      "continent": "Europe",
-      "coords": [
-        25.75,
-        61.92
-      ],
-      "comp_count": 7,
-      "competitors": [
-        "F-35A"
-      ],
-      "latest_title": "핀란드, 첫 F-35 전투기 인도 및 역사적 도착 기념"
-    },
-    {
-      "iso3": "BRA",
-      "name": "브라질",
-      "continent": "Latin America",
-      "coords": [
-        -51.93,
-        -14.24
-      ],
-      "comp_count": 3,
-      "competitors": [
-        "Gripen"
-      ],
-      "latest_title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문"
     },
     {
       "iso3": "CHL",
@@ -644,6 +631,48 @@
       "latest_title": "그리스서 라팔 전투기 무단 촬영 적발…중국인 4명 체포"
     },
     {
+      "iso3": "FIN",
+      "name": "핀란드",
+      "continent": "Europe",
+      "coords": [
+        25.75,
+        61.92
+      ],
+      "comp_count": 7,
+      "competitors": [
+        "F-35A"
+      ],
+      "latest_title": "핀란드, 첫 F-35 전투기 인도 및 역사적 도착 기념"
+    },
+    {
+      "iso3": "ZAF",
+      "name": "남아프리카공화국",
+      "continent": "Africa",
+      "coords": [
+        22.94,
+        -30.56
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "Gripen"
+      ],
+      "latest_title": "사브 그리펜, 남미 최대 군사훈련서 실전 능력 과시"
+    },
+    {
+      "iso3": "BRA",
+      "name": "브라질",
+      "continent": "Latin America",
+      "coords": [
+        -51.93,
+        -14.24
+      ],
+      "comp_count": 3,
+      "competitors": [
+        "Gripen"
+      ],
+      "latest_title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문"
+    },
+    {
       "iso3": "JOR",
       "name": "요르단",
       "continent": "MENA",
@@ -672,6 +701,20 @@
       "latest_title": "크로아티아 6대의 Rafale F3-R 인수"
     },
     {
+      "iso3": "CZE",
+      "name": "체코",
+      "continent": "Europe",
+      "coords": [
+        15.47,
+        49.82
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "Gripen"
+      ],
+      "latest_title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매"
+    },
+    {
       "iso3": "HUN",
       "name": "헝가리",
       "continent": "Europe",
@@ -685,20 +728,6 @@
         "H145M / H225M"
       ],
       "latest_title": "헝가리 그리펜 추락 사고 발생 및 제작사 지원 착수"
-    },
-    {
-      "iso3": "CZE",
-      "name": "체코",
-      "continent": "Europe",
-      "coords": [
-        15.47,
-        49.82
-      ],
-      "comp_count": 1,
-      "competitors": [
-        "Gripen"
-      ],
-      "latest_title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매"
     },
     {
       "iso3": "IND",

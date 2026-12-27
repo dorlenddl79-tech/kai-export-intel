@@ -196,7 +196,7 @@ function getMapFill(c, actByIso) {
   const pm = getPlatMetrics(c, state.mapPlatform);
   if (state.mapLayer === 'stage' && state.mapPlatform !== 'ALL') {
     const sc = PLAT_SCALES_DARK[state.mapPlatform];
-    return pm.score >= 85 ? sc[3] : pm.score >= 75 ? sc[2] : pm.score >= 60 ? sc[1] : sc[0];
+    return pm.score >= 75 ? sc[3] : pm.score >= 65 ? sc[2] : pm.score >= 55 ? sc[1] : sc[0];
   }
   if (state.mapLayer === 'stage') return GRAPHITE_THEME.stagePal[c.stage_tier || 2].color;
   if (state.mapLayer === 'age') return pm.age >= 40 ? '#C4666E' : pm.age >= 35 ? '#CFA054' : pm.age >= 30 ? '#52998D' : '#8CC4B9';
@@ -212,7 +212,7 @@ function renderMapDockLegend() {
   if (state.mapLayer === 'stage' && state.mapPlatform !== 'ALL') {
     const sc = PLAT_SCALES_DARK[state.mapPlatform];
     title = `${state.mapPlatform} 적합도`;
-    items = [{ col: sc[0], lbl: '60 미만' }, { col: sc[1], lbl: '60~74' }, { col: sc[2], lbl: '75~84' }, { col: sc[3], lbl: '85+ 최우선' }];
+    items = [{ col: sc[0], lbl: '55 미만' }, { col: sc[1], lbl: '55~64' }, { col: sc[2], lbl: '65~74 유망' }, { col: sc[3], lbl: '75+ 최우선' }];
   } else if (state.mapLayer === 'stage') {
     title = '사업 단계';
     items = [5, 4, 3, 2, 1].map(k => ({ col: GRAPHITE_THEME.stagePal[k].color, lbl: GRAPHITE_THEME.stagePal[k].label }));
@@ -537,9 +537,10 @@ async function renderCountrySpec(iso, mountId) {
   const fls = getCleanFleets(c);
   const chartId = `bChart_${mountId}`;
 
-  // Merge exact legacy aircraft name + count + age right into each KAI platform score bar!
+  // Merge exact legacy aircraft name + count + age + 6-factor score math & competitor barrier right into each KAI bar!
   const platRows = PLATFORMS.map(p => {
     const score = c.platform_scores?.[p];
+    const bd = c.platform_score_breakdown?.[p];
     const col = PLAT_COLORS[p];
     if (score === null || score === undefined) {
       return `<div class="sp-item na"><div class="sp-row"><span class="sp-lbl" style="color:${col}">${p}</span><div class="sp-track"><div class="sp-fill" style="width:0%"></div></div><span class="sp-val" style="color:var(--muted)">-</span></div></div>`;
@@ -549,6 +550,12 @@ async function renderCountrySpec(iso, mountId) {
       ? matching.map(f => `<span class="b-model">${esc(f.model)}</span> <span class="b-meta">${f.count}대 · 노후 ${f.age}년</span>`).join('<span class="b-meta"> / </span>')
       : `<span class="b-meta">전체 기단 평균 ${c.avg_fleet_age}년 · ${c.total_legacy_count}대 · ${esc(c.stage_label)}</span>`;
 
+    const mathHtml = bd ? `
+      <div class="sp-math">
+        <span>노후+${bd.age} · 물량+${bd.vol} · 예산+${bd.budget} · 단계+${bd.stage} · 동향+${bd.momentum}</span>
+        ${bd.comp_penalty < 0 ? `<span class="comp-pen-chip">경쟁 ${bd.comp_penalty} (${esc((bd.rivals || []).slice(0, 3).join('·') || '타기종 경합')})</span>` : `<span style="color:var(--c-kuh);font-weight:700">경쟁장벽 낮음</span>`}
+      </div>` : '';
+
     return `
       <div class="sp-item">
         <div class="sp-row">
@@ -557,6 +564,7 @@ async function renderCountrySpec(iso, mountId) {
           <span class="sp-val" style="color:${col}">${score}</span>
         </div>
         <div class="sp-basis"><span class="b-meta">근거:</span> ${basisHtml}</div>
+        ${mathHtml}
       </div>`;
   }).join('');
 
@@ -590,7 +598,10 @@ async function renderCountrySpec(iso, mountId) {
     ${kaiExportBox}
 
     <div class="score-panel">
-      <div class="sp-head"><span>KAI 기종별 적합도 · 노후 기종 근거</span><span>0 ~ 100점</span></div>
+      <div class="sp-head">
+        <span>KAI 기종별 적합도 · 노후 근거 · 경쟁장벽</span>
+        <button class="sp-guide-link" type="button" onclick="document.getElementById('scoreGuideModal').style.display='flex'">산출 기준?</button>
+      </div>
       ${platRows}
     </div>
 
@@ -986,7 +997,7 @@ function renderCountriesTable() {
     const scCell = p => {
       const v = c.platform_scores?.[p];
       if (v === null || v === undefined) return `<td style="text-align:center;color:#C2C5CC">-</td>`;
-      return `<td style="text-align:center"><span class="score-mini ptag-${p.toLowerCase().replace('-', '')}">${v}</span></td>`;
+      return `<td style="text-align:center"><span class="score-mini ptag-${p.toLowerCase().replace('-', '')}" data-iso="${esc(c.iso3)}" data-plat="${p}">${v}</span></td>`;
     };
 
     return `<tr data-iso="${esc(c.iso3)}" class="${c.iso3 === state.ctSelectedIso ? 'selected' : ''}">
@@ -1017,6 +1028,159 @@ function renderCountriesTable() {
       renderCountrySpec(state.ctSelectedIso, 'fleetRightSpec');
     });
   });
+
+  // Live Score Evidence Hover Popover (shows exact 6-factor math + competitor barrier!)
+  const pop = document.getElementById('scoreHoverPop');
+  document.querySelectorAll('#countriesTableBody .score-mini[data-iso]').forEach(el => {
+    el.addEventListener('mousemove', ev => {
+      const c = byIso[el.dataset.iso];
+      const pl = el.dataset.plat;
+      const bd = c?.platform_score_breakdown?.[pl];
+      if (!c || !bd) return;
+      pop.style.display = 'block';
+      pop.style.left = Math.min(window.innerWidth - 310, Math.max(12, ev.clientX - 280)) + 'px';
+      pop.style.top = Math.min(window.innerHeight - 230, Math.max(12, ev.clientY + 14)) + 'px';
+      const rivalsTxt = (bd.rivals || []).length ? bd.rivals.join(' · ') : '주요 경합 기종 적음';
+      pop.innerHTML = `
+        <div class="spop-head"><strong>${esc(c.name_ko)} · ${pl} 적합도</strong><strong class="mono">${bd.net}점</strong></div>
+        <div class="spop-grid">
+          <span>1. 기체 노후도 (평균 ${bd.avg_age}년)</span><b>+${bd.age}</b>
+          <span>2. 대체 물량 (${bd.count}대)</span><b>+${bd.vol}</b>
+          <span>3. 국방예산 구매력 ($${c.budget_usd_b}B)</span><b>+${bd.budget}</b>
+          <span>4. 사업 단계 · 기수출 레버리지</span><b>+${bd.stage}</b>
+          <span>5. 최근 3개년 동향(${bd.direct_news})·VIP(${bd.vip_news})</span><b>+${bd.momentum}</b>
+          <span class="spop-neg">6. 경쟁기종 장벽 차감</span><b class="spop-neg">${bd.comp_penalty}</b>
+        </div>
+        <div class="spop-rivals">경합 기종: ${esc(rivalsTxt)} (최근 경쟁 보도 ${bd.comp_news}건)</div>
+      `;
+    });
+    el.addEventListener('mouseleave', () => { pop.style.display = 'none'; });
+  });
+}
+
+// ==================== EXECUTIVE MICROSOFT WORD (.DOC) DAILY REPORT GENERATOR ====================
+function exportDailyWordReport() {
+  if (!currentDaily) return;
+  const p = state.dailyPlatform;
+  const pLabel = p === 'ALL' ? '전체 4기종 (FA-50 · KF-21 · KUH · LAH)' : `${p} 전용`;
+  const fA = (currentDaily.tracks?.A_kai_direct || []).filter(it => itemMatchesPlatform(it, p));
+  const fB = (currentDaily.tracks?.B_competitors || []).filter(it => itemMatchesPlatform(it, p));
+  const fC = (currentDaily.tracks?.C_vip_diplomacy || []).filter(it => itemMatchesPlatform(it, p));
+  const allToday = [...fA, ...fB, ...fC];
+
+  const makeTrackTable = (title, accent, items) => {
+    const rows = items.length ? items.map((it, idx) => `
+      <tr>
+        <td style="text-align:center;font-weight:bold;color:#3F4650">${idx + 1}</td>
+        <td style="font-weight:bold;white-space:nowrap">${esc(it.country_name_ko)}<br/><span style="font-size:8.5pt;color:#666;font-weight:normal">${esc((it.published_at || '').slice(0, 10))}</span></td>
+        <td style="white-space:nowrap;font-size:9pt">${esc((it.target_platforms || []).join(', ') || '-')}${it.competitors?.length ? `<br/><span style="color:#8C3B48;font-weight:bold">vs ${esc(it.competitors.join(', '))}</span>` : ''}</td>
+        <td>
+          <div style="font-weight:bold;color:#111827;margin-bottom:3pt">${esc(it.title_ko || it.title)}</div>
+          <div style="color:#374151;font-size:9.5pt">▶ ${esc(it.kai_implication)}</div>
+          <div style="font-size:8pt;color:#6B7280;margin-top:2pt">출처: ${esc(it.source || 'OSINT')} · <a href="${esc(it.url)}">원문 보기</a></div>
+        </td>
+      </tr>`).join('')
+      : `<tr><td colspan="4" style="text-align:center;color:#6B7280;padding:12pt">해당 기종 필터 조건의 금일 동향이 없습니다.</td></tr>`;
+
+    return `
+      <h2 style="font-size:12pt;color:${accent};border-bottom:2pt solid ${accent};padding-bottom:4pt;margin-top:16pt;margin-bottom:8pt">${title} (${items.length}건)</h2>
+      <table border="1" cellspacing="0" cellpadding="6" style="width:100%;border-collapse:collapse;border:1px solid #CBD5E1;font-size:9.5pt">
+        <thead>
+          <tr style="background:#F3F4F6;color:#111827">
+            <th style="width:5%">No</th>
+            <th style="width:14%">국가 / 일자</th>
+            <th style="width:16%">대상 · 경쟁기종</th>
+            <th style="width:65%">핵심 헤드라인 및 KAI 수출기획 시사점</th>
+          </tr>
+        </thead>
+        <tbody>${rows}</tbody>
+      </table>`;
+  };
+
+  // Linked Target Country Fleet & KAI Export Summary Table
+  const mentionedIsos = [...new Set(allToday.map(x => x.country_iso3).filter(iso => iso && byIso[iso]))];
+  const countryRows = mentionedIsos.map(iso => {
+    const c = byIso[iso];
+    const flTxt = getCleanFleets(c).map(f => `[${f.kai}] ${f.model} ${f.count}대(${f.age}년)`).join('<br/>');
+    const exTxt = (c.kai_exports || []).length ? c.kai_exports.map(x => `${x.model} ${x.count}대`).join(', ') : '-';
+    const scTxt = PLATFORMS.filter(pl => c.platform_scores?.[pl] != null)
+      .map(pl => `${pl} <b>${c.platform_scores[pl]}점</b>(경쟁${c.platform_score_breakdown?.[pl]?.comp_penalty ?? 0})`).join(' · ');
+    return `<tr>
+      <td style="font-weight:bold;white-space:nowrap">${esc(c.name_ko)}<br/><span style="font-size:8.5pt;color:#666;font-weight:normal">${esc(c.stage_label)}</span></td>
+      <td style="text-align:right;white-space:nowrap">$${c.budget_usd_b}B<br/><span style="font-size:8.5pt;color:#666">총 ${c.total_legacy_count}대</span></td>
+      <td style="font-size:9pt">${esc(exTxt)}</td>
+      <td style="font-size:9pt">${flTxt}</td>
+      <td style="font-size:8.5pt">${scTxt}</td>
+    </tr>`;
+  }).join('');
+
+  const htmlDoc = `<!DOCTYPE html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head>
+  <meta charset="utf-8" />
+  <title>K-Aero 일일 수출기획 동향 보고서 (${esc(currentDaily.date)})</title>
+  <!--[if gte mso 9]><xml><w:WordDocument><w:View>Print</w:View><w:Zoom>100</w:Zoom><w:DoNotOptimizeForBrowser/></w:WordDocument></xml><![endif]-->
+  <style>
+    @page { size: A4 portrait; margin: 18mm 15mm 18mm 15mm; }
+    body { font-family: 'Malgun Gothic', '맑은 고딕', sans-serif; color: #1C2026; line-height: 1.45; }
+    table { border-collapse: collapse; }
+    td, th { border: 1px solid #CBD5E1; vertical-align: top; }
+    a { color: #2563EB; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div style="background:#1C2026;color:#FFFFFF;padding:14pt 16pt;margin-bottom:12pt">
+    <div style="font-size:9pt;color:#D08163;font-weight:bold;letter-spacing:1pt">K-AERO MARKET DESK · EXECUTIVE BRIEFING</div>
+    <div style="font-size:17pt;font-weight:bold;margin-top:3pt">KAI 글로벌 수출기획 일일 동향 보고서</div>
+    <div style="font-size:9.5pt;color:#CBD5E1;margin-top:4pt">기준일자: ${esc(currentDaily.date)} &nbsp;|&nbsp; 조회 범위: ${esc(pLabel)} &nbsp;|&nbsp; 스캔 원문: ${currentDaily.total_raw_scanned || 0}건</div>
+  </div>
+
+  <table border="1" cellspacing="0" cellpadding="7" style="width:100%;margin-bottom:12pt;font-size:9.5pt;text-align:center">
+    <tr style="background:#F8FAFC">
+      <th style="width:25%">금일 핵심 선별</th>
+      <th style="width:25%">Track A · 직접수요</th>
+      <th style="width:25%">Track B · 경쟁기종</th>
+      <th style="width:25%">Track C · VIP·G2G</th>
+    </tr>
+    <tr style="font-size:13pt;font-weight:bold">
+      <td>${allToday.length}건</td>
+      <td style="color:#3A5A8C">${fA.length}건</td>
+      <td style="color:#8C3B48">${fB.length}건</td>
+      <td style="color:#2E6668">${fC.length}건</td>
+    </tr>
+  </table>
+
+  ${makeTrackTable('1. Track A · 우리 기종(FA-50·KF-21·KUH·LAH) 및 직접수요 동향', '#3A5A8C', fA)}
+  ${makeTrackTable('2. Track B · 해외 경쟁기종 체급 매칭 동향', '#8C3B48', fB)}
+  ${makeTrackTable('3. Track C · VIP · G2G 방산 및 정상외교 동향', '#2E6668', fC)}
+
+  ${mentionedIsos.length ? `
+    <h2 style="font-size:12pt;color:#1C2026;border-bottom:2pt solid #1C2026;padding-bottom:4pt;margin-top:18pt;margin-bottom:8pt">4. 금일 언급 타겟국 기단·기수출 및 적합도 요약</h2>
+    <table border="1" cellspacing="0" cellpadding="6" style="width:100%;font-size:9pt">
+      <thead>
+        <tr style="background:#F3F4F6">
+          <th style="width:14%">국가 / 단계</th>
+          <th style="width:12%">국방비·물량</th>
+          <th style="width:15%">KAI 기수출</th>
+          <th style="width:33%">보유 노후기종 (1:1 대체)</th>
+          <th style="width:26%">기종별 적합도 (경쟁장벽 반영)</th>
+        </tr>
+      </thead>
+      <tbody>${countryRows}</tbody>
+    </table>` : ''}
+
+  <div style="margin-top:16pt;font-size:8.5pt;color:#6B7280;border-top:1px solid #E5E7EB;padding-top:6pt">
+    ※ 본 보고서는 100% 공개 출처(글로벌 방산매체 RSS · World Bank 국방비 API · FlightGlobal/SIPRI 공개 기준 · KAI 공식 수출실적)를 바탕으로 자동 생성되었습니다.
+  </div>
+</body>
+</html>`;
+
+  const blob = new Blob(['\uFEFF' + htmlDoc], { type: 'application/msword;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `K-Aero_일일동향보고서_${currentDaily.date}${p === 'ALL' ? '' : '_' + p}.doc`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
 
 function bindExcelFilters() {
@@ -1238,6 +1402,17 @@ function resizeAllCharts() {
       document.querySelectorAll('#dailyChartModeGroup button').forEach(x => x.classList.toggle('active', x === b));
       renderDailyTab();
     });
+    document.getElementById('exportWordBtn').addEventListener('click', exportDailyWordReport);
+    document.getElementById('openScoreGuideBtn').addEventListener('click', () => {
+      document.getElementById('scoreGuideModal').style.display = 'flex';
+    });
+    document.getElementById('closeScoreGuideBtn').addEventListener('click', () => {
+      document.getElementById('scoreGuideModal').style.display = 'none';
+    });
+    document.getElementById('scoreGuideModal').addEventListener('click', e => {
+      if (e.target.id === 'scoreGuideModal') e.target.style.display = 'none';
+    });
+
     document.getElementById('copyDailyMdBtn').addEventListener('click', async () => {
       if (!currentDaily) return;
       const lines = [`# K-Aero 일일 브리핑 (${currentDaily.date})`, ''];

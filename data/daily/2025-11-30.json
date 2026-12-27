@@ -280,6 +280,60 @@
         "kai_implication": "아랍에미리트(UAE) KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
         "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
         "title_ko": "UAE, KF-21 전투기 성능 '엄지 척' 도입 가시화…물밑 협상 '속도'"
+      },
+      {
+        "id": "2025-11-19_QkFFLCBCb2Vp",
+        "title": "BAE, Boeing, Saab sign LoI to partner on RAF fast-jet trainer programme",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGhpZVV6YUZPYjVlenRQQlM1aC0xVGhiMk9rZFBXVGJHYmpDQW44THcteVdUbnNQazh0T0NVZDBxRF9HczZRRGg2SDZ5elN5RGlfb3Z0dS1QY1VVWUFUb2F3UllyeEVkam5udzQtUWtvSjNRekdJWkg2US1rVFJteXRHRVo?oc=5",
+        "source": "Airforce Technology",
+        "lang": "en",
+        "published_at": "2025-11-19T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "GBR",
+        "country_name_ko": "영국",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "경쟁사동향",
+        "polarity": "중립",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "거대 연합군 형성에 따른 경쟁 심화 대응, FA-50의 검증된 신뢰성 및 운용 효율성 강조",
+        "fleet_bridge": "",
+        "title_ko": "BAE·보잉·사브, 영국 훈련기 사업 협력 의향서 체결"
+      },
+      {
+        "id": "2025-11-18_QkFFIFN5c3Rl",
+        "title": "BAE Systems teams up with Boeing, Saab for UK's Hawk training jet replacement",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQa2ZNYVFEQThWNE1ZMUlIQTZub0tFZ3J0VnNGVmJKbzJWVGhUbGpCMjB5RHVqZDJZSW10SGVOTEZFa3lZX3VuTEdlbXpWLVdYV3ZibFVockVtNk0tZW4xTXZQSUtheEk3YWRBd0trMFlmLUUwc1NHSzdkVUFXMWlub3Ezb1hoWjZNOUR5b3RjajlCSVJJdGlDdTJRUWNzQjFXaVRJeFNXLUgxWlh3SThrZU9hM3BEVkFkY1E?oc=5",
+        "source": "Reuters",
+        "lang": "en",
+        "published_at": "2025-11-18T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "GBR",
+        "country_name_ko": "영국",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "노후기교체·현대화",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "경쟁사 간 전략적 제휴에 대응하는 FA-50만의 독보적 성능 및 조기 납기 강점 부각",
+        "fleet_bridge": "",
+        "title_ko": "BAE 시스템즈, 영국 호크 교체 위해 보잉·사브와 협력"
       }
     ],
     "B_competitors": [

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T07:05:44.470Z",
+  "updated_at": "2026-12-27T08:52:46.079Z",
   "latest_date": "2026-12-27",
   "total_days": 37,
   "months": [
@@ -55,7 +55,7 @@
       "month": "2026-12",
       "ai_mode": "historical-osint",
       "track_a": 20,
-      "track_b": 10,
+      "track_b": 11,
       "track_c": 8,
       "headline": "한국, 필리핀 공군 대상 KF-21 전투기 수출 추진 가속"
     },
@@ -90,7 +90,7 @@
       "date": "2026-08-31",
       "month": "2026-08",
       "ai_mode": "historical-osint",
-      "track_a": 24,
+      "track_a": 25,
       "track_b": 12,
       "track_c": 2,
       "headline": "공정위 문턱 넘은 한화-KAI···KF-21은 동맹, 위성은 경쟁"
@@ -100,7 +100,7 @@
       "month": "2026-07",
       "ai_mode": "historical-osint",
       "track_a": 8,
-      "track_b": 9,
+      "track_b": 10,
       "track_c": 3,
       "headline": "한국형 전투기 KF-21 보라매 체계 개발 완료"
     },
@@ -135,8 +135,8 @@
       "date": "2026-03-31",
       "month": "2026-03",
       "ai_mode": "historical-osint",
-      "track_a": 8,
-      "track_b": 5,
+      "track_a": 9,
+      "track_b": 6,
       "track_c": 8,
       "headline": "'분담금·기술유출' 잠재운 ‘신뢰의 힘’…KF-21 수출 관문 열까 [K-방산, 50년 런칭 파트너]"
     },
@@ -171,7 +171,7 @@
       "date": "2025-11-30",
       "month": "2025-11",
       "ai_mode": "historical-osint",
-      "track_a": 10,
+      "track_a": 12,
       "track_b": 9,
       "track_c": 8,
       "headline": "[영상] 한국·이집트, FA-50 100대 도입협상 체결 임박…70대 현지 생산 추진"
@@ -207,7 +207,7 @@
       "date": "2025-07-31",
       "month": "2025-07",
       "ai_mode": "historical-osint",
-      "track_a": 10,
+      "track_a": 11,
       "track_b": 10,
       "track_c": 5,
       "headline": "K-방산의 저력: 10대 명품무기⑩ 보라매(KF-21)"
@@ -280,7 +280,7 @@
       "month": "2024-11",
       "ai_mode": "historical-osint",
       "track_a": 9,
-      "track_b": 4,
+      "track_b": 5,
       "track_c": 6,
       "headline": "KF-21, 무사고 비행 ‘1000소티’ 달성…2026년 전력화 순항"
     },
@@ -333,7 +333,7 @@
       "date": "2024-05-31",
       "month": "2024-05",
       "ai_mode": "historical-osint",
-      "track_a": 9,
+      "track_a": 11,
       "track_b": 6,
       "track_c": 4,
       "headline": "[단독] KAI, 美 아셀런트와 KF-21 SHM 시스템 공급 계약 '품질 경쟁력 UP'"

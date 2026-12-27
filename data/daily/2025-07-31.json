@@ -282,6 +282,33 @@
         "kai_implication": "지상 장비 대규모 수출 성과를 발판 삼아 KF-21 등 항공 플랫폼 추가 수출 동력 확보",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "폴란드와 9조 원 규모 K2 전차 수출 계약 체결"
+      },
+      {
+        "id": "2025-07-31_R2xvYmFsIENv",
+        "title": "Global Contenders Emerge for UK’s Next Generation Jet Trainer",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNmlWSC1jN1g4Rks4Z3ozaTFodlVBWS1BY2FSN1BMd2VtTU1nb3JHZFFVOTQ1ajdJb292T0xHSEc0OFg4eXg0bEZVc1RxU0ozeFk0cUFvS0JLN05Ub2ZObFZNQmpncjFMYkpHY3JSdnRKMDJDOC1jaVdFYW1fUmNQUjJuWUxXeVU0VkFwNUVzMWZDSzhUS3B6SGFIWmRnQUZnV181Tmx6MGRLd1V6bzdr?oc=5",
+        "source": "Defense Security Monitor",
+        "lang": "en",
+        "published_at": "2025-07-31T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "GBR",
+        "country_name_ko": "영국",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "영국 호크 교체 수요 공략을 위한 FA-50 기반 맞춤형 솔루션 제안 및 수주 활동 집중",
+        "fleet_bridge": "",
+        "title_ko": "영국 차세대 고등훈련기 사업에 글로벌 후보군 부상"
       }
     ],
     "B_competitors": [

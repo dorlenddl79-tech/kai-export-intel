@@ -229,6 +229,31 @@
         "kai_implication": "필리핀 G2G·외교협력 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "한-필리핀 정상회담 계기…K-소비재 1600만 달러 수출계약"
+      },
+      {
+        "id": "2026-03-02_TGVvbmFyZG8g",
+        "title": "Leonardo wins £1B UK New Medium Helicopter contract",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlEzNTZiajhyc0NlQV8xM05GemlFMjYzT2xDZXZrbTBSeVdoS185UnpBS0J2X3pwUU50a3lUVG1GVXdHNkoxMFdqS0syOUt3bjkxdHE3YkRZVEVvbkc4cGpIcW1acGJKQ05ERzJyUHBDbXF4VHpETFdqMHFIU0h1bUFhTjBCOEU?oc=5",
+        "source": "Vertical Mag",
+        "lang": "en",
+        "published_at": "2026-03-02T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "GBR",
+        "country_name_ko": "영국",
+        "continent": "Europe",
+        "target_platforms": [],
+        "competitors": [],
+        "signal_type": "경쟁사동향",
+        "polarity": "중립",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "AW149 선정에 따른 시장 선점 허용, KUH의 가격 경쟁력 및 성능 차별화 전략 재정비",
+        "fleet_bridge": "",
+        "title_ko": "레오나르도, 10억 파운드 규모 영국 중형헬기 사업 수주"
       }
     ],
     "B_competitors": [
@@ -379,6 +404,36 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
         "title_ko": "“美 F-35 전투기, 이란 적외선 미사일에 뚫렸나”…피격 가능성 제기"
+      },
+      {
+        "id": "2026-03-02_VUsgYXdhcmRz",
+        "title": "UK awards Leonardo $1.3B AW149 New Medium Helicopter contract",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVjVsUnVFS21ma1dtTklhSFFrN0syb3drRGl1ckk3aWQyaUFNbWVoOUxfOXl2R2hiZENQX3ZsQlExckU3SWktRk9yTE8tOUxRUXo4d0xvZTloWkVlX2RGdU9MNDhXUUdhSGN0SlNiM2ZhU0hIUUxGNmxWRWJGb0NXLWRVWHI2WklVVW8yN1VwX1d1UDB5eE9fLUIwU1VKZw?oc=5",
+        "source": "Breaking Defense",
+        "lang": "en",
+        "published_at": "2026-03-02T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "GBR",
+        "country_name_ko": "영국",
+        "continent": "Europe",
+        "target_platforms": [
+          "KUH",
+          "LAH"
+        ],
+        "competitors": [
+          "AW139 / AW149"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "경쟁 기종 수주 결과 분석을 통한 KUH·LAH 해외 시장 진입 장벽 극복 방안 마련",
+        "fleet_bridge": "",
+        "title_ko": "영국, 레오나르도와 13억 달러 규모 AW149 계약 체결"
       }
     ],
     "C_vip_diplomacy": [
