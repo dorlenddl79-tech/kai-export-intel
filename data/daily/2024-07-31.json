@@ -9,31 +9,6 @@
   "tracks": {
     "A_kai_direct": [
       {
-        "id": "2024-07-26_7Jyg7JeU6rWw",
-        "title": "유엔군사령부 강화가 美 대선 대비책이다 [조선칼럼 김성한]",
-        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYnctQUd4Vk9YLVYxZDhTUTdhdTdubmMtR0ZpNW9zekxlTUE1eHItWHdXVHlGZklwUURYWnYtOTBCX2F5UGxsdXNOcUdub3hJd2dNQl9zc29MclhNelkySXptSE9Ic0ZWV0VqZ1E0X1ZUaDBVWmdRS0xReVREOWJZQm55Z3Z4eVFHeHNz?oc=5",
-        "source": "조선일보",
-        "lang": "ko",
-        "published_at": "2024-07-26T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "글로벌 항공기 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "",
-        "title_ko": "유엔군사령부 강화가 美 대선 대비책이다 [조선칼럼 김성한]"
-      },
-      {
         "id": "2024-07-25_6rWt7IKwIOyL",
         "title": "국산 신형 4.5세대 전투기 KF-21, 佛 라팔 위상 넘본다",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IWWphb1RNQzktZjE4UkdncUctR1hKMDB3WXVBQU1DUm1JTFJqeDNScjNZT2p2aGtVUzhkUWF4LWxEZHRfOXJ2MjRtWG1NOEU3T3hIcFd0RXlzM2RtSTNzRVlUTkprdzN1bHZUUg?oc=5",
@@ -89,33 +64,6 @@
         "kai_implication": "아프리카 신시장 현대화 예산 확보에 따른 FA-50 및 LAH 수출 기회 포착",
         "fleet_bridge": "F-5E 외 21대(45년) → FA-50",
         "title_ko": "케냐, 2억 3,600만 달러 규모 군 현대화 계획 발표"
-      },
-      {
-        "id": "2024-07-14_7Yq46587ZSEI",
-        "title": "트럼프 내각, 외교안보는 비트럼프, 사회경제는 친트럼프",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBjWlVjc2gwZnFBcmlNVzRoTThPZklVcksxR3NfMTkyNkExNWprR3FxX3hyWWVHemh2VUZPOG5tN0FMVWFsNzBlQy1UV2QtNjI4SkZhcFZvb0RkLVU3UkNwdmdlUXdKeHhNTU1SU0NB?oc=5",
-        "source": "한겨레",
-        "lang": "ko",
-        "published_at": "2024-07-14T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "USA",
-        "country_name_ko": "미국",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "미국 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
-        "title_ko": "트럼프 내각, 외교안보는 비트럼프, 사회경제는 친트럼프"
       },
       {
         "id": "2024-07-10_4oCYMTDrsojs",

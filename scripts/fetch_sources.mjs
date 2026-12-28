@@ -21,7 +21,7 @@ const FEEDS = [
     source: 'Google News EN (KAI)',
     lang: 'en',
     hint: 'kai_direct',
-    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("FA-50" OR "KF-21" OR "Surion" OR "Korea Aerospace Industries" OR "LAH helicopter") when:14d') + '&hl=en-US&gl=US&ceid=US:en'
+    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("FA-50" OR "KF-21" OR "Surion" OR "Korea Aerospace Industries" OR "LAH helicopter") -"Air Force 1" -Nike -sneaker when:14d') + '&hl=en-US&gl=US&ceid=US:en'
   },
   // 3. Google News EN RSS — Competitor Fighters & Trainers (F-35, Rafale, Gripen, M-346, Hurjet, KAAN, Tejas, JF-17)
   {
@@ -35,14 +35,14 @@ const FEEDS = [
     source: 'Google News EN (Procurement)',
     lang: 'en',
     hint: 'procurement',
-    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("fighter jet" OR "attack helicopter" OR "utility helicopter" OR "jet trainer") (replace OR replacement OR RFI OR RFP OR procurement OR tender) when:14d') + '&hl=en-US&gl=US&ceid=US:en'
+    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("fighter jet" OR "attack helicopter" OR "utility helicopter" OR "jet trainer") (replace OR replacement OR RFI OR RFP OR procurement OR tender) -"Air Force 1" -Nike -tour -crash -rescue when:14d') + '&hl=en-US&gl=US&ceid=US:en'
   },
   // 5. Google News EN RSS — Target Country VIP & Defense Minister Visits
   {
     source: 'Google News EN (Global VIP)',
     lang: 'en',
     hint: 'vip_global',
-    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("defense minister" OR "air force chief" OR "president") ("Saudi Arabia" OR "Poland" OR "Philippines" OR "Malaysia" OR "Peru" OR "Colombia" OR "Egypt" OR "UAE" OR "Iraq" OR "Morocco") (fighter OR helicopter OR defense OR aviation) when:14d') + '&hl=en-US&gl=US&ceid=US:en'
+    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("defense minister" OR "air force chief" OR "president") ("Saudi Arabia" OR "Poland" OR "Philippines" OR "Malaysia" OR "Peru" OR "Colombia" OR "Egypt" OR "UAE" OR "Iraq" OR "Morocco") (fighter OR helicopter OR defense OR aviation) -"Air Force 1" -Nike -soccer -crash when:14d') + '&hl=en-US&gl=US&ceid=US:en'
   },
   // 6. Google News KR RSS — KAI & K-Defense Export News
   {

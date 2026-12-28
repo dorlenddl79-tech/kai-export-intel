@@ -228,34 +228,6 @@
         "title_ko": "KAI \"인니와 협업으로 완성한 KF-21, 복수 국가서 구매 문의 쇄도\""
       },
       {
-        "id": "2026-06-16_7J2867O4LCDq",
-        "title": "일본, 구축함으로 동남아 안보망 짠다…호주·필리핀 이어 인도네시아까지",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9pdWNWcXdxcFdIS2VCcTJ1RUNIVkVObGVENlh2MkUwcWFhTnJYVGtxVDFIeGlkRWdMTXRoeTZ3aEJ2T3NRZURXU01JZ01DNVJhdjNMalh2RHRNZTdsLXBDZVA2dkxrNVBGTWZDMWV30gFzQVVfeXFMT21NUFk5VXVpOFgtR0xxYWxGWEZtb3NKcFNqRG1tQnFIQUJBeXY3RTY2T0dqcVdZOEZzYkxxNmJOdk9fX0VlcUVOYVJ5UFFkNk1uamFENHZybEJDOXJyZ0lnS1dpQVV0VndJaHAyODllM1lXNA?oc=5",
-        "source": "한국일보",
-        "lang": "ko",
-        "published_at": "2026-06-16T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "일본, 구축함으로 동남아 안보망 짠다…호주·필리핀 이어 인도네시아까지"
-      },
-      {
         "id": "2026-06-05_7JiI7IKwwrfn",
         "title": "예산·美 몽니 ‘이중 파고’…KF-21, 수출 골든타임 뺏기나",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYdGRhcUU3ZTM4encwdU1PdFFjY05TZ0dHWXdvdTMzOUg4WHVTdWFDdjl0dlVpSWYyYzR4U3gzWW1UR1JxYjQ3dHc0R2JGSGwzUjhXaFFwaHpNa21mS0NMMjdrOA?oc=5",
@@ -281,34 +253,6 @@
         "kai_implication": "글로벌 국방예산·도입계획 반영 — KF-21 중기 소요 선점 전략 필요",
         "fleet_bridge": "",
         "title_ko": "예산·美 몽니 ‘이중 파고’…KF-21, 수출 골든타임 뺏기나"
-      },
-      {
-        "id": "2026-06-03_Q2hpbGUgQWly",
-        "title": "Chile Air Force plane in huge fireball crash as search for pilots launched",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA1ekt3WXNSSFZTNE9LZjE4TW82TWxKTU5ZaXEwLWw5WW5yZ0ZHdmtUakx1RlJ1UC1HV1Z0RmY2WW5lWHIzV2p5alZYWXNKSTJlZVNtci1KT3lYT0p3UUo5SVZpaUZwVXBYOGxZSG5OMzNyYUFtYW9UTUtfN2vSAYIBQVVfeXFMTktTV2gwRno5WGZrV3N3UUdZSGZjb0FydllFYVpUc1BIQVo1SDQtZWtCYnVUdXFHRDdmQnMwRkNUY0xEampaOWlvSnpvSWl5Wlo3YkF0SFF3Zjc1cVF0MElSWHpNSnJzS2pnWU5ndkxqcWVzMnpmbWZxYU1lTUYwX1FtUQ?oc=5",
-        "source": "Daily Express",
-        "lang": "en",
-        "published_at": "2026-06-03T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "CHL",
-        "country_name_ko": "칠레",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "노후 기종 안전 문제 부각에 따른 신규 기체 교체 수요 모니터링 강화",
-        "fleet_bridge": "F-5E 외 28대(40년) → FA-50",
-        "title_ko": "칠레 공군기 추락 사고 발생 및 조종사 수색"
       }
     ],
     "B_competitors": [

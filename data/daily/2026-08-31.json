@@ -146,34 +146,6 @@
         "title_ko": "필리핀 차세대 전투기 도입, ‘생존 전략’이 핵심…KAI ‘FA-50·KF-21’ 연계 주목"
       },
       {
-        "id": "2026-08-28_UG9saWNlOiBT",
-        "title": "Police: Suspects targeted Coral Gables home after owners died in Kenya helicopter crash; more arrests expected",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMVRGVXRMMGdMZVl1MEdYcjdpTkdFSGZmNWwxMUY4SFdnbTBYWnVhRnlJdG8ycTFrdDAydkNEamNjQW5JalcwQ1hCMldlZWxPTzBoNWdvYWFEdUlHTWhtYnJ0eFVDVDBWcjdUaEtEVk5HSFlwVXFSYnA2QkYxajYyZTlmX2pyek05ZDV6Z0RvcFBpdjNxRmFTTF9fRHZXLWRQZDl5WVJjQXNmNkU?oc=5",
-        "source": "CBS News",
-        "lang": "en",
-        "published_at": "2026-08-28T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "KEN",
-        "country_name_ko": "케냐",
-        "continent": "Africa",
-        "target_platforms": [
-          "FA-50",
-          "LAH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "아프리카 지역 내 헬기 운용 안전성 부각 및 수리온의 최신 안전 설계 홍보",
-        "fleet_bridge": "F-5E 외 21대(45년) → FA-50",
-        "title_ko": "케냐 헬기 추락 사고 관련 용의자 추적 및 체포"
-      },
-      {
         "id": "2026-08-25_7J2464uIwrfr",
         "title": "인니·말레이, KAI KF-21 동시 도입 추진…동남아서 K-전투기 뜬다",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03MmFuTEliWmw0R2RRWTM4UWwtRk45dEk1TEo4VDZucjBuT3Z6b3Y3TzlMeHV3MGY4eTV2UlYyNTA5R2QxRnFINF9CaUZWWkRPTC1SM0pJUk1uM1UwOEdsRWVkN0FNVkN1azFmNmh3Qks?oc=5",
@@ -199,34 +171,6 @@
         "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "인니·말레이, KAI KF-21 동시 도입 추진…동남아서 K-전투기 뜬다"
-      },
-      {
-        "id": "2026-08-20_S2VueWE6IEhl",
-        "title": "Kenya: Helicopter crash kills 7, including Ecuador spy boss",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNR0EwVFRmZ2dFRnVKYk5aem1zd2UxNDVFeEhUSk80anZEeTYwVl9XLVU0MEhzN1JPems4ZnpfZmxGajZiWGRTelUwOHFpZzUzS0Y2Z0g4MTJFSnZGQl9qamRDTGhrSTJBVWZCM25qdloxdGRTMlBQaDc0MnNYeHc3RW5nQVI5dkIyanZwejlNeUtsczdt0gGUAUFVX3lxTE13ZGh1S3pzRDBWOWsyU1hTbHJCUTVnUUQycXFfbFF0SzlaOVlPQm9iMHFTZ21ZaXdWbWVvOFpWX181RFQ5VnhiM2RsUHlxQ3pLYTJJd0o0RlExM0I3U001UHhSVjNheXMxM0NLU09nQWZrT1pvdWtSTEJVYkVralBNeFR4WWQ1Z1NhOVBNQXFPMmFYQ0w?oc=5",
-        "source": "DW.com",
-        "lang": "en",
-        "published_at": "2026-08-20T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "ECU",
-        "country_name_ko": "에콰도르",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "중남미·아프리카 지역 내 헬기 현대화 사업 추진 동향 집중 모니터링",
-        "fleet_bridge": "Atlas Cheetah 외 16대(34년) → FA-50",
-        "title_ko": "케냐 헬기 추락, 에콰도르 정보기관장 포함 7명 사망"
       },
       {
         "id": "2026-08-17_66eQ66CI7J20",
@@ -486,36 +430,6 @@
         "title_ko": "콜롬비아 새 정부, 4.9조 사브 그리펜 전투기 17대 계약 재검토"
       },
       {
-        "id": "2026-08-24_SHVuZ2FyaWFu",
-        "title": "Hungarian Gripen crash: Swedish Saab offers support as investigation begins",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5IMHE1WmpVaVJMVFB2WlVOUnZ4YVZnbUtyOXU2bWZBTHZoT20wZlVvWUEwMWxOdlVIVGI1Q0xuMFBvOVc5LS1tYnJ3Z0pGYzlYSXNmdjZ1bmpwUEQ3SnFtUUp0U3M1aExjUGdOQ2l5QQ?oc=5",
-        "source": "Daily News Hungary",
-        "lang": "en",
-        "published_at": "2026-08-24T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "HUN",
-        "country_name_ko": "헝가리",
-        "continent": "Europe",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "Gripen"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "위협",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "경쟁 기종 신뢰도 하락 시점에 맞춘 FA-50의 운용 안정성 강조 마케팅",
-        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
-        "title_ko": "헝가리 그리펜 추락 사고 발생 및 제작사 지원 착수"
-      },
-      {
         "id": "2026-08-23_7Iqk7Juo6420",
         "title": "스웨덴 사브, 그리펜 엔진 얹은 스텔스 무인전투기 A3 첫 공개",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxObUVLclQ0WDI3ZFhfNjJuVkprSzZQcTdGSEVQeUtyRUI4VHRfYXhmc2FFOVZLOTFNMmRzRTVKUjZiYjdXTUtHWlVrZzR5NnBaY0tiN0JGZVo1S3Y1c0xJcGpqLU9aZGxqSFp5OS1RampGRkllUnpEcU1lNUs2cVgyaXYzOG43Z3RJ?oc=5",
@@ -664,37 +578,6 @@
         "title_ko": "인도, 50조원 라팔 도입 사업에 소스코드 요구…佛 기술 이전 거부 난항"
       }
     ],
-    "C_vip_diplomacy": [
-      {
-        "id": "2026-08-30_KHByb2ZpbGUp",
-        "title": "(profile) Ambassador to Saudi Arabia tapped as new defense minister nominee",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqU1c2a1M5dnNSTnhUM0E1UFp1d3hHV1R2aVRTWE5lVVYzOHFLMFNjekEzNmdCZksyVTZKbDhwN3pDYlhPdlpKU3o3ZTUyM2FMTk41M3NPOXVnZw?oc=5",
-        "source": "Yonhap News Agency",
-        "lang": "en",
-        "published_at": "2026-08-30T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "SAU",
-        "country_name_ko": "사우디아라비아",
-        "continent": "MENA",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "주시",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "사우디 인적 네트워크 활용을 통한 KF-21 및 FA-50 수출 동력 강화",
-        "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "주사우디 대사, 신임 국방부 장관 후보자 지명"
-      }
-    ]
+    "C_vip_diplomacy": []
   }
 }

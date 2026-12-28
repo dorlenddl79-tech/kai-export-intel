@@ -1,12 +1,11 @@
 {
-  "updated_at": "2026-12-28T15:45:40.948Z",
-  "total_events": 126,
+  "updated_at": "2026-12-28T19:56:07.268Z",
+  "total_events": 123,
   "months": [
     "2026-12",
     "2026-11",
     "2026-10",
     "2026-09",
-    "2026-08",
     "2026-07",
     "2026-06",
     "2026-05",
@@ -596,37 +595,6 @@
       "briefing_date": "2026-09-30"
     },
     {
-      "id": "2026-08-30_KHByb2ZpbGUp",
-      "title": "(profile) Ambassador to Saudi Arabia tapped as new defense minister nominee",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqU1c2a1M5dnNSTnhUM0E1UFp1d3hHV1R2aVRTWE5lVVYzOHFLMFNjekEzNmdCZksyVTZKbDhwN3pDYlhPdlpKU3o3ZTUyM2FMTk41M3NPOXVnZw?oc=5",
-      "source": "Yonhap News Agency",
-      "lang": "en",
-      "published_at": "2026-08-30T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": false,
-      "is_defense_agenda": true,
-      "country_iso3": "SAU",
-      "country_name_ko": "사우디아라비아",
-      "continent": "MENA",
-      "target_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "주시",
-      "impact_score": 3,
-      "summary_ko": "",
-      "kai_implication": "사우디 인적 네트워크 활용을 통한 KF-21 및 FA-50 수출 동력 강화",
-      "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-      "title_ko": "주사우디 대사, 신임 국방부 장관 후보자 지명",
-      "briefing_date": "2026-08-31"
-    },
-    {
       "id": "2026-07-30_7IKs7Jqw65SU",
       "title": "사우디 국방장관, 밴스 부통령과 회담…\"이란전 논의\"",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IZnVINFpHcHBYeGhNUG41MVpnUnMzMl9EeDZpUnpRMDRkdjRnUUxmNzkwMmRCektsZ0pldmxCbnp4ZlNtUjRBajJxWkIzc3hhZHBTTWp6cjBIMHJu?oc=5",
@@ -1118,36 +1086,6 @@
       "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
       "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
       "title_ko": "李대통령, 싱가포르·필리핀 3박 4일 순방 마지막 날…오늘 귀국",
-      "briefing_date": "2026-03-31"
-    },
-    {
-      "id": "2026-03-04_7Iqk7Y6Y7J24",
-      "title": "스페인총리, 미 이란공격 비판…\"수백만명 걸고 러시안룰렛\"",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBhMFZodTJ6V1NlQUlKVnZfZ3NwY3ZDMk92SFh1elR0YTEzOHhlSWJVLVR1NGN0aklXRDh2d3JQMmh1TVR2aWxUdUhTYm9QcVU1Y0cwSzREWmY5OVgwMHFpazhnQ08ybHc?oc=5",
-      "source": "연합뉴스TV",
-      "lang": "ko",
-      "published_at": "2026-03-04T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "ESP",
-      "country_name_ko": "스페인",
-      "continent": "Europe",
-      "target_platforms": [
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "SF-5M Freedom Fighter 외 19대(54년) → FA-50",
-      "title_ko": "스페인총리, 미 이란공격 비판…\"수백만명 걸고 러시안룰렛\"",
       "briefing_date": "2026-03-31"
     },
     {
@@ -2498,6 +2436,68 @@
       "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
       "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
       "title_ko": "폴란드 대통령 \"동유럽 미군 유지 확답받아\"",
+      "briefing_date": "2025-02-28"
+    },
+    {
+      "id": "2025-02-17_7Yq46587ZSEI",
+      "title": "트럼프 대통령이 푸틴과 회담을 진행하겠다는 장소로 사우디아라비아를 제안한 이유는?",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEMDhFMlBqT3NpdjNHSi1CSFlZNldLdjBveFNBTl9qakVBOC1TUkk1V0V1RjRJZkgxUUhZSkE1OEx6VEZtbkh3enRWeFk1NEpPUTQzMVRZRV82ZVZD0gFiQVVfeXFMTnJlaXk2cGhocWlBWWdaeFpnWno5eTc3UEhhdjRGRy1QSFNFa1VkdnM5bVRrc0w0SkZ6T3J5cWQ4MS15ZE9idkpEbGdmZDNPUE5UVmtmT09naUUxLTJWNWN1N0E?oc=5",
+      "source": "BBC",
+      "lang": "ko",
+      "published_at": "2025-02-17T08:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "비방산(경제·정상외교)",
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": false,
+      "country_iso3": "SAU",
+      "country_name_ko": "사우디아라비아",
+      "continent": "MENA",
+      "target_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 2,
+      "summary_ko": "",
+      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
+      "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
+      "title_ko": "트럼프 대통령이 푸틴과 회담을 진행하겠다는 장소로 사우디아라비아를 제안한 이유는?",
+      "briefing_date": "2025-02-28"
+    },
+    {
+      "id": "2025-02-15_6646rWtIOq1r",
+      "title": "미국 국방장관 부인, 폴란드에서 금빛 하이힐로 시선 집중",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96d2pwM2QzVXoxSkFhYjE2amQycENMS3VyNXF4ZU9PdGJjQmItTHhqdjNEbFE4MGltS1NEUFhEVnhockJySnJERFFiX3VYTXdkQTFreUpicEVLdw?oc=5",
+      "source": "쿠쿠쿠뉴스",
+      "lang": "ko",
+      "published_at": "2025-02-15T08:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "국방장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "POL",
+      "country_name_ko": "폴란드",
+      "continent": "Europe",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
+      "title_ko": "미국 국방장관 부인, 폴란드에서 금빛 하이힐로 시선 집중",
       "briefing_date": "2025-02-28"
     }
   ]

@@ -90,34 +90,6 @@
         "title_ko": "유로파이터, '저비용 대드론+초고속 컴퓨팅' 무장… KF-21 중동 수출 압박"
       },
       {
-        "id": "2026-05-19_7J2867O4wrft",
-        "title": "일본·필리핀, 군함 이전 계획 추진 - Indo-Pacific Defense FORUM",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQTG5LWHoxSjVDQm1EWnBqZjJ4V244aGI0YVdhREZQbFFZODR5YzRHLXRzNDk4SFV4Vk9fZWp6RW1GWk55S09zVWVWZFJvVFVVYm1uUEdaaklEeUNDQ2dSTG5qcFlwSDlrUDdpUV84eXgyTGtzcUpsaHdYVUZIUlhwelpPS1FkbkktUkREWTVZMmpPb3pfTDZRWUszT0NTMVRVd2cwTjQ4Qkx6U3BUWVhZMWpGS0ZKbHpmcDB2RkFuSEhva0pCazNaQl9HYTVaUlU5Tlg0cktGMTI2NEl4Yk9CZU85Ym0zVmszejBqclBlYTRRdnZFTnM0OUN3?oc=5",
-        "source": "Indo-Pacific Defense FORUM",
-        "lang": "ko",
-        "published_at": "2026-05-19T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "일본·필리핀, 군함 이전 계획 추진 - Indo-Pacific Defense FORUM"
-      },
-      {
         "id": "2026-05-15_QXJnZW50aW5h",
         "title": "Argentina Retires A-4AR Fightinghawk Attack Aircraft: What Kind of Aircraft Are They?",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40NzZJb3k3Z3dHM09JSlRWVjVTRUZxTW55UzIxWFZObjgwaWQtRlQwc3ZobjIyWVIzRVRCUmI0U0NEQTBTUVJneEthRnZBS2RwbGlYRC05VXZVVFlNaXJmT1dQOVlzRmVKdmxYa1R0cGZSaURNRng2Mg?oc=5",
@@ -173,34 +145,6 @@
         "kai_implication": "캐나다 KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
         "title_ko": "“F-35 대신 보라매?”…캐나다 전투기 재검토에 KF-21 대안론 [밀리터리+]"
-      },
-      {
-        "id": "2026-05-06_7IK07IOB66y0",
-        "title": "살상무기 수출 빗장 푼 일본, 필리핀서 군함 격침 훈련",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kNFhJdHUtdTNXcWJMR1UtNXo2dUVBWUNkMFhJOVB6WDJxN2ZCaG1tRnRJMVQ5MEdrcTU5RDlEV1l5eVYyWmNFUGFYM1BxRmJSWnpZNWxRUmprekHSAWBBVV95cUxOTGhLbEU1RWMyUHNIRS00QmNTNzhNUVlmenNtNDVLXzR3eGtzVUJzejh0b0h3WGt6b1pPd3FBTGVONUdfd3NhcG5fY3FnTDBkYURyZ25XWXVSbUZWQTVJUVo?oc=5",
-        "source": "연합뉴스",
-        "lang": "ko",
-        "published_at": "2026-05-06T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "살상무기 수출 빗장 푼 일본, 필리핀서 군함 격침 훈련"
       }
     ],
     "B_competitors": [

@@ -197,34 +197,6 @@
         "kai_implication": "미-에콰도르 안보 협력 강화 기조 속 FA-50의 미국 연계 마케팅 활용 검토",
         "fleet_bridge": "Atlas Cheetah 외 16대(34년) → FA-50",
         "title_ko": "미-에콰도르 제2차 국방 실무그룹 회의 개최"
-      },
-      {
-        "id": "2024-11-02_7Jm46rWQwrfq",
-        "title": "외교·국방 장관 캐나다 6.25 참전 기념비 헌화",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3eGhXZkJYV2hBNUxZYVBfY1lPM082THlaNzZGMnotTmRQaVhkODJSOVhjVHhEN0IyRTNCMkhHZUR5c2dyQnlETUgwTGVhcl90SEExQUlDODE3a2_SAWBBVV95cUxNcG5pMFF1Umt4RHBWSjE4Wk5aZUdvams0cWgtdXV4U2xtb3QzTlI0NmIwcXVrRVZWZnBQM3lwY1ZTSGpIclhsbE9ZMy0wT0lRbHJWaXMtNWdwNzdlaS1HRjU?oc=5",
-        "source": "연합뉴스",
-        "lang": "ko",
-        "published_at": "2024-11-02T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "캐나다 FA-50·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "외교·국방 장관 캐나다 6.25 참전 기념비 헌화"
       }
     ],
     "B_competitors": [

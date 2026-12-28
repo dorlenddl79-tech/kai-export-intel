@@ -149,6 +149,60 @@ export const COMBAT_NOISE_TERMS = [
   '공습', '사살', '피살', '폭격', '정밀 타격', '미사일 공격', '교전 사망', '사상자', '테러 공격'
 ];
 
+// Consumer, lifestyle, sports, tourism, real estate, civilian rescue/crash & encyclopedia noise (HARD BLOCK!)
+export const NON_DEFENSE_NOISE_TERMS = [
+  // Footwear / Consumer / Apparel ("Nike Air Force 1" trap!)
+  'nike', 'air force 1', 'air force one', 'af1', 'lv8', 'sneaker', 'sneakers', 'footwear',
+  'colorway', 'star patches', 'adidas', 'jordan brand', 'apparel', 'k-소비재', '소비재',
+  '나이키', '에어포스 1', '에어포스1', '운동화', '스니커즈', '지식재산 교육', '교육서비스',
+  // Tourism / Real estate / Entertainment
+  'helicopter tour', 'tour review', 'sightseeing', 'two oceans flight', 'game reserve',
+  'million villa', 'luxury home', 'real estate', 'hotel review', 'travel blog',
+  '헬기 투어', '투어 서비스', '관광', '대저택', '매물',
+  // Sports / Soccer ("Botswana Defence Force XI" trap!)
+  'defence force xi', 'agent & contracts', 'transfermarkt', 'football club', 'soccer club',
+  'premier league', 'world cup', 'asian cup', '축구팀', '선수 계약', '이적 현황', '요르단전', '관중석',
+  // Civilian rescue / Accidents / Crime / Parachute / Election airlifts
+  'oil tanker', 'seafarers', 'helicopter evacuates', 'rescued by helicopter', 'coral gables',
+  'suspects targeted', 'fireball crash', 'crash kills', 'helicopter crash', 'plane crash',
+  'airlifts inec', 'sensitive materials', 'wings of blue', 'parachute excellence',
+  '유조선 선원', '긴급 구조', '추락 사고', '대선 물자', '낙하산팀', '간첩 혐의', '징역형',
+  // Static encyclopedia / Reference pages / Unrelated domestic columns
+  'rank insignia', 'air force bases -', '계급 체계', '참전 기념비 헌화', '조선칼럼', '부차관보'
+];
+
+export const BLOCKED_NOISE_DOMAINS = [
+  'sneakernews.com', 'hypebeast.com', 'kicksonfire.com', 'solecollector.com', 'houseofheat.co',
+  'transfermarkt.', 'uponarriving.com', 'tripadvisor.', 'mansionglobal.com', 'robbreport.com',
+  'wikipedia.org', 'uniforminsignia.', 'flightradar24.com'
+];
+
+export function isHardNonDefenseNoise(article = {}) {
+  const txt = ` ${article.title || ''} ${article.title_ko || ''} ${article.snippet || ''} ${article.kai_implication || ''} `.toLowerCase();
+  const url = String(article.url || '').toLowerCase();
+  const src = String(article.source || '').toLowerCase();
+
+  // Never block if headline explicitly mentions KAI or KAI's 4 aircraft (except Nike Air Force 1 / consumer goods!)
+  const isSneakerOrSports = /(nike|air force 1|air force one|sneaker|defence force xi|transfermarkt|helicopter tour|million villa|oil tanker|나이키|에어포스\s*1|축구팀|헬기 투어|대저택|유조선 선원|k-소비재|지식재산 교육)/i.test(txt);
+  if (isSneakerOrSports) return true;
+
+  if (BLOCKED_NOISE_DOMAINS.some((d) => url.includes(d) || src.includes(d))) return true;
+  if (NON_DEFENSE_NOISE_TERMS.some((t) => txt.includes(t))) return true;
+
+  // Block static 2-4 word encyclopedia page titles like "Botswana Defence Force (BDF)" or "Air Force Bases - South Africa"
+  const rawTitle = String(article.title || '').trim();
+  if (/^(botswana defence force|chilean air force|air force bases)\b/i.test(rawTitle) && rawTitle.length < 48) return true;
+
+  // Block pure maritime warship-only / domestic politics noise when NO aircraft/aviation/KAI terms appear in headline
+  const headlineTxt = ` ${article.title || ''} ${article.title_ko || ''} `.toLowerCase();
+  const hasHeadlineAviation = /(\b(fa-50|t-50|kf-21|boramae|kuh|surion|lah|miron|fighter|aircraft|jet|helicopter|trainer|f-35|f-16|f-15|rafale|gripen|eurofighter|kaan|hurjet|m-346|j-10|kai)\b|전투기|항공기|헬기|훈련기|수리온|미르온|보라매)/i.test(headlineTxt);
+  if (!hasHeadlineAviation && /(군함 이전|군함 격침|구축함으로|러시안룰렛|한국만 ‘패싱’|한국만 '패싱'|트럼프 내각, 외교안보는|테러단체 지정한 이란|신임 국방부 장관 후보자 지명)/i.test(headlineTxt)) {
+    return true;
+  }
+
+  return false;
+}
+
 // Core military aviation / aerospace terms (required for Track A when KAI itself is not explicitly named)
 export const AVIATION_CORE_TERMS = [
   'fighter', 'aircraft', 'jet', 'helicopter', 'rotorcraft', 'trainer', 'air force', 'airpower',
@@ -241,6 +295,9 @@ export function detectCountries(text) {
 }
 
 export function classifyArticleHeuristic(article, baselineByIso) {
+  // 0. Hard Consumer / Lifestyle / Sports / Tourism / Civilian Crash & Rescue Exclusion Gate!
+  if (isHardNonDefenseNoise(article)) return null;
+
   // Strip trailing publisher suffix (e.g. " - RFI", " - Reuters") so outlet acronyms never trigger rules
   const cleanTitle = (article.title || '').replace(/\s+[-|]\s+[^-|]{2,32}$/, '').trim();
   const fullText = `${cleanTitle} ${article.snippet || ''}`;

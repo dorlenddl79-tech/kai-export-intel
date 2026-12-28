@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:45:40.948Z",
+  "updated_at": "2026-12-28T19:56:07.270Z",
   "continents": [
     {
       "continent": "MENA",
@@ -225,7 +225,7 @@
     },
     {
       "name": "Gripen",
-      "mentions": 35,
+      "mentions": 34,
       "countries": [
         "영국",
         "브라질",

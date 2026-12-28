@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:45:40.937Z",
+  "updated_at": "2026-12-28T19:56:07.254Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -123,7 +123,7 @@
         45.08,
         23.89
       ],
-      "vip_count": 14,
+      "vip_count": 13,
       "kr_vip": 12,
       "vip_roles": [
         "대통령·정상",
@@ -162,21 +162,6 @@
         "대통령·정상"
       ],
       "latest_title": "마두로 축출 한 달…트럼프, 콜롬비아 대통령과 첫 정상회담"
-    },
-    {
-      "iso3": "ESP",
-      "name": "스페인",
-      "continent": "Europe",
-      "coords": [
-        -3.75,
-        40.46
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "latest_title": "스페인총리, 미 이란공격 비판…\"수백만명 걸고 러시안룰렛\""
     },
     {
       "iso3": "EGY",
@@ -287,21 +272,6 @@
         "대통령·정상"
       ],
       "latest_title": "이 대통령, 멕시코와 정상회담서 한국산 전투기 수출 발판 마련"
-    },
-    {
-      "iso3": "QAT",
-      "name": "카타르",
-      "continent": "MENA",
-      "coords": [
-        51.18,
-        25.35
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "vip_roles": [
-        "국방장관"
-      ],
-      "latest_title": "요르단전 관중석에서 포착된 `국방부 장관`…카타르에는 왜?"
     },
     {
       "iso3": "HRV",
@@ -591,34 +561,6 @@
       "latest_title": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결"
     },
     {
-      "iso3": "KWT",
-      "name": "쿠웨이트",
-      "continent": "MENA",
-      "coords": [
-        47.48,
-        29.31
-      ],
-      "comp_count": 3,
-      "competitors": [
-        "Eurofighter"
-      ],
-      "latest_title": "레오나르도, 쿠웨이트 유로파이터 프로그램 관리 지속"
-    },
-    {
-      "iso3": "CHL",
-      "name": "칠레",
-      "continent": "Latin America",
-      "coords": [
-        -71.54,
-        -35.68
-      ],
-      "comp_count": 1,
-      "competitors": [
-        "H145M / H225M"
-      ],
-      "latest_title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
-    },
-    {
       "iso3": "GRC",
       "name": "그리스",
       "continent": "Europe",
@@ -647,18 +589,18 @@
       "latest_title": "핀란드, 첫 F-35 전투기 인도 및 역사적 도착 기념"
     },
     {
-      "iso3": "ZAF",
-      "name": "남아프리카공화국",
-      "continent": "Africa",
+      "iso3": "KWT",
+      "name": "쿠웨이트",
+      "continent": "MENA",
       "coords": [
-        22.94,
-        -30.56
+        47.48,
+        29.31
       ],
-      "comp_count": 1,
+      "comp_count": 3,
       "competitors": [
-        "Gripen"
+        "Eurofighter"
       ],
-      "latest_title": "사브 그리펜, 남미 최대 군사훈련서 실전 능력 과시"
+      "latest_title": "레오나르도, 쿠웨이트 유로파이터 프로그램 관리 지속"
     },
     {
       "iso3": "BRA",
@@ -675,6 +617,20 @@
       "latest_title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문"
     },
     {
+      "iso3": "CHL",
+      "name": "칠레",
+      "continent": "Latin America",
+      "coords": [
+        -71.54,
+        -35.68
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "H145M / H225M"
+      ],
+      "latest_title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
+    },
+    {
       "iso3": "JOR",
       "name": "요르단",
       "continent": "MENA",
@@ -687,6 +643,20 @@
         "F-35A"
       ],
       "latest_title": "이란 \"요르단 미군기지 공격해 F-35 전투기 3대 파괴\""
+    },
+    {
+      "iso3": "ZAF",
+      "name": "남아프리카공화국",
+      "continent": "Africa",
+      "coords": [
+        22.94,
+        -30.56
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "Gripen"
+      ],
+      "latest_title": "사브 그리펜, 남미 최대 군사훈련서 실전 능력 과시"
     },
     {
       "iso3": "HRV",
@@ -724,12 +694,12 @@
         19.5,
         47.16
       ],
-      "comp_count": 5,
+      "comp_count": 4,
       "competitors": [
         "Gripen",
         "H145M / H225M"
       ],
-      "latest_title": "헝가리 그리펜 추락 사고 발생 및 제작사 지원 착수"
+      "latest_title": "헝가리, 그리펜 C 전투기 최종 인도 완료"
     },
     {
       "iso3": "IND",
