@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:12:16.641Z",
+  "updated_at": "2026-12-28T14:34:41.400Z",
   "latest_date": "2026-12-28",
   "total_days": 38,
   "months": [
@@ -45,10 +45,10 @@
       "date": "2026-12-28",
       "month": "2026-12",
       "ai_mode": "gemini:gemini-3-flash-preview",
-      "track_a": 5,
-      "track_b": 5,
-      "track_c": 5,
-      "headline": "한-페루 FTA 현대화, FA-50 수출 가속화"
+      "track_a": 2,
+      "track_b": 3,
+      "track_c": 0,
+      "headline": "2026년 KF-21·Su-75·Arrow-3 개발 현황 전망"
     },
     {
       "date": "2026-12-27",

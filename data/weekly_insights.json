@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:12:16.666Z",
+  "updated_at": "2026-12-28T14:34:41.448Z",
   "continents": [
     {
       "continent": "MENA",
@@ -128,7 +128,7 @@
   "competitor_board": [
     {
       "name": "F-35A",
-      "mentions": 144,
+      "mentions": 145,
       "countries": [
         "미국",
         "사우디아라비아",
@@ -149,13 +149,19 @@
       ],
       "items": [
         {
-          "title": "싱가포르 F-35B 출고, 하이급 시장 선점",
+          "title": "미국, 쿠바 정밀 타격 개시... 트럼프 군사 공격 단행",
+          "url": "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/",
+          "country": "글로벌",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속",
           "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
           "country": "미국",
           "date": "2026-12-22"
         },
         {
-          "title": "사우디, 美 F-35 도입 협상 최종 관문 통과",
+          "title": "사우디, F-35 도입 협상 최종 관문 통과 임박",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pa1pIVmxXNUFQNlktdHpILWlYcHd0NG1sdThqS00zcXZhTDNrWU1oMkNQUUoyODZhbzd4Z3RyWFY5OTRJaW1TR3JKOUlvNWZRMU45Ukk3amZYbXlfSk9LWGlsNUZGV21lcGh5d3p4NlFoamU1LVduaQ?oc=5",
           "country": "사우디아라비아",
           "date": "2026-12-15"
@@ -165,12 +171,6 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVU4R1RtVDFCcW5xaHBlOTlTVTVKc0dqVGVVb19yWkR6M0dhWXowdV9uTVplRC1PMzZOb3loNnBzRFlHcV9GamNlVUdMNndRUGMzTm0xQ0J5NHlmVU8tOVZfTkdBQXRQa2xMYTFMdERkMlBoY1I5ekpmX2lJV1ZaOXNGT2tHdDVTWV8wT1duWEZodzhWekVjWUJvWEh5WnRiNWc?oc=5",
           "country": "사우디아라비아",
           "date": "2026-12-15"
-        },
-        {
-          "title": "사우디, 243억 달러 규모 F-35A 48대 도입 협상 진행",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDVnSl9MX0pKbG5VSEo5d05ZZ1pTNWQ0eU82ZTZ4VmNuQ0dlOWVEbkJGNFNvdll5cXEyNzdIc2NjYjZBZm1La3NmS3FaR1hRRDdVRkpkTk9NYlNtWG1iamJtcU1WTnl2RTlQMTJXTHQ1ZUZiN2lNNWwxcUxQMF9KSUFsanp6QzJLRXFpSlNfalM0S2FabG5EYzJxQi0xTWlwcTlrQm1HN1h1dm5oZnI2TmxGeTBFQW5rT1MxQzV5dFJOUQ?oc=5",
-          "country": "사우디아라비아",
-          "date": "2026-12-18"
         }
       ]
     },
@@ -225,8 +225,9 @@
     },
     {
       "name": "Gripen",
-      "mentions": 43,
+      "mentions": 44,
       "countries": [
+        "영국",
         "브라질",
         "체코",
         "페루",
@@ -246,13 +247,19 @@
       ],
       "items": [
         {
-          "title": "브라질, 그리펜E 16대 추가 주문 확정",
+          "title": "우크라이나 그리펜 도입 임박... 영국 자금 지원",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUTVtcktXQ2RRX2xncGR6ZTU2X1pQOUQ2RWRVYzA2UXc4UUdpbzE0S0RUS0Y2UHNRb0pQeUktcEYtbWtWTXEydHRfcEMybGh1NzkxUmRBWUM0LVNKWFdfOFBidzlqNXpxVkotMWttRldISDZhSW1BSkZlR0NlenE1b01XRlBpLWladGczR2xxMFpINmx2b0VsLXJ3Y2JOZjR4V2d5QVlaWWFJYmFuWGpsN3U0dDhnb3ZOUWdtNTE5V1JBaDVMVGg0?oc=5",
+          "country": "영국",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문",
           "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
           "country": "브라질",
           "date": "2026-12-21"
         },
         {
-          "title": "체코, 그리펜용 IRIS-T 미사일 도입",
+          "title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
           "country": "체코",
           "date": "2026-12-15"
@@ -262,12 +269,6 @@
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGFtcUtfaURWS3BFdXlJTFV6bzVoM2dkeFB1UDN6aVlkUE9iX29tUGpLTVNPeEJ1dzJ1YTFTM3haQXFJZjlHcjJhcEhScGRBVHI1MUtCMEgxcThsLW0zcWwtSzRiS3p5eTdqVEVXQWdNMGJVODFVczkzdEZJZGEtdTRHd2NvTVNKOUxMSE9DOVVwTGRyLXlzdUM5dmlFUGloR3BFajhsNEU1SGctc3g3RDcyOHcxUVJkZzRjd0I0YnA1NEIxNUxR0gHHAUFVX3lxTE5wYW1xS19pRFZLcEV1eUlMVXpvNWgzZ2R4UHVQM3ppWWRQT2Jfb21QaktNU094QnV3MnVhMVMzeFpBcUlmOUdyMmFwSFJwZEFUcjUxS0IwSDFxOGwtbTNxbC1LNGJLenl5N2pURVdBZ00wYlU4MVVzOTN0RklkYS11NEd3Y29NU0o5TExIT0M5VXBMZHIteXN1Qzl2aUVQaWhHcEVqOGw0RTVIZy1zeDdENzI4dzFRUmRnNGN3QjRicDU0QjE1TFE?oc=5",
           "country": "페루",
           "date": "2026-12-09"
-        },
-        {
-          "title": "브라질, 스웨덴 그리펜 전투기 16대 구매…총 52대 주문",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdWdFcUtvVE9nZlZHVDRfVmxrYWRwelBHcklhRXFPdi1wMDhHTW1FZnJZTWhJTlRfUzNGeUdxUlczbVRqUjhNVXpORlBwYTBEdjk5dTJ3MldjNnfSAWBBVV95cUxNVWtZSzlxVmlkRkhrSGFjbXF5NUpFTU1ubE1PN1pIelFBcnktNHVTbTBvM3pFY01QYzN2SjZOaExDVzdfYkl1emJDMTlyMTNWZ2lBendGSmRfUTBnVEpVV0Y?oc=5",
-          "country": "브라질",
-          "date": "2026-12-18"
         }
       ]
     },
@@ -311,7 +312,7 @@
     },
     {
       "name": "KAAN",
-      "mentions": 8,
+      "mentions": 9,
       "countries": [
         "튀르키예",
         "사우디아라비아",
@@ -323,6 +324,12 @@
         "FA-50"
       ],
       "items": [
+        {
+          "title": "에르도안, 튀르키예 국산 전투기 KAAN 비행 성공 치하",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5",
+          "country": "튀르키예",
+          "date": "2026-12-26"
+        },
         {
           "title": "튀르키예 방산 기고자 \"칸 전투기 과장 홍보 대신 주권형 파트너십 내세워야\"",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2VfV1lkREFnUlN6dTJLYUF5VXg0clBtY3lsbUV2MHEza05CV0VtS2VBeldUMUJuNDJ5SlRFV2k1LW41OTU4eWhTeFE2cnlDSGpmalJtc1VicDVXQXQ1RDZMbkdkSDQycTVYd1I4ckdmdFMyN3lVQ21kejJDLUZoOUF4LUN5Z3hI?oc=5",
@@ -340,18 +347,12 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYThlbTFmLVlFZGJHajUtV0JBNnF2cmpqNUtqQ1o5ZEhhR0V2amZHUm5sU2pkQXMyUE93Q1cwbXFIT2Q4MWphV1hBRXpyRzNCZGNYWlQ3bW5yZklVMl9CaV9VYmtkay1hbFZRTnBwNkhnalk0UFBLR3IzTGprck9ZSW1IdWlTVm43?oc=5",
           "country": "스페인",
           "date": "2026-05-09"
-        },
-        {
-          "title": "KF-21 함께 만들던 인니, 왜 칸 전투기에도 조건을 달았나",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zc0hHMEl5NjViclMxOUh4c3Q3X2lKdjhrQ0g4Nk5hYnlOQ201Z19FN3lKNV9Kb2xuZ2N6RGtxNlNaWjZ1OTUyS1BYTk4takdBb2wwRTMwbHdvNWh5QlFjNDdEemN2UjZ1aUpyQl9leFU?oc=5",
-          "country": "인도네시아",
-          "date": "2026-01-25"
         }
       ]
     },
     {
       "name": "M-346",
-      "mentions": 5,
+      "mentions": 4,
       "countries": [
         "영국",
         "인도네시아",
@@ -362,12 +363,6 @@
         "KF-21"
       ],
       "items": [
-        {
-          "title": "레오나르도, 英 훈련기 사업 M-346 제안",
-          "url": "https://www.defensenews.com/global/europe/2026/12/17/leonardo-teams-with-babcock-to-propose-m-346-jet-trainer-for-britain/",
-          "country": "영국",
-          "date": "2026-12-17"
-        },
         {
           "title": "레오나르도·밥콕, 영국 훈련기 사업에 M-346 제안",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORVBYTkJIWWlVTUZSRm0yQ1ZrU1ZuaFAxV1YzRHk4T0YwdUtUTm9rQUJEckNqbnkzQXpZWm11aHY0SEtCcVRXaGt1TlJpYWhfX0xoOUV1SV91c2wtZG4wRFNxa25KNzg2aHJJLUpJeUdWTEhRZEFvSFlCWVdraEtWdW1Ia3djdVBmYk1udkttb280MFZSdzMwZ25aNDBXVEJXa2VFNkl6WC02MGRDZmVXREZmZ1ZNaTJ5emJ3RTNVNA?oc=5",
@@ -385,6 +380,12 @@
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPanRBOXRuaGI2TXB2aDVDM2xSV0ZHdEdJdVpTOHdqb0NhWllGZ3hpTUZyZDg1eVY4TTJseGFxdjFIR05RS1p4QmQycWxOWmtLcWNqRUt3UWt3QkFMWGZ2TFJSaWFlSU9UX08wYnBkeC1QQ3owUU5nd01lY0NEY0lXc05JcE5fNEdtUng3S3pmdEpORENSdEFEaVFzNHZSSmRXVDRVTUlFcGUzbkp0dkNWRjJhY1Z4X3pGaVlQcjU0VTBlcjdXTXdPNg?oc=5",
           "country": "나이지리아",
           "date": "2025-12-16"
+        },
+        {
+          "title": "나이지리아, 연내 레오나르도 M-346 초도 물량 인수",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0hVNFdwYVRMenR3eXNmTWhmSVdoNHFGUlFXbDQ4V0lzMm9kOHpyV21lWkYzenVKbFlEWXNtNlpZcW90TVZWLWJBX2dZZmIxTk9JU0NnUXhDaURvWDZRTFhBOUdjb0c3a1hsT2VIRW5jdW5MbS1KMHl1Vncyb1RhR0tZWEthVVprSkpIdWh4VDAxV1RLbmlKSmFJYkgzLVV1ejlBRl9ZX0tRclFhWGtuVmhjLW1SY3REWUVVTmpmUQ?oc=5",
+          "country": "나이지리아",
+          "date": "2024-04-19"
         }
       ]
     },

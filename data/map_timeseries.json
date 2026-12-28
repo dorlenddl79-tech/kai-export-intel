@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:12:16.660Z",
+  "updated_at": "2026-12-28T14:34:41.432Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -66,7 +66,7 @@
         "대통령·정상",
         "국방장관"
       ],
-      "latest_title": "대통령 페루 순방 귀국, 정상외교 성과 가시화"
+      "latest_title": "尹 대통령, 페루 순방 마치고 귀국… 방산 외교 성과 기대"
     },
     {
       "iso3": "PHL",
@@ -123,15 +123,14 @@
         45.08,
         23.89
       ],
-      "vip_count": 22,
-      "kr_vip": 19,
+      "vip_count": 21,
+      "kr_vip": 18,
       "vip_roles": [
         "대통령·정상",
         "국방장관",
-        "외교장관",
         "방사청장"
       ],
-      "latest_title": "사우디 국방장관 방중, 中-사우디 국방 협력"
+      "latest_title": "사우디 국방장관 방중, 중국과 안보 및 항행 협력 논의"
     },
     {
       "iso3": "USA",
@@ -252,13 +251,13 @@
         53.85,
         23.42
       ],
-      "vip_count": 13,
-      "kr_vip": 13,
+      "vip_count": 12,
+      "kr_vip": 12,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
       ],
-      "latest_title": "이스라엘-UAE 관계 심화, 중동 정세 변화"
+      "latest_title": "이스라엘-UAE 정상 통화, 양국 관계 심화 논의"
     },
     {
       "iso3": "NZL",
@@ -428,7 +427,7 @@
         "Gripen",
         "Rafale"
       ],
-      "latest_title": "싱가포르 F-35B 출고, 하이급 시장 선점"
+      "latest_title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속"
     },
     {
       "iso3": "COL",
@@ -484,10 +483,11 @@
       ],
       "comp_count": 4,
       "competitors": [
+        "Gripen",
         "M-346",
         "AW139 / AW149"
       ],
-      "latest_title": "레오나르도, 英 훈련기 사업 M-346 제안"
+      "latest_title": "우크라이나 그리펜 도입 임박... 영국 자금 지원"
     },
     {
       "iso3": "CAN",
@@ -671,7 +671,7 @@
       "competitors": [
         "Gripen"
       ],
-      "latest_title": "브라질, 그리펜E 16대 추가 주문 확정"
+      "latest_title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문"
     },
     {
       "iso3": "JOR",
@@ -713,7 +713,7 @@
       "competitors": [
         "Gripen"
       ],
-      "latest_title": "체코, 그리펜용 IRIS-T 미사일 도입"
+      "latest_title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매"
     },
     {
       "iso3": "HUN",
@@ -754,13 +754,13 @@
         35.24,
         38.96
       ],
-      "comp_count": 16,
+      "comp_count": 17,
       "competitors": [
-        "F-35A",
         "KAAN",
+        "F-35A",
         "Eurofighter"
       ],
-      "latest_title": "튀르키예, 美 F-35 도입 속도 … 러 방공망 7년만에 처분 임박"
+      "latest_title": "에르도안, 튀르키예 국산 전투기 KAAN 비행 성공 치하"
     }
   ]
 }

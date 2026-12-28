@@ -118,6 +118,73 @@ ${JSON.stringify(compactInput)}`;
   return { mode: 'rule-engine-fallback', reason: 'All Gemini models unavailable or invalid key', items };
 }
 
+function normalizeTitleText(t) {
+  return String(t || '')
+    .replace(/\s+[-|·]\s+[^-|·]{2,30}$/, '')
+    .replace(/[^a-z0-9가-힣]/gi, '')
+    .toLowerCase();
+}
+
+function bigramDice(a, b) {
+  if (!a || !b || a.length < 4 || b.length < 4) return 0;
+  if (a === b) return 1;
+  const setA = new Set();
+  for (let i = 0; i < a.length - 1; i++) setA.add(a.slice(i, i + 2));
+  let hit = 0;
+  for (let i = 0; i < b.length - 1; i++) {
+    if (setA.has(b.slice(i, i + 2))) hit++;
+  }
+  return (2 * hit) / (a.length - 1 + b.length - 1);
+}
+
+// Layer 1: Load past 30 days of published briefings (excluding target dateStr) for hard cross-day dedupe!
+function loadPreviouslyPublished(dailyDir, currentDateStr) {
+  const seenUrls = new Set();
+  const seenTitles = [];
+  const recentStories = []; // { iso, plat, comp, pubMs, track }
+
+  const cutoffMs = Date.parse(`${currentDateStr}T00:00:00Z`) - 30 * 86400000;
+  const recentStoryCutoffMs = Date.parse(`${currentDateStr}T00:00:00Z`) - 4 * 86400000;
+
+  if (!fs.existsSync(dailyDir)) return { seenUrls, seenTitles, recentStories };
+  const files = fs.readdirSync(dailyDir).filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f));
+
+  for (const f of files) {
+    const fDate = f.slice(0, 10);
+    if (fDate === currentDateStr) continue;
+    const fMs = Date.parse(`${fDate}T00:00:00Z`);
+    if (!Number.isFinite(fMs) || fMs < cutoffMs || fMs > Date.parse(`${currentDateStr}T23:59:59Z`)) continue;
+
+    try {
+      const d = JSON.parse(fs.readFileSync(path.join(dailyDir, f), 'utf8'));
+      const merged = [
+        ...(d.tracks?.A_kai_direct || []),
+        ...(d.tracks?.B_competitors || []),
+        ...(d.tracks?.C_vip_diplomacy || [])
+      ];
+      for (const it of merged) {
+        if (it.url) seenUrls.add(it.url.split('?')[0].toLowerCase());
+        const nRaw = normalizeTitleText(it.title);
+        const nKo = normalizeTitleText(it.title_ko);
+        if (nRaw.length >= 6) seenTitles.push({ norm: nRaw, iso: it.country_iso3 || 'GLB' });
+        if (nKo.length >= 6 && nKo !== nRaw) seenTitles.push({ norm: nKo, iso: it.country_iso3 || 'GLB' });
+
+        if (fMs >= recentStoryCutoffMs) {
+          const pubMs = Date.parse(it.published_at || `${fDate}T00:00:00Z`) || fMs;
+          recentStories.push({
+            iso: it.country_iso3 || 'GLB',
+            plat: it.target_platforms?.[0] || '',
+            comp: it.competitors?.[0] || '',
+            track: it.track,
+            pubMs
+          });
+        }
+      }
+    } catch { /* skip malformed file */ }
+  }
+  return { seenUrls, seenTitles, recentStories };
+}
+
 export async function analyzeDailyIntel({ dateStr = getKstDateString(), force = false } = {}) {
   fs.mkdirSync(DAILY_DIR, { recursive: true });
   const outPath = path.join(DAILY_DIR, `${dateStr}.json`);
@@ -135,39 +202,111 @@ export async function analyzeDailyIntel({ dateStr = getKstDateString(), force = 
   }
   const raw = JSON.parse(fs.readFileSync(RAW_CACHE_PATH, 'utf8'));
 
+  // Layer 1 & Layer 2 Gates: Cross-Day 30d Dedupe + Strict 72h Freshness Cutoff (No Stale Reruns!)
+  const prev = loadPreviouslyPublished(DAILY_DIR, dateStr);
+  const refEndMs = Date.parse(`${dateStr}T14:59:59Z`); // 23:59:59 KST of dateStr
+  const MAX_AGE_HOURS = 84; // ~3.5 days max slack for international timezone differences
+
+  let blockedByPrev = 0;
+  let blockedByStale = 0;
   const classified = [];
+
   for (const art of raw.articles) {
+    const cleanUrl = (art.url || '').split('?')[0].toLowerCase();
+    if (cleanUrl && prev.seenUrls.has(cleanUrl)) {
+      blockedByPrev++;
+      continue;
+    }
+
+    const pubMs = Date.parse(art.published_at || '') || refEndMs;
+    const ageHours = Math.max(0, (refEndMs - pubMs) / 3600000);
+    if (ageHours > MAX_AGE_HOURS) {
+      blockedByStale++;
+      continue;
+    }
+
     const c = classifyArticleHeuristic(art, baselineByIso);
-    if (c) classified.push(c);
+    if (!c) continue;
+
+    const normT = normalizeTitleText(c.title);
+    const iso = c.country_iso3 || 'GLB';
+
+    // Check cross-day title similarity against past 30 days
+    const dupPrevTitle = prev.seenTitles.some((pt) => {
+      const thresh = pt.iso === iso ? 0.42 : 0.62;
+      return bigramDice(normT, pt.norm) >= thresh;
+    });
+    if (dupPrevTitle) {
+      blockedByPrev++;
+      continue;
+    }
+
+    // Check cross-day same-story event (same country + same platform/competitor within 48h of already-published story)
+    const plat0 = c.target_platforms?.[0] || '';
+    const comp0 = c.competitors?.[0] || '';
+    const dupPrevStory = iso !== 'GLB' && prev.recentStories.some((rs) => {
+      if (rs.iso !== iso || rs.track !== c.track) return false;
+      if (Math.abs(pubMs - rs.pubMs) > 48 * 3600000) return false;
+      if (c.track === 'B' && comp0 && rs.comp === comp0) return true;
+      if (c.track === 'A' && plat0 && rs.plat === plat0) return true;
+      if (c.track === 'C' && c.has_korean_vip) return true;
+      return false;
+    });
+    if (dupPrevStory) {
+      blockedByPrev++;
+      continue;
+    }
+
+    c._ageHours = ageHours;
+    c._pubMs = pubMs;
+    classified.push(c);
   }
 
-  // Prioritize by impact_score + country match + recency + per-country diversity cap (max 2 per country per track)
-  const rankItem = (x) =>
-    x.impact_score * 10 +
-    (x.country_iso3 ? 6 : 0) +
-    (x.target_platforms.length > 0 ? 4 : 0) +
-    (x.has_korean_vip ? 5 : 0);
+  console.log(`[Gate] Scanned=${raw.articles.length} | Blocked(prev-30d)=${blockedByPrev} | Blocked(stale>72h)=${blockedByStale} | FreshCandidates=${classified.length}`);
 
-  function selectDiverse(list, limit = 8, maxPerCountry = 2) {
+  // Prioritize by Freshness + Impact + Country/Platform Relevance
+  const rankItem = (x) => {
+    const freshnessBonus = x._ageHours <= 24 ? 22 : x._ageHours <= 48 ? 12 : 4;
+    return freshnessBonus +
+      x.impact_score * 10 +
+      (x.country_iso3 ? 6 : 0) +
+      (x.target_platforms.length > 0 ? 4 : 0) +
+      (x.has_korean_vip ? 5 : 0);
+  };
+
+  // Layer 3: Same-Day Same-Story Consolidation Gate (max 1 per same country+platform/competitor story)
+  function selectDiverse(list, limit = 5, maxPerCountry = 2) {
     const sorted = [...list].sort((a, b) => rankItem(b) - rankItem(a));
     const chosen = [];
     const perIso = {};
     for (const item of sorted) {
-      const key = item.country_iso3 || 'GLOBAL';
+      const key = item.country_iso3 || 'GLB';
       if ((perIso[key] || 0) >= maxPerCountry) continue;
-      // Avoid near-duplicate Korean headlines for the same country
-      const norm = (item.title || '').replace(/\s+[-|]\s+[^-|]+$/, '').replace(/[^a-z0-9가-힣]/gi, '');
+
+      const norm = normalizeTitleText(item.title);
+      const plat0 = item.target_platforms?.[0] || '';
+      const comp0 = item.competitors?.[0] || '';
+
       const dup = chosen.some((c) => {
-        if ((c.country_iso3 || 'GLOBAL') !== key) return false;
-        const cn = (c.title || '').replace(/\s+[-|]\s+[^-|]+$/, '').replace(/[^a-z0-9가-힣]/gi, '');
-        let overlap = 0;
-        for (let i = 0; i < Math.min(norm.length - 1, 20); i++) {
-          if (cn.includes(norm.slice(i, i + 2))) overlap++;
+        const cKey = c.country_iso3 || 'GLB';
+        const cNorm = normalizeTitleText(c.title);
+        if (bigramDice(norm, cNorm) >= (cKey === key ? 0.40 : 0.60)) return true;
+        // Same competitor aircraft (e.g. KAAN, F-35A, Gripen) in Track B -> max 1 representative story per day regardless of outlet country!
+        if (item.track === 'B' && comp0 && c.competitors?.[0] === comp0) return true;
+        // Same country + same platform within 48h = same news event from another outlet!
+        if (key !== 'GLB' && cKey === key && Math.abs((item._pubMs || 0) - (c._pubMs || 0)) <= 48 * 3600000) {
+          if (item.track === 'A' && plat0 && c.target_platforms?.[0] === plat0) return true;
+          if (item.track === 'C') return true;
         }
-        return overlap >= 7;
+        return false;
       });
       if (dup) continue;
-      chosen.push(item);
+
+      // Strip internal temporary fields before saving
+      const cleanItem = { ...item };
+      delete cleanItem._ageHours;
+      delete cleanItem._pubMs;
+      chosen.push(cleanItem);
       perIso[key] = (perIso[key] || 0) + 1;
       if (chosen.length >= limit) break;
     }
@@ -179,7 +318,9 @@ export async function analyzeDailyIntel({ dateStr = getKstDateString(), force = 
   const trackC = selectDiverse(classified.filter((x) => x.track === 'C'), 5, 2);
 
   const combined = [...trackA, ...trackB, ...trackC];
-  const enriched = await enrichWithGemini(combined, baselineByIso);
+  const enriched = combined.length
+    ? await enrichWithGemini(combined, baselineByIso)
+    : { mode: 'no-new-items', reason: 'no fresh non-duplicate items', items: [] };
 
   const finalA = enriched.items.filter((x) => x.track === 'A');
   const finalB = enriched.items.filter((x) => x.track === 'B');
@@ -192,13 +333,15 @@ export async function analyzeDailyIntel({ dateStr = getKstDateString(), force = 
     ai_note: enriched.reason,
     stats: {
       raw_scanned: raw.total_deduped,
+      blocked_duplicate: blockedByPrev,
+      blocked_stale: blockedByStale,
       classified_total: classified.length,
       track_a: finalA.length,
       track_b: finalB.length,
       track_c: finalC.length,
       top_countries: [...new Set(enriched.items.map((x) => x.country_iso3).filter(Boolean))].slice(0, 10)
     },
-    executive_summary: `오늘 글로벌·국내 공개 방산·외교 소스 ${raw.total_deduped}건을 스캔해 우리기종·직접수요 ${finalA.length}건, 경쟁기종·시장변동 ${finalB.length}건, VIP·G2G 외교 ${finalC.length}건 등 총 ${enriched.items.length}건의 핵심 시그널을 추출했습니다.`,
+    executive_summary: `오늘 공개 방산·외교 원문 ${raw.total_deduped}건을 스캔해 중복·과거 기사(${blockedByPrev + blockedByStale}건)를 제외하고 신규 자사기종·수출 ${finalA.length}건, 경쟁사 ${finalB.length}건, VIP·G2G 외교 ${finalC.length}건(총 ${enriched.items.length}건)을 선별했습니다.`,
     tracks: {
       A_kai_direct: finalA,
       B_competitors: finalB,
