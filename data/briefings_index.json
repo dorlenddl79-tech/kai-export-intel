@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T21:41:47.045Z",
-  "latest_date": "2026-12-28",
-  "total_days": 38,
+  "updated_at": "2026-12-28T21:46:32.424Z",
+  "latest_date": "2026-12-29",
+  "total_days": 39,
   "months": [
     "2026-12",
     "2026-11",
@@ -79,6 +79,16 @@
     "2024-01": 5
   },
   "dates": [
+    {
+      "date": "2026-12-29",
+      "month": "2026-12",
+      "is_historical_archive": false,
+      "ai_mode": "gemini:gemini-3-flash-preview",
+      "track_a": 0,
+      "track_b": 0,
+      "track_c": 0,
+      "headline": "오늘 공개 방산·외교 원문 161건을 스캔해 중복·과거·비관련 기사(159건)를 제외하고 신규 자사기종·수출 0건, 경쟁사 0건, VIP·G2G 외교 0건(총 0건)을 선별했습니다."
+    },
     {
       "date": "2026-12-28",
       "month": "2026-12",

@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-28T21:46:32.417Z",
+  "ai_mode": "gemini:gemini-3-flash-preview",
+  "ai_note": "ok",
+  "stats": {
+    "raw_scanned": 161,
+    "blocked_duplicate": 18,
+    "blocked_stale": 132,
+    "blocked_noise": 9,
+    "classified_total": 2,
+    "track_a": 0,
+    "track_b": 0,
+    "track_c": 0,
+    "top_countries": []
+  },
+  "executive_summary": "오늘 공개 방산·외교 원문 161건을 스캔해 중복·과거·비관련 기사(159건)를 제외하고 신규 자사기종·수출 0건, 경쟁사 0건, VIP·G2G 외교 0건(총 0건)을 선별했습니다.",
+  "tracks": {
+    "A_kai_direct": [],
+    "B_competitors": [],
+    "C_vip_diplomacy": []
+  }
+}
