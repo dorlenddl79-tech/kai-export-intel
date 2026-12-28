@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:36:34.868Z",
+  "updated_at": "2026-12-28T20:40:21.749Z",
   "countries": [
     {
       "iso3": "POL",
@@ -3789,26 +3789,26 @@
       "avg_fleet_age": 25,
       "oldest_fleet_age": 34,
       "platform_scores": {
-        "FA-50": 47,
+        "FA-50": 46,
         "KF-21": 61,
         "KUH": 58,
         "LAH": 55
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 47,
+          "net": 46,
           "age": 11,
           "vol": 4,
           "budget": 14,
           "stage": 10,
-          "momentum": 14,
+          "momentum": 13,
           "comp_penalty": -6,
           "rivals": [
             "L-15",
             "M-346"
           ],
           "comp_news": 0,
-          "direct_news": 5,
+          "direct_news": 4,
           "vip_news": 7,
           "avg_age": 25,
           "count": 0
@@ -3825,7 +3825,7 @@
             "Rafale F4"
           ],
           "comp_news": 1,
-          "direct_news": 11,
+          "direct_news": 10,
           "vip_news": 7,
           "avg_age": 23,
           "count": 136
@@ -3874,8 +3874,8 @@
       },
       "opportunity_score": 61,
       "signal_counts": {
-        "total": 21,
-        "direct": 13,
+        "total": 20,
+        "direct": 12,
         "competitor": 1,
         "vip": 7,
         "kr_vip": 7
@@ -6687,209 +6687,6 @@
       ]
     },
     {
-      "iso3": "KEN",
-      "name_ko": "케냐",
-      "name_en": "Kenya",
-      "continent": "Africa",
-      "coords": [
-        37.91,
-        -0.02
-      ],
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50",
-        "LAH",
-        "KUH"
-      ],
-      "competitors": [
-        "M-346",
-        "F-5 (중고)",
-        "MD530F",
-        "H145M"
-      ],
-      "budget_usd_b": 1.47,
-      "budget_gdp_pct": 1.1,
-      "budget_5y_cagr": 5.7,
-      "expected_window": "2026-2030",
-      "procurement_stage": "잠재",
-      "fleets": [
-        {
-          "model": "F-5E/F Tiger II",
-          "category": "경전투기",
-          "count": 21,
-          "delivery_year": 1981,
-          "replacement_kai": [
-            "FA-50"
-          ],
-          "expected_window": "2026-2030",
-          "note": "45년 초노후 전투기 교체"
-        },
-        {
-          "model": "MD500 경무장헬기",
-          "category": "무장헬기",
-          "count": 26,
-          "delivery_year": 1983,
-          "replacement_kai": [
-            "LAH"
-          ],
-          "expected_window": "2026-2031",
-          "note": "대규모 구형 경무장헬기 교체"
-        },
-        {
-          "model": "SA330 Puma / UH-1H",
-          "category": "기동헬기",
-          "count": 20,
-          "delivery_year": 1984,
-          "replacement_kai": [
-            "KUH"
-          ],
-          "expected_window": "2026-2031",
-          "note": "중형 기동헬기 교체"
-        }
-      ],
-      "g2g_note": "동아프리카 핵심 친서방국, 한-아프리카 정상회의 협력 파트너",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 1.12
-        },
-        {
-          "year": 2021,
-          "usd_b": 1.19
-        },
-        {
-          "year": 2022,
-          "usd_b": 1.16
-        },
-        {
-          "year": 2023,
-          "usd_b": 1.05
-        },
-        {
-          "year": 2024,
-          "usd_b": 1.26
-        },
-        {
-          "year": 2025,
-          "usd_b": 1.47
-        }
-      ],
-      "kai_exports": [],
-      "kai_export_total": 0,
-      "stage_tier": 2,
-      "stage_label": "잠재 시장",
-      "total_legacy_count": 67,
-      "avg_fleet_age": 43.3,
-      "oldest_fleet_age": 45,
-      "platform_scores": {
-        "FA-50": 49,
-        "KF-21": null,
-        "KUH": 45,
-        "LAH": 46
-      },
-      "platform_score_breakdown": {
-        "FA-50": {
-          "net": 49,
-          "age": 25,
-          "vol": 11,
-          "budget": 5,
-          "stage": 6,
-          "momentum": 5,
-          "comp_penalty": -3,
-          "rivals": [
-            "M-346"
-          ],
-          "comp_news": 0,
-          "direct_news": 2,
-          "vip_news": 0,
-          "avg_age": 45,
-          "count": 21
-        },
-        "KF-21": null,
-        "KUH": {
-          "net": 45,
-          "age": 23,
-          "vol": 11,
-          "budget": 5,
-          "stage": 6,
-          "momentum": 0,
-          "comp_penalty": 0,
-          "rivals": [
-            "M-346",
-            "F-5 (중고)"
-          ],
-          "comp_news": 0,
-          "direct_news": 0,
-          "vip_news": 0,
-          "avg_age": 42,
-          "count": 20
-        },
-        "LAH": {
-          "net": 46,
-          "age": 24,
-          "vol": 12,
-          "budget": 5,
-          "stage": 6,
-          "momentum": 5,
-          "comp_penalty": -6,
-          "rivals": [
-            "MD530F",
-            "H145M"
-          ],
-          "comp_news": 0,
-          "direct_news": 2,
-          "vip_news": 0,
-          "avg_age": 43,
-          "count": 26
-        }
-      },
-      "platform_fleet_counts": {
-        "FA-50": 21,
-        "KF-21": 0,
-        "KUH": 20,
-        "LAH": 26
-      },
-      "opportunity_score": 49,
-      "signal_counts": {
-        "total": 2,
-        "direct": 2,
-        "competitor": 0,
-        "vip": 0,
-        "kr_vip": 0
-      },
-      "recent_signals": [
-        {
-          "id": "2026-12-20_S2VueWEgQWly",
-          "track": "A",
-          "title_ko": "케냐 공군, 미래 전력 강화를 위한 AI 기술 도입 추진",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNnlxMXpYREZHSU1UQU44SnBxdWxYY3haWG5mVEI0TVA2eWNvbFV5bmM5MXZFTHNScGpZZ0M3THREb2NUNzBfNG9TUnlpRlVERXVLalp3VE5rbUtxNnpyWmRtU2w5UUg5MDJaV1dkaWJvZXY1V2pQZGU1bl9jNXlKV2hVemNwOW5LVE1rMW1nQUNMUXFnMGtv?oc=5",
-          "published_at": "2026-12-20T11:21:09.000Z",
-          "briefing_date": "2026-12-26",
-          "target_platforms": [
-            "FA-50",
-            "LAH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2024-07-15_S2VueWEgQW5u",
-          "track": "A",
-          "title_ko": "케냐, 2억 3,600만 달러 규모 군 현대화 계획 발표",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb2NTMFd3LThybXZOSWw4T1JnNE1EX3hINnpsUU1iZzRfbURNbkdCWkRWWDB5NmJpT1p0d0ZqSFFMT1RwOTMwNjlnXzVZaFJSS3ZDOEg0cjRuUjgwS2NwVDRjZDdUclQ5UmlTZzFPMk1VQm9Vc1FpNjFBcWkxRTJKcE9FZkp5MjZXdlJEanNyVGtJaWVlOXV2Y3hYTQ?oc=5",
-          "published_at": "2024-07-15T07:00:00.000Z",
-          "briefing_date": "2024-07-31",
-          "target_platforms": [
-            "FA-50",
-            "LAH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        }
-      ]
-    },
-    {
       "iso3": "CHL",
       "name_ko": "칠레",
       "name_en": "Chile",
@@ -7089,6 +6886,195 @@
           "competitors": [
             "H145M / H225M"
           ],
+          "vip_roles": []
+        }
+      ]
+    },
+    {
+      "iso3": "KEN",
+      "name_ko": "케냐",
+      "name_en": "Kenya",
+      "continent": "Africa",
+      "coords": [
+        37.91,
+        -0.02
+      ],
+      "kai_status": "유력잠재국",
+      "target_platforms": [
+        "FA-50",
+        "LAH",
+        "KUH"
+      ],
+      "competitors": [
+        "M-346",
+        "F-5 (중고)",
+        "MD530F",
+        "H145M"
+      ],
+      "budget_usd_b": 1.47,
+      "budget_gdp_pct": 1.1,
+      "budget_5y_cagr": 5.7,
+      "expected_window": "2026-2030",
+      "procurement_stage": "잠재",
+      "fleets": [
+        {
+          "model": "F-5E/F Tiger II",
+          "category": "경전투기",
+          "count": 21,
+          "delivery_year": 1981,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2030",
+          "note": "45년 초노후 전투기 교체"
+        },
+        {
+          "model": "MD500 경무장헬기",
+          "category": "무장헬기",
+          "count": 26,
+          "delivery_year": 1983,
+          "replacement_kai": [
+            "LAH"
+          ],
+          "expected_window": "2026-2031",
+          "note": "대규모 구형 경무장헬기 교체"
+        },
+        {
+          "model": "SA330 Puma / UH-1H",
+          "category": "기동헬기",
+          "count": 20,
+          "delivery_year": 1984,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2026-2031",
+          "note": "중형 기동헬기 교체"
+        }
+      ],
+      "g2g_note": "동아프리카 핵심 친서방국, 한-아프리카 정상회의 협력 파트너",
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 1.12
+        },
+        {
+          "year": 2021,
+          "usd_b": 1.19
+        },
+        {
+          "year": 2022,
+          "usd_b": 1.16
+        },
+        {
+          "year": 2023,
+          "usd_b": 1.05
+        },
+        {
+          "year": 2024,
+          "usd_b": 1.26
+        },
+        {
+          "year": 2025,
+          "usd_b": 1.47
+        }
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0,
+      "stage_tier": 2,
+      "stage_label": "잠재 시장",
+      "total_legacy_count": 67,
+      "avg_fleet_age": 43.3,
+      "oldest_fleet_age": 45,
+      "platform_scores": {
+        "FA-50": 47,
+        "KF-21": null,
+        "KUH": 45,
+        "LAH": 44
+      },
+      "platform_score_breakdown": {
+        "FA-50": {
+          "net": 47,
+          "age": 25,
+          "vol": 11,
+          "budget": 5,
+          "stage": 6,
+          "momentum": 3,
+          "comp_penalty": -3,
+          "rivals": [
+            "M-346"
+          ],
+          "comp_news": 0,
+          "direct_news": 1,
+          "vip_news": 0,
+          "avg_age": 45,
+          "count": 21
+        },
+        "KF-21": null,
+        "KUH": {
+          "net": 45,
+          "age": 23,
+          "vol": 11,
+          "budget": 5,
+          "stage": 6,
+          "momentum": 0,
+          "comp_penalty": 0,
+          "rivals": [
+            "M-346",
+            "F-5 (중고)"
+          ],
+          "comp_news": 0,
+          "direct_news": 0,
+          "vip_news": 0,
+          "avg_age": 42,
+          "count": 20
+        },
+        "LAH": {
+          "net": 44,
+          "age": 24,
+          "vol": 12,
+          "budget": 5,
+          "stage": 6,
+          "momentum": 3,
+          "comp_penalty": -6,
+          "rivals": [
+            "MD530F",
+            "H145M"
+          ],
+          "comp_news": 0,
+          "direct_news": 1,
+          "vip_news": 0,
+          "avg_age": 43,
+          "count": 26
+        }
+      },
+      "platform_fleet_counts": {
+        "FA-50": 21,
+        "KF-21": 0,
+        "KUH": 20,
+        "LAH": 26
+      },
+      "opportunity_score": 47,
+      "signal_counts": {
+        "total": 1,
+        "direct": 1,
+        "competitor": 0,
+        "vip": 0,
+        "kr_vip": 0
+      },
+      "recent_signals": [
+        {
+          "id": "2024-07-15_S2VueWEgQW5u",
+          "track": "A",
+          "title_ko": "케냐, 2억 3,600만 달러 규모 군 현대화 계획 발표",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNb2NTMFd3LThybXZOSWw4T1JnNE1EX3hINnpsUU1iZzRfbURNbkdCWkRWWDB5NmJpT1p0d0ZqSFFMT1RwOTMwNjlnXzVZaFJSS3ZDOEg0cjRuUjgwS2NwVDRjZDdUclQ5UmlTZzFPMk1VQm9Vc1FpNjFBcWkxRTJKcE9FZkp5MjZXdlJEanNyVGtJaWVlOXV2Y3hYTQ?oc=5",
+          "published_at": "2024-07-15T07:00:00.000Z",
+          "briefing_date": "2024-07-31",
+          "target_platforms": [
+            "FA-50",
+            "LAH"
+          ],
+          "competitors": [],
           "vip_roles": []
         }
       ]

@@ -172,10 +172,11 @@ export const NON_DEFENSE_NOISE_TERMS = [
   'rank insignia', 'air force bases -', '계급 체계', '참전 기념비 헌화', '조선칼럼', '부차관보',
   '무단 촬영', '여객기 비상 호위', '기념 에어쇼', '마슈자 데이', 'mashujaa day', 'bomb threat',
   '이란 방공망', '제1열도선', '과거사 앙금', '상호방위조약 적용', '어떻게 세 번째로',
-  // Domestic base noise complaints, clickbait [포착] clips, and non-KAI bizjet/heavy-airlift operations
+  // Domestic base noise complaints, clickbait [포착] clips, non-KAI bizjet/heavy-airlift, and abstract PR/ambassador fluff
   '지역 반발', '청주에 f-35', '[포착]', '아찔한 이착륙', '고속도로에', '프랑켄 제트',
   'learjet', 'bizjet', 'textron bizjet', '리어젯', '텍스트론', 'c-17 수송', 'c-17 airlift',
-  'c-47 dakota', 'c-47 수송기', 'c390 도입', 'c-390'
+  'c-47 dakota', 'c-47 수송기', 'c390 도입', 'c-390',
+  'embraces artificial intelligence', '미래 전력 강화를 위한 ai', '류제승 대사'
 ];
 
 export const BLOCKED_NOISE_DOMAINS = [
@@ -387,18 +388,19 @@ export function classifyArticleHeuristic(article, baselineByIso) {
   }
 
   // Aviation & Export Relevance Gate for Track A and Track B:
-  // - Track A without direct KAI/DAPA mention must combine aviation/aircraft subject with procurement/program/modernization context
+  // - Track A MUST have direct KAI/DAPA mention OR concrete aircraft/legacy-fleet signal (NEVER paste country baseline FA-50 onto generic PR/seminar news!)
   // - Track B must mention competitor in the headline OR pair snippet competitor mention with explicit procurement/program context
   if (track === 'A' && directPlatforms.length === 0 && !hasKaiOrg) {
     if (!hasAviationCore || !hasProcurementContext) return null;
+    if (inferredPlatforms.size === 0) return null;
   }
   if (track === 'B') {
     if (titleCompetitors.length === 0 && !hasProcurementContext) return null;
     if (isCombatNoise && !hasProcurementContext) return null;
   }
 
-  // If country has baseline target_platforms and none inferred yet, link baseline platforms
-  if (inferredPlatforms.size === 0 && baseline?.target_platforms) {
+  // Country baseline platform fallback is ONLY allowed for Track C (VIP/G2G context), NEVER forced onto Track A!
+  if (track === 'C' && inferredPlatforms.size === 0 && baseline?.target_platforms) {
     baseline.target_platforms.slice(0, 2).forEach((p) => inferredPlatforms.add(p));
   }
 
