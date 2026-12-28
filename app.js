@@ -62,7 +62,7 @@ const COMP_CLASS_MAP = {
   'Rafale': 'KF-21', 'Eurofighter': 'KF-21', 'F-16V': 'KF-21', 'F-15EX': 'KF-21', 'KAAN': 'KF-21', 'J-10CE': 'KF-21', 'J-35 / Su-75': 'KF-21',
   'M-346': 'FA-50', 'Hurjet': 'FA-50', 'Tejas': 'FA-50', 'T-7A': 'FA-50', 'JF-17': 'FA-50', 'L-39NG': 'FA-50', 'M-345': 'FA-50',
   'S-70i': 'KUH', 'UH-60': 'KUH', 'UH-60 / S-70i': 'KUH', 'UH-60 / Firehawk': 'KUH', 'Firehawk': 'KUH', 'Black Hawk': 'KUH',
-  'AW149': 'KUH', 'AW139': 'KUH', 'AW139 / AW149': 'KUH', 'H225M': 'KUH', 'H225': 'KUH', 'H175': 'KUH', 'H145M / H225M': 'KUH', 'NH90': 'KUH', 'Ka-32': 'KUH',
+  'AW149': 'KUH', 'AW139': 'KUH', 'AW139 / AW149': 'KUH', 'H225M': 'KUH', 'H225': 'KUH', 'H175': 'KUH', 'H145M / H225M': 'KUH', 'NH90': 'KUH', 'Ka-32': 'KUH', 'Mi-17': 'KUH',
   'T129': 'LAH', 'T129 / AH-1Z': 'LAH', 'AH-1Z': 'LAH', 'AH-64E': 'LAH', 'H145M': 'LAH', 'AW249': 'LAH'
 };
 

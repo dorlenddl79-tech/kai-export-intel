@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:01:29.555Z",
+  "updated_at": "2026-12-28T20:36:34.868Z",
   "countries": [
     {
       "iso3": "POL",
@@ -2313,37 +2313,37 @@
       "avg_fleet_age": 37.5,
       "oldest_fleet_age": 40,
       "platform_scores": {
-        "FA-50": 79,
-        "KF-21": 72,
+        "FA-50": 78,
+        "KF-21": 71,
         "KUH": 64,
         "LAH": 65
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 79,
+          "net": 78,
           "age": 19,
           "vol": 14,
           "budget": 20,
           "stage": 14,
-          "momentum": 12,
+          "momentum": 11,
           "comp_penalty": 0,
           "rivals": [
             "F-35A",
             "Rafale"
           ],
           "comp_news": 0,
-          "direct_news": 3,
+          "direct_news": 2,
           "vip_news": 14,
           "avg_age": 36,
           "count": 40
         },
         "KF-21": {
-          "net": 72,
+          "net": 71,
           "age": 22,
           "vol": 18,
           "budget": 20,
           "stage": 14,
-          "momentum": 14,
+          "momentum": 13,
           "comp_penalty": -16,
           "rivals": [
             "F-35A",
@@ -2351,8 +2351,8 @@
             "Eurofighter",
             "KAAN"
           ],
-          "comp_news": 9,
-          "direct_news": 5,
+          "comp_news": 10,
+          "direct_news": 4,
           "vip_news": 14,
           "avg_age": 40,
           "count": 140
@@ -2399,11 +2399,11 @@
         "KUH": 28,
         "LAH": 16
       },
-      "opportunity_score": 79,
+      "opportunity_score": 78,
       "signal_counts": {
         "total": 28,
-        "direct": 5,
-        "competitor": 9,
+        "direct": 4,
+        "competitor": 10,
         "vip": 14,
         "kr_vip": 13
       },
@@ -2427,16 +2427,17 @@
         },
         {
           "id": "2026-12-24_VHVya2l5ZSBh",
-          "track": "A",
+          "track": "B",
           "title_ko": "사우디-튀르키예, 전투기 및 무인기 공동 생산 협력 논의",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT2tnWDBpOFdXdEZYUnpIbjdUSFoyXzZuUEhFM240WG55azhIdVlaRGpmOUVKS2s4VGJsUWlpZWZZMmVCT0tRQmZ5QnZTOUttSl9NTUhaRjVCaF92eEpPMUt0bWhfbzlITU05dk9DV2hjX2tiQmJGNl9GM0Z4ZDg4WUcyVkQtS1pJcTRGa3lBaWNOUWp2eHZUTWhTelNjTzZjVkM0QVpLa2E3UUh2RXk0?oc=5",
           "published_at": "2026-12-24T09:30:33.000Z",
           "briefing_date": "2026-12-26",
           "target_platforms": [
-            "KF-21",
-            "FA-50"
+            "KF-21"
           ],
-          "competitors": [],
+          "competitors": [
+            "KAAN"
+          ],
           "vip_roles": []
         },
         {
@@ -2568,45 +2569,45 @@
       "avg_fleet_age": 39.8,
       "oldest_fleet_age": 43,
       "platform_scores": {
-        "FA-50": 57,
-        "KF-21": 48,
+        "FA-50": 54,
+        "KF-21": 44,
         "KUH": 67,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 57,
+          "net": 54,
           "age": 24,
           "vol": 9,
           "budget": 13,
           "stage": 14,
-          "momentum": 7,
-          "comp_penalty": -10,
+          "momentum": 5,
+          "comp_penalty": -11,
           "rivals": [
             "Gripen E",
             "M-346"
           ],
-          "comp_news": 3,
-          "direct_news": 2,
+          "comp_news": 4,
+          "direct_news": 1,
           "vip_news": 1,
           "avg_age": 43,
           "count": 10
         },
         "KF-21": {
-          "net": 48,
+          "net": 44,
           "age": 19,
           "vol": 11,
           "budget": 13,
           "stage": 14,
-          "momentum": 5,
-          "comp_penalty": -14,
+          "momentum": 2,
+          "comp_penalty": -15,
           "rivals": [
             "Gripen E",
             "F-16V",
             "Rafale"
           ],
-          "comp_news": 3,
-          "direct_news": 1,
+          "comp_news": 4,
+          "direct_news": 0,
           "vip_news": 1,
           "avg_age": 37,
           "count": 18
@@ -2640,8 +2641,8 @@
       "opportunity_score": 67,
       "signal_counts": {
         "total": 6,
-        "direct": 2,
-        "competitor": 3,
+        "direct": 1,
+        "competitor": 4,
         "vip": 1,
         "kr_vip": 1
       },
@@ -2664,16 +2665,18 @@
         },
         {
           "id": "2026-10-02_Q29sb21iaWEg",
-          "track": "A",
+          "track": "B",
           "title_ko": "콜롬비아, 사브(Saab) 전투기 도입 대금 지급 시작",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzdnM0hDelBFSkVnTDFUY0s4RWMzdVFldkVBS2lxMF9jSXNXZkFDNzBzcjl5OUhZSUV6UFlrTHlCQlMwcU5saER0ZzZIWjNCclNDTWtjbVJnMms0aU5RZFIwQ01QbldiOExCZVJPWkJwYUU3ejBjbkVFZU8xXzVMbDVBeFYzLVpyQTF2N1M4ZVNsZ0ExaFViOWJwS21SQU9wWVUzS2NhX2JKVWo2NnZpMy1Zbw?oc=5",
           "published_at": "2026-10-02T07:00:00.000Z",
           "briefing_date": "2026-10-31",
           "target_platforms": [
-            "FA-50",
-            "KF-21"
+            "KF-21",
+            "FA-50"
           ],
-          "competitors": [],
+          "competitors": [
+            "Gripen"
+          ],
           "vip_roles": []
         },
         {
@@ -5093,8 +5096,8 @@
           "published_at": "2026-11-05T08:00:00.000Z",
           "briefing_date": "2026-11-30",
           "target_platforms": [
-            "FA-50",
-            "LAH"
+            "LAH",
+            "FA-50"
           ],
           "competitors": [],
           "vip_roles": []
@@ -5907,253 +5910,6 @@
       "recent_signals": []
     },
     {
-      "iso3": "KWT",
-      "name_ko": "쿠웨이트",
-      "name_en": "Kuwait",
-      "continent": "MENA",
-      "coords": [
-        47.48,
-        29.31
-      ],
-      "kai_status": "중장기잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KUH",
-        "LAH"
-      ],
-      "competitors": [
-        "M-346",
-        "H225M",
-        "Eurofighter"
-      ],
-      "budget_usd_b": 8.09,
-      "budget_gdp_pct": 4.7,
-      "budget_5y_cagr": 3.1,
-      "expected_window": "2027-2031",
-      "procurement_stage": "잠재",
-      "fleets": [
-        {
-          "model": "Hawk Mk.64 훈련기",
-          "category": "훈련기",
-          "count": 10,
-          "delivery_year": 1986,
-          "replacement_kai": [
-            "FA-50"
-          ],
-          "expected_window": "2026-2030",
-          "note": "노후 고등훈련기 교체"
-        },
-        {
-          "model": "F/A-18C/D 초기형",
-          "category": "전투기",
-          "count": 30,
-          "delivery_year": 1992,
-          "replacement_kai": [
-            "KF-21"
-          ],
-          "expected_window": "2027-2032",
-          "note": "호넷 퇴역 후속 다목적기"
-        },
-        {
-          "model": "SA342 Gazelle / AS332",
-          "category": "무장헬기",
-          "count": 18,
-          "delivery_year": 1988,
-          "replacement_kai": [
-            "LAH"
-          ],
-          "expected_window": "2027-2032",
-          "note": "구형 헬기 현대화"
-        }
-      ],
-      "g2g_note": "걸프협력회의(GCC) 국가, 건설·에너지 외교 기반 방산 확장 가능",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 6.94
-        },
-        {
-          "year": 2021,
-          "usd_b": 9.02
-        },
-        {
-          "year": 2022,
-          "usd_b": 8.24
-        },
-        {
-          "year": 2023,
-          "usd_b": 7.76
-        },
-        {
-          "year": 2024,
-          "usd_b": 7.8
-        },
-        {
-          "year": 2025,
-          "usd_b": 8.09
-        }
-      ],
-      "kai_exports": [],
-      "kai_export_total": 0,
-      "stage_tier": 2,
-      "stage_label": "잠재 시장",
-      "total_legacy_count": 58,
-      "avg_fleet_age": 36.3,
-      "oldest_fleet_age": 40,
-      "platform_scores": {
-        "FA-50": 52,
-        "KF-21": 41,
-        "KUH": 44,
-        "LAH": 49
-      },
-      "platform_score_breakdown": {
-        "FA-50": {
-          "net": 52,
-          "age": 22,
-          "vol": 9,
-          "budget": 10,
-          "stage": 6,
-          "momentum": 8,
-          "comp_penalty": -3,
-          "rivals": [
-            "M-346"
-          ],
-          "comp_news": 0,
-          "direct_news": 3,
-          "vip_news": 1,
-          "avg_age": 40,
-          "count": 10
-        },
-        "KF-21": {
-          "net": 41,
-          "age": 17,
-          "vol": 13,
-          "budget": 10,
-          "stage": 6,
-          "momentum": 2,
-          "comp_penalty": -7,
-          "rivals": [
-            "Eurofighter"
-          ],
-          "comp_news": 3,
-          "direct_news": 0,
-          "vip_news": 1,
-          "avg_age": 34,
-          "count": 30
-        },
-        "KUH": {
-          "net": 44,
-          "age": 19,
-          "vol": 4,
-          "budget": 10,
-          "stage": 6,
-          "momentum": 8,
-          "comp_penalty": -3,
-          "rivals": [
-            "H225M"
-          ],
-          "comp_news": 0,
-          "direct_news": 3,
-          "vip_news": 1,
-          "avg_age": 36.3,
-          "count": 0
-        },
-        "LAH": {
-          "net": 49,
-          "age": 20,
-          "vol": 11,
-          "budget": 10,
-          "stage": 6,
-          "momentum": 2,
-          "comp_penalty": 0,
-          "rivals": [
-            "M-346",
-            "H225M"
-          ],
-          "comp_news": 0,
-          "direct_news": 0,
-          "vip_news": 1,
-          "avg_age": 38,
-          "count": 18
-        }
-      },
-      "platform_fleet_counts": {
-        "FA-50": 10,
-        "KF-21": 30,
-        "KUH": 0,
-        "LAH": 18
-      },
-      "opportunity_score": 52,
-      "signal_counts": {
-        "total": 7,
-        "direct": 3,
-        "competitor": 3,
-        "vip": 1,
-        "kr_vip": 0
-      },
-      "recent_signals": [
-        {
-          "id": "2026-11-04_VS5TLiBBaXIg",
-          "track": "A",
-          "title_ko": "미 공군, 이스라엘 및 쿠웨이트 대상 C-17 수송 확대",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNEZ1TXhRSHRlZWx1bGVfR1B5cFhYc0wxZ3FiUnRpd2VVNThzMFBYYTdqMnVhbjlnS0NjdzNCRVpIdDVkbVY2Z2ROLWlyQVRoWmlWWVU0MENHYWtPUFlzMVdHbGVqa2x4MUNpa1hJQmpJSzlFa256SnlEZVlTaE55d1R4dWVTZWFHNGfSAY8BQVVfeXFMUDRtU1ZqbHdnZmtDQUZQZ0h2S3otWkdQYzRxUnpQNXJsY1plQngxM0E4anhfVDBZTlRTWG1icml0M3A1Zk9hOHZiNXlIaXBoME9mRnptTjZ0OXRHanZPRmhLN3liSDVLWVJkYzRSYmZPTGN5dDVuQkxZWF9BcGVuWEVBSFprY3B2MkFDanZucTA?oc=5",
-          "published_at": "2026-11-04T08:00:00.000Z",
-          "briefing_date": "2026-11-30",
-          "target_platforms": [
-            "FA-50",
-            "KUH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-07-29_S3V3YWl0IGFp",
-          "track": "A",
-          "title_ko": "쿠웨이트 공군 대표단, 요르단 방문 및 협력 강화",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeW15MzMyd3F1ZEU1Rm9PMlRqSklOS1NuNC1jR29xc0NhR3JRWVZsd3JaaFF3V1o0V0lTa2VuNDNtYVI3d1I2blJIbm1kMk5LWmxKYS1WSXkxVGwzY2lULVBUZkd6eThNZ1Z4WHNNQ3Itak1SVUpPcU1hZmplX1RTb0hkVURqcXpYbEY1VDNuRDJhY2t0RXNXZVMtQkJMVk9LUGlrdFZQa3picEFMUTFwUFVDQU00RlFsR29n0gG_AUFVX3lxTFBVYUV4NFA4c2dSUUdXVVowVEFha2IxYkxIWnVWYk5aS2RscG1oQ1VpNk1mdnBtM0RqLWp6SGZhelZMTGdvWHp0RWZiajFwWUZRN1JITkZkOHk2RXlYVzE5RDlCWXhONWJ1MWNwUWt2cG1jTXdFQjdmWHhmeTVKcjhIVkcyNzdYQndEQkU0dzVERTQ0N21aRWwyZFRlbEhnWFN6MWhzTnJSSlM1NXFUSXZ5SVNRdXdnSzA2V3o1d19F?oc=5",
-          "published_at": "2026-07-29T07:00:00.000Z",
-          "briefing_date": "2026-07-31",
-          "target_platforms": [
-            "FA-50",
-            "KUH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-02-06_TGVvbmFyZG8g",
-          "track": "B",
-          "title_ko": "레오나르도, 쿠웨이트 유로파이터 프로그램 관리 지속",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRHF6aDd5aWYyQThXSUxhZGZNaVdzaWRCUnF6c3hZUjdqQ3ZES0FMZEYydVR0cUp1YW0xeVZpMXZvNURTSHNGdWJ3X2Mxa1RjTU1WdjVnalRjOFpnSmRCNHVGT0tvVU5zOURJbVNRYWFBaVhDUHRBNC1mVXpsSE5rRkw4OUh5VkFkOVJGZUJaUWZVdGUtZEE?oc=5",
-          "published_at": "2026-02-06T08:00:00.000Z",
-          "briefing_date": "2026-02-28",
-          "target_platforms": [
-            "KF-21"
-          ],
-          "competitors": [
-            "Eurofighter"
-          ],
-          "vip_roles": []
-        },
-        {
-          "id": "2025-10-01_TGVvbmFyZG8g",
-          "track": "B",
-          "title_ko": "레오나르도, 쿠웨이트 유로파이터 지원 서비스 지속 수행",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LUGROSEhOSlBvYjBORXgwMVdncDVueDdmakZkNjRWdWJ5R2xIZ0tfcnpwM3kxYlFzS0dpczBDRDRoa1k5YzQ0aXg3cEs5aWhFZDdEUmFkeEk4YTd5OTVxbklSWnFzdUludXNCTTA3VVI5aFZabDRIcUhtVFAyTlE?oc=5",
-          "published_at": "2025-10-01T07:00:00.000Z",
-          "briefing_date": "2025-10-31",
-          "target_platforms": [
-            "KF-21"
-          ],
-          "competitors": [
-            "Eurofighter"
-          ],
-          "vip_roles": []
-        }
-      ]
-    },
-    {
       "iso3": "ARG",
       "name_ko": "아르헨티나",
       "name_en": "Argentina",
@@ -6518,6 +6274,254 @@
       "recent_signals": []
     },
     {
+      "iso3": "KWT",
+      "name_ko": "쿠웨이트",
+      "name_en": "Kuwait",
+      "continent": "MENA",
+      "coords": [
+        47.48,
+        29.31
+      ],
+      "kai_status": "중장기잠재국",
+      "target_platforms": [
+        "FA-50",
+        "KUH",
+        "LAH"
+      ],
+      "competitors": [
+        "M-346",
+        "H225M",
+        "Eurofighter"
+      ],
+      "budget_usd_b": 8.09,
+      "budget_gdp_pct": 4.7,
+      "budget_5y_cagr": 3.1,
+      "expected_window": "2027-2031",
+      "procurement_stage": "잠재",
+      "fleets": [
+        {
+          "model": "Hawk Mk.64 훈련기",
+          "category": "훈련기",
+          "count": 10,
+          "delivery_year": 1986,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2030",
+          "note": "노후 고등훈련기 교체"
+        },
+        {
+          "model": "F/A-18C/D 초기형",
+          "category": "전투기",
+          "count": 30,
+          "delivery_year": 1992,
+          "replacement_kai": [
+            "KF-21"
+          ],
+          "expected_window": "2027-2032",
+          "note": "호넷 퇴역 후속 다목적기"
+        },
+        {
+          "model": "SA342 Gazelle / AS332",
+          "category": "무장헬기",
+          "count": 18,
+          "delivery_year": 1988,
+          "replacement_kai": [
+            "LAH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "구형 헬기 현대화"
+        }
+      ],
+      "g2g_note": "걸프협력회의(GCC) 국가, 건설·에너지 외교 기반 방산 확장 가능",
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 6.94
+        },
+        {
+          "year": 2021,
+          "usd_b": 9.02
+        },
+        {
+          "year": 2022,
+          "usd_b": 8.24
+        },
+        {
+          "year": 2023,
+          "usd_b": 7.76
+        },
+        {
+          "year": 2024,
+          "usd_b": 7.8
+        },
+        {
+          "year": 2025,
+          "usd_b": 8.09
+        }
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0,
+      "stage_tier": 2,
+      "stage_label": "잠재 시장",
+      "total_legacy_count": 58,
+      "avg_fleet_age": 36.3,
+      "oldest_fleet_age": 40,
+      "platform_scores": {
+        "FA-50": 51,
+        "KF-21": 41,
+        "KUH": 43,
+        "LAH": 49
+      },
+      "platform_score_breakdown": {
+        "FA-50": {
+          "net": 51,
+          "age": 22,
+          "vol": 9,
+          "budget": 10,
+          "stage": 6,
+          "momentum": 7,
+          "comp_penalty": -3,
+          "rivals": [
+            "M-346"
+          ],
+          "comp_news": 0,
+          "direct_news": 2,
+          "vip_news": 1,
+          "avg_age": 40,
+          "count": 10
+        },
+        "KF-21": {
+          "net": 41,
+          "age": 17,
+          "vol": 13,
+          "budget": 10,
+          "stage": 6,
+          "momentum": 2,
+          "comp_penalty": -7,
+          "rivals": [
+            "Eurofighter"
+          ],
+          "comp_news": 3,
+          "direct_news": 0,
+          "vip_news": 1,
+          "avg_age": 34,
+          "count": 30
+        },
+        "KUH": {
+          "net": 43,
+          "age": 19,
+          "vol": 4,
+          "budget": 10,
+          "stage": 6,
+          "momentum": 7,
+          "comp_penalty": -3,
+          "rivals": [
+            "H225M"
+          ],
+          "comp_news": 0,
+          "direct_news": 2,
+          "vip_news": 1,
+          "avg_age": 36.3,
+          "count": 0
+        },
+        "LAH": {
+          "net": 49,
+          "age": 20,
+          "vol": 11,
+          "budget": 10,
+          "stage": 6,
+          "momentum": 2,
+          "comp_penalty": 0,
+          "rivals": [
+            "M-346",
+            "H225M"
+          ],
+          "comp_news": 0,
+          "direct_news": 0,
+          "vip_news": 1,
+          "avg_age": 38,
+          "count": 18
+        }
+      },
+      "platform_fleet_counts": {
+        "FA-50": 10,
+        "KF-21": 30,
+        "KUH": 0,
+        "LAH": 18
+      },
+      "opportunity_score": 51,
+      "signal_counts": {
+        "total": 6,
+        "direct": 2,
+        "competitor": 3,
+        "vip": 1,
+        "kr_vip": 0
+      },
+      "recent_signals": [
+        {
+          "id": "2026-07-29_S3V3YWl0IGFp",
+          "track": "A",
+          "title_ko": "쿠웨이트 공군 대표단, 요르단 방문 및 협력 강화",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQeW15MzMyd3F1ZEU1Rm9PMlRqSklOS1NuNC1jR29xc0NhR3JRWVZsd3JaaFF3V1o0V0lTa2VuNDNtYVI3d1I2blJIbm1kMk5LWmxKYS1WSXkxVGwzY2lULVBUZkd6eThNZ1Z4WHNNQ3Itak1SVUpPcU1hZmplX1RTb0hkVURqcXpYbEY1VDNuRDJhY2t0RXNXZVMtQkJMVk9LUGlrdFZQa3picEFMUTFwUFVDQU00RlFsR29n0gG_AUFVX3lxTFBVYUV4NFA4c2dSUUdXVVowVEFha2IxYkxIWnVWYk5aS2RscG1oQ1VpNk1mdnBtM0RqLWp6SGZhelZMTGdvWHp0RWZiajFwWUZRN1JITkZkOHk2RXlYVzE5RDlCWXhONWJ1MWNwUWt2cG1jTXdFQjdmWHhmeTVKcjhIVkcyNzdYQndEQkU0dzVERTQ0N21aRWwyZFRlbEhnWFN6MWhzTnJSSlM1NXFUSXZ5SVNRdXdnSzA2V3o1d19F?oc=5",
+          "published_at": "2026-07-29T07:00:00.000Z",
+          "briefing_date": "2026-07-31",
+          "target_platforms": [
+            "FA-50",
+            "KUH"
+          ],
+          "competitors": [],
+          "vip_roles": []
+        },
+        {
+          "id": "2026-02-06_TGVvbmFyZG8g",
+          "track": "B",
+          "title_ko": "레오나르도, 쿠웨이트 유로파이터 프로그램 관리 지속",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRHF6aDd5aWYyQThXSUxhZGZNaVdzaWRCUnF6c3hZUjdqQ3ZES0FMZEYydVR0cUp1YW0xeVZpMXZvNURTSHNGdWJ3X2Mxa1RjTU1WdjVnalRjOFpnSmRCNHVGT0tvVU5zOURJbVNRYWFBaVhDUHRBNC1mVXpsSE5rRkw4OUh5VkFkOVJGZUJaUWZVdGUtZEE?oc=5",
+          "published_at": "2026-02-06T08:00:00.000Z",
+          "briefing_date": "2026-02-28",
+          "target_platforms": [
+            "KF-21"
+          ],
+          "competitors": [
+            "Eurofighter"
+          ],
+          "vip_roles": []
+        },
+        {
+          "id": "2025-10-01_TGVvbmFyZG8g",
+          "track": "B",
+          "title_ko": "레오나르도, 쿠웨이트 유로파이터 지원 서비스 지속 수행",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LUGROSEhOSlBvYjBORXgwMVdncDVueDdmakZkNjRWdWJ5R2xIZ0tfcnpwM3kxYlFzS0dpczBDRDRoa1k5YzQ0aXg3cEs5aWhFZDdEUmFkeEk4YTd5OTVxbklSWnFzdUludXNCTTA3VVI5aFZabDRIcUhtVFAyTlE?oc=5",
+          "published_at": "2025-10-01T07:00:00.000Z",
+          "briefing_date": "2025-10-31",
+          "target_platforms": [
+            "KF-21"
+          ],
+          "competitors": [
+            "Eurofighter"
+          ],
+          "vip_roles": []
+        },
+        {
+          "id": "2025-09-25_TGVvbmFyZG8g",
+          "track": "B",
+          "title_ko": "레오나르도, 쿠웨이트 유로파이터 후속 군수지원 계약 연장",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPV19CZ2F5cUEtU3ZkWjZUZmEzM3c2RVVTcWtGY0UwQnppRnpUSmtpUlQwQnR2ZjlrWlo3ckdWdGtNcEg0SlVwSGFGMUxFQ3Jwak5XZE5aU041bGZ6N3Y1ZnJraG5qZzZXck96QUZ1YWJDWGhGanh1SU9aX1I0eGJuR0NmMXBlSWNTR2xNSnFRZVRnZDQtVFprbHdSM2hCSnpyQnJzQ3U2d3k2V05RM2dYR01tcktva1ZIX2JTQVItVmFjWXlXUHA0cGdsdDZFYTJrMjBWaVppWEhWNi0x?oc=5",
+          "published_at": "2025-09-25T07:00:00.000Z",
+          "briefing_date": "2025-09-30",
+          "target_platforms": [
+            "KF-21"
+          ],
+          "competitors": [
+            "Eurofighter"
+          ],
+          "vip_roles": []
+        }
+      ]
+    },
+    {
       "iso3": "FIN",
       "name_ko": "핀란드",
       "name_en": "Finland",
@@ -6589,26 +6593,26 @@
       "avg_fleet_age": 42,
       "oldest_fleet_age": 42,
       "platform_scores": {
-        "FA-50": 52,
+        "FA-50": 49,
         "KF-21": null,
         "KUH": null,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 52,
+          "net": 49,
           "age": 23,
           "vol": 13,
           "budget": 13,
           "stage": 6,
-          "momentum": 3,
+          "momentum": 0,
           "comp_penalty": -6,
           "rivals": [
             "M-346",
             "T-7A"
           ],
           "comp_news": 0,
-          "direct_news": 1,
+          "direct_news": 0,
           "vip_news": 0,
           "avg_age": 42,
           "count": 31
@@ -6623,28 +6627,15 @@
         "KUH": 0,
         "LAH": 0
       },
-      "opportunity_score": 52,
+      "opportunity_score": 49,
       "signal_counts": {
-        "total": 4,
-        "direct": 1,
+        "total": 3,
+        "direct": 0,
         "competitor": 3,
         "vip": 0,
         "kr_vip": 0
       },
       "recent_signals": [
-        {
-          "id": "2026-12-02_RmlubGFuZCBQ",
-          "track": "A",
-          "title_ko": "핀란드 공군, 노후 리어젯 대체기로 텍스트론 기종 선정",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTmtfZGZxd3gyMk90cEFfT1NvVWJ6NVRYMnBpWXdyOElHWVlHQ3MwaFliQmVIaVRnTmpTbzR1RXB6bGo1cjJ2d0NiRmJtU2FzM29qQVRJTE9mVlBOdGRrclI3TklmanF4SF9fcldPU2FjbkR4R3pzZUh1X1lVQUNEU211Zi1yNjNSdXN3YWEtaGpvcjY1VVg3U3VYZGVHM0UyWl9tQnhETUhoOC02N2MyTUt3?oc=5",
-          "published_at": "2026-12-02T08:00:00.000Z",
-          "briefing_date": "2026-12-26",
-          "target_platforms": [
-            "FA-50"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
         {
           "id": "2026-10-01_RmlubGFuZCBh",
           "track": "B",
@@ -6691,188 +6682,6 @@
           "competitors": [
             "F-35A"
           ],
-          "vip_roles": []
-        }
-      ]
-    },
-    {
-      "iso3": "BRA",
-      "name_ko": "브라질",
-      "name_en": "Brazil",
-      "continent": "Latin America",
-      "coords": [
-        -51.93,
-        -14.24
-      ],
-      "kai_status": "전략모니터링",
-      "target_platforms": [
-        "FA-50",
-        "LAH"
-      ],
-      "competitors": [
-        "Gripen E",
-        "A-29",
-        "M-346",
-        "H225M"
-      ],
-      "budget_usd_b": 23.95,
-      "budget_gdp_pct": 1.1,
-      "budget_5y_cagr": 4.1,
-      "expected_window": "2028-2033",
-      "procurement_stage": "잠재",
-      "fleets": [
-        {
-          "model": "F-5EM/FM / AMX A-1",
-          "category": "경전투·공격기",
-          "count": 58,
-          "delivery_year": 1988,
-          "replacement_kai": [
-            "FA-50"
-          ],
-          "expected_window": "2028-2032",
-          "note": "Gripen E 36대 도입 중이나 F-5/AMX 전면 대체에 대수 부족, 경전투기 보완 가능성"
-        }
-      ],
-      "g2g_note": "Embraer(C-390 한국 도입)와 상호 절충교역·항공산업 협력 연계 가능",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 19.59
-        },
-        {
-          "year": 2021,
-          "usd_b": 19.19
-        },
-        {
-          "year": 2022,
-          "usd_b": 20.54
-        },
-        {
-          "year": 2023,
-          "usd_b": 21.79
-        },
-        {
-          "year": 2024,
-          "usd_b": 20.96
-        },
-        {
-          "year": 2025,
-          "usd_b": 23.95
-        }
-      ],
-      "kai_exports": [],
-      "kai_export_total": 0,
-      "stage_tier": 2,
-      "stage_label": "잠재 시장",
-      "total_legacy_count": 58,
-      "avg_fleet_age": 38,
-      "oldest_fleet_age": 38,
-      "platform_scores": {
-        "FA-50": 49,
-        "KF-21": null,
-        "KUH": null,
-        "LAH": 37
-      },
-      "platform_score_breakdown": {
-        "FA-50": {
-          "net": 49,
-          "age": 20,
-          "vol": 15,
-          "budget": 14,
-          "stage": 6,
-          "momentum": 3,
-          "comp_penalty": -9,
-          "rivals": [
-            "Gripen E",
-            "M-346"
-          ],
-          "comp_news": 2,
-          "direct_news": 1,
-          "vip_news": 0,
-          "avg_age": 38,
-          "count": 58
-        },
-        "KF-21": null,
-        "KUH": null,
-        "LAH": {
-          "net": 37,
-          "age": 20,
-          "vol": 4,
-          "budget": 14,
-          "stage": 6,
-          "momentum": 3,
-          "comp_penalty": -10,
-          "rivals": [
-            "Gripen E",
-            "A-29"
-          ],
-          "comp_news": 0,
-          "direct_news": 1,
-          "vip_news": 0,
-          "avg_age": 38,
-          "count": 0
-        }
-      },
-      "platform_fleet_counts": {
-        "FA-50": 58,
-        "KF-21": 0,
-        "KUH": 0,
-        "LAH": 0
-      },
-      "opportunity_score": 49,
-      "signal_counts": {
-        "total": 3,
-        "direct": 1,
-        "competitor": 2,
-        "vip": 0,
-        "kr_vip": 0
-      },
-      "recent_signals": [
-        {
-          "id": "2026-12-21_QnJhemlsIG9y",
-          "track": "B",
-          "title_ko": "브라질, 사브 그리펜 E 전투기 16대 추가 주문",
-          "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
-          "published_at": "2026-12-21T15:23:28.000Z",
-          "briefing_date": "2026-12-26",
-          "target_platforms": [
-            "KF-21",
-            "FA-50"
-          ],
-          "competitors": [
-            "Gripen"
-          ],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-06-14_4oCc7ZuI66Co",
-          "track": "B",
-          "title_ko": "“훈련 안되니 레이더 꺼라”...브라질 하늘 지배한 ‘F-39 그리펜’의 비명",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGVrZjRJczgwWG1HeDRITFdtYVc2TEFYNHNjMng1b2YzLTNNNWIzVTE4dkdGTEZtQWtJekpueFpOaXpFaWZqanp3TlFxOFc1TW5pWjVMYm50bEo0STRjcXZXSjJZT0pGa3RDMlJyaVlaOV9LM2cwUjdEWWJSNk9qY3AyNmJWWkZ0?oc=5",
-          "published_at": "2026-06-14T07:00:00.000Z",
-          "briefing_date": "2026-06-30",
-          "target_platforms": [
-            "KF-21",
-            "FA-50"
-          ],
-          "competitors": [
-            "Gripen"
-          ],
-          "vip_roles": []
-        },
-        {
-          "id": "2024-11-11_7Iqk7Juo6420",
-          "track": "A",
-          "title_ko": "스웨덴,브라질에서 국방상호 협력으로 C390 도입 예정",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OMEdyTEw5dVpQTjlUelI4blJVcHo4aDZGZy1kTnZVdUdtXzRIMy1kZVFNVEg1cHVLYWpkX1RRamhaMWc1ekx1RWpaeUNNSmtFWjR1V0ZSd2dDWmprUFgtMElSUEdkVlZpU051dw?oc=5",
-          "published_at": "2024-11-11T08:00:00.000Z",
-          "briefing_date": "2024-11-30",
-          "target_platforms": [
-            "FA-50",
-            "LAH"
-          ],
-          "competitors": [],
           "vip_roles": []
         }
       ]
@@ -7285,191 +7094,162 @@
       ]
     },
     {
-      "iso3": "ZAF",
-      "name_ko": "남아프리카공화국",
-      "name_en": "South Africa",
-      "continent": "Africa",
+      "iso3": "BRA",
+      "name_ko": "브라질",
+      "name_en": "Brazil",
+      "continent": "Latin America",
       "coords": [
-        22.94,
-        -30.56
+        -51.93,
+        -14.24
       ],
       "kai_status": "전략모니터링",
       "target_platforms": [
         "FA-50",
-        "KUH"
+        "LAH"
       ],
       "competitors": [
-        "Gripen",
-        "Hawk"
+        "Gripen E",
+        "A-29",
+        "M-346",
+        "H225M"
       ],
-      "budget_usd_b": 3.17,
-      "budget_gdp_pct": 0.7,
-      "budget_5y_cagr": -0.4,
-      "expected_window": "2029-2034",
-      "procurement_stage": "모니터링",
+      "budget_usd_b": 23.95,
+      "budget_gdp_pct": 1.1,
+      "budget_5y_cagr": 4.1,
+      "expected_window": "2028-2033",
+      "procurement_stage": "잠재",
       "fleets": [
         {
-          "model": "Hawk Mk.120 고등훈련기",
-          "category": "훈련기",
-          "count": 24,
-          "delivery_year": 2005,
+          "model": "F-5EM/FM / AMX A-1",
+          "category": "경전투·공격기",
+          "count": 58,
+          "delivery_year": 1988,
           "replacement_kai": [
             "FA-50"
           ],
-          "expected_window": "2028-2033",
-          "note": "훈련·경전투기 현대화"
-        },
-        {
-          "model": "Oryx (Puma) 기동헬기",
-          "category": "기동헬기",
-          "count": 38,
-          "delivery_year": 1991,
-          "replacement_kai": [
-            "KUH"
-          ],
-          "expected_window": "2027-2032",
-          "note": "노후 중형 기동헬기 대체"
+          "expected_window": "2028-2032",
+          "note": "Gripen E 36대 도입 중이나 F-5/AMX 전면 대체에 대수 부족, 경전투기 보완 가능성"
         }
       ],
-      "g2g_note": "AAD 아프리카 최대 방산전시회 개최국",
+      "g2g_note": "Embraer(C-390 한국 도입)와 상호 절충교역·항공산업 협력 연계 가능",
       "budget_year": 2025,
       "budget_history": [
         {
           "year": 2020,
-          "usd_b": 3.23
+          "usd_b": 19.59
         },
         {
           "year": 2021,
-          "usd_b": 3.55
+          "usd_b": 19.19
         },
         {
           "year": 2022,
-          "usd_b": 3.46
+          "usd_b": 20.54
         },
         {
           "year": 2023,
-          "usd_b": 3.06
+          "usd_b": 21.79
         },
         {
           "year": 2024,
-          "usd_b": 3.03
+          "usd_b": 20.96
         },
         {
           "year": 2025,
-          "usd_b": 3.17
+          "usd_b": 23.95
         }
       ],
       "kai_exports": [],
       "kai_export_total": 0,
       "stage_tier": 2,
       "stage_label": "잠재 시장",
-      "total_legacy_count": 62,
-      "avg_fleet_age": 29.6,
-      "oldest_fleet_age": 35,
+      "total_legacy_count": 58,
+      "avg_fleet_age": 38,
+      "oldest_fleet_age": 38,
       "platform_scores": {
-        "FA-50": 32,
+        "FA-50": 46,
         "KF-21": null,
-        "KUH": 46,
-        "LAH": null
+        "KUH": null,
+        "LAH": 34
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 32,
-          "age": 8,
-          "vol": 12,
-          "budget": 6,
+          "net": 46,
+          "age": 20,
+          "vol": 15,
+          "budget": 14,
           "stage": 6,
-          "momentum": 5,
-          "comp_penalty": -5,
+          "momentum": 0,
+          "comp_penalty": -9,
           "rivals": [
-            "Gripen"
+            "Gripen E",
+            "M-346"
           ],
-          "comp_news": 1,
-          "direct_news": 2,
+          "comp_news": 2,
+          "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 21,
-          "count": 24
+          "avg_age": 38,
+          "count": 58
         },
         "KF-21": null,
-        "KUH": {
-          "net": 46,
-          "age": 18,
-          "vol": 13,
-          "budget": 6,
+        "KUH": null,
+        "LAH": {
+          "net": 34,
+          "age": 20,
+          "vol": 4,
+          "budget": 14,
           "stage": 6,
-          "momentum": 6,
-          "comp_penalty": -3,
+          "momentum": 0,
+          "comp_penalty": -10,
           "rivals": [
-            "Hawk"
+            "Gripen E",
+            "A-29"
           ],
           "comp_news": 0,
-          "direct_news": 3,
+          "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 35,
-          "count": 38
-        },
-        "LAH": null
+          "avg_age": 38,
+          "count": 0
+        }
       },
       "platform_fleet_counts": {
-        "FA-50": 24,
+        "FA-50": 58,
         "KF-21": 0,
-        "KUH": 38,
+        "KUH": 0,
         "LAH": 0
       },
       "opportunity_score": 46,
       "signal_counts": {
-        "total": 5,
-        "direct": 4,
-        "competitor": 1,
+        "total": 2,
+        "direct": 0,
+        "competitor": 2,
         "vip": 0,
         "kr_vip": 0
       },
       "recent_signals": [
         {
-          "id": "2026-11-05_UnVzc2lhIG9m",
-          "track": "A",
-          "title_ko": "러시아, 남아프리카공화국에 Mi-17 헬기 도입 제안",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDRJV2ZTOVhGYTNmTVpJamotS1BPODR3YWJwWEQtbUVXMU1GRU50ZE9rNzhiSGEyVm9zdnU1QVJvYzFxbzdPWEozRHVwbldoNmFBQXpUMkZlVXNWUHpaRUdpNmhxeHZ5N0stYXFqbGw0cXBnRXR0c3A1blNoVjZ6bjBDcTc3SDZPSG5YMw?oc=5",
-          "published_at": "2026-11-05T08:00:00.000Z",
-          "briefing_date": "2026-11-30",
-          "target_platforms": [
-            "KUH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-10-26_QWlyYnVzIGFu",
-          "track": "A",
-          "title_ko": "에어버스-데넬, 남아공 공군 헬기 가동률 제고 협력",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0ZGWURyTDctMHVGUmlTVDA4c0R3YThMTUd2SHhHTjVPS25KbmUxOWxfWF9BeGJ6b0Z3QVh4YVM5Tm52VkpLby1uRHBYamwtaWVWSHdPUmNIZzRTYjZiUWJVWEdtN2ZoZU03b0MyVUF0ZEN0a25kUmItb05sbktuV1lZR0tsS250cHFiQ1UzbmowUWxMQXRFNFdwa0E4QXdiUlE?oc=5",
-          "published_at": "2026-10-26T07:00:00.000Z",
-          "briefing_date": "2026-10-31",
-          "target_platforms": [],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-08-06_U291dGggQWZy",
-          "track": "A",
-          "title_ko": "남아공 공군 세이버 전투기 운용 역사 재조명",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSmt0V2hxQ2hraGlRczFCdkhNXzNHS3F4bjkzNV9SVXFCNXR5bHRDU3BSRW01LUVYRGhiYTBCel92NVd1Qkh4MXBrZy1FTGhBMmZoMFB3b0JDMTRmckJ5NWhOcnpHTEE5Q0J3MUZFRnVWXzhmcHhVSU9NcHdqQThBSDF3?oc=5",
-          "published_at": "2026-08-06T07:00:00.000Z",
-          "briefing_date": "2026-08-31",
-          "target_platforms": [
-            "FA-50",
-            "KUH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2024-11-06_U2FhYiBGLTM5",
+          "id": "2026-12-21_QnJhemlsIG9y",
           "track": "B",
-          "title_ko": "사브 그리펜, 남미 최대 군사훈련서 실전 능력 과시",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMW4zNU4tM0hjVzFUbHUxVlFTd3BVTkhIV3dYeGxpdzRnRGlMR0FnN2FTLXZZUk5uQzVpamxiUHFvT0c5alk3b21fYVBwaEt6T0h5eUVranBfNzFDVEVJdFpBM1JYZ29NNHdTUk1WOEROR285WHhvb1JqcFAzQ0tONWwxMFNhblU?oc=5",
-          "published_at": "2024-11-06T08:00:00.000Z",
-          "briefing_date": "2024-11-30",
+          "title_ko": "브라질, 사브 그리펜 E 전투기 16대 추가 주문",
+          "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
+          "published_at": "2026-12-21T15:23:28.000Z",
+          "briefing_date": "2026-12-26",
+          "target_platforms": [
+            "KF-21",
+            "FA-50"
+          ],
+          "competitors": [
+            "Gripen"
+          ],
+          "vip_roles": []
+        },
+        {
+          "id": "2026-06-14_4oCc7ZuI66Co",
+          "track": "B",
+          "title_ko": "“훈련 안되니 레이더 꺼라”...브라질 하늘 지배한 ‘F-39 그리펜’의 비명",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVGVrZjRJczgwWG1HeDRITFdtYVc2TEFYNHNjMng1b2YzLTNNNWIzVTE4dkdGTEZtQWtJekpueFpOaXpFaWZqanp3TlFxOFc1TW5pWjVMYm50bEo0STRjcXZXSjJZT0pGa3RDMlJyaVlaOV9LM2cwUjdEWWJSNk9qY3AyNmJWWkZ0?oc=5",
+          "published_at": "2026-06-14T07:00:00.000Z",
+          "briefing_date": "2026-06-30",
           "target_platforms": [
             "KF-21",
             "FA-50"
@@ -7654,6 +7434,205 @@
           ],
           "competitors": [
             "F-35A"
+          ],
+          "vip_roles": []
+        }
+      ]
+    },
+    {
+      "iso3": "ZAF",
+      "name_ko": "남아프리카공화국",
+      "name_en": "South Africa",
+      "continent": "Africa",
+      "coords": [
+        22.94,
+        -30.56
+      ],
+      "kai_status": "전략모니터링",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [
+        "Gripen",
+        "Hawk"
+      ],
+      "budget_usd_b": 3.17,
+      "budget_gdp_pct": 0.7,
+      "budget_5y_cagr": -0.4,
+      "expected_window": "2029-2034",
+      "procurement_stage": "모니터링",
+      "fleets": [
+        {
+          "model": "Hawk Mk.120 고등훈련기",
+          "category": "훈련기",
+          "count": 24,
+          "delivery_year": 2005,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2028-2033",
+          "note": "훈련·경전투기 현대화"
+        },
+        {
+          "model": "Oryx (Puma) 기동헬기",
+          "category": "기동헬기",
+          "count": 38,
+          "delivery_year": 1991,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "노후 중형 기동헬기 대체"
+        }
+      ],
+      "g2g_note": "AAD 아프리카 최대 방산전시회 개최국",
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 3.23
+        },
+        {
+          "year": 2021,
+          "usd_b": 3.55
+        },
+        {
+          "year": 2022,
+          "usd_b": 3.46
+        },
+        {
+          "year": 2023,
+          "usd_b": 3.06
+        },
+        {
+          "year": 2024,
+          "usd_b": 3.03
+        },
+        {
+          "year": 2025,
+          "usd_b": 3.17
+        }
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0,
+      "stage_tier": 2,
+      "stage_label": "잠재 시장",
+      "total_legacy_count": 62,
+      "avg_fleet_age": 29.6,
+      "oldest_fleet_age": 35,
+      "platform_scores": {
+        "FA-50": 30,
+        "KF-21": null,
+        "KUH": 43,
+        "LAH": null
+      },
+      "platform_score_breakdown": {
+        "FA-50": {
+          "net": 30,
+          "age": 8,
+          "vol": 12,
+          "budget": 6,
+          "stage": 6,
+          "momentum": 3,
+          "comp_penalty": -5,
+          "rivals": [
+            "Gripen"
+          ],
+          "comp_news": 1,
+          "direct_news": 1,
+          "vip_news": 0,
+          "avg_age": 21,
+          "count": 24
+        },
+        "KF-21": null,
+        "KUH": {
+          "net": 43,
+          "age": 18,
+          "vol": 13,
+          "budget": 6,
+          "stage": 6,
+          "momentum": 3,
+          "comp_penalty": -3,
+          "rivals": [
+            "Hawk"
+          ],
+          "comp_news": 0,
+          "direct_news": 1,
+          "vip_news": 0,
+          "avg_age": 35,
+          "count": 38
+        },
+        "LAH": null
+      },
+      "platform_fleet_counts": {
+        "FA-50": 24,
+        "KF-21": 0,
+        "KUH": 38,
+        "LAH": 0
+      },
+      "opportunity_score": 43,
+      "signal_counts": {
+        "total": 4,
+        "direct": 2,
+        "competitor": 2,
+        "vip": 0,
+        "kr_vip": 0
+      },
+      "recent_signals": [
+        {
+          "id": "2026-11-05_UnVzc2lhIG9m",
+          "track": "B",
+          "title_ko": "러시아, 남아프리카공화국에 Mi-17 헬기 도입 제안",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDRJV2ZTOVhGYTNmTVpJamotS1BPODR3YWJwWEQtbUVXMU1GRU50ZE9rNzhiSGEyVm9zdnU1QVJvYzFxbzdPWEozRHVwbldoNmFBQXpUMkZlVXNWUHpaRUdpNmhxeHZ5N0stYXFqbGw0cXBnRXR0c3A1blNoVjZ6bjBDcTc3SDZPSG5YMw?oc=5",
+          "published_at": "2026-11-05T08:00:00.000Z",
+          "briefing_date": "2026-11-30",
+          "target_platforms": [
+            "KUH"
+          ],
+          "competitors": [
+            "Mi-17"
+          ],
+          "vip_roles": []
+        },
+        {
+          "id": "2026-10-26_QWlyYnVzIGFu",
+          "track": "A",
+          "title_ko": "에어버스-데넬, 남아공 공군 헬기 가동률 제고 협력",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0ZGWURyTDctMHVGUmlTVDA4c0R3YThMTUd2SHhHTjVPS25KbmUxOWxfWF9BeGJ6b0Z3QVh4YVM5Tm52VkpLby1uRHBYamwtaWVWSHdPUmNIZzRTYjZiUWJVWEdtN2ZoZU03b0MyVUF0ZEN0a25kUmItb05sbktuV1lZR0tsS250cHFiQ1UzbmowUWxMQXRFNFdwa0E4QXdiUlE?oc=5",
+          "published_at": "2026-10-26T07:00:00.000Z",
+          "briefing_date": "2026-10-31",
+          "target_platforms": [],
+          "competitors": [],
+          "vip_roles": []
+        },
+        {
+          "id": "2026-08-06_U291dGggQWZy",
+          "track": "A",
+          "title_ko": "남아공 공군 세이버 전투기 운용 역사 재조명",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPSmt0V2hxQ2hraGlRczFCdkhNXzNHS3F4bjkzNV9SVXFCNXR5bHRDU3BSRW01LUVYRGhiYTBCel92NVd1Qkh4MXBrZy1FTGhBMmZoMFB3b0JDMTRmckJ5NWhOcnpHTEE5Q0J3MUZFRnVWXzhmcHhVSU9NcHdqQThBSDF3?oc=5",
+          "published_at": "2026-08-06T07:00:00.000Z",
+          "briefing_date": "2026-08-31",
+          "target_platforms": [
+            "FA-50",
+            "KUH"
+          ],
+          "competitors": [],
+          "vip_roles": []
+        },
+        {
+          "id": "2024-11-06_U2FhYiBGLTM5",
+          "track": "B",
+          "title_ko": "사브 그리펜, 남미 최대 군사훈련서 실전 능력 과시",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMW4zNU4tM0hjVzFUbHUxVlFTd3BVTkhIV3dYeGxpdzRnRGlMR0FnN2FTLXZZUk5uQzVpamxiUHFvT0c5alk3b21fYVBwaEt6T0h5eUVranBfNzFDVEVJdFpBM1JYZ29NNHdTUk1WOEROR285WHhvb1JqcFAzQ0tONWwxMFNhblU?oc=5",
+          "published_at": "2024-11-06T08:00:00.000Z",
+          "briefing_date": "2024-11-30",
+          "target_platforms": [
+            "KF-21",
+            "FA-50"
+          ],
+          "competitors": [
+            "Gripen"
           ],
           "vip_roles": []
         }

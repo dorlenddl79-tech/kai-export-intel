@@ -84,7 +84,7 @@ export const LEGACY_TRIGGERS = [
 export const COMPETITOR_PLATFORMS = [
   { name: 'F-35A', terms: ['f-35', 'f35', 'lightning ii'], kai_impact: ['KF-21', 'FA-50'], verdict: '위협·파생기회 혼재', note: '5세대 하이엔드 슬롯 잠식 위협이 있으나, F-35 전환훈련기(FA-50) 및 저비용 4.5세대 워크호스(KF-21) 보완 수요 파생 가능' },
   { name: 'Rafale', terms: ['rafale', '라팔'], kai_impact: ['KF-21'], verdict: '위협', note: '중동·인니·중남미 4.5세대 전투기 시장에서 KF-21의 직접 경쟁 기종 — 단가·납기·기술이전(ToT) 비교 포인트 점검 필요' },
-  { name: 'Gripen', terms: ['gripen', '그리펜'], kai_impact: ['KF-21', 'FA-50'], verdict: '위협', note: '필리핀·콜롬비아·페루·태국 등 중저가 다목적전투기 시장의 핵심 경쟁기종' },
+  { name: 'Gripen', terms: ['gripen', '그리펜', '사브 전투기', '사브(saab) 전투기', 'saab fighter'], kai_impact: ['KF-21', 'FA-50'], verdict: '위협', note: '필리핀·콜롬비아·페루·태국 등 중저가 다목적전투기 시장의 핵심 경쟁기종' },
   { name: 'Eurofighter', terms: ['eurofighter', 'typhoon', '유로파이터'], kai_impact: ['KF-21'], verdict: '위협', note: '사우디·폴란드·중동 대형 전투기 사업 경쟁 — KF-21의 운용유지비·납기 우위 부각 필요' },
   { name: 'F-16V', terms: ['f-16v', 'f-16 block 70', 'f-16 viper'], kai_impact: ['FA-50', 'KF-21'], verdict: '위협·파생기회 혼재', note: '필리핀·중남미 경쟁 압박이 있으나, F-16 도입국은 높은 호환성의 FA-50 LIFT 추가 수요 발생 가능' },
   { name: 'F-15EX', terms: ['f-15ex'], kai_impact: ['KF-21'], verdict: '위협', note: '대형 다목적전투기 시장에서 보잉 F-15EX와 예산 배분 경쟁' },
@@ -93,13 +93,14 @@ export const COMPETITOR_PLATFORMS = [
   { name: 'M-346', terms: ['m-346', 'm346', 'm-345', 'leonardo trainer'], kai_impact: ['FA-50'], verdict: '직접위협', note: '이집트·스페인·유럽·나이지리아·미 해군 UJTS에서 FA-50의 최대 직접 경쟁기종' },
   { name: 'T-7A', terms: ['t-7a', 'red hawk'], kai_impact: ['FA-50'], verdict: '직접위협', note: '보잉-사브 차세대 훈련기 — 미 해군 UJTS 및 글로벌 고등훈련기 시장 직접 경쟁' },
   { name: 'Hurjet', terms: ['hurjet', 'hürjet', '휘르제트'], kai_impact: ['FA-50'], verdict: '직접위협', note: '튀르키예 TAI의 초음속 훈련·경공격기 — 스페인·중동 시장에서 공격적 단가·공동개발 제안 경계' },
-  { name: 'KAAN', terms: ['kaan', 'tf-x', '칸 전투기'], kai_impact: ['KF-21'], verdict: '직접위협', note: '튀르키예 차세대 전투기 — 사우디·인니·이슬람권 공동개발 파트너십에서 KF-21 직접 경쟁' },
+  { name: 'KAAN', terms: ['kaan', 'tf-x', '칸 전투기', '사우디-튀르키예'], kai_impact: ['KF-21'], verdict: '직접위협', note: '튀르키예 차세대 전투기 — 사우디·인니·이슬람권 공동개발 파트너십에서 KF-21 직접 경쟁' },
   { name: 'Tejas', terms: ['tejas', '테자스'], kai_impact: ['FA-50'], verdict: '직접위협', note: '인도 HAL 경전투기 — 동남아·중남미·아프리카 저가 경전투기 시장 경쟁' },
   { name: 'JF-17', terms: ['jf-17', 'jf17', 'thunder fighter'], kai_impact: ['FA-50'], verdict: '직접위협', note: '중국·파키스탄 합작 저가 전투기 — 이라크·아프리카·개도국 저가 입찰 경쟁' },
   { name: 'L-15 / L-39NG', terms: ['l-15', 'l-39ng', 'yak-130'], kai_impact: ['FA-50'], verdict: '직접위협', note: 'UAE·동유럽·베트남 훈련기 시장 경쟁 기종' },
   { name: 'H145M / H225M', terms: ['h145m', 'h225m', 'h225', 'h175', 'nh90', 'caracal', 'airbus helicopter'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '에어버스 군용·소방·관용 헬기 — 중동·동남아·유럽 기동/소방/경공격 헬기 시장에서 KUH·LAH 핵심 경쟁사' },
   { name: 'AW139 / AW149', terms: ['aw139', 'aw149', 'aw109', 'aw159', 'aw249'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '레오나르도 군용·소방·해경 헬기 — 폴란드·이집트·중동·동남아 시장에서 KUH·LAH와 직접 경합' },
   { name: 'UH-60 / Firehawk', terms: ['uh-60', 'black hawk', 's-70i', 's-70m', 'firehawk', 's-70 firehawk', '블랙호크', '파이어호크'], kai_impact: ['KUH'], verdict: '직접위협', note: '군용 기동헬기(UH-60/S-70i) 및 소방헬기(Firehawk) 시장 절대 강자 — KUH의 가격·신속납기·맞춤형 개조 차별화 필요' },
+  { name: 'Mi-17', terms: ['offers mi-17', 'mi-17 헬기 도입 제안', 'mi-171 도입 제안'], kai_impact: ['KUH'], verdict: '직접위협', note: '러시아산 저가 중형 기동·수송헬기 — 아프리카·개도국 시장에서 KUH와 직접 경합' },
   { name: 'T129 / AH-1Z', terms: ['t129', 'atak', 'ah-6i', 'ah-1z', 'ah-64e', 'ah-64', 'md530f'], kai_impact: ['LAH'], verdict: '직접위협', note: '필리핀·나이지리아·중동 경공격·공격헬기 시장에서 LAH 직접 경쟁' }
 ];
 
@@ -170,7 +171,11 @@ export const NON_DEFENSE_NOISE_TERMS = [
   // Static encyclopedia / Reference pages / Unrelated domestic columns / Minor non-procurement incidents
   'rank insignia', 'air force bases -', '계급 체계', '참전 기념비 헌화', '조선칼럼', '부차관보',
   '무단 촬영', '여객기 비상 호위', '기념 에어쇼', '마슈자 데이', 'mashujaa day', 'bomb threat',
-  '이란 방공망', '제1열도선', '과거사 앙금', '상호방위조약 적용', '어떻게 세 번째로'
+  '이란 방공망', '제1열도선', '과거사 앙금', '상호방위조약 적용', '어떻게 세 번째로',
+  // Domestic base noise complaints, clickbait [포착] clips, and non-KAI bizjet/heavy-airlift operations
+  '지역 반발', '청주에 f-35', '[포착]', '아찔한 이착륙', '고속도로에', '프랑켄 제트',
+  'learjet', 'bizjet', 'textron bizjet', '리어젯', '텍스트론', 'c-17 수송', 'c-17 airlift',
+  'c-47 dakota', 'c-47 수송기', 'c390 도입', 'c-390'
 ];
 
 export const BLOCKED_NOISE_DOMAINS = [

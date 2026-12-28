@@ -228,34 +228,6 @@
         "kai_implication": "중남미 핵심 시장 선점을 위한 FA-50의 가격 및 운용 효율성 강조",
         "fleet_bridge": "F-5E 외 10대(44년) → FA-50",
         "title_ko": "한국 FA-50, 멕시코 시장서 미국 F-16과 정면 대결"
-      },
-      {
-        "id": "2026-10-02_Q29sb21iaWEg",
-        "title": "Colombia Has Started Payments on €3.1 Billion Saab Fighter Deal",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzdnM0hDelBFSkVnTDFUY0s4RWMzdVFldkVBS2lxMF9jSXNXZkFDNzBzcjl5OUhZSUV6UFlrTHlCQlMwcU5saER0ZzZIWjNCclNDTWtjbVJnMms0aU5RZFIwQ01QbldiOExCZVJPWkJwYUU3ejBjbkVFZU8xXzVMbDVBeFYzLVpyQTF2N1M4ZVNsZ0ExaFViOWJwS21SQU9wWVUzS2NhX2JKVWo2NnZpMy1Zbw?oc=5",
-        "source": "Bloomberg.com",
-        "lang": "en",
-        "published_at": "2026-10-02T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "COL",
-        "country_name_ko": "콜롬비아",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "경쟁 기종 계약 이행 주시 및 장기적 KF-21 전환 수요 관리",
-        "fleet_bridge": "IAI Kfir C10 외 18대(37년) → KF-21",
-        "title_ko": "콜롬비아, 사브(Saab) 전투기 도입 대금 지급 시작"
       }
     ],
     "B_competitors": [
@@ -522,6 +494,36 @@
         "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "\"인도, 5개월 내 佛 라팔 114대 구매 계약 체결할 것...최대 48조원 규모\""
+      },
+      {
+        "id": "2026-10-02_Q29sb21iaWEg",
+        "title": "Colombia Has Started Payments on €3.1 Billion Saab Fighter Deal",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObzdnM0hDelBFSkVnTDFUY0s4RWMzdVFldkVBS2lxMF9jSXNXZkFDNzBzcjl5OUhZSUV6UFlrTHlCQlMwcU5saER0ZzZIWjNCclNDTWtjbVJnMms0aU5RZFIwQ01QbldiOExCZVJPWkJwYUU3ejBjbkVFZU8xXzVMbDVBeFYzLVpyQTF2N1M4ZVNsZ0ExaFViOWJwS21SQU9wWVUzS2NhX2JKVWo2NnZpMy1Zbw?oc=5",
+        "source": "Bloomberg.com",
+        "lang": "en",
+        "published_at": "2026-10-02T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "COL",
+        "country_name_ko": "콜롬비아",
+        "continent": "Latin America",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Gripen"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "경쟁 기종 계약 이행 주시 및 장기적 KF-21 전환 수요 관리",
+        "fleet_bridge": "IAI Kfir C10 외 18대(37년) → KF-21",
+        "title_ko": "콜롬비아, 사브(Saab) 전투기 도입 대금 지급 시작"
       },
       {
         "id": "2026-10-01_RmlubGFuZCBh",

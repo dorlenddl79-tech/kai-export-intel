@@ -64,34 +64,6 @@
         "title_ko": "F-4·F-5에서 KF-21로, 한국 공군 전투기 세대교체 본격화"
       },
       {
-        "id": "2026-12-24_VHVya2l5ZSBh",
-        "title": "Turkiye and Saudi Arabia Explore Joint Production of Fighters, Drones",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT2tnWDBpOFdXdEZYUnpIbjdUSFoyXzZuUEhFM240WG55azhIdVlaRGpmOUVKS2s4VGJsUWlpZWZZMmVCT0tRQmZ5QnZTOUttSl9NTUhaRjVCaF92eEpPMUt0bWhfbzlITU05dk9DV2hjX2tiQmJGNl9GM0Z4ZDg4WUcyVkQtS1pJcTRGa3lBaWNOUWp2eHZUTWhTelNjTzZjVkM0QVpLa2E3UUh2RXk0?oc=5",
-        "source": "MiGFlug",
-        "lang": "en",
-        "published_at": "2026-12-24T09:30:33.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "SAU",
-        "country_name_ko": "사우디아라비아",
-        "continent": "MENA",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "중동 내 현지 생산 요구 증대에 대응한 KAI형 유연한 협력 모델 수립 필요",
-        "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "사우디-튀르키예, 전투기 및 무인기 공동 생산 협력 논의"
-      },
-      {
         "id": "2026-12-22_U3RhdGUgY2xl",
         "title": "State clears potential arms sales for Saudi Arabia, Canada, UK",
         "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
@@ -225,33 +197,6 @@
         "kai_implication": "필리핀 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "KAI, 필리핀 FA-50 '2차 계약' 초도물량 2대 내년 제작 완료"
-      },
-      {
-        "id": "2026-12-02_RmlubGFuZCBQ",
-        "title": "Finland Picks Textron Bizjet As Air Force’s Learjet Replacement",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTmtfZGZxd3gyMk90cEFfT1NvVWJ6NVRYMnBpWXdyOElHWVlHQ3MwaFliQmVIaVRnTmpTbzR1RXB6bGo1cjJ2d0NiRmJtU2FzM29qQVRJTE9mVlBOdGRrclI3TklmanF4SF9fcldPU2FjbkR4R3pzZUh1X1lVQUNEU211Zi1yNjNSdXN3YWEtaGpvcjY1VVg3U3VYZGVHM0UyWl9tQnhETUhoOC02N2MyTUt3?oc=5",
-        "source": "Aviation Week",
-        "lang": "en",
-        "published_at": "2026-12-02T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "FIN",
-        "country_name_ko": "핀란드",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "노후기교체·현대화",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "특수임무기 교체 시장 동향 주시 및 FA-50 기반 파생형 제안 가능성 검토",
-        "fleet_bridge": "Hawk Mk.51 외 31대(42년) → FA-50",
-        "title_ko": "핀란드 공군, 노후 리어젯 대체기로 텍스트론 기종 선정"
       }
     ],
     "B_competitors": [
@@ -284,6 +229,35 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
         "title_ko": "튀르키예, 美 F-35 도입 속도 … 러 방공망 7년만에 처분 임박"
+      },
+      {
+        "id": "2026-12-24_VHVya2l5ZSBh",
+        "title": "Turkiye and Saudi Arabia Explore Joint Production of Fighters, Drones",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT2tnWDBpOFdXdEZYUnpIbjdUSFoyXzZuUEhFM240WG55azhIdVlaRGpmOUVKS2s4VGJsUWlpZWZZMmVCT0tRQmZ5QnZTOUttSl9NTUhaRjVCaF92eEpPMUt0bWhfbzlITU05dk9DV2hjX2tiQmJGNl9GM0Z4ZDg4WUcyVkQtS1pJcTRGa3lBaWNOUWp2eHZUTWhTelNjTzZjVkM0QVpLa2E3UUh2RXk0?oc=5",
+        "source": "MiGFlug",
+        "lang": "en",
+        "published_at": "2026-12-24T09:30:33.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "SAU",
+        "country_name_ko": "사우디아라비아",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [
+          "KAAN"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "중동 내 현지 생산 요구 증대에 대응한 KAI형 유연한 협력 모델 수립 필요",
+        "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
+        "title_ko": "사우디-튀르키예, 전투기 및 무인기 공동 생산 협력 논의"
       },
       {
         "id": "2026-12-23_7J2464EIOygh",

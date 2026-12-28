@@ -242,8 +242,8 @@
         "country_name_ko": "나이지리아",
         "continent": "Africa",
         "target_platforms": [
-          "FA-50",
-          "LAH"
+          "LAH",
+          "FA-50"
         ],
         "competitors": [],
         "signal_type": "국방예산·도입계획",
@@ -253,94 +253,9 @@
         "kai_implication": "나이지리아 예산 구조 분석을 통한 LAH 수출 금융 패키지 최적화",
         "fleet_bridge": "Alpha Jet 외 21대(41년) → FA-50",
         "title_ko": "나이지리아 국방 예산 집행 효율성 저해 요인 지적"
-      },
-      {
-        "id": "2026-11-05_UnVzc2lhIG9m",
-        "title": "Russia offers Mi-17 helicopters to South Africa",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDRJV2ZTOVhGYTNmTVpJamotS1BPODR3YWJwWEQtbUVXMU1GRU50ZE9rNzhiSGEyVm9zdnU1QVJvYzFxbzdPWEozRHVwbldoNmFBQXpUMkZlVXNWUHpaRUdpNmhxeHZ5N0stYXFqbGw0cXBnRXR0c3A1blNoVjZ6bjBDcTc3SDZPSG5YMw?oc=5",
-        "source": "Military Africa",
-        "lang": "en",
-        "published_at": "2026-11-05T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "ZAF",
-        "country_name_ko": "남아프리카공화국",
-        "continent": "Africa",
-        "target_platforms": [
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "러시아산 헬기 경쟁에 대응한 KUH 수리온의 성능 및 신뢰성 우위 강조",
-        "fleet_bridge": "Hawk Mk.120 고등훈련기 외 24대(21년) → FA-50",
-        "title_ko": "러시아, 남아프리카공화국에 Mi-17 헬기 도입 제안"
-      },
-      {
-        "id": "2026-11-04_VS5TLiBBaXIg",
-        "title": "U.S. Air Force steps up C-17 airlift to Israel and Kuwait",
-        "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNEZ1TXhRSHRlZWx1bGVfR1B5cFhYc0wxZ3FiUnRpd2VVNThzMFBYYTdqMnVhbjlnS0NjdzNCRVpIdDVkbVY2Z2ROLWlyQVRoWmlWWVU0MENHYWtPUFlzMVdHbGVqa2x4MUNpa1hJQmpJSzlFa256SnlEZVlTaE55d1R4dWVTZWFHNGfSAY8BQVVfeXFMUDRtU1ZqbHdnZmtDQUZQZ0h2S3otWkdQYzRxUnpQNXJsY1plQngxM0E4anhfVDBZTlRTWG1icml0M3A1Zk9hOHZiNXlIaXBoME9mRnptTjZ0OXRHanZPRmhLN3liSDVLWVJkYzRSYmZPTGN5dDVuQkxZWF9BcGVuWEVBSFprY3B2MkFDanZucTA?oc=5",
-        "source": "The Defence Blog",
-        "lang": "en",
-        "published_at": "2026-11-04T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "KWT",
-        "country_name_ko": "쿠웨이트",
-        "continent": "MENA",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "중동 지역 군수 지원 활성화에 따른 FA-50 운용 인프라 활용 가능성",
-        "fleet_bridge": "Hawk Mk.64 훈련기 외 10대(40년) → FA-50",
-        "title_ko": "미 공군, 이스라엘 및 쿠웨이트 대상 C-17 수송 확대"
       }
     ],
     "B_competitors": [
-      {
-        "id": "2026-11-26_7LKt7KO87JeQ",
-        "title": "청주에 F-35전투기 추가 배치 … 지역 반발 예상",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9rN1JwejVwT00tV1JiZVVBRlpiTDZTcmFwQmdtWlQ4bU12NXB6M1NyLXJoR3Z1Sk9abkg0eG1ITk41bEV5WUFFSzNadGk2b0twZkZmeFZlM08wZjZpSGFSa3hyOEpOcWhX?oc=5",
-        "source": "충청타임즈",
-        "lang": "ko",
-        "published_at": "2026-11-26T08:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "혼재",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "청주에 F-35전투기 추가 배치 … 지역 반발 예상"
-      },
       {
         "id": "2026-11-24_U3dlZGVu4oCZ",
         "title": "Sweden’s Gripens Are Doing Big Things With A Tiny Footprint In Poland",
@@ -370,36 +285,6 @@
         "kai_implication": "폴란드 시장 내 그리펜 확산 방지를 위한 FA-50 성능 개량 로드맵 홍보",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "스웨덴 그리펜, 폴란드 내 작전 수행 능력 입증"
-      },
-      {
-        "id": "2026-11-22_W2PrOywqV0g7",
-        "title": "[포착] 활주로 대신 고속도로에…스텔스 전투기 F-35의 아찔한 이착륙",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IQzctZHBHMWlYQ0hqZXlfZTluRGpfVTdwdnVteU8wWEVxbmNMYzBaWUE1WFlxU0pScVpxRFk0UEFRaFI3dWNuREFVa3U1SlBmUmlYMjB0U29uR2xqMjFHZGhNcjFnR2FabkpwTmxpU1g?oc=5",
-        "source": "나우뉴스",
-        "lang": "ko",
-        "published_at": "2026-11-22T08:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "혼재",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "[포착] 활주로 대신 고속도로에…스텔스 전투기 F-35의 아찔한 이착륙"
       },
       {
         "id": "2026-11-18_Q29sb21iaWEg",
@@ -518,6 +403,35 @@
         "kai_implication": "실전 기록 중시 경향 확인, KF-21의 무장 확장성 및 신뢰성 데이터 확보 주력",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
         "title_ko": "사우디, 유로파이터보다 실전 검증된 미국산 F-15 선호"
+      },
+      {
+        "id": "2026-11-05_UnVzc2lhIG9m",
+        "title": "Russia offers Mi-17 helicopters to South Africa",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDRJV2ZTOVhGYTNmTVpJamotS1BPODR3YWJwWEQtbUVXMU1GRU50ZE9rNzhiSGEyVm9zdnU1QVJvYzFxbzdPWEozRHVwbldoNmFBQXpUMkZlVXNWUHpaRUdpNmhxeHZ5N0stYXFqbGw0cXBnRXR0c3A1blNoVjZ6bjBDcTc3SDZPSG5YMw?oc=5",
+        "source": "Military Africa",
+        "lang": "en",
+        "published_at": "2026-11-05T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ZAF",
+        "country_name_ko": "남아프리카공화국",
+        "continent": "Africa",
+        "target_platforms": [
+          "KUH"
+        ],
+        "competitors": [
+          "Mi-17"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "러시아산 헬기 경쟁에 대응한 KUH 수리온의 성능 및 신뢰성 우위 강조",
+        "fleet_bridge": "Hawk Mk.120 고등훈련기 외 24대(21년) → FA-50",
+        "title_ko": "러시아, 남아프리카공화국에 Mi-17 헬기 도입 제안"
       }
     ],
     "C_vip_diplomacy": [
