@@ -166,7 +166,7 @@
         "competitors": [
           "Gripen"
         ],
-        "signal_type": "시장동향",
+        "signal_type": "국방예산·도입계획",
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
@@ -193,7 +193,7 @@
           "KF-21"
         ],
         "competitors": [],
-        "signal_type": "시장동향",
+        "signal_type": "노후기교체·현대화",
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
@@ -259,7 +259,7 @@
         "competitors": [],
         "signal_type": "G2G·외교협력",
         "polarity": "기회",
-        "impact_score": 3,
+        "impact_score": 4,
         "summary_ko": "",
         "kai_implication": "한-이라크 방산·안보 고위급 접촉 — KUH·FA-50 세일즈 모멘텀",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
@@ -289,7 +289,7 @@
         "competitors": [],
         "signal_type": "G2G·외교협력",
         "polarity": "기회",
-        "impact_score": 3,
+        "impact_score": 2,
         "summary_ko": "",
         "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",

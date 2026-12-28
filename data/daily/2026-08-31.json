@@ -55,9 +55,9 @@
           "KF-21"
         ],
         "competitors": [],
-        "signal_type": "경쟁사동향",
+        "signal_type": "시장동향",
         "polarity": "기회",
-        "impact_score": 5,
+        "impact_score": 4,
         "summary_ko": "",
         "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
@@ -109,7 +109,7 @@
           "KF-21"
         ],
         "competitors": [],
-        "signal_type": "G2G·외교협력",
+        "signal_type": "시장동향",
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
@@ -192,7 +192,7 @@
           "KF-21"
         ],
         "competitors": [],
-        "signal_type": "시장동향",
+        "signal_type": "국방예산·도입계획",
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
@@ -247,7 +247,7 @@
           "KF-21"
         ],
         "competitors": [],
-        "signal_type": "시장동향",
+        "signal_type": "국방예산·도입계획",
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
@@ -331,7 +331,7 @@
           "KF-21"
         ],
         "competitors": [],
-        "signal_type": "G2G·외교협력",
+        "signal_type": "시장동향",
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
@@ -358,9 +358,9 @@
           "FA-50"
         ],
         "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
+        "signal_type": "시장동향",
         "polarity": "기회",
-        "impact_score": 5,
+        "impact_score": 3,
         "summary_ko": "",
         "kai_implication": "FA-50의 영국 시장 진입을 위한 제안서 최적화 및 현지 파트너십 구축 속도 조절",
         "fleet_bridge": "",
@@ -477,9 +477,9 @@
         "competitors": [
           "Gripen"
         ],
-        "signal_type": "경쟁사동향",
+        "signal_type": "RFI/RFP·LOA",
         "polarity": "위협",
-        "impact_score": 3,
+        "impact_score": 5,
         "summary_ko": "",
         "kai_implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
         "fleet_bridge": "IAI Kfir C10 외 18대(37년) → KF-21",
@@ -628,7 +628,7 @@
         ],
         "signal_type": "경쟁사동향",
         "polarity": "위협",
-        "impact_score": 3,
+        "impact_score": 4,
         "summary_ko": "",
         "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:36:47.942Z",
+  "updated_at": "2026-12-28T15:45:41.005Z",
   "countries": [
     {
       "iso3": "POL",
@@ -1301,7 +1301,7 @@
           "title_ko": "尹 대통령, 페루 순방 마치고 귀국… 방산 외교 성과 기대",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySzRycVlhbzlsLVBoVVFwT2M5NGNwdVhObUtoM05lVmxNTkZnOVBpbUdScUtzUUROMHdIajB1OVV0cDE0cGdWekRnTnJtSi00QWdCdEVKckFHWm1mZGNIQmxlRlRIekk?oc=5",
           "published_at": "2026-12-21T01:20:00.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-26",
           "target_platforms": [
             "FA-50",
             "KF-21"
@@ -1333,7 +1333,7 @@
           "title_ko": "尹 대통령 귀국, 페루·G20 정상외교 일정 마무리",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbzh2SXZFQnl3RUNQSkhlM1dpS29wbi1QczhtTGVhbGo5bVdCeVJiVGFuNmhobzhzRnpYUVk1NGs2bWJRdWVEa1hrZnFFcWV3QXBFZEFvT2EyMUkxVXpBdA?oc=5",
           "published_at": "2026-12-20T22:29:52.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-26",
           "target_platforms": [
             "FA-50",
             "KF-21"
@@ -2280,7 +2280,7 @@
           "title_ko": "미국, 사우디 등 주요국 대상 무기 판매 승인 가속화",
           "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
           "published_at": "2026-12-22T19:13:55.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-26",
           "target_platforms": [
             "KF-21",
             "FA-50"
@@ -2294,7 +2294,7 @@
           "title_ko": "트럼프-이스라엘 회담 예정, 사우디 수교 논의 주목",
           "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03bHFUMnNDNVd3X2x3ZEJHYUIxTnV5eXNFOVRhQ3pHUVBRM2RKbHlBTC1ieGRQanhEQV9IT3RSLUxJbFpuNFo0YTF4SnRvdTlQa1RKZVRJeHA2NVFUMy1mOA?oc=5",
           "published_at": "2026-12-21T01:25:56.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-26",
           "target_platforms": [
             "KF-21",
             "FA-50"
@@ -2427,7 +2427,7 @@
           "title_ko": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속",
           "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
           "published_at": "2026-12-22T16:18:41.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-26",
           "target_platforms": [
             "KF-21",
             "FA-50"
@@ -5043,7 +5043,7 @@
         "FA-50": 45,
         "KF-21": null,
         "KUH": 39,
-        "LAH": 35
+        "LAH": 33
       },
       "platform_score_breakdown": {
         "FA-50": {
@@ -5084,19 +5084,19 @@
           "count": 20
         },
         "LAH": {
-          "net": 35,
+          "net": 33,
           "age": 12,
           "vol": 9,
           "budget": 5,
           "stage": 10,
-          "momentum": 7,
-          "comp_penalty": -8,
+          "momentum": 6,
+          "comp_penalty": -9,
           "rivals": [
             "T129",
             "AW109"
           ],
-          "comp_news": 1,
-          "direct_news": 4,
+          "comp_news": 2,
+          "direct_news": 3,
           "vip_news": 0,
           "avg_age": 26,
           "count": 12
@@ -5111,8 +5111,8 @@
       "opportunity_score": 45,
       "signal_counts": {
         "total": 7,
-        "direct": 4,
-        "competitor": 3,
+        "direct": 3,
+        "competitor": 4,
         "vip": 0,
         "kr_vip": 0
       },
@@ -5146,19 +5146,6 @@
           "vip_roles": []
         },
         {
-          "id": "2026-10-26_TmlnZXJpYTog",
-          "track": "A",
-          "title_ko": "나이지리아 공군, 드론 및 AH-1Z 헬기 도입 계획",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVMxUUQxTnpWREJCd3FDR0xDU0J0TlNMdVpCOWdNV3dJOUhyc1JVVzNmS0JQdDk1eUFaSTA5RFV1MmVUM2xsYU1kRk8zSTkwQzA0NTNVU0ZkTGZVbzVKd2ZHQW5oYVBOTXRJdGNuaGhKbEhWcWc2d1JKc0puZFNNNVRnQkNtWWVBZ1dOSW9PZUpJWURKcE1RNjI5ZkxSYVhtOGJOanQ2NA?oc=5",
-          "published_at": "2026-10-26T07:00:00.000Z",
-          "briefing_date": "2026-10-31",
-          "target_platforms": [
-            "LAH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
           "id": "2026-10-26_TmlnZXJpYW4g",
           "track": "B",
           "title_ko": "나이지리아 공군, T129 공격헬기 6대 추가 도입 확인",
@@ -5170,6 +5157,21 @@
           ],
           "competitors": [
             "T129 / AH-6i"
+          ],
+          "vip_roles": []
+        },
+        {
+          "id": "2026-10-26_TmlnZXJpYTog",
+          "track": "B",
+          "title_ko": "나이지리아 공군, 드론 및 AH-1Z 헬기 도입 계획",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVMxUUQxTnpWREJCd3FDR0xDU0J0TlNMdVpCOWdNV3dJOUhyc1JVVzNmS0JQdDk1eUFaSTA5RFV1MmVUM2xsYU1kRk8zSTkwQzA0NTNVU0ZkTGZVbzVKd2ZHQW5oYVBOTXRJdGNuaGhKbEhWcWc2d1JKc0puZFNNNVRnQkNtWWVBZ1dOSW9PZUpJWURKcE1RNjI5ZkxSYVhtOGJOanQ2NA?oc=5",
+          "published_at": "2026-10-26T07:00:00.000Z",
+          "briefing_date": "2026-10-31",
+          "target_platforms": [
+            "LAH"
+          ],
+          "competitors": [
+            "T129 / AH-1Z"
           ],
           "vip_roles": []
         }
@@ -5261,43 +5263,43 @@
       "avg_fleet_age": 28.1,
       "oldest_fleet_age": 30,
       "platform_scores": {
-        "FA-50": 44,
-        "KF-21": 25,
+        "FA-50": 41,
+        "KF-21": 21,
         "KUH": 39,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 44,
+          "net": 41,
           "age": 14,
           "vol": 14,
           "budget": 6,
           "stage": 10,
-          "momentum": 3,
+          "momentum": 0,
           "comp_penalty": -3,
           "rivals": [
             "JF-17"
           ],
           "comp_news": 0,
-          "direct_news": 1,
+          "direct_news": 0,
           "vip_news": 0,
           "avg_age": 30,
           "count": 44
         },
         "KF-21": {
-          "net": 25,
+          "net": 21,
           "age": 13,
           "vol": 4,
           "budget": 3,
           "stage": 10,
-          "momentum": 3,
-          "comp_penalty": -8,
+          "momentum": 0,
+          "comp_penalty": -9,
           "rivals": [
             "J-10CE",
             "Eurofighter"
           ],
-          "comp_news": 1,
-          "direct_news": 1,
+          "comp_news": 2,
+          "direct_news": 0,
           "vip_news": 0,
           "avg_age": 28.1,
           "count": 0
@@ -5327,18 +5329,18 @@
         "KUH": 28,
         "LAH": 0
       },
-      "opportunity_score": 44,
+      "opportunity_score": 41,
       "signal_counts": {
         "total": 4,
-        "direct": 3,
-        "competitor": 1,
+        "direct": 2,
+        "competitor": 2,
         "vip": 0,
         "kr_vip": 0
       },
       "recent_signals": [
         {
           "id": "2026-12-24_QmFuZ2xhZGVz",
-          "track": "A",
+          "track": "B",
           "title_ko": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFFyWXBDTmRmcnNxaV9RbkdJcHNmNlN1Tkl6cjNLSXhSRmNwSlZmcDZocl9WWVJVa3dfSWZsejFZNi1Ganpfb3JxSmw0VnBxdmN4WUZjWXpYc0N5U1FvRXF5eWZOVGI5dHZpWmdkQ3ItTWRzNzU4XzZzaGNqVGZaZDNoaWdzSWFtbG1LOVBuc1M5ZTFFMkF1TVhXYTnSAaIBQVVfeXFMT2x4N0JicG1QU1A0Z2s4Vm1EVUk4aXBxNlQteXhiSU13UngxYnoyY0lBMWVJeUhyYWpYeERmRjJnbHdRX1BBeGUtTGx4NkY0S0gtT2Vjd1JkRGR4R2MwbjF0bV8wWk9GZVFsTUNBR3NTNmRSZlMwbGVYNkNHSHlVaXNOV3pDWExhMnVwSjc5NGEzODlGRktTUzczYU1GRGpuWFpR?oc=5",
           "published_at": "2026-12-24T16:53:17.000Z",
@@ -5347,7 +5349,9 @@
             "FA-50",
             "KF-21"
           ],
-          "competitors": [],
+          "competitors": [
+            "J-10CE"
+          ],
           "vip_roles": []
         },
         {
@@ -7545,7 +7549,7 @@
           "title_ko": "브라질, 사브 그리펜 E 전투기 16대 추가 주문",
           "url": "https://www.airforce-technology.com/news/brazil-orders-16-additional-gripen-e-fighters-from-saab/",
           "published_at": "2026-12-21T15:23:28.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-26",
           "target_platforms": [
             "KF-21",
             "FA-50"
@@ -8642,7 +8646,7 @@
           "title_ko": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
           "published_at": "2026-12-15T14:15:42.000Z",
-          "briefing_date": "2026-12-27",
+          "briefing_date": "2026-12-26",
           "target_platforms": [
             "KF-21",
             "FA-50"

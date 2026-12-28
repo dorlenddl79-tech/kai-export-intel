@@ -424,9 +424,9 @@
         "competitors": [
           "Rafale"
         ],
-        "signal_type": "경쟁사동향",
+        "signal_type": "RFI/RFP·LOA",
         "polarity": "위협",
-        "impact_score": 3,
+        "impact_score": 5,
         "summary_ko": "",
         "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
         "fleet_bridge": "",
@@ -514,9 +514,9 @@
           "FA-50"
         ],
         "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
+        "signal_type": "G2G·외교협력",
         "polarity": "기회",
-        "impact_score": 3,
+        "impact_score": 2,
         "summary_ko": "",
         "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",

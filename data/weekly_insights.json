@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:36:47.871Z",
+  "updated_at": "2026-12-28T15:45:40.948Z",
   "continents": [
     {
       "continent": "MENA",
@@ -130,10 +130,10 @@
       "name": "F-35A",
       "mentions": 108,
       "countries": [
-        "미국",
-        "사우디아라비아",
         "튀르키예",
         "인도",
+        "미국",
+        "사우디아라비아",
         "핀란드",
         "요르단",
         "폴란드",
@@ -149,18 +149,6 @@
       ],
       "items": [
         {
-          "title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속",
-          "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
-          "country": "미국",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "사우디, F-35 도입 협상 최종 관문 통과 임박",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9pa1pIVmxXNUFQNlktdHpILWlYcHd0NG1sdThqS00zcXZhTDNrWU1oMkNQUUoyODZhbzd4Z3RyWFY5OTRJaW1TR3JKOUlvNWZRMU45Ukk3amZYbXlfSk9LWGlsNUZGV21lcGh5d3p4NlFoamU1LVduaQ?oc=5",
-          "country": "사우디아라비아",
-          "date": "2026-12-15"
-        },
-        {
           "title": "튀르키예, 美 F-35 도입 속도 … 러 방공망 7년만에 처분 임박",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15Rzhtb0s2ZFhxaG5sdGNFcVhxT0NZZUI5VzNGLW1QbW1yNURtVEZ2NDRYbzNEQmVFYm5WQnFzUEdZdFNQN3FNRjFPSXBsckZ4Z2c?oc=5",
           "country": "튀르키예",
@@ -171,6 +159,18 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5VODZYaXphelNHQjYzTkFkdTlUdlYtb0d0eGhKQTBLelI3a2NWd2lhX0d0d3UzY0FCOGlTbkQ3cXU5VnBPdGszcDJNc0hwZ0hMbmEwZEM1T2x0MXFZa21oeFRSVWFhVFVpeTU3X2xsT2I?oc=5",
           "country": "인도",
           "date": "2026-12-23"
+        },
+        {
+          "title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속",
+          "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
+          "country": "미국",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "사우디, 243억 달러 규모 F-35A 48대 도입 협상 진행",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDVnSl9MX0pKbG5VSEo5d05ZZ1pTNWQ0eU82ZTZ4VmNuQ0dlOWVEbkJGNFNvdll5cXEyNzdIc2NjYjZBZm1La3NmS3FaR1hRRDdVRkpkTk9NYlNtWG1iamJtcU1WTnl2RTlQMTJXTHQ1ZUZiN2lNNWwxcUxQMF9KSUFsanp6QzJLRXFpSlNfalM0S2FabG5EYzJxQi0xTWlwcTlrQm1HN1h1dm5oZnI2TmxGeTBFQW5rT1MxQzV5dFJOUQ?oc=5",
+          "country": "사우디아라비아",
+          "date": "2026-12-18"
         }
       ]
     },
@@ -259,16 +259,16 @@
           "date": "2026-12-21"
         },
         {
-          "title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
-          "country": "체코",
-          "date": "2026-12-15"
-        },
-        {
           "title": "브라질, 스웨덴 그리펜 전투기 16대 구매…총 52대 주문",
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdWdFcUtvVE9nZlZHVDRfVmxrYWRwelBHcklhRXFPdi1wMDhHTW1FZnJZTWhJTlRfUzNGeUdxUlczbVRqUjhNVXpORlBwYTBEdjk5dTJ3MldjNnfSAWBBVV95cUxNVWtZSzlxVmlkRkhrSGFjbXF5NUpFTU1ubE1PN1pIelFBcnktNHVTbTBvM3pFY01QYzN2SjZOaExDVzdfYkl1emJDMTlyMTNWZ2lBendGSmRfUTBnVEpVV0Y?oc=5",
           "country": "브라질",
           "date": "2026-12-18"
+        },
+        {
+          "title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
+          "country": "체코",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -441,6 +441,25 @@
       ]
     },
     {
+      "name": "J-10CE",
+      "mentions": 1,
+      "countries": [
+        "방글라데시"
+      ],
+      "kai_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "items": [
+        {
+          "title": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFFyWXBDTmRmcnNxaV9RbkdJcHNmNlN1Tkl6cjNLSXhSRmNwSlZmcDZocl9WWVJVa3dfSWZsejFZNi1Ganpfb3JxSmw0VnBxdmN4WUZjWXpYc0N5U1FvRXF5eWZOVGI5dHZpWmdkQ3ItTWRzNzU4XzZzaGNqVGZaZDNoaWdzSWFtbG1LOVBuc1M5ZTFFMkF1TVhXYTnSAaIBQVVfeXFMT2x4N0JicG1QU1A0Z2s4Vm1EVUk4aXBxNlQteXhiSU13UngxYnoyY0lBMWVJeUhyYWpYeERmRjJnbHdRX1BBeGUtTGx4NkY0S0gtT2Vjd1JkRGR4R2MwbjF0bV8wWk9GZVFsTUNBR3NTNmRSZlMwbGVYNkNHSHlVaXNOV3pDWExhMnVwSjc5NGEzODlGRktTUzczYU1GRGpuWFpR?oc=5",
+          "country": "방글라데시",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
       "name": "T129 / AH-6i",
       "mentions": 1,
       "countries": [
@@ -453,6 +472,24 @@
         {
           "title": "나이지리아 공군, T129 공격헬기 6대 추가 도입 확인",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTkxadDZmSXp4UkpvMEJZVmhTVV9lYm9hcFJZVWExYUFBY1hVMWZVemNSMGJ2cTFKaHdkbnVmbXhiNGhYdDFEZHBjY0E1dTJVdWJjWVl3b0hYX2JYSUFocXExS3JNd1JScmI2R0o2U2c3a2JKNnRPeFVFUGVicW9XY2JNWjd4TzRHeDFzYTFQWXRpWlJfTmhPdG1wek9DMHJrbXc?oc=5",
+          "country": "나이지리아",
+          "date": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "T129 / AH-1Z",
+      "mentions": 1,
+      "countries": [
+        "나이지리아"
+      ],
+      "kai_platforms": [
+        "LAH"
+      ],
+      "items": [
+        {
+          "title": "나이지리아 공군, 드론 및 AH-1Z 헬기 도입 계획",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVMxUUQxTnpWREJCd3FDR0xDU0J0TlNMdVpCOWdNV3dJOUhyc1JVVzNmS0JQdDk1eUFaSTA5RFV1MmVUM2xsYU1kRk8zSTkwQzA0NTNVU0ZkTGZVbzVKd2ZHQW5oYVBOTXRJdGNuaGhKbEhWcWc2d1JKc0puZFNNNVRnQkNtWWVBZ1dOSW9PZUpJWURKcE1RNjI5ZkxSYVhtOGJOanQ2NA?oc=5",
           "country": "나이지리아",
           "date": "2026-10-26"
         }

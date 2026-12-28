@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { classifyArticleHeuristic } from './lib/domain_rules.mjs';
+import { classifyArticleHeuristic, computeArticleScore } from './lib/domain_rules.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.resolve(__dirname, '../data');
@@ -97,13 +97,25 @@ ${JSON.stringify(compactInput)}`;
       const merged = items.map((it, idx) => {
         const ai = byIdx.get(idx);
         if (!ai) return it;
+        const nextTitleKo = ai.title_ko || it.title;
+        // Re-evaluate deterministic 1:1 rubric on both EN title + Gemini KO headline (never let LLM emit arbitrary scores!)
+        const det = computeArticleScore({
+          title: it.title,
+          title_ko: nextTitleKo,
+          track: it.track,
+          target_platforms: it.target_platforms,
+          competitors: it.competitors,
+          has_korean_vip: it.has_korean_vip,
+          is_defense_agenda: it.is_defense_agenda
+        });
         return {
           ...it,
-          title_ko: ai.title_ko || it.title,
+          title_ko: nextTitleKo,
           summary_ko: ai.summary_ko || it.summary_ko,
           kai_implication: ai.kai_implication || it.kai_implication,
           fleet_bridge: ai.fleet_bridge !== undefined ? ai.fleet_bridge : it.fleet_bridge,
-          impact_score: Number(ai.impact_score) >= 1 && Number(ai.impact_score) <= 5 ? Number(ai.impact_score) : it.impact_score
+          signal_type: det.signal_type,
+          impact_score: det.impact_score
         };
       });
       console.log(`[Gemini] Enriched ${merged.length} items using ${model}.`);

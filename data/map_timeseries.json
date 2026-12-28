@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:36:47.855Z",
+  "updated_at": "2026-12-28T15:45:40.937Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -567,9 +567,10 @@
         8.68,
         9.08
       ],
-      "comp_count": 3,
+      "comp_count": 4,
       "competitors": [
         "T129 / AH-6i",
+        "T129 / AH-1Z",
         "M-346"
       ],
       "latest_title": "나이지리아 공군, T129 공격헬기 6대 추가 도입 확인"
@@ -582,11 +583,12 @@
         90.36,
         23.68
       ],
-      "comp_count": 1,
+      "comp_count": 2,
       "competitors": [
+        "J-10CE",
         "Rafale"
       ],
-      "latest_title": "중국산 전투기 택한 방글라데시, 라팔 제치고 23억 달러 계약"
+      "latest_title": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결"
     },
     {
       "iso3": "KWT",

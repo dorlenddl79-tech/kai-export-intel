@@ -78,7 +78,7 @@ export const LEGACY_TRIGGERS = [
   { terms: ['mig-21', 'f-5', 'alpha jet', 'l-39', 'hawk', 'a-37', 'mb-339', 'su-22', 'su-25', 't-45', 't-38', 'ujts', 'lead-in fighter', 'jet trainer', '고등훈련기', '경공격기', '노후 전투기'], platforms: ['FA-50'] },
   { terms: ['kfir', 'mirage 2000', 'tornado', 'f-15c', 'f-16a', 'f-16b', 'mig-29', 'su-27', 'su-30', 'mrf', 'mrca', 'next-generation fighter', '차세대 전투기', '다목적 전투기'], platforms: ['KF-21', 'FA-50'] },
   { terms: ['uh-1h', 'uh-1n', 'huey', 'mi-8', 'mi-17', 'mi-171', 'bell 212', 'bell 412', 'puma', 'super puma', 'utility helicopter', 'transport helicopter', '기동헬기', '소방헬기', '해상작전헬기'], platforms: ['KUH'] },
-  { terms: ['md500', 'md-500', 'bo-105', 'gazelle', 'sa342', 'ah-1', 'cobra', 'oh-58', 'armed helicopter', 'scout helicopter', 'attack helicopter', '무장헬기', '공격헬기'], platforms: ['LAH'] }
+  { terms: ['md500', 'md-500', 'bo-105', 'gazelle', 'sa342', 'ah-1f', 'ah-1s', 'ah-1w', 'cobra', 'oh-58', 'armed helicopter', 'scout helicopter', 'attack helicopter', '무장헬기', '공격헬기'], platforms: ['LAH'] }
 ];
 
 export const COMPETITOR_PLATFORMS = [
@@ -87,16 +87,20 @@ export const COMPETITOR_PLATFORMS = [
   { name: 'Gripen', terms: ['gripen', '그리펜'], kai_impact: ['KF-21', 'FA-50'], verdict: '위협', note: '필리핀·콜롬비아·페루·태국 등 중저가 다목적전투기 시장의 핵심 경쟁기종' },
   { name: 'Eurofighter', terms: ['eurofighter', 'typhoon', '유로파이터'], kai_impact: ['KF-21'], verdict: '위협', note: '사우디·폴란드·중동 대형 전투기 사업 경쟁 — KF-21의 운용유지비·납기 우위 부각 필요' },
   { name: 'F-16V', terms: ['f-16v', 'f-16 block 70', 'f-16 viper'], kai_impact: ['FA-50', 'KF-21'], verdict: '위협·파생기회 혼재', note: '필리핀·중남미 경쟁 압박이 있으나, F-16 도입국은 높은 호환성의 FA-50 LIFT 추가 수요 발생 가능' },
-  { name: 'M-346', terms: ['m-346', 'm346', 'leonardo trainer'], kai_impact: ['FA-50'], verdict: '직접위협', note: '이집트·스페인·유럽·나이지리아·미 해군 UJTS에서 FA-50의 최대 직접 경쟁기종' },
+  { name: 'F-15EX', terms: ['f-15ex'], kai_impact: ['KF-21'], verdict: '위협', note: '대형 다목적전투기 시장에서 보잉 F-15EX와 예산 배분 경쟁' },
+  { name: 'J-10CE', terms: ['j-10ce', 'j-10c', 'j-10'], kai_impact: ['FA-50', 'KF-21'], verdict: '직접위협', note: '중국 AVIC 저가 4.5세대 전투기 — 방글라데시·이집트·개도국 시장에서 FA-50·KF-21 직접 경쟁' },
+  { name: 'J-35 / Su-75', terms: ['j-35', 'fc-31', 'su-75', 'su-57', 'su-35'], kai_impact: ['KF-21'], verdict: '위협', note: '중국·러시아 저가 스텔스·4.5세대 전투기 공세 — 서방 호환성·신뢰성 기반 차별화 필요' },
+  { name: 'M-346', terms: ['m-346', 'm346', 'm-345', 'leonardo trainer'], kai_impact: ['FA-50'], verdict: '직접위협', note: '이집트·스페인·유럽·나이지리아·미 해군 UJTS에서 FA-50의 최대 직접 경쟁기종' },
+  { name: 'T-7A', terms: ['t-7a', 'red hawk'], kai_impact: ['FA-50'], verdict: '직접위협', note: '보잉-사브 차세대 훈련기 — 미 해군 UJTS 및 글로벌 고등훈련기 시장 직접 경쟁' },
   { name: 'Hurjet', terms: ['hurjet', 'hürjet', '휘르제트'], kai_impact: ['FA-50'], verdict: '직접위협', note: '튀르키예 TAI의 초음속 훈련·경공격기 — 스페인·중동 시장에서 공격적 단가·공동개발 제안 경계' },
   { name: 'KAAN', terms: ['kaan', 'tf-x', '칸 전투기'], kai_impact: ['KF-21'], verdict: '직접위협', note: '튀르키예 차세대 전투기 — 사우디·인니·이슬람권 공동개발 파트너십에서 KF-21 직접 경쟁' },
   { name: 'Tejas', terms: ['tejas', '테자스'], kai_impact: ['FA-50'], verdict: '직접위협', note: '인도 HAL 경전투기 — 동남아·중남미·아프리카 저가 경전투기 시장 경쟁' },
   { name: 'JF-17', terms: ['jf-17', 'jf17', 'thunder fighter'], kai_impact: ['FA-50'], verdict: '직접위협', note: '중국·파키스탄 합작 저가 전투기 — 이라크·아프리카·개도국 저가 입찰 경쟁' },
   { name: 'L-15 / L-39NG', terms: ['l-15', 'l-39ng', 'yak-130'], kai_impact: ['FA-50'], verdict: '직접위협', note: 'UAE·동유럽·베트남 훈련기 시장 경쟁 기종' },
-  { name: 'H145M / H225M', terms: ['h145m', 'h225m', 'caracal', 'airbus helicopter'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '에어버스 군용 헬기 — 중동·동남아·유럽 기동/경공격 헬기 시장에서 KUH·LAH 핵심 경쟁사' },
-  { name: 'AW139 / AW149', terms: ['aw139', 'aw149', 'aw109', 'aw159'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '레오나르도 헬기 — 폴란드·이집트·중동·동남아 시장에서 KUH·LAH와 직접 경합' },
+  { name: 'H145M / H225M', terms: ['h145m', 'h225m', 'nh90', 'caracal', 'airbus helicopter'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '에어버스 군용 헬기 — 중동·동남아·유럽 기동/경공격 헬기 시장에서 KUH·LAH 핵심 경쟁사' },
+  { name: 'AW139 / AW149', terms: ['aw139', 'aw149', 'aw109', 'aw159', 'aw249'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '레오나르도 헬기 — 폴란드·이집트·중동·동남아 시장에서 KUH·LAH와 직접 경합' },
   { name: 'UH-60 / S-70i', terms: ['uh-60', 'black hawk', 's-70i', 's-70m', '블랙호크'], kai_impact: ['KUH'], verdict: '직접위협', note: '필리핀·폴란드·중동·호주 기동헬기 시장 절대 강자 — KUH의 가격·신속납기·맞춤형 개조 차별화 필요' },
-  { name: 'T129 / AH-6i', terms: ['t129', 'atak', 'ah-6i', 'md530f'], kai_impact: ['LAH'], verdict: '직접위협', note: '필리핀·나이지리아·중동 경공격헬기 시장에서 LAH 직접 경쟁' }
+  { name: 'T129 / AH-1Z', terms: ['t129', 'atak', 'ah-6i', 'ah-1z', 'ah-64e', 'ah-64', 'md530f'], kai_impact: ['LAH'], verdict: '직접위협', note: '필리핀·나이지리아·중동 경공격·공격헬기 시장에서 LAH 직접 경쟁' }
 ];
 
 export const VIP_ROLE_RULES = [
@@ -165,12 +169,58 @@ export const PROCUREMENT_CONTEXT_TERMS = [
 ];
 
 export const PROCUREMENT_SIGNAL_RULES = [
-  { type: 'RFI/RFP·LOA', score: 5, terms: ['letter of offer', 'request for proposal', 'request for information', 'contract signed', 'fms sale', 'tender', '입찰', '제안요청서', '수주', '계약 체결', '구매 승인', '수출 발판', 'orders '] },
-  { type: '노후기교체·현대화', score: 4, terms: ['replace', 'replacement', 'retire', 'retirement', 'aging', 'modernization', 'modernisation', 'upgrade', '교체', '퇴역', '노후', '현대화', '성능개량'] },
-  { type: '국방예산·도입계획', score: 4, terms: ['budget', 'defense spending', 'funding', 'billion', 'acquisition', 'procure', '예산', '증액', '도입 계획', '소요'] },
+  { type: 'RFI/RFP·LOA', score: 5, terms: ['letter of offer', 'request for proposal', 'request for information', 'contract signed', 'signs contract', 'signed a contract', 'deal to buy', 'signs deal', 'fms sale', 'arms sales', 'tender', '입찰', '제안요청서', '수주', '계약 체결', '도입 계약', '수출 계약', '본계약', '재구매', '추가 주문', '구매 승인', '판매 승인', '최종 관문', '낙점', 'orders ', 'ordered '] },
+  { type: '노후기교체·현대화', score: 4, terms: ['replace', 'replacement', 'retire', 'retirement', 'aging', 'modernization', 'modernisation', 'upgrade', '교체', '퇴역', '노후', '현대화', '성능개량', '개량기', '대체기'] },
+  { type: '국방예산·도입계획', score: 4, terms: ['budget', 'defense spending', 'funding', 'acquisition', 'procure', 'procurement', '예산', '증액', '도입 계획', '도입 논의', '도입 검토', '도입 추진', '소요'] },
   { type: '경쟁사동향', score: 4, terms: ['lockheed', 'dassault', 'saab', 'leonardo', 'airbus', 'turkish aerospace', 'hal tejas', '경쟁', '수주전'] },
   { type: 'G2G·외교협력', score: 3, terms: ['summit', 'mou', 'bilateral', 'cooperation', 'visit', '정상회담', '양자회담', '방한', '순방', '협력', '관세', 'fta', '경제협력'] }
 ];
+
+// Deterministic 1:1 Article Importance Rubric (Guarantees score <-> badge label consistency across all items!)
+export function computeArticleScore({ title = '', title_ko = '', track = 'A', target_platforms = [], competitors = [], has_korean_vip = false, is_defense_agenda = true }) {
+  const txt = ` ${title} ${title_ko} `.toLowerCase();
+  const isNegativeOrDispute = /(무관|취소|중단|적신호|반대했던|이상한)/.test(txt);
+
+  // 5점: 직접 입찰·계약·주문·구매승인·최종선정 (단, FTA/취소/무관 기사는 제외)
+  const isContractMilestone = !isNegativeOrDispute && (
+    /\b(loa|rfp|rfi|fms|letter of offer|contract signed|signs deal|deal to buy|orders\s+\d+|ordered\s+\d+|selects|selected)\b/i.test(txt) ||
+    /(계약 체결|도입 계약|수출 계약|본계약|1조.*계약|\d+대\s*(계약|추가 주문|낙점|주문)|추가 주문|구매 승인|판매 승인|무기 판매 승인|최종 관문|수주 확정|입찰 공고|제안요청서)/.test(txt)
+  );
+  if (isContractMilestone && track !== 'C') {
+    return { signal_type: 'RFI/RFP·LOA', impact_score: 5 };
+  }
+
+  // Track C (VIP · G2G 외교)
+  if (track === 'C') {
+    if (!is_defense_agenda) return { signal_type: 'G2G·외교협력', impact_score: 2 };
+    if (has_korean_vip) return { signal_type: 'G2G·외교협력', impact_score: 4 };
+    return { signal_type: 'G2G·외교협력', impact_score: 3 };
+  }
+
+  // Track B (경쟁사 동향)
+  if (track === 'B') {
+    if (/(교체|대체기|개량|현대화|replace|replacement|upgrade|moderniz)/i.test(txt)) {
+      return { signal_type: '노후기교체·현대화', impact_score: 4 };
+    }
+    if (/(출고|초도비행|비행 성공|도입 임박|도입 계획|제안|rollout|takes to skies|first flight|weeks away|pitch|offer)/i.test(txt)) {
+      return { signal_type: '경쟁사동향', impact_score: 4 };
+    }
+    return { signal_type: '경쟁사동향', impact_score: 3 };
+  }
+
+  // Track A (자사기종 · 수출 동향)
+  if (/(교체|퇴역|개량|현대화|세대교체|대체|replace|retire|upgrade|moderniz)/i.test(txt)) {
+    return { signal_type: '노후기교체·현대화', impact_score: 4 };
+  }
+  if (/(예산|증액|도입 계획|도입 검토|도입 논의|도입 추진|소요|budget|funding|procure)/i.test(txt)) {
+    return { signal_type: '국방예산·도입계획', impact_score: 4 };
+  }
+  const hasDirectKaiInTitle = /\b(fa-50|t-50|kf-21|boramae|kuh-1|kuh|surion|lah|miron|kai)\b|보라매|수리온|미르온/i.test(txt);
+  if (hasDirectKaiInTitle) {
+    return { signal_type: '시장동향', impact_score: 4 };
+  }
+  return { signal_type: '시장동향', impact_score: 3 };
+}
 
 export function detectCountries(text) {
   const lower = ` ${text.toLowerCase()} `;
@@ -274,23 +324,17 @@ export function classifyArticleHeuristic(article, baselineByIso) {
     baseline.target_platforms.slice(0, 2).forEach((p) => inferredPlatforms.add(p));
   }
 
-  // 6. Signal type & impact score (with strict word-boundary check for LOA/RFP/RFI acronyms)
-  let signalType = track === 'C' ? 'G2G·외교협력' : (track === 'B' ? '경쟁사동향' : '시장동향');
-  let impactScore = 3;
-  if (/\b(loa|rfp|rfi)\b/i.test(cleanTitle)) {
-    signalType = 'RFI/RFP·LOA';
-    impactScore = 5;
-  } else {
-    for (const rule of PROCUREMENT_SIGNAL_RULES) {
-      if (rule.terms.some((t) => lower.includes(t))) {
-        signalType = rule.type;
-        impactScore = rule.score;
-        break;
-      }
-    }
-  }
-  if (directPlatforms.length > 0) impactScore = Math.min(5, impactScore + 1);
-  if (track === 'C' && !isDefenseAgenda) impactScore = baseline ? 3 : 2;
+  // 6. Signal type & impact score (Deterministic 1:1 Rubric — zero arbitrary mismatch!)
+  const scored = computeArticleScore({
+    title: cleanTitle,
+    track,
+    target_platforms: [...inferredPlatforms],
+    competitors: matchedCompetitors.map((c) => c.name),
+    has_korean_vip: hasKoreanVip,
+    is_defense_agenda: isDefenseAgenda
+  });
+  let signalType = scored.signal_type;
+  let impactScore = scored.impact_score;
 
   // 7. Polarity & Ultra-Concise KAI Strategic Implication (1-line executive style!)
   let polarity = '중립';

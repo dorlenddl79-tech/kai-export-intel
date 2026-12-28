@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:36:47.827Z",
+  "updated_at": "2026-12-28T15:45:40.912Z",
   "latest_date": "2026-12-28",
   "total_days": 38,
   "months": [
@@ -43,7 +43,7 @@
   "month_counts": {
     "2026-12": 38,
     "2026-11": 27,
-    "2026-10": 26,
+    "2026-10": 25,
     "2026-09": 21,
     "2026-08": 24,
     "2026-07": 13,
@@ -94,19 +94,19 @@
       "month": "2026-12",
       "is_historical_archive": false,
       "ai_mode": "gemini:gemini-3-flash-preview",
-      "track_a": 5,
-      "track_b": 5,
-      "track_c": 5,
-      "headline": "한-페루 FTA 현대화 추진, FA-50 수출 동력 확보"
+      "track_a": 2,
+      "track_b": 2,
+      "track_c": 2,
+      "headline": "필리핀 FA-50 개량기 11대 계약 및 인도 일정 구체화"
     },
     {
       "date": "2026-12-26",
       "month": "2026-12",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 13,
-      "track_b": 8,
-      "track_c": 5,
+      "track_a": 15,
+      "track_b": 11,
+      "track_c": 8,
       "headline": "한국, 필리핀 공군 대상 KF-21 전투기 수출 추진 가속"
     },
     {
@@ -124,8 +124,8 @@
       "month": "2026-10",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 14,
-      "track_b": 9,
+      "track_a": 13,
+      "track_b": 10,
       "track_c": 3,
       "headline": "한국, 미국 주도 제1열도선 방어 논의서 제외"
     },

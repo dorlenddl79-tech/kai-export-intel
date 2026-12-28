@@ -60,7 +60,8 @@ const VIP_PIECES = {
 const COMP_CLASS_MAP = {
   'F-35A': 'KF-21', 'F-35': 'KF-21', 'F-35B': 'KF-21', 'Gripen': 'KF-21', 'Gripen E': 'KF-21', 'Gripen C/D': 'KF-21',
   'Rafale': 'KF-21', 'Eurofighter': 'KF-21', 'F-16V': 'KF-21', 'F-15EX': 'KF-21', 'KAAN': 'KF-21', 'J-10CE': 'KF-21',
-  'M-346': 'FA-50', 'Hurjet': 'FA-50', 'Tejas': 'FA-50', 'T-7A': 'FA-50', 'JF-17': 'FA-50', 'L-39NG': 'FA-50', 'M-345': 'FA-50',
+  'J-10CE': 'FA-50', 'J-35 / Su-75': 'KF-21', 'T-7A': 'FA-50', 'T129 / AH-1Z': 'LAH', 'AH-1Z': 'LAH',
+  'M-346': 'FA-50', 'Hurjet': 'FA-50', 'Tejas': 'FA-50', 'JF-17': 'FA-50', 'L-39NG': 'FA-50', 'M-345': 'FA-50',
   'S-70i': 'KUH', 'Black Hawk': 'KUH', 'AW149': 'KUH', 'AW139': 'KUH', 'H225M': 'KUH', 'NH90': 'KUH',
   'T129': 'LAH', 'AH-64E': 'LAH', 'H145M': 'LAH', 'AH-1Z': 'LAH', 'AW249': 'LAH'
 };
@@ -945,14 +946,16 @@ function buildImportanceBasisBadge(it) {
   let lbl = '시장동향';
   if (sig === 'RFI/RFP·LOA') lbl = '입찰·계약';
   else if (sig === '노후기교체·현대화') lbl = '교체·개량';
-  else if (sig === '국방예산·도입계획') lbl = '예산·계획';
+  else if (sig === '국방예산·도입계획') lbl = '예산·도입';
   else if (it.track === 'B' || sig === '경쟁사동향') lbl = '경쟁사';
-  else if (it.track === 'C') lbl = it.is_defense_agenda ? '방산VIP' : '일반외교';
+  else if (it.track === 'C') lbl = it.is_defense_agenda ? (it.has_korean_vip ? '한-방산VIP' : '외국방산VIP') : '일반외교';
   else if ((it.target_platforms || []).length && sc >= 4) lbl = '자사기종';
 
-  const tip = `기사 중요도 ${sc}/5점 · 산정 근거: ${lbl}` +
-    ((it.target_platforms || []).length ? ` · 대상기종(${it.target_platforms.join(', ')})` : '') +
-    ((it.competitors || []).length ? ` · 경쟁사(${it.competitors.join(', ')})` : '');
+  const ruleText = sc === 5 ? '직접 입찰·계약·승인 마일스톤(5점)'
+    : sc === 4 ? '자사기종·교체개량·경쟁사 핵심동향·한국방산VIP(4점)'
+    : sc === 3 ? '일반 시장·경쟁사·해외VIP 동향(3점)'
+    : '비방산 일반외교 접점(2점)';
+  const tip = `${lbl} ${sc}/5점 · 기준: ${ruleText}`;
   const cls = sc >= 5 ? 's5' : sc === 4 ? 's4' : 's3';
   return `<span class="imp-chip ${cls}" title="${esc(tip)}">${lbl} ${sc}점</span>`;
 }
