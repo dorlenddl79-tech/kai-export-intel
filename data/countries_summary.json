@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:43:09.139Z",
+  "updated_at": "2026-12-28T21:00:30.855Z",
   "countries": [
     {
       "iso3": "POL",
@@ -3249,7 +3249,7 @@
             "AW149",
             "H225M"
           ],
-          "comp_news": 2,
+          "comp_news": 3,
           "direct_news": 0,
           "vip_news": 0,
           "avg_age": 36,
@@ -3266,8 +3266,8 @@
       "opportunity_score": 56,
       "signal_counts": {
         "total": 8,
-        "direct": 4,
-        "competitor": 4,
+        "direct": 3,
+        "competitor": 5,
         "vip": 0,
         "kr_vip": 0
       },
@@ -4643,45 +4643,45 @@
       "avg_fleet_age": 38.1,
       "oldest_fleet_age": 40,
       "platform_scores": {
-        "FA-50": 49,
+        "FA-50": 46,
         "KF-21": null,
-        "KUH": 50,
+        "KUH": 47,
         "LAH": 49
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 49,
+          "net": 46,
           "age": 20,
           "vol": 12,
           "budget": 10,
           "stage": 10,
-          "momentum": 3,
+          "momentum": 0,
           "comp_penalty": -6,
           "rivals": [
             "L-39NG",
             "M-346"
           ],
           "comp_news": 0,
-          "direct_news": 1,
+          "direct_news": 0,
           "vip_news": 0,
           "avg_age": 38,
           "count": 24
         },
         "KF-21": null,
         "KUH": {
-          "net": 50,
+          "net": 47,
           "age": 19,
           "vol": 8,
           "budget": 10,
           "stage": 10,
-          "momentum": 3,
+          "momentum": 0,
           "comp_penalty": 0,
           "rivals": [
             "L-39NG",
             "M-346"
           ],
           "comp_news": 0,
-          "direct_news": 1,
+          "direct_news": 0,
           "vip_news": 0,
           "avg_age": 37,
           "count": 8
@@ -4711,29 +4711,15 @@
         "KUH": 8,
         "LAH": 6
       },
-      "opportunity_score": 50,
+      "opportunity_score": 49,
       "signal_counts": {
-        "total": 2,
-        "direct": 1,
+        "total": 1,
+        "direct": 0,
         "competitor": 1,
         "vip": 0,
         "kr_vip": 0
       },
       "recent_signals": [
-        {
-          "id": "2026-10-24_QnVsZ2FyaWHi",
-          "track": "A",
-          "title_ko": "불가리아 국방부, 드론 즉각 격추 권한 부여 추진",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1ZzcWRrVl9iNEQ2NkRPekJBRndnbm9CdWJoNFhGcEU2aGRrTEd6MGl6OUZvd0FQdmczSFlXVXRIN29PUERhNjZJQ2VJak1Qbnc4SUZwOGlxNHVtZ1JRUkFKc2FSaHp0RXdrRnVkVUJVOGNfUVhVaWNwVVMwcm9TeXJSUjY2aGd3YmVhY1dNcHNJbXdIeFB5RXRPR2kzWTlIcFZOSEtJbjVtMlJ3MUFncVlnblBqWnk5QnI1UHRqR1Y0SkNkLXpMd01ONU1aSzBMSkxGTDVlOXE0WDdzMUxFQg?oc=5",
-          "published_at": "2026-10-24T07:00:00.000Z",
-          "briefing_date": "2026-10-31",
-          "target_platforms": [
-            "FA-50",
-            "KUH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
         {
           "id": "2025-02-05_TG9ja2hlZWQg",
           "track": "B",
@@ -5912,206 +5898,6 @@
       "recent_signals": []
     },
     {
-      "iso3": "ARG",
-      "name_ko": "아르헨티나",
-      "name_en": "Argentina",
-      "continent": "Latin America",
-      "coords": [
-        -63.62,
-        -38.42
-      ],
-      "kai_status": "전략모니터링",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [
-        "F-16 (덴마크 중고)",
-        "JF-17",
-        "Bell 412"
-      ],
-      "budget_usd_b": 3.88,
-      "budget_gdp_pct": 0.6,
-      "budget_5y_cagr": 6.5,
-      "expected_window": "2028-2033",
-      "procurement_stage": "제약모니터링",
-      "fleets": [
-        {
-          "model": "A-4AR Fightinghawk",
-          "category": "경전투기",
-          "count": 18,
-          "delivery_year": 1997,
-          "replacement_kai": [
-            "FA-50"
-          ],
-          "expected_window": "2027-2032",
-          "note": "경공격기 대체 소요"
-        },
-        {
-          "model": "Bell 212 기동헬기",
-          "category": "기동헬기",
-          "count": 14,
-          "delivery_year": 1985,
-          "replacement_kai": [
-            "KUH"
-          ],
-          "expected_window": "2027-2032",
-          "note": "남극·산악 기동헬기 교체"
-        }
-      ],
-      "g2g_note": "영국산 부품(마틴베이커 등) 금수 리스크 해소 여부가 관건",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 2.83
-        },
-        {
-          "year": 2021,
-          "usd_b": 3.07
-        },
-        {
-          "year": 2022,
-          "usd_b": 4.34
-        },
-        {
-          "year": 2023,
-          "usd_b": 4.88
-        },
-        {
-          "year": 2024,
-          "usd_b": 4.18
-        },
-        {
-          "year": 2025,
-          "usd_b": 3.88
-        }
-      ],
-      "kai_exports": [],
-      "kai_export_total": 0,
-      "stage_tier": 2,
-      "stage_label": "잠재 시장",
-      "total_legacy_count": 32,
-      "avg_fleet_age": 34.3,
-      "oldest_fleet_age": 41,
-      "platform_scores": {
-        "FA-50": 43,
-        "KF-21": null,
-        "KUH": 52,
-        "LAH": null
-      },
-      "platform_score_breakdown": {
-        "FA-50": {
-          "net": 43,
-          "age": 14,
-          "vol": 11,
-          "budget": 8,
-          "stage": 6,
-          "momentum": 7,
-          "comp_penalty": -3,
-          "rivals": [
-            "JF-17"
-          ],
-          "comp_news": 0,
-          "direct_news": 4,
-          "vip_news": 0,
-          "avg_age": 29,
-          "count": 18
-        },
-        "KF-21": null,
-        "KUH": {
-          "net": 52,
-          "age": 22,
-          "vol": 10,
-          "budget": 8,
-          "stage": 6,
-          "momentum": 6,
-          "comp_penalty": 0,
-          "rivals": [
-            "F-16 (덴마크 중고)",
-            "JF-17"
-          ],
-          "comp_news": 0,
-          "direct_news": 3,
-          "vip_news": 0,
-          "avg_age": 41,
-          "count": 14
-        },
-        "LAH": null
-      },
-      "platform_fleet_counts": {
-        "FA-50": 18,
-        "KF-21": 0,
-        "KUH": 14,
-        "LAH": 0
-      },
-      "opportunity_score": 52,
-      "signal_counts": {
-        "total": 4,
-        "direct": 4,
-        "competitor": 0,
-        "vip": 0,
-        "kr_vip": 0
-      },
-      "recent_signals": [
-        {
-          "id": "2026-10-05_RGVubWFyayBI",
-          "track": "A",
-          "title_ko": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRU53SlNtR2NBbzl0eHl2NERjRzgwN3ZmRGxCcHIxVDhPRHRsdEJab1V1Qmd2bTJLYzE3R0hoeXpMalJDdUV6OTV3MmtoUTVrU1o1ZVRMSHBMYXQ3eE80TkNVOHV1eHpKRW1OMHRNbEJFMGM?oc=5",
-          "published_at": "2026-10-05T07:00:00.000Z",
-          "briefing_date": "2026-10-31",
-          "target_platforms": [
-            "FA-50",
-            "KUH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-09-30_QXJnZW50aW5h",
-          "track": "A",
-          "title_ko": "아르헨티나, F-16 전투기 6대 추가 도입 및 인도 가속",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjg1UnMwaUxXRWlvYTd1eVBrOGNSTU01WjBhbEo1RjZ6VDQ2Q3pHNHJTQS1BZkJ0UTBNWTNWb0VBUlpFRUo2cWZLbmNqSl8wNGVhS1lKRVB4eHNHb2lWXzBsVEIwY29McW9lVUE4NlV3QllXUF9reFpCX2d1bkxFRGRMUHhWbC0zMjQ0T3FfNzc4TlB0VEt0LXVRR3JYTklDUlc3RGxsLXI5TXdmbFhB?oc=5",
-          "published_at": "2026-09-30T07:00:00.000Z",
-          "briefing_date": "2026-09-30",
-          "target_platforms": [
-            "FA-50",
-            "KUH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-07-15_QXJnZW50aW5h",
-          "track": "A",
-          "title_ko": "아르헨티나 F-16 도입 일정 변경, 2027년 완료",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeTZJbm1BMzJud0JRQjVyaUtiakNOcFBuVDlDTDNXS1B1bzY2VlJFcjJJWnNIbzVqUzVGRDItU09rOWRGc1huMVh4Mlk1NFQ5UGI2czYzd1RoMDJYNmNhR0FSN0xPbVlqOEdaX0VhV0VUM3ZvQWtwTUtBVWtJTDZQSkFzN2tJUGF5bzFoOEJFaUZrNjAxMWczZHpuQ2dqOGtiLUNHaEpHamliaWo0RzBWaUQwTWIxS2I3aWh1VlZ6cWtQVWxOLXFVSWZ1c1hmQlZNN3lfeW82ZDlRcW14ZzNpWUs4MmJHZmZZSFpkN1ZQT1l2WUdZZFFnZUs2WllMcTlQT0R1b2FnOXJVbFhyaW0zcHl3?oc=5",
-          "published_at": "2026-07-15T07:00:00.000Z",
-          "briefing_date": "2026-07-31",
-          "target_platforms": [
-            "FA-50",
-            "KUH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-05-15_QXJnZW50aW5h",
-          "track": "A",
-          "title_ko": "아르헨티나 A-4AR 공격기 퇴역, 전력 공백 발생",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40NzZJb3k3Z3dHM09JSlRWVjVTRUZxTW55UzIxWFZObjgwaWQtRlQwc3ZobjIyWVIzRVRCUmI0U0NEQTBTUVJneEthRnZBS2RwbGlYRC05VXZVVFlNaXJmT1dQOVlzRmVKdmxYa1R0cGZSaURNRng2Mg?oc=5",
-          "published_at": "2026-05-15T07:00:00.000Z",
-          "briefing_date": "2026-05-31",
-          "target_platforms": [
-            "FA-50"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        }
-      ]
-    },
-    {
       "iso3": "GRC",
       "name_ko": "그리스",
       "name_en": "Greece",
@@ -6274,6 +6060,207 @@
         "kr_vip": 0
       },
       "recent_signals": []
+    },
+    {
+      "iso3": "ARG",
+      "name_ko": "아르헨티나",
+      "name_en": "Argentina",
+      "continent": "Latin America",
+      "coords": [
+        -63.62,
+        -38.42
+      ],
+      "kai_status": "전략모니터링",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [
+        "F-16 (덴마크 중고)",
+        "JF-17",
+        "Bell 412"
+      ],
+      "budget_usd_b": 3.88,
+      "budget_gdp_pct": 0.6,
+      "budget_5y_cagr": 6.5,
+      "expected_window": "2028-2033",
+      "procurement_stage": "제약모니터링",
+      "fleets": [
+        {
+          "model": "A-4AR Fightinghawk",
+          "category": "경전투기",
+          "count": 18,
+          "delivery_year": 1997,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2027-2032",
+          "note": "경공격기 대체 소요"
+        },
+        {
+          "model": "Bell 212 기동헬기",
+          "category": "기동헬기",
+          "count": 14,
+          "delivery_year": 1985,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "남극·산악 기동헬기 교체"
+        }
+      ],
+      "g2g_note": "영국산 부품(마틴베이커 등) 금수 리스크 해소 여부가 관건",
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 2.83
+        },
+        {
+          "year": 2021,
+          "usd_b": 3.07
+        },
+        {
+          "year": 2022,
+          "usd_b": 4.34
+        },
+        {
+          "year": 2023,
+          "usd_b": 4.88
+        },
+        {
+          "year": 2024,
+          "usd_b": 4.18
+        },
+        {
+          "year": 2025,
+          "usd_b": 3.88
+        }
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0,
+      "stage_tier": 2,
+      "stage_label": "잠재 시장",
+      "total_legacy_count": 32,
+      "avg_fleet_age": 34.3,
+      "oldest_fleet_age": 41,
+      "platform_scores": {
+        "FA-50": 42,
+        "KF-21": null,
+        "KUH": 51,
+        "LAH": null
+      },
+      "platform_score_breakdown": {
+        "FA-50": {
+          "net": 42,
+          "age": 14,
+          "vol": 11,
+          "budget": 8,
+          "stage": 6,
+          "momentum": 6,
+          "comp_penalty": -3,
+          "rivals": [
+            "JF-17"
+          ],
+          "comp_news": 0,
+          "direct_news": 3,
+          "vip_news": 0,
+          "avg_age": 29,
+          "count": 18
+        },
+        "KF-21": null,
+        "KUH": {
+          "net": 51,
+          "age": 22,
+          "vol": 10,
+          "budget": 8,
+          "stage": 6,
+          "momentum": 5,
+          "comp_penalty": 0,
+          "rivals": [
+            "F-16 (덴마크 중고)",
+            "JF-17"
+          ],
+          "comp_news": 0,
+          "direct_news": 2,
+          "vip_news": 0,
+          "avg_age": 41,
+          "count": 14
+        },
+        "LAH": null
+      },
+      "platform_fleet_counts": {
+        "FA-50": 18,
+        "KF-21": 0,
+        "KUH": 14,
+        "LAH": 0
+      },
+      "opportunity_score": 51,
+      "signal_counts": {
+        "total": 4,
+        "direct": 3,
+        "competitor": 1,
+        "vip": 0,
+        "kr_vip": 0
+      },
+      "recent_signals": [
+        {
+          "id": "2026-10-05_RGVubWFyayBI",
+          "track": "B",
+          "title_ko": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRU53SlNtR2NBbzl0eHl2NERjRzgwN3ZmRGxCcHIxVDhPRHRsdEJab1V1Qmd2bTJLYzE3R0hoeXpMalJDdUV6OTV3MmtoUTVrU1o1ZVRMSHBMYXQ3eE80TkNVOHV1eHpKRW1OMHRNbEJFMGM?oc=5",
+          "published_at": "2026-10-05T07:00:00.000Z",
+          "briefing_date": "2026-10-31",
+          "target_platforms": [
+            "FA-50"
+          ],
+          "competitors": [
+            "F-16V"
+          ],
+          "vip_roles": []
+        },
+        {
+          "id": "2026-09-30_QXJnZW50aW5h",
+          "track": "A",
+          "title_ko": "아르헨티나, F-16 전투기 6대 추가 도입 및 인도 가속",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjg1UnMwaUxXRWlvYTd1eVBrOGNSTU01WjBhbEo1RjZ6VDQ2Q3pHNHJTQS1BZkJ0UTBNWTNWb0VBUlpFRUo2cWZLbmNqSl8wNGVhS1lKRVB4eHNHb2lWXzBsVEIwY29McW9lVUE4NlV3QllXUF9reFpCX2d1bkxFRGRMUHhWbC0zMjQ0T3FfNzc4TlB0VEt0LXVRR3JYTklDUlc3RGxsLXI5TXdmbFhB?oc=5",
+          "published_at": "2026-09-30T07:00:00.000Z",
+          "briefing_date": "2026-09-30",
+          "target_platforms": [
+            "FA-50",
+            "KUH"
+          ],
+          "competitors": [],
+          "vip_roles": []
+        },
+        {
+          "id": "2026-07-15_QXJnZW50aW5h",
+          "track": "A",
+          "title_ko": "아르헨티나 F-16 도입 일정 변경, 2027년 완료",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeTZJbm1BMzJud0JRQjVyaUtiakNOcFBuVDlDTDNXS1B1bzY2VlJFcjJJWnNIbzVqUzVGRDItU09rOWRGc1huMVh4Mlk1NFQ5UGI2czYzd1RoMDJYNmNhR0FSN0xPbVlqOEdaX0VhV0VUM3ZvQWtwTUtBVWtJTDZQSkFzN2tJUGF5bzFoOEJFaUZrNjAxMWczZHpuQ2dqOGtiLUNHaEpHamliaWo0RzBWaUQwTWIxS2I3aWh1VlZ6cWtQVWxOLXFVSWZ1c1hmQlZNN3lfeW82ZDlRcW14ZzNpWUs4MmJHZmZZSFpkN1ZQT1l2WUdZZFFnZUs2WllMcTlQT0R1b2FnOXJVbFhyaW0zcHl3?oc=5",
+          "published_at": "2026-07-15T07:00:00.000Z",
+          "briefing_date": "2026-07-31",
+          "target_platforms": [
+            "FA-50",
+            "KUH"
+          ],
+          "competitors": [],
+          "vip_roles": []
+        },
+        {
+          "id": "2026-05-15_QXJnZW50aW5h",
+          "track": "A",
+          "title_ko": "아르헨티나 A-4AR 공격기 퇴역, 전력 공백 발생",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE40NzZJb3k3Z3dHM09JSlRWVjVTRUZxTW55UzIxWFZObjgwaWQtRlQwc3ZobjIyWVIzRVRCUmI0U0NEQTBTUVJneEthRnZBS2RwbGlYRC05VXZVVFlNaXJmT1dQOVlzRmVKdmxYa1R0cGZSaURNRng2Mg?oc=5",
+          "published_at": "2026-05-15T07:00:00.000Z",
+          "briefing_date": "2026-05-31",
+          "target_platforms": [
+            "FA-50"
+          ],
+          "competitors": [],
+          "vip_roles": []
+        }
+      ]
     },
     {
       "iso3": "KWT",
@@ -7481,7 +7468,7 @@
       "platform_scores": {
         "FA-50": 30,
         "KF-21": null,
-        "KUH": 43,
+        "KUH": 41,
         "LAH": null
       },
       "platform_score_breakdown": {
@@ -7504,17 +7491,17 @@
         },
         "KF-21": null,
         "KUH": {
-          "net": 43,
+          "net": 41,
           "age": 18,
           "vol": 13,
           "budget": 6,
           "stage": 6,
           "momentum": 3,
-          "comp_penalty": -3,
+          "comp_penalty": -5,
           "rivals": [
             "Hawk"
           ],
-          "comp_news": 0,
+          "comp_news": 1,
           "direct_news": 1,
           "vip_news": 0,
           "avg_age": 35,
@@ -7528,11 +7515,11 @@
         "KUH": 38,
         "LAH": 0
       },
-      "opportunity_score": 43,
+      "opportunity_score": 41,
       "signal_counts": {
         "total": 4,
-        "direct": 2,
-        "competitor": 2,
+        "direct": 1,
+        "competitor": 3,
         "vip": 0,
         "kr_vip": 0
       },
@@ -7554,13 +7541,17 @@
         },
         {
           "id": "2026-10-26_QWlyYnVzIGFu",
-          "track": "A",
+          "track": "B",
           "title_ko": "에어버스-데넬, 남아공 공군 헬기 가동률 제고 협력",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0ZGWURyTDctMHVGUmlTVDA4c0R3YThMTUd2SHhHTjVPS25KbmUxOWxfWF9BeGJ6b0Z3QVh4YVM5Tm52VkpLby1uRHBYamwtaWVWSHdPUmNIZzRTYjZiUWJVWEdtN2ZoZU03b0MyVUF0ZEN0a25kUmItb05sbktuV1lZR0tsS250cHFiQ1UzbmowUWxMQXRFNFdwa0E4QXdiUlE?oc=5",
           "published_at": "2026-10-26T07:00:00.000Z",
           "briefing_date": "2026-10-31",
-          "target_platforms": [],
-          "competitors": [],
+          "target_platforms": [
+            "KUH"
+          ],
+          "competitors": [
+            "H225M"
+          ],
           "vip_roles": []
         },
         {

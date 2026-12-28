@@ -212,9 +212,9 @@ function buildVisualStamp(it) {
   const getIcon = plat => (plat === 'KUH' || plat === 'LAH') ? SVG_HELI : SVG_JET;
 
   if (it.track === 'A') {
-    if (!p) return `<div class="vstamp st-kai st-common">${SVG_JET}<div class="vstamp-main">항공방산</div></div>`;
-    const slug = p.toLowerCase().replace('-', '');
-    return `<div class="vstamp st-kai st-${slug}">${getIcon(p)}<div class="vstamp-main">${p}</div></div>`;
+    const plat = p || 'FA-50';
+    const slug = plat.toLowerCase().replace('-', '');
+    return `<div class="vstamp st-kai st-${slug}">${getIcon(plat)}<div class="vstamp-main">${plat}</div></div>`;
   }
   if (it.track === 'B') {
     const comp = it.competitors?.[0] || '경쟁기';

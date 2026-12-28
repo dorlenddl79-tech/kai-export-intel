@@ -342,7 +342,6 @@ body {
 .st-kf21 { background: var(--c-kf21); border-color: var(--c-kf21); color: #FFFFFF; }
 .st-kuh  { background: var(--c-kuh);  border-color: var(--c-kuh);  color: #FFFFFF; }
 .st-lah  { background: var(--c-lah);  border-color: var(--c-lah);  color: #FFFFFF; }
-.st-common { background: #4B5563; border-color: #4B5563; color: #FFFFFF; }
 
 /* Competitor Platforms: Matching Soft-Tint Filled Interior (Tone-on-Tone, Zero Hollow Eye-Strain!) */
 .st-rival { border-width: 1px; gap: 1.5px; padding: 4px 3px; }

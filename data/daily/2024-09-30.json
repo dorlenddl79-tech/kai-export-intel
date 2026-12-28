@@ -36,31 +36,6 @@
         "title_ko": "사브, 필리핀 전투기 도입 사업에 KF-21과 경쟁"
       },
       {
-        "id": "2024-09-09_NOu2hOydmDEg",
-        "title": "4분의1 값에도 안 산다… 中전투기, 친중국가도 외면한 이유",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWtOcks1NnY0XzJRMGFoUjJCX3pOUFNMTWZYOURYZ1czc3dYc1YxYjlxWmxEblBpMFZBSVY4bGtlRXpnM3prb2lXbDJmOWFqaV9lZFR5dVlubGk2bVVVdThyLU5qN0x5M1VJWFFrRGR1Q29ESHotaWNMcjVhQkZaNnNkb29HZXZN?oc=5",
-        "source": "조선일보",
-        "lang": "ko",
-        "published_at": "2024-09-09T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "글로벌 항공기 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "",
-        "title_ko": "4분의1 값에도 안 산다… 中전투기, 친중국가도 외면한 이유"
-      },
-      {
         "id": "2024-09-07_Iuq1reuwqeu5",
         "title": "\"국방비 2배로\" 군사력에 목숨 건 폴란드… 'K방산 대박' 걱정되는 까닭 [이철재의 밀담]",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBicnBkZ25VWXlTTkcwVEZmUjZVUExHc29IZGxiUUpheTRMRTdqTUQ4MkRlYzF1MU1kVlhYQ19QX3k2UkNXLTVVUkg2c1h1ZGVqNlJNTjNB?oc=5",
@@ -178,6 +153,35 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "Su-22M4 외 56대(41년) → FA-50",
         "title_ko": "미군 B-2 폭격기가 일본 F-35 전투기와 함께 처음으로 비행했습니다."
+      },
+      {
+        "id": "2024-09-09_NOu2hOydmDEg",
+        "title": "4분의1 값에도 안 산다… 中전투기, 친중국가도 외면한 이유",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWtOcks1NnY0XzJRMGFoUjJCX3pOUFNMTWZYOURYZ1czc3dYc1YxYjlxWmxEblBpMFZBSVY4bGtlRXpnM3prb2lXbDJmOWFqaV9lZFR5dVlubGk2bVVVdThyLU5qN0x5M1VJWFFrRGR1Q29ESHotaWNMcjVhQkZaNnNkb29HZXZN?oc=5",
+        "source": "조선일보",
+        "lang": "ko",
+        "published_at": "2024-09-09T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [
+          "J-10CE"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "글로벌 항공기 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "",
+        "title_ko": "4분의1 값에도 안 산다… 中전투기, 친중국가도 외면한 이유"
       }
     ],
     "C_vip_diplomacy": [

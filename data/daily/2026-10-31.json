@@ -68,59 +68,6 @@
         "title_ko": "아랍에미리트 라팔 F5 손잡았다…KF-21 대안론 후퇴"
       },
       {
-        "id": "2026-10-26_QWlyYnVzIGFu",
-        "title": "Airbus and Denel Sign Pact to Lift SAAF Helicopter Availability",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0ZGWURyTDctMHVGUmlTVDA4c0R3YThMTUd2SHhHTjVPS25KbmUxOWxfWF9BeGJ6b0Z3QVh4YVM5Tm52VkpLby1uRHBYamwtaWVWSHdPUmNIZzRTYjZiUWJVWEdtN2ZoZU03b0MyVUF0ZEN0a25kUmItb05sbktuV1lZR0tsS250cHFiQ1UzbmowUWxMQXRFNFdwa0E4QXdiUlE?oc=5",
-        "source": "Military Africa",
-        "lang": "en",
-        "published_at": "2026-10-26T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "ZAF",
-        "country_name_ko": "남아프리카공화국",
-        "continent": "Africa",
-        "target_platforms": [],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "남아공 헬기 시장 내 에어버스 영향력 강화 대응 및 KUH 제안 검토",
-        "fleet_bridge": "",
-        "title_ko": "에어버스-데넬, 남아공 공군 헬기 가동률 제고 협력"
-      },
-      {
-        "id": "2026-10-24_QnVsZ2FyaWHi",
-        "title": "Bulgaria’s Defence Ministry proposes ships, fighter pilots be allowed to shoot down drones without awaiting orders",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOc1ZzcWRrVl9iNEQ2NkRPekJBRndnbm9CdWJoNFhGcEU2aGRrTEd6MGl6OUZvd0FQdmczSFlXVXRIN29PUERhNjZJQ2VJak1Qbnc4SUZwOGlxNHVtZ1JRUkFKc2FSaHp0RXdrRnVkVUJVOGNfUVhVaWNwVVMwcm9TeXJSUjY2aGd3YmVhY1dNcHNJbXdIeFB5RXRPR2kzWTlIcFZOSEtJbjVtMlJ3MUFncVlnblBqWnk5QnI1UHRqR1Y0SkNkLXpMd01ONU1aSzBMSkxGTDVlOXE0WDdzMUxFQg?oc=5",
-        "source": "The Sofia Globe",
-        "lang": "en",
-        "published_at": "2026-10-24T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "BGR",
-        "country_name_ko": "불가리아",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "동유럽 방공 수요 증가에 따른 FA-50 무장 확장성 및 대응력 홍보",
-        "fleet_bridge": "Su-25 외 24대(38년) → FA-50",
-        "title_ko": "불가리아 국방부, 드론 즉각 격추 권한 부여 추진"
-      },
-      {
         "id": "2026-10-20_U291dGggS29y",
         "title": "South Korea's KF-21 fighter program faces $3.15 billion cost surge",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPdzZkMmpNZGxvYXlhQzYwZDdERzlFOHB6SE80M1hkUmYyckRlY3ZYMVpZdmN6QlBmOUN2NldzR1RpU1ZjXzVoQ2h0cEl0YXlTb21yTnZRQjF1SWxaTWc1ZTRjRXU1cVN0RVpjYXJ4RDZ5RUVCamktaXZFVElaeHUzTUg0MTU0dTFrMkhGREFOOGlpcWM4OFgyY2lBOTdFeDQ1Q3RNYU00N1pMaWVOT1NB0gG0AUFVX3lxTE9Idm5NYnNwbG5wcWtMMmxOeHNUazR1QXZaXzdwMk1NdDdMVXl3ODBwYU90b2J3bGVxMHpDVUttVlVpd1pWR015RzZBV3hjakRfbS1MbWhFWi1fVHNOandWaVNKUDdsMVhzWFdBLV9IR3V6bDhOaVRFRnh0dHlGV0toOGFYYlZVMXc0RVlnYUE0T1F5alk5X3NpTG9qZnVJVkRWVERzd1AzbVR6QmxFcDlBRWh2UQ?oc=5",
@@ -173,34 +120,6 @@
         "kai_implication": "실전 배치 운용 성능 입증을 통한 유럽 내 FA-50 신뢰도 제고",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "폴란드 FA-50, 러시아 드론 대응 긴급출격 대기 투입"
-      },
-      {
-        "id": "2026-10-05_RGVubWFyayBI",
-        "title": "Denmark Hands Six More F-16 Jets to Argentina",
-        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRU53SlNtR2NBbzl0eHl2NERjRzgwN3ZmRGxCcHIxVDhPRHRsdEJab1V1Qmd2bTJLYzE3R0hoeXpMalJDdUV6OTV3MmtoUTVrU1o1ZVRMSHBMYXQ3eE80TkNVOHV1eHpKRW1OMHRNbEJFMGM?oc=5",
-        "source": "The Defense Post",
-        "lang": "en",
-        "published_at": "2026-10-05T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "ARG",
-        "country_name_ko": "아르헨티나",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "중고 F-16 도입에 따른 FA-50 도입 지연 가능성 및 보완 수요 점검",
-        "fleet_bridge": "A-4AR Fightinghawk 외 18대(29년) → FA-50",
-        "title_ko": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도"
       },
       {
         "id": "2026-10-02_S29yZWEncyBG",
@@ -288,6 +207,35 @@
         "kai_implication": "공격헬기 수요 확인에 따른 LAH(소형무장헬기) 아프리카 마케팅 강화",
         "fleet_bridge": "Alpha Jet 외 21대(41년) → FA-50",
         "title_ko": "나이지리아 공군, 드론 및 AH-1Z 헬기 도입 계획"
+      },
+      {
+        "id": "2026-10-26_QWlyYnVzIGFu",
+        "title": "Airbus and Denel Sign Pact to Lift SAAF Helicopter Availability",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0ZGWURyTDctMHVGUmlTVDA4c0R3YThMTUd2SHhHTjVPS25KbmUxOWxfWF9BeGJ6b0Z3QVh4YVM5Tm52VkpLby1uRHBYamwtaWVWSHdPUmNIZzRTYjZiUWJVWEdtN2ZoZU03b0MyVUF0ZEN0a25kUmItb05sbktuV1lZR0tsS250cHFiQ1UzbmowUWxMQXRFNFdwa0E4QXdiUlE?oc=5",
+        "source": "Military Africa",
+        "lang": "en",
+        "published_at": "2026-10-26T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ZAF",
+        "country_name_ko": "남아프리카공화국",
+        "continent": "Africa",
+        "target_platforms": [
+          "KUH"
+        ],
+        "competitors": [
+          "H225M"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "남아공 헬기 시장 내 에어버스 영향력 강화 대응 및 KUH 제안 검토",
+        "fleet_bridge": "",
+        "title_ko": "에어버스-데넬, 남아공 공군 헬기 가동률 제고 협력"
       },
       {
         "id": "2026-10-25_64F7J286rO8I",
@@ -465,6 +413,35 @@
         "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "\"인도, 5개월 내 佛 라팔 114대 구매 계약 체결할 것...최대 48조원 규모\""
+      },
+      {
+        "id": "2026-10-05_RGVubWFyayBI",
+        "title": "Denmark Hands Six More F-16 Jets to Argentina",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRU53SlNtR2NBbzl0eHl2NERjRzgwN3ZmRGxCcHIxVDhPRHRsdEJab1V1Qmd2bTJLYzE3R0hoeXpMalJDdUV6OTV3MmtoUTVrU1o1ZVRMSHBMYXQ3eE80TkNVOHV1eHpKRW1OMHRNbEJFMGM?oc=5",
+        "source": "The Defense Post",
+        "lang": "en",
+        "published_at": "2026-10-05T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ARG",
+        "country_name_ko": "아르헨티나",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [
+          "F-16V"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "중고 F-16 도입에 따른 FA-50 도입 지연 가능성 및 보완 수요 점검",
+        "fleet_bridge": "A-4AR Fightinghawk 외 18대(29년) → FA-50",
+        "title_ko": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도"
       },
       {
         "id": "2026-10-02_Q29sb21iaWEg",

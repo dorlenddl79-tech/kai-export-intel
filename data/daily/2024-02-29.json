@@ -132,7 +132,9 @@
         "country_iso3": null,
         "country_name_ko": "글로벌",
         "continent": "Global",
-        "target_platforms": [],
+        "target_platforms": [
+          "FA-50"
+        ],
         "competitors": [],
         "signal_type": "시장동향",
         "polarity": "중립",

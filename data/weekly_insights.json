@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:43:09.082Z",
+  "updated_at": "2026-12-28T21:00:30.805Z",
   "continents": [
     {
       "continent": "MENA",
@@ -387,6 +387,57 @@
       ]
     },
     {
+      "name": "J-10CE",
+      "mentions": 2,
+      "countries": [
+        "방글라데시"
+      ],
+      "kai_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "items": [
+        {
+          "title": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFFyWXBDTmRmcnNxaV9RbkdJcHNmNlN1Tkl6cjNLSXhSRmNwSlZmcDZocl9WWVJVa3dfSWZsejFZNi1Ganpfb3JxSmw0VnBxdmN4WUZjWXpYc0N5U1FvRXF5eWZOVGI5dHZpWmdkQ3ItTWRzNzU4XzZzaGNqVGZaZDNoaWdzSWFtbG1LOVBuc1M5ZTFFMkF1TVhXYTnSAaIBQVVfeXFMT2x4N0JicG1QU1A0Z2s4Vm1EVUk4aXBxNlQteXhiSU13UngxYnoyY0lBMWVJeUhyYWpYeERmRjJnbHdRX1BBeGUtTGx4NkY0S0gtT2Vjd1JkRGR4R2MwbjF0bV8wWk9GZVFsTUNBR3NTNmRSZlMwbGVYNkNHSHlVaXNOV3pDWExhMnVwSjc5NGEzODlGRktTUzczYU1GRGpuWFpR?oc=5",
+          "country": "방글라데시",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "4분의1 값에도 안 산다… 中전투기, 친중국가도 외면한 이유",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPRWtOcks1NnY0XzJRMGFoUjJCX3pOUFNMTWZYOURYZ1czc3dYc1YxYjlxWmxEblBpMFZBSVY4bGtlRXpnM3prb2lXbDJmOWFqaV9lZFR5dVlubGk2bVVVdThyLU5qN0x5M1VJWFFrRGR1Q29ESHotaWNMcjVhQkZaNnNkb29HZXZN?oc=5",
+          "country": "글로벌",
+          "date": "2024-09-09"
+        }
+      ]
+    },
+    {
+      "name": "F-16V",
+      "mentions": 2,
+      "countries": [
+        "아르헨티나",
+        "불가리아"
+      ],
+      "kai_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "items": [
+        {
+          "title": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRU53SlNtR2NBbzl0eHl2NERjRzgwN3ZmRGxCcHIxVDhPRHRsdEJab1V1Qmd2bTJLYzE3R0hoeXpMalJDdUV6OTV3MmtoUTVrU1o1ZVRMSHBMYXQ3eE80TkNVOHV1eHpKRW1OMHRNbEJFMGM?oc=5",
+          "country": "아르헨티나",
+          "date": "2026-10-05"
+        },
+        {
+          "title": "록히드마틴, 불가리아에 F-16 블록 70 초도기 인도",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yWl9OdEtqU2ttOXp1Q1NEaGNuQXZ1QXlYX0tNazJHeU5VSHRCaWpkYXZYTHdwSXZOV1RMY0lNRFk4MkZtazJYdEsyQjd2c0xKcDU1TThzdzNxQy1pamNIZ19JOHZEam1aelRPNVFCUnpMalI5QWpz?oc=5",
+          "country": "불가리아",
+          "date": "2025-02-05"
+        }
+      ]
+    },
+    {
       "name": "AW139 / AW149",
       "mentions": 2,
       "countries": [
@@ -434,25 +485,6 @@
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOSFpJSnFZOHBfcWtadDhjV01PdXduX2h2cHJzME1SX3pFRUdaMlRrZnZDczlKZklhTko1aXpjZERWQV8wRVBXY1ZIYlI0dS1tcG93TEw0V0Rmb2hUbHlWdDV2elpqbFl4UmMtRWhvYlctcl9nNlg4cGdScTl4dkN0S2EwLVI5dEpFQlFnYzlsZkNhZnlGRVJQUWE4YzFyelBxU09qekc1TFpZV1Z1aklZNFAycFU3bnN6aUxwUlVzdWNyR0ZMZFRaQXJRYXBpaUZvUC01aTJlcm9xbDA?oc=5",
           "country": "칠레",
           "date": "2024-08-20"
-        }
-      ]
-    },
-    {
-      "name": "J-10CE",
-      "mentions": 1,
-      "countries": [
-        "방글라데시"
-      ],
-      "kai_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "items": [
-        {
-          "title": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFFyWXBDTmRmcnNxaV9RbkdJcHNmNlN1Tkl6cjNLSXhSRmNwSlZmcDZocl9WWVJVa3dfSWZsejFZNi1Ganpfb3JxSmw0VnBxdmN4WUZjWXpYc0N5U1FvRXF5eWZOVGI5dHZpWmdkQ3ItTWRzNzU4XzZzaGNqVGZaZDNoaWdzSWFtbG1LOVBuc1M5ZTFFMkF1TVhXYTnSAaIBQVVfeXFMT2x4N0JicG1QU1A0Z2s4Vm1EVUk4aXBxNlQteXhiSU13UngxYnoyY0lBMWVJeUhyYWpYeERmRjJnbHdRX1BBeGUtTGx4NkY0S0gtT2Vjd1JkRGR4R2MwbjF0bV8wWk9GZVFsTUNBR3NTNmRSZlMwbGVYNkNHSHlVaXNOV3pDWExhMnVwSjc5NGEzODlGRktTUzczYU1GRGpuWFpR?oc=5",
-          "country": "방글라데시",
-          "date": "2026-12-24"
         }
       ]
     },
@@ -511,6 +543,42 @@
       ]
     },
     {
+      "name": "H225M",
+      "mentions": 1,
+      "countries": [
+        "남아프리카공화국"
+      ],
+      "kai_platforms": [
+        "KUH"
+      ],
+      "items": [
+        {
+          "title": "에어버스-데넬, 남아공 공군 헬기 가동률 제고 협력",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0ZGWURyTDctMHVGUmlTVDA4c0R3YThMTUd2SHhHTjVPS25KbmUxOWxfWF9BeGJ6b0Z3QVh4YVM5Tm52VkpLby1uRHBYamwtaWVWSHdPUmNIZzRTYjZiUWJVWEdtN2ZoZU03b0MyVUF0ZEN0a25kUmItb05sbktuV1lZR0tsS250cHFiQ1UzbmowUWxMQXRFNFdwa0E4QXdiUlE?oc=5",
+          "country": "남아프리카공화국",
+          "date": "2026-10-26"
+        }
+      ]
+    },
+    {
+      "name": "AW149",
+      "mentions": 1,
+      "countries": [
+        "영국"
+      ],
+      "kai_platforms": [
+        "KUH"
+      ],
+      "items": [
+        {
+          "title": "레오나르도, 10억 파운드 규모 영국 중형헬기 사업 수주",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlEzNTZiajhyc0NlQV8xM05GemlFMjYzT2xDZXZrbTBSeVdoS185UnpBS0J2X3pwUU50a3lUVG1GVXdHNkoxMFdqS0syOUt3bjkxdHE3YkRZVEVvbkc4cGpIcW1acGJKQ05ERzJyUHBDbXF4VHpETFdqMHFIU0h1bUFhTjBCOEU?oc=5",
+          "country": "영국",
+          "date": "2026-03-02"
+        }
+      ]
+    },
+    {
       "name": "L-15 / L-39NG",
       "mentions": 1,
       "countries": [],
@@ -528,25 +596,6 @@
       ]
     },
     {
-      "name": "F-16V",
-      "mentions": 1,
-      "countries": [
-        "불가리아"
-      ],
-      "kai_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "items": [
-        {
-          "title": "록히드마틴, 불가리아에 F-16 블록 70 초도기 인도",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yWl9OdEtqU2ttOXp1Q1NEaGNuQXZ1QXlYX0tNazJHeU5VSHRCaWpkYXZYTHdwSXZOV1RMY0lNRFk4MkZtazJYdEsyQjd2c0xKcDU1TThzdzNxQy1pamNIZ19JOHZEam1aelRPNVFCUnpMalI5QWpz?oc=5",
-          "country": "불가리아",
-          "date": "2025-02-05"
-        }
-      ]
-    },
-    {
       "name": "UH-60 / S-70i",
       "mentions": 1,
       "countries": [],
@@ -559,6 +608,22 @@
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHZzalo1c2tsWjgyVnlqdXRVTTBEY1U5Q0g4U25odzVWMThjalZjU3FXYzIwcS1HREpGZ1FaNGxPRVo1dnlqZWh4LXdGUDdwaWJJYjc3Y2ItcDRMdkFXVDk4OWc3TnZFUzg3U01tcjBNRGlaTmthREs5cGp2alA0N2JXUHB6dw?oc=5",
           "country": "글로벌",
           "date": "2024-10-31"
+        }
+      ]
+    },
+    {
+      "name": "F-15EX",
+      "mentions": 1,
+      "countries": [],
+      "kai_platforms": [
+        "KF-21"
+      ],
+      "items": [
+        {
+          "title": "美, 이스라엘에 F15 전투기 최대 50대 매각",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnd6Y1UtNENRYzNUSEkzbmUzUjgyY2lLZnlUc0l0M2pvaXVZYTBDSlhNcE1wZllBRk84V1hxQmRkaVB5Q2pKRkh5UGJjX1Fvb3k5MU9PZUFqckp6dXBVMlNBTVloalpUellVRWkxM3NFYlBqNHdONkIzSXRuS0dudXpCZzFZU3M3?oc=5",
+          "country": "글로벌",
+          "date": "2024-08-14"
         }
       ]
     }

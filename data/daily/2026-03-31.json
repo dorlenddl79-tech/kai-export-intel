@@ -143,31 +143,6 @@
         "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "[단독] 인니, KF-21 도입 위해 韓 금융 지원 모색..수출입銀 \"적극 지원\""
-      },
-      {
-        "id": "2026-03-02_TGVvbmFyZG8g",
-        "title": "Leonardo wins £1B UK New Medium Helicopter contract",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlEzNTZiajhyc0NlQV8xM05GemlFMjYzT2xDZXZrbTBSeVdoS185UnpBS0J2X3pwUU50a3lUVG1GVXdHNkoxMFdqS0syOUt3bjkxdHE3YkRZVEVvbkc4cGpIcW1acGJKQ05ERzJyUHBDbXF4VHpETFdqMHFIU0h1bUFhTjBCOEU?oc=5",
-        "source": "Vertical Mag",
-        "lang": "en",
-        "published_at": "2026-03-02T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "GBR",
-        "country_name_ko": "영국",
-        "continent": "Europe",
-        "target_platforms": [],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "AW149 선정에 따른 시장 선점 허용, KUH의 가격 경쟁력 및 성능 차별화 전략 재정비",
-        "fleet_bridge": "",
-        "title_ko": "레오나르도, 10억 파운드 규모 영국 중형헬기 사업 수주"
       }
     ],
     "B_competitors": [
@@ -318,6 +293,35 @@
         "kai_implication": "경쟁 기종 수주 결과 분석을 통한 KUH·LAH 해외 시장 진입 장벽 극복 방안 마련",
         "fleet_bridge": "",
         "title_ko": "영국, 레오나르도와 13억 달러 규모 AW149 계약 체결"
+      },
+      {
+        "id": "2026-03-02_TGVvbmFyZG8g",
+        "title": "Leonardo wins £1B UK New Medium Helicopter contract",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlEzNTZiajhyc0NlQV8xM05GemlFMjYzT2xDZXZrbTBSeVdoS185UnpBS0J2X3pwUU50a3lUVG1GVXdHNkoxMFdqS0syOUt3bjkxdHE3YkRZVEVvbkc4cGpIcW1acGJKQ05ERzJyUHBDbXF4VHpETFdqMHFIU0h1bUFhTjBCOEU?oc=5",
+        "source": "Vertical Mag",
+        "lang": "en",
+        "published_at": "2026-03-02T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "GBR",
+        "country_name_ko": "영국",
+        "continent": "Europe",
+        "target_platforms": [
+          "KUH"
+        ],
+        "competitors": [
+          "AW149"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "AW149 선정에 따른 시장 선점 허용, KUH의 가격 경쟁력 및 성능 차별화 전략 재정비",
+        "fleet_bridge": "",
+        "title_ko": "레오나르도, 10억 파운드 규모 영국 중형헬기 사업 수주"
       }
     ],
     "C_vip_diplomacy": [

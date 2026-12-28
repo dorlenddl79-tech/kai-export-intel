@@ -68,31 +68,6 @@
         "title_ko": "가성비 뛰어난 ‘4.5세대 전투기’는…한국산 ‘KF-21’ vs 유럽산 ‘라팔·타이푼’[이현호 기자의 밀리터리!톡]"
       },
       {
-        "id": "2024-08-14_576OLCDsnbTs",
-        "title": "美, 이스라엘에 F15 전투기 최대 50대 매각",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnd6Y1UtNENRYzNUSEkzbmUzUjgyY2lLZnlUc0l0M2pvaXVZYTBDSlhNcE1wZllBRk84V1hxQmRkaVB5Q2pKRkh5UGJjX1Fvb3k5MU9PZUFqckp6dXBVMlNBTVloalpUellVRWkxM3NFYlBqNHdONkIzSXRuS0dudXpCZzFZU3M3?oc=5",
-        "source": "글로벌이코노믹",
-        "lang": "ko",
-        "published_at": "2024-08-14T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "글로벌 항공기 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "",
-        "title_ko": "美, 이스라엘에 F15 전투기 최대 50대 매각"
-      },
-      {
         "id": "2024-08-10_7JaR7IKw64EI",
         "title": "양산도 안한 K-전투기에 긴장한 유럽…\"KF-21, 라팔·타이푼 압도\"",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9PbDZOUW1pVm1sY21IWERZZnh1ZWdOY1pVbVFLelhpaEFlbS1HLURnanh4QjhjVTY1MlhpTW5RaTFrNlFOSjVFcUpPRGREVEFkN3Q3bWJzbm93SlhTZFo5OGlNNzQ?oc=5",
@@ -242,6 +217,35 @@
         "kai_implication": "남미 시장 내 에어버스 강세 대응을 위한 수리온·LAH 가격 경쟁력 부각 필요",
         "fleet_bridge": "F-5E 외 28대(40년) → FA-50",
         "title_ko": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
+      },
+      {
+        "id": "2024-08-14_576OLCDsnbTs",
+        "title": "美, 이스라엘에 F15 전투기 최대 50대 매각",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNcnd6Y1UtNENRYzNUSEkzbmUzUjgyY2lLZnlUc0l0M2pvaXVZYTBDSlhNcE1wZllBRk84V1hxQmRkaVB5Q2pKRkh5UGJjX1Fvb3k5MU9PZUFqckp6dXBVMlNBTVloalpUellVRWkxM3NFYlBqNHdONkIzSXRuS0dudXpCZzFZU3M3?oc=5",
+        "source": "글로벌이코노믹",
+        "lang": "ko",
+        "published_at": "2024-08-14T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [
+          "F-15EX"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "글로벌 항공기 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "",
+        "title_ko": "美, 이스라엘에 F15 전투기 최대 50대 매각"
       }
     ],
     "C_vip_diplomacy": []

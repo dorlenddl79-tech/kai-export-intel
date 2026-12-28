@@ -86,8 +86,8 @@ export const COMPETITOR_PLATFORMS = [
   { name: 'Rafale', terms: ['rafale', '라팔'], kai_impact: ['KF-21'], verdict: '위협', note: '중동·인니·중남미 4.5세대 전투기 시장에서 KF-21의 직접 경쟁 기종 — 단가·납기·기술이전(ToT) 비교 포인트 점검 필요' },
   { name: 'Gripen', terms: ['gripen', '그리펜', '사브 전투기', '사브(saab) 전투기', 'saab fighter'], kai_impact: ['KF-21', 'FA-50'], verdict: '위협', note: '필리핀·콜롬비아·페루·태국 등 중저가 다목적전투기 시장의 핵심 경쟁기종' },
   { name: 'Eurofighter', terms: ['eurofighter', 'typhoon', '유로파이터'], kai_impact: ['KF-21'], verdict: '위협', note: '사우디·폴란드·중동 대형 전투기 사업 경쟁 — KF-21의 운용유지비·납기 우위 부각 필요' },
-  { name: 'F-16V', terms: ['f-16v', 'f-16 block 70', 'f-16 viper'], kai_impact: ['FA-50', 'KF-21'], verdict: '위협·파생기회 혼재', note: '필리핀·중남미 경쟁 압박이 있으나, F-16 도입국은 높은 호환성의 FA-50 LIFT 추가 수요 발생 가능' },
-  { name: 'F-15EX', terms: ['f-15ex'], kai_impact: ['KF-21'], verdict: '위협', note: '대형 다목적전투기 시장에서 보잉 F-15EX와 예산 배분 경쟁' },
+  { name: 'F-16V', terms: ['f-16v', 'f-16 block 70', 'f-16 viper', 'f-16 전투기'], kai_impact: ['FA-50', 'KF-21'], verdict: '위협·파생기회 혼재', note: '필리핀·중남미 경쟁 압박이 있으나, F-16 도입국은 높은 호환성의 FA-50 LIFT 추가 수요 발생 가능' },
+  { name: 'F-15EX', terms: ['f-15ex', 'f15 전투기', 'f-15 전투기'], kai_impact: ['KF-21'], verdict: '위협', note: '대형 다목적전투기 시장에서 보잉 F-15EX와 예산 배분 경쟁' },
   { name: 'J-10CE', terms: ['j-10ce', 'j-10c', 'j-10'], kai_impact: ['FA-50', 'KF-21'], verdict: '직접위협', note: '중국 AVIC 저가 4.5세대 전투기 — 방글라데시·이집트·개도국 시장에서 FA-50·KF-21 직접 경쟁' },
   { name: 'J-35 / Su-75', terms: ['j-35', 'fc-31', 'su-75', 'su-57', 'su-35'], kai_impact: ['KF-21'], verdict: '위협', note: '중국·러시아 저가 스텔스·4.5세대 전투기 공세 — 서방 호환성·신뢰성 기반 차별화 필요' },
   { name: 'M-346', terms: ['m-346', 'm346', 'm-345', 'leonardo trainer'], kai_impact: ['FA-50'], verdict: '직접위협', note: '이집트·스페인·유럽·나이지리아·미 해군 UJTS에서 FA-50의 최대 직접 경쟁기종' },
@@ -97,8 +97,8 @@ export const COMPETITOR_PLATFORMS = [
   { name: 'Tejas', terms: ['tejas', '테자스'], kai_impact: ['FA-50'], verdict: '직접위협', note: '인도 HAL 경전투기 — 동남아·중남미·아프리카 저가 경전투기 시장 경쟁' },
   { name: 'JF-17', terms: ['jf-17', 'jf17', 'thunder fighter'], kai_impact: ['FA-50'], verdict: '직접위협', note: '중국·파키스탄 합작 저가 전투기 — 이라크·아프리카·개도국 저가 입찰 경쟁' },
   { name: 'L-15 / L-39NG', terms: ['l-15', 'l-39ng', 'yak-130'], kai_impact: ['FA-50'], verdict: '직접위협', note: 'UAE·동유럽·베트남 훈련기 시장 경쟁 기종' },
-  { name: 'H145M / H225M', terms: ['h145m', 'h225m', 'h225', 'h175', 'nh90', 'caracal', 'airbus helicopter'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '에어버스 군용·소방·관용 헬기 — 중동·동남아·유럽 기동/소방/경공격 헬기 시장에서 KUH·LAH 핵심 경쟁사' },
-  { name: 'AW139 / AW149', terms: ['aw139', 'aw149', 'aw109', 'aw159', 'aw249'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '레오나르도 군용·소방·해경 헬기 — 폴란드·이집트·중동·동남아 시장에서 KUH·LAH와 직접 경합' },
+  { name: 'H145M / H225M', terms: ['h145m', 'h225m', 'h225', 'h175', 'nh90', 'caracal', 'airbus helicopter', '에어버스-데넬', '에어버스 헬기'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '에어버스 군용·소방·관용 헬기 — 중동·동남아·유럽 기동/소방/경공격 헬기 시장에서 KUH·LAH 핵심 경쟁사' },
+  { name: 'AW139 / AW149', terms: ['aw139', 'aw149', 'aw109', 'aw159', 'aw249', '레오나르도.*중형헬기', '영국 중형헬기 사업'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '레오나르도 군용·소방·해경 헬기 — 폴란드·이집트·중동·동남아 시장에서 KUH·LAH와 직접 경합' },
   { name: 'UH-60 / Firehawk', terms: ['uh-60', 'black hawk', 's-70i', 's-70m', 'firehawk', 's-70 firehawk', '블랙호크', '파이어호크'], kai_impact: ['KUH'], verdict: '직접위협', note: '군용 기동헬기(UH-60/S-70i) 및 소방헬기(Firehawk) 시장 절대 강자 — KUH의 가격·신속납기·맞춤형 개조 차별화 필요' },
   { name: 'Mi-17', terms: ['offers mi-17', 'mi-17 헬기 도입 제안', 'mi-171 도입 제안'], kai_impact: ['KUH'], verdict: '직접위협', note: '러시아산 저가 중형 기동·수송헬기 — 아프리카·개도국 시장에서 KUH와 직접 경합' },
   { name: 'T129 / AH-1Z', terms: ['t129', 'atak', 'ah-6i', 'ah-1z', 'ah-64e', 'ah-64', 'md530f'], kai_impact: ['LAH'], verdict: '직접위협', note: '필리핀·나이지리아·중동 경공격·공격헬기 시장에서 LAH 직접 경쟁' }
@@ -181,7 +181,8 @@ export const NON_DEFENSE_NOISE_TERMS = [
   '격추 주장', '전투기 3대 파괴', 'f-35 전투기 격추·빅테크', '모의 공중전', '전투기 다큐', '티타늄 소송합의',
   'fidae 2026 국제 에어쇼 참가', '쿠웨이트 공군 대표단', '헤그세스 美 국방', '러시아와 전쟁 위협에 대비',
   '미 국방예산 매년 8% 감축', "k-방산 '빅4' 매출",
-  'claims to have shot down', 'simulated dogfight', 'titanium lawsuit'
+  'claims to have shot down', 'simulated dogfight', 'titanium lawsuit',
+  '[자막뉴스]', '드론 즉각 격추 권한'
 ];
 
 export const BLOCKED_NOISE_DOMAINS = [

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:43:09.070Z",
+  "updated_at": "2026-12-28T21:00:30.791Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -464,11 +464,12 @@
         -2.5,
         54
       ],
-      "comp_count": 4,
+      "comp_count": 5,
       "competitors": [
         "Gripen",
         "M-346",
-        "AW139 / AW149"
+        "AW139 / AW149",
+        "AW149"
       ],
       "latest_title": "우크라이나 그리펜 도입 임박... 영국 자금 지원"
     },
@@ -575,6 +576,20 @@
       "latest_title": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결"
     },
     {
+      "iso3": "ARG",
+      "name": "아르헨티나",
+      "continent": "Latin America",
+      "coords": [
+        -63.62,
+        -38.42
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "F-16V"
+      ],
+      "latest_title": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도"
+    },
+    {
       "iso3": "KWT",
       "name": "쿠웨이트",
       "continent": "MENA",
@@ -638,9 +653,10 @@
         22.94,
         -30.56
       ],
-      "comp_count": 2,
+      "comp_count": 3,
       "competitors": [
         "Mi-17",
+        "H225M",
         "Gripen"
       ],
       "latest_title": "러시아, 남아프리카공화국에 Mi-17 헬기 도입 제안"
