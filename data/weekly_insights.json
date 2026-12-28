@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:40:21.693Z",
+  "updated_at": "2026-12-28T20:43:09.082Z",
   "continents": [
     {
       "continent": "MENA",
@@ -128,14 +128,13 @@
   "competitor_board": [
     {
       "name": "F-35A",
-      "mentions": 105,
+      "mentions": 101,
       "countries": [
         "튀르키예",
         "인도",
         "미국",
         "사우디아라비아",
         "핀란드",
-        "요르단",
         "폴란드",
         "스페인",
         "캐나다",
@@ -176,7 +175,7 @@
     },
     {
       "name": "Rafale",
-      "mentions": 55,
+      "mentions": 53,
       "countries": [
         "인도",
         "페루",
@@ -188,7 +187,6 @@
         "인도네시아",
         "스페인",
         "베트남",
-        "미국",
         "크로아티아"
       ],
       "kai_platforms": [
@@ -273,7 +271,7 @@
     },
     {
       "name": "Eurofighter",
-      "mentions": 15,
+      "mentions": 13,
       "countries": [
         "사우디아라비아",
         "쿠웨이트",
@@ -302,10 +300,10 @@
           "date": "2026-11-07"
         },
         {
-          "title": "후티 반군, 사우디 유로파이터 타이푼 격추 주장",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOFprT1hhcGk3SklHVDlwcEM2WjROTVZJNUYzelBrTjc5VW9oVVQ3YjZzY2lvbXZCM29EcEhKNkF6Zy1LOVlwTXJpbmU2S3Fxa3BfdjZtWTkxSEtiLVljU2tSQVNHYm8wZmhoVkN1aEJ2NlZENWZiSjRSeWZnZ1c1LU5jZ0NhbEk1SHhwZ2RLbE12czg?oc=5",
-          "country": "사우디아라비아",
-          "date": "2026-10-15"
+          "title": "유로파이터, '저비용 대드론+초고속 컴퓨팅' 무장… KF-21 중동 수출 압박",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUlUX2pqVEgzVWhmUFpOWENNTF92cmVOT2VlZzItMWJwdEVjTkJjZzVPM3BocWJfR0RvQU5LeUdFSGkwNmdBbmhrV2ZEUjczcFBaajM1RUgtWEJWYVJwbEVaZWRzTE1yYllnNTc2ekE2UU5zRFM4cWlVeE15b1cxdHVTSEltZ3JY?oc=5",
+          "country": "글로벌",
+          "date": "2026-05-25"
         }
       ]
     },

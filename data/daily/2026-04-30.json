@@ -121,34 +121,6 @@
         "kai_implication": "아랍에미리트(UAE) KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
         "title_ko": "[단독] UAE, 한국산 KF-21 도입 굳혔나…프랑스 차세대 라팔 전투기 구매 철회"
-      },
-      {
-        "id": "2026-04-02_7ZWcLeyduOuL",
-        "title": "한-인니, '특별 포괄적 전략동반자 관계' 격상···방산·광물 등 MOU 16건 체결",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMWstaEVXcXNSY2ZteTFlX0EtZ2wwRGM0czBqMjJZVTV1dU1aWVJxQ0h5dlBZVGdyVjNtaVVBaXNHUXhYUS1hcm1rcGZncnRweGdpZHE1VEJ6T05PTG56SWRmOGVBNXlCWm0w?oc=5",
-        "source": "문화체육관광부 한국문화원",
-        "lang": "ko",
-        "published_at": "2026-04-02T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "IDN",
-        "country_name_ko": "인도네시아",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "인도네시아 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
-        "title_ko": "한-인니, '특별 포괄적 전략동반자 관계' 격상···방산·광물 등 MOU 16건 체결"
       }
     ],
     "B_competitors": [
@@ -269,36 +241,6 @@
         "kai_implication": "F-35 도입 지연 및 비용 부담에 따른 KF-21 등 대안 기종의 틈새 시장 기회 포착",
         "fleet_bridge": "Hawk Mk.51 외 31대(42년) → FA-50",
         "title_ko": "핀란드 F-35 성능개량 비용 상승 및 지연 직면"
-      },
-      {
-        "id": "2026-04-03_IkYtMzUg7KCE",
-        "title": "\"F-35 전투기 격추·빅테크 공격\"‥\"미군에 타격\" 주장하는 이란",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFA0Y3NQQ1dLRnlYSm5SaHNoN3NxcHU3M2xQbjBwTE1iMFVQalYtei1QZV9IOEd3ZktlSVBTaUxBV3BFU3JwUjNXUmczVFhvTTN5UXA1V2FIX3A1N3NuLUxFOXZZRG5BdE1YM1dqdmtqaHhWYWdGRUhFMdIBeEFVX3lxTE9iSjJiTW83Z2JvejNUUktzeU9YWHpsd01mY01XazJWTVJtYVZkMXJTcExQSWJ4b2drWEo4OUw3TVFpeUlUOV83MGRsNTRTR0NzQjBXNERaMnBYUUhJRWllNWo4TGh4MmZLMHFuMGxNUm11RDNKZjRQUQ?oc=5",
-        "source": "MBC 뉴스",
-        "lang": "ko",
-        "published_at": "2026-04-03T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "혼재",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "\"F-35 전투기 격추·빅테크 공격\"‥\"미군에 타격\" 주장하는 이란"
       }
     ],
     "C_vip_diplomacy": [
@@ -361,6 +303,36 @@
         "kai_implication": "폴란드 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "한-폴 정상회담: 'K-방산 큰 손' 폴란드와 정상회담…어떤 얘기 오갔나"
+      },
+      {
+        "id": "2026-04-02_7ZWcLeyduOuL",
+        "title": "한-인니, '특별 포괄적 전략동반자 관계' 격상···방산·광물 등 MOU 16건 체결",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1jMWstaEVXcXNSY2ZteTFlX0EtZ2wwRGM0czBqMjJZVTV1dU1aWVJxQ0h5dlBZVGdyVjNtaVVBaXNHUXhYUS1hcm1rcGZncnRweGdpZHE1VEJ6T05PTG56SWRmOGVBNXlCWm0w?oc=5",
+        "source": "문화체육관광부 한국문화원",
+        "lang": "ko",
+        "published_at": "2026-04-02T07:00:00.000Z",
+        "track": "C",
+        "vip_subtype": "방산·안보 의제",
+        "vip_roles": [
+          "대통령·정상"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "IDN",
+        "country_name_ko": "인도네시아",
+        "continent": "APAC",
+        "target_platforms": [
+          "FA-50",
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "중립",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "인도네시아 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
+        "title_ko": "한-인니, '특별 포괄적 전략동반자 관계' 격상···방산·광물 등 MOU 16건 체결"
       },
       {
         "id": "2026-04-01_7J20IOuMgO2G",

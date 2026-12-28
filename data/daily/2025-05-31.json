@@ -317,35 +317,6 @@
         "title_ko": "[뉴스in뉴스] “라팔, 중국 전투기에 박살”…인도·프랑스 ‘긁혔다’?"
       },
       {
-        "id": "2025-05-21_5LitLCDrnbzt",
-        "title": "中, 라팔 격추시킨 전투기 다큐 'J-10의 전설' 방영",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByRTRjN2o2ejZNU25zd2JQbGNncnBZTllYOHBlSTV4ZTUzRmpEeDRwWTBBRWJVYnZuelZLc2o5Nk9VVlROM250aGVMNXFHRHVFdllLNkpn?oc=5",
-        "source": "중앙일보",
-        "lang": "ko",
-        "published_at": "2025-05-21T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [
-          "Rafale"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "위협",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
-        "fleet_bridge": "",
-        "title_ko": "中, 라팔 격추시킨 전투기 다큐 'J-10의 전설' 방영"
-      },
-      {
         "id": "2025-05-18_65287YyUIOqy",
         "title": "라팔 격추 후 \"인도네시아, 라팔 괜히 도입했나?\" 의구심 증폭",
         "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5Ma09wY1VQTlVRTVo4OTlya1V2MG1XNjNfNTlOY3k1RTRkYWJDVndWU2xiVjdBMHFBdDlPbTZ2WGhWVG9DM0E?oc=5",
@@ -431,35 +402,6 @@
         "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
         "fleet_bridge": "",
         "title_ko": "中전투기에 무너진 라팔, 남일 아니네...韓전투기도 라팔용 미사일 도입 계약 [★★글로벌]"
-      },
-      {
-        "id": "2025-05-11_JyLuOq1rOugp",
-        "title": "'싸구려' 중국 무기의 반란? 미국도 충격받은 '라팔' 격추 주장 진실 [이철재 밀담]",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UUkc1aXZnLTVJYzBsQXRvTVZnNkRGSlBmRm9pRksyTGVXajY1MFBfNDdqb3RVY0J0M3JPcEx1NUptZVpzWFVKa1pxZzJZY0xrZXdONTlR?oc=5",
-        "source": "중앙일보",
-        "lang": "ko",
-        "published_at": "2025-05-11T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "USA",
-        "country_name_ko": "미국",
-        "continent": "North America",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [
-          "Rafale"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "위협",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
-        "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
-        "title_ko": "'싸구려' 중국 무기의 반란? 미국도 충격받은 '라팔' 격추 주장 진실 [이철재 밀담]"
       },
       {
         "id": "2025-05-10_7YyM7YKk7Iqk",

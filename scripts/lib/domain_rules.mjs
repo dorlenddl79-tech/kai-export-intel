@@ -176,7 +176,12 @@ export const NON_DEFENSE_NOISE_TERMS = [
   '지역 반발', '청주에 f-35', '[포착]', '아찔한 이착륙', '고속도로에', '프랑켄 제트',
   'learjet', 'bizjet', 'textron bizjet', '리어젯', '텍스트론', 'c-17 수송', 'c-17 airlift',
   'c-47 dakota', 'c-47 수송기', 'c390 도입', 'c-390',
-  'embraces artificial intelligence', '미래 전력 강화를 위한 ai', '류제승 대사'
+  'embraces artificial intelligence', '미래 전력 강화를 위한 ai', '류제승 대사',
+  // Unverified shootdown propaganda, simulated dogfight clips, documentaries, supplier lawsuits, routine PR visits
+  '격추 주장', '전투기 3대 파괴', 'f-35 전투기 격추·빅테크', '모의 공중전', '전투기 다큐', '티타늄 소송합의',
+  'fidae 2026 국제 에어쇼 참가', '쿠웨이트 공군 대표단', '헤그세스 美 국방', '러시아와 전쟁 위협에 대비',
+  '미 국방예산 매년 8% 감축', "k-방산 '빅4' 매출",
+  'claims to have shot down', 'simulated dogfight', 'titanium lawsuit'
 ];
 
 export const BLOCKED_NOISE_DOMAINS = [

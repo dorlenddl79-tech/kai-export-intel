@@ -36,31 +36,6 @@
         "title_ko": "말레이시아 공군총장, FA-50 개발 상황 점검 KAI 실무 방문"
       },
       {
-        "id": "2025-02-21_664IOq1reuwq",
-        "title": "미 국방예산 매년 8% 감축",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE01Q1g5UERMcEtaNl9EV1ozOS1hWWlWY09SSy0zcHRzeEs5ZTJqd05oSEc1SmJoaW9SbXZtdnZwZWV6N2RINGtGM0lKX0w5cE9a0gFTQVVfeXFMTnkzTkR5bmhiVS12OUpET0VzMnVGY1hYTkdRQUFGLWRBQlBpNkplcnNJOFZiVGR6dUlKY1hEVXZueEpmVndMVWVTYVl1dklNRHNBTlk?oc=5",
-        "source": "VOA 한국어 홈페이지",
-        "lang": "ko",
-        "published_at": "2025-02-21T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [],
-        "competitors": [],
-        "signal_type": "국방예산·도입계획",
-        "polarity": "중립",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "글로벌 국방예산·도입계획 반영 — 항공기 중기 소요 선점 전략 필요",
-        "fleet_bridge": "",
-        "title_ko": "미 국방예산 매년 8% 감축"
-      },
-      {
         "id": "2025-02-20_WuLqOuPhV0g4",
         "title": "[단독] ‘FA-50 큰손’ 말레이시아 방한… 2차 수출 기대",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaVVaeHZnQ1J3Y0M5TTB0cUl4SlJ1ZGhhQ2lUbERuZms3TGpmVzZiYUxmaWhUZzZ3TW9rMkRDOVJVb0ZCNmlvWlo5OVdUY25DZ09JWGlkOFN2V3JwWEZLQVllbm1SdGxuZW1hbGtRU1NzZVloNXBCOEJlZXpaUW9XNG82Tl_SAZgBQVVfeXFMT1pmZ0k3VzR4WDNyMGhQYVA5TTIwYjRrX09zaTNETTNpR01fdC1uVjF3TEotbFRSRTJab0pFMUxSekV1NFRjczIweUdPcHZvTVFablY1WmpiakJieXFZcW5VS1NLMHFPUC1MbE1Mam8zaHNPc3RrZXpYMlRCa1hDYTdMajJuWkhwcTZWTGlubHQ4cmtUZzluRlE?oc=5",
@@ -168,34 +143,6 @@
         "kai_implication": "아랍에미리트(UAE) KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
         "title_ko": "방산기업 38곳 UAE 방산 전시회 참여...KF-21 등 전시"
-      },
-      {
-        "id": "2025-02-14_7Zek6re47IS4",
-        "title": "헤그세스 美 국방 \"中 억제 위해 韓·日·濠·필리핀 등과 지속 협력\"",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zWkpobThaRFl5UUdJdEU0UEpRcXUwZmZhT3ZvbWc2UHQ5cGFtQm8tODkyYkpScmdkLVNMOWZqbmJuYmF5aXhIZk1MRXl4bUZ5bW5CN2k1V3lJY2Ztc1ZNajA5MHJPck9PWWc?oc=5",
-        "source": "SPN 서울평양뉴스",
-        "lang": "ko",
-        "published_at": "2025-02-14T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "헤그세스 美 국방 \"中 억제 위해 韓·日·濠·필리핀 등과 지속 협력\""
       }
     ],
     "B_competitors": [

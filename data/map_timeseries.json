@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T20:40:21.678Z",
+  "updated_at": "2026-12-28T20:43:09.070Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -28,13 +28,13 @@
         113.92,
         -0.79
       ],
-      "vip_count": 6,
-      "kr_vip": 6,
+      "vip_count": 7,
+      "kr_vip": 7,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
       ],
-      "latest_title": "이 대통령, 인도네시아 대통령과 정상회담"
+      "latest_title": "한-인니, '특별 포괄적 전략동반자 관계' 격상···방산·광물 등 MOU 16건 체결"
     },
     {
       "iso3": "THA",
@@ -235,8 +235,8 @@
         24.97,
         45.94
       ],
-      "vip_count": 3,
-      "kr_vip": 3,
+      "vip_count": 4,
+      "kr_vip": 4,
       "vip_roles": [
         "국방장관",
         "대통령·정상"
@@ -389,11 +389,10 @@
         -98.58,
         39.83
       ],
-      "comp_count": 12,
+      "comp_count": 11,
       "competitors": [
         "F-35A",
-        "Gripen",
-        "Rafale"
+        "Gripen"
       ],
       "latest_title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속"
     },
@@ -405,7 +404,7 @@
         45.08,
         23.89
       ],
-      "comp_count": 10,
+      "comp_count": 9,
       "competitors": [
         "KAAN",
         "F-35A",
@@ -502,20 +501,6 @@
       "latest_title": "독일과 갈라선 프랑스, 재정난 뚫고 UAE와 라팔 전투기 다시 키운다"
     },
     {
-      "iso3": "ROU",
-      "name": "루마니아",
-      "continent": "Europe",
-      "coords": [
-        24.97,
-        45.94
-      ],
-      "comp_count": 1,
-      "competitors": [
-        "F-35A"
-      ],
-      "latest_title": "“유럽, 미국에 F-35 전투기 루마니아에 배치 요청”"
-    },
-    {
       "iso3": "VNM",
       "name": "베트남",
       "continent": "APAC",
@@ -529,6 +514,20 @@
         "F-35A"
       ],
       "latest_title": "\"베트남에도 도입\" 라팔 수출 확대하는 프랑스, FCAS 등진 독일과 경쟁 심화 전망"
+    },
+    {
+      "iso3": "ROU",
+      "name": "루마니아",
+      "continent": "Europe",
+      "coords": [
+        24.97,
+        45.94
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "F-35A"
+      ],
+      "latest_title": "“유럽, 미국에 F-35 전투기 루마니아에 배치 요청”"
     },
     {
       "iso3": "BGR",
@@ -604,20 +603,6 @@
       "latest_title": "핀란드, 첫 F-35 전투기 인도 및 역사적 도착 기념"
     },
     {
-      "iso3": "CHL",
-      "name": "칠레",
-      "continent": "Latin America",
-      "coords": [
-        -71.54,
-        -35.68
-      ],
-      "comp_count": 1,
-      "competitors": [
-        "H145M / H225M"
-      ],
-      "latest_title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
-    },
-    {
       "iso3": "BRA",
       "name": "브라질",
       "continent": "Latin America",
@@ -632,18 +617,18 @@
       "latest_title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문"
     },
     {
-      "iso3": "JOR",
-      "name": "요르단",
-      "continent": "MENA",
+      "iso3": "CHL",
+      "name": "칠레",
+      "continent": "Latin America",
       "coords": [
-        36.24,
-        30.59
+        -71.54,
+        -35.68
       ],
       "comp_count": 1,
       "competitors": [
-        "F-35A"
+        "H145M / H225M"
       ],
-      "latest_title": "이란 \"요르단 미군기지 공격해 F-35 전투기 3대 파괴\""
+      "latest_title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
     },
     {
       "iso3": "ZAF",

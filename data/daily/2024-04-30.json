@@ -9,34 +9,6 @@
   "tracks": {
     "A_kai_direct": [
       {
-        "id": "2024-04-25_7ZWcwrfro6jr",
-        "title": "한·루마니아 “전략적 동반자 관계 강화 방산·원전 등 협력 확대” - K-공감",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV0I1OWw1Y0lHajVlTE9mcFVKdGxMMk9fTFp0am40cGdaNC1nLXoteHJ1REwzT2o0Y1g5bnlnT0hfT0h3SG81TE9EcFV4NlRHS010aTRtZlA4VUwtUVZzcHVpajZGOThVMi1yOGV1WHpGQzdRZ2tNd3ZlUUowVEVqdlp6azVZblFGMld6bFRLM3N6SU1YVW9ILVBYRk83ZzlXUWVwZXRqWVAyZ2g5UG9sRFNhSnRvXzkx?oc=5",
-        "source": "K-공감",
-        "lang": "ko",
-        "published_at": "2024-04-25T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "ROU",
-        "country_name_ko": "루마니아",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "루마니아 FA-50·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "IAR-99 Soim 훈련기 외 21대(35년) → FA-50",
-        "title_ko": "한·루마니아 “전략적 동반자 관계 강화 방산·원전 등 협력 확대” - K-공감"
-      },
-      {
         "id": "2024-04-24_S0YtMjEsICfq",
         "title": "KF-21, '극한 강우·결빙' 환경서도 정상 작동 확인…올해 첫 양산",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0tUmNRUVZ4cUxNOENrWDZvamY0NV9feDBaNC1ONVZqN1BjUU1KN3gwU18zeWpXQlBmNXJiRGxuUkp1ZVBSX1hCUnpEN1JfZjZUNzhXcnQxX2lEQ0oyY1VwdjBZRDhOU1NPSFE?oc=5",
@@ -329,6 +301,36 @@
       }
     ],
     "C_vip_diplomacy": [
+      {
+        "id": "2024-04-25_7ZWcwrfro6jr",
+        "title": "한·루마니아 “전략적 동반자 관계 강화 방산·원전 등 협력 확대” - K-공감",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV0I1OWw1Y0lHajVlTE9mcFVKdGxMMk9fTFp0am40cGdaNC1nLXoteHJ1REwzT2o0Y1g5bnlnT0hfT0h3SG81TE9EcFV4NlRHS010aTRtZlA4VUwtUVZzcHVpajZGOThVMi1yOGV1WHpGQzdRZ2tNd3ZlUUowVEVqdlp6azVZblFGMld6bFRLM3N6SU1YVW9ILVBYRk83ZzlXUWVwZXRqWVAyZ2g5UG9sRFNhSnRvXzkx?oc=5",
+        "source": "K-공감",
+        "lang": "ko",
+        "published_at": "2024-04-25T07:00:00.000Z",
+        "track": "C",
+        "vip_subtype": "방산·안보 의제",
+        "vip_roles": [
+          "대통령·정상"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "ROU",
+        "country_name_ko": "루마니아",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "중립",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "루마니아 FA-50·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "IAR-99 Soim 훈련기 외 21대(35년) → FA-50",
+        "title_ko": "한·루마니아 “전략적 동반자 관계 강화 방산·원전 등 협력 확대” - K-공감"
+      },
       {
         "id": "2024-04-23_6rWt67Cp7J6l",
         "title": "국방장관, 폴란드 국방차관 접견…방산협력 논의",

@@ -208,22 +208,23 @@ function hideScoreFormulaPopover() {
 }
 
 function buildVisualStamp(it) {
-  const p = it.target_platforms?.[0] || 'FA-50';
+  const p = it.target_platforms?.[0] || null;
   const getIcon = plat => (plat === 'KUH' || plat === 'LAH') ? SVG_HELI : SVG_JET;
 
   if (it.track === 'A') {
+    if (!p) return `<div class="vstamp st-kai st-common">${SVG_JET}<div class="vstamp-main">항공방산</div></div>`;
     const slug = p.toLowerCase().replace('-', '');
     return `<div class="vstamp st-kai st-${slug}">${getIcon(p)}<div class="vstamp-main">${p}</div></div>`;
   }
   if (it.track === 'B') {
     const comp = it.competitors?.[0] || '경쟁기';
-    const cls = COMP_CLASS_MAP[comp] || p;
+    const cls = COMP_CLASS_MAP[comp] || p || 'KF-21';
     const slug = cls.toLowerCase().replace('-', '');
     const shortComp = comp.split('/')[0].trim();
     return `<div class="vstamp st-rival st-r-${slug}"><span class="vs-ico">${getIcon(cls)}</span><div class="vstamp-rival">${esc(shortComp)}</div><div class="vstamp-tier">${cls}급</div></div>`;
   }
   const roleFull = (it.vip_roles || [])[0] || '대통령·정상';
-  return `<div class="vstamp ${it.is_defense_agenda ? 'st-vipd' : 'st-vipn'}">${SVG_G2G}<div class="vstamp-main">${it.is_defense_agenda ? 'G2G 방산' : 'G2G 외교'}</div><div class="vstamp-sub">${esc(roleFull)} · ${p}</div></div>`;
+  return `<div class="vstamp ${it.is_defense_agenda ? 'st-vipd' : 'st-vipn'}">${SVG_G2G}<div class="vstamp-main">${it.is_defense_agenda ? 'G2G 방산' : 'G2G 외교'}</div><div class="vstamp-sub">${esc(roleFull)}${p ? ` · ${p}` : ''}</div></div>`;
 }
 
 // ==================== MAP PERIOD FILTER + COLOR & LEGEND (1:1 SYNCED!) ====================
