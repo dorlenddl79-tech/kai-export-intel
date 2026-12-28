@@ -49,14 +49,29 @@ export const COUNTRY_ALIASES = {
   TUR: ['turkey', 'turkiye', 'türkiye', 'ankara', '튀르키예', '터키', '앙카라']
 };
 
+// Word-boundary-safe matcher: prevents substring collisions like "hezbollah" -> "lah", "dallah" -> "lah", "shawk" -> "hawk"
+function matchTerm(lowerText, term) {
+  const clean = term.trim().toLowerCase();
+  if (!clean) return false;
+  if (/^[a-z0-9.\- /]+$/.test(clean) && !clean.includes(' ') && clean.length <= 6) {
+    const escaped = clean.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    return new RegExp(`(^|[^a-z0-9])${escaped}([^a-z0-9]|$)`, 'i').test(lowerText);
+  }
+  return lowerText.includes(clean);
+}
+
+function matchAny(lowerText, terms) {
+  return terms.some((t) => matchTerm(lowerText, t));
+}
+
 export const KAI_DIRECT_TERMS = {
   'FA-50': ['fa-50', 't-50', 'tf-50', 'ta-50', 'fa50', 't50', '골든이글', '경공격기 fa'],
   'KF-21': ['kf-21', 'kf21', 'boramae', '보라매', '한국형 전투기'],
   'KUH': ['kuh-1', 'kuh', 'surion', '수리온', '마린온', '한국형 기동헬기'],
-  'LAH': ['lah', 'miron', '미르온', '소형무장헬기', 'light armed helicopter']
+  'LAH': ['lah', 'lah-1', 'miron', '미르온', '소형무장헬기', 'light armed helicopter']
 };
 
-export const KAI_ORG_TERMS = ['korea aerospace industries', '한국항공우주산업', '한국항공우주', ' kai ', 'kai(', '강구영', 'dapa', '방위사업청', '방사청'];
+export const KAI_ORG_TERMS = ['korea aerospace industries', '한국항공우주산업', '한국항공우주', 'kai', '강구영', 'dapa', '방위사업청', '방사청'];
 
 // Legacy fleets -> KAI target platform reverse-mapping (captures demand even when KAI is NOT mentioned!)
 export const LEGACY_TRIGGERS = [
@@ -120,6 +135,35 @@ export const DEFENSE_AGENDA_TERMS = [
   'loa', 'rfi', 'rfp', 'contract', 'deal', 'squadron', 'trainer', 'airshow', 'dapa', 'lockheed', 'boeing', 'airbus', 'leonardo', 'dassault', 'saab'
 ];
 
+// Combat / battlefield airstrike / casualty-only noise terms (must NOT leak into aircraft export/procurement feeds)
+export const COMBAT_NOISE_TERMS = [
+  'killed in', 'was killed', 'airstrike', 'air strike', 'precision strike', 'precision strikes',
+  'military attack on', 'military strike', 'missile strike', 'drone strike', 'bombing', 'bombed',
+  'shelling', 'artillery strike', 'casualties', 'assassinated', 'assassination', 'militants',
+  'hezbollah', 'hamas', 'houthi', 'gaza strip', 'beirut strike', 'ceasefire', 'hostages',
+  'insurgents', 'terror attack', 'terrorist attack', 'war crime', 'civilian deaths',
+  '공습', '사살', '피살', '폭격', '정밀 타격', '미사일 공격', '교전 사망', '사상자', '테러 공격'
+];
+
+// Core military aviation / aerospace terms (required for Track A when KAI itself is not explicitly named)
+export const AVIATION_CORE_TERMS = [
+  'fighter', 'aircraft', 'jet', 'helicopter', 'rotorcraft', 'trainer', 'air force', 'airpower',
+  'airframe', 'squadron', 'aviation', 'aerospace', 'airshow', 'air show', 'avionic', 'stealth',
+  '전투기', '항공기', '헬기', '훈련기', '공군', '경공격기', '기동헬기', '공격헬기', '무장헬기', '방산항공', '에어쇼', '항전'
+];
+
+// Export / procurement / program / lifecycle context terms
+export const PROCUREMENT_CONTEXT_TERMS = [
+  'export', 'sale', 'sales', 'buy', 'purchase', 'order', 'orders', 'contract', 'deal', 'tender',
+  'bid', 'rfp', 'rfi', 'loa', 'letter of offer', 'fms', 'procure', 'procurement', 'acquire', 'acquisition',
+  'replace', 'replacement', 'retire', 'retirement', 'upgrade', 'modernize', 'modernization', 'modernisation',
+  'delivery', 'deliveries', 'rollout', 'first flight', 'maiden flight', 'takes to skies', 'test flight',
+  'production', 'manufacturing', 'manufacturer', 'co-develop', 'joint develop', 'local assembly', 'offset', 'budget', 'funding',
+  'pay for', 'helping pay', 'fleet', 'program', 'programme', 'prototype', 'induction', 'commission',
+  '수출', '계약', '수주', '입찰', '도입', '구매', '교체', '퇴역', '개량', '현대화', '양산', '생산',
+  '인도', '출고', '초도비행', '시험비행', '비행 성공', '공동개발', '현지생산', '기술이전', '예산', '소요', '제안', '협력'
+];
+
 export const PROCUREMENT_SIGNAL_RULES = [
   { type: 'RFI/RFP·LOA', score: 5, terms: ['letter of offer', 'request for proposal', 'request for information', 'contract signed', 'fms sale', 'tender', '입찰', '제안요청서', '수주', '계약 체결', '구매 승인', '수출 발판', 'orders '] },
   { type: '노후기교체·현대화', score: 4, terms: ['replace', 'replacement', 'retire', 'retirement', 'aging', 'modernization', 'modernisation', 'upgrade', '교체', '퇴역', '노후', '현대화', '성능개량'] },
@@ -156,30 +200,45 @@ export function classifyArticleHeuristic(article, baselineByIso) {
   const primaryIso = countries.find((c) => c !== 'USA' && baselineByIso[c]) || countries.find((c) => baselineByIso[c]) || null;
   const baseline = primaryIso ? baselineByIso[primaryIso] : null;
 
-  // 1. Detect KAI direct platforms
+  // 1. Detect KAI direct platforms (word-boundary safe: prevents "Hezbollah" -> "LAH"!)
   const directPlatforms = [];
   for (const [plat, terms] of Object.entries(KAI_DIRECT_TERMS)) {
-    if (terms.some((t) => lower.includes(t))) directPlatforms.push(plat);
+    if (matchAny(lower, terms)) directPlatforms.push(plat);
   }
-  const hasKaiOrg = KAI_ORG_TERMS.some((t) => lower.includes(t));
+  const hasKaiOrg = matchAny(lower, KAI_ORG_TERMS);
 
   // 2. Detect Legacy Fleet triggers
   const inferredPlatforms = new Set(directPlatforms);
   for (const trig of LEGACY_TRIGGERS) {
-    if (trig.terms.some((t) => lower.includes(t))) {
+    if (matchAny(lower, trig.terms)) {
       trig.platforms.forEach((p) => inferredPlatforms.add(p));
     }
   }
 
-  // 3. Detect Competitors
-  const matchedCompetitors = COMPETITOR_PLATFORMS.filter((c) => c.terms.some((t) => lower.includes(t)));
+  // 3. Detect Competitors (track whether matched in headline vs snippet-only)
+  const titleLower = ` ${cleanTitle.toLowerCase()} `;
+  const matchedCompetitors = COMPETITOR_PLATFORMS.filter((c) => matchAny(lower, c.terms));
+  const titleCompetitors = COMPETITOR_PLATFORMS.filter((c) => matchAny(titleLower, c.terms));
   matchedCompetitors.forEach((c) => c.kai_impact.forEach((p) => inferredPlatforms.add(p)));
 
   // 4. Detect VIP & Agenda type
-  const hasKoreanVip = KOREAN_VIP_TERMS.some((t) => lower.includes(t));
-  const hasForeignVip = FOREIGN_VIP_TERMS.some((t) => lower.includes(t));
-  const isDefenseAgenda = DEFENSE_AGENDA_TERMS.some((t) => lower.includes(t)) || directPlatforms.length > 0 || matchedCompetitors.length > 0;
+  const hasKoreanVip = matchAny(lower, KOREAN_VIP_TERMS);
+  const hasForeignVip = matchAny(lower, FOREIGN_VIP_TERMS);
+  const isDefenseAgenda = matchAny(lower, DEFENSE_AGENDA_TERMS) || directPlatforms.length > 0 || matchedCompetitors.length > 0;
   const isVipEvent = (hasKoreanVip && hasForeignVip) || (article.feed_hint === 'vip_kr' && hasKoreanVip && primaryIso) || (article.feed_hint === 'vip_global' && hasForeignVip && primaryIso);
+
+  // 4.5. Combat / Airstrike Noise Exclusion Gate & Aviation/Procurement Relevance Gate
+  const isCombatNoise = matchAny(lower, COMBAT_NOISE_TERMS);
+  const hasAviationCore = matchAny(lower, AVIATION_CORE_TERMS) ||
+    directPlatforms.length > 0 ||
+    titleCompetitors.length > 0 ||
+    LEGACY_TRIGGERS.some((trig) => matchAny(lower, trig.terms));
+  const hasProcurementContext = matchAny(lower, PROCUREMENT_CONTEXT_TERMS) || /\b(loa|rfp|rfi|fms)\b/i.test(cleanTitle);
+
+  // Block pure combat/airstrike/casualty reports unless explicitly tied to KAI platforms, aircraft procurement/sales, or Korean VIP summit
+  if (isCombatNoise && directPlatforms.length === 0 && !hasKaiOrg && !(hasAviationCore && hasProcurementContext) && !(hasKoreanVip && isVipEvent)) {
+    return null;
+  }
 
   // 5. Determine Track (A: KAI Direct & Target Demand | B: Competitor & Market Shift | C: VIP & G2G Diplomacy)
   let track = 'A';
@@ -197,6 +256,17 @@ export function classifyArticleHeuristic(article, baselineByIso) {
   // Filter out pure non-defense domestic noise (must be either defense-relevant OR Korean VIP meeting a target country)
   if (!isDefenseAgenda && !(track === 'C' && hasKoreanVip && primaryIso)) {
     return null;
+  }
+
+  // Aviation & Export Relevance Gate for Track A and Track B:
+  // - Track A without direct KAI/DAPA mention must combine aviation/aircraft subject with procurement/program/modernization context
+  // - Track B must mention competitor in the headline OR pair snippet competitor mention with explicit procurement/program context
+  if (track === 'A' && directPlatforms.length === 0 && !hasKaiOrg) {
+    if (!hasAviationCore || !hasProcurementContext) return null;
+  }
+  if (track === 'B') {
+    if (titleCompetitors.length === 0 && !hasProcurementContext) return null;
+    if (isCombatNoise && !hasProcurementContext) return null;
   }
 
   // If country has baseline target_platforms and none inferred yet, link baseline platforms

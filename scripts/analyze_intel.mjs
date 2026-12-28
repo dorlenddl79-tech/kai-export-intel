@@ -209,6 +209,7 @@ export async function analyzeDailyIntel({ dateStr = getKstDateString(), force = 
 
   let blockedByPrev = 0;
   let blockedByStale = 0;
+  let blockedByNoise = 0;
   const classified = [];
 
   for (const art of raw.articles) {
@@ -226,7 +227,10 @@ export async function analyzeDailyIntel({ dateStr = getKstDateString(), force = 
     }
 
     const c = classifyArticleHeuristic(art, baselineByIso);
-    if (!c) continue;
+    if (!c) {
+      blockedByNoise++;
+      continue;
+    }
 
     const normT = normalizeTitleText(c.title);
     const iso = c.country_iso3 || 'GLB';
@@ -262,7 +266,7 @@ export async function analyzeDailyIntel({ dateStr = getKstDateString(), force = 
     classified.push(c);
   }
 
-  console.log(`[Gate] Scanned=${raw.articles.length} | Blocked(prev-30d)=${blockedByPrev} | Blocked(stale>72h)=${blockedByStale} | FreshCandidates=${classified.length}`);
+  console.log(`[Gate] Scanned=${raw.articles.length} | Blocked(prev-30d)=${blockedByPrev} | Blocked(stale>72h)=${blockedByStale} | Blocked(noise)=${blockedByNoise} | FreshCandidates=${classified.length}`);
 
   // Prioritize by Freshness + Impact + Country/Platform Relevance
   const rankItem = (x) => {
@@ -335,13 +339,14 @@ export async function analyzeDailyIntel({ dateStr = getKstDateString(), force = 
       raw_scanned: raw.total_deduped,
       blocked_duplicate: blockedByPrev,
       blocked_stale: blockedByStale,
+      blocked_noise: blockedByNoise,
       classified_total: classified.length,
       track_a: finalA.length,
       track_b: finalB.length,
       track_c: finalC.length,
       top_countries: [...new Set(enriched.items.map((x) => x.country_iso3).filter(Boolean))].slice(0, 10)
     },
-    executive_summary: `오늘 공개 방산·외교 원문 ${raw.total_deduped}건을 스캔해 중복·과거 기사(${blockedByPrev + blockedByStale}건)를 제외하고 신규 자사기종·수출 ${finalA.length}건, 경쟁사 ${finalB.length}건, VIP·G2G 외교 ${finalC.length}건(총 ${enriched.items.length}건)을 선별했습니다.`,
+    executive_summary: `오늘 공개 방산·외교 원문 ${raw.total_deduped}건을 스캔해 중복·과거·비관련 기사(${blockedByPrev + blockedByStale + blockedByNoise}건)를 제외하고 신규 자사기종·수출 ${finalA.length}건, 경쟁사 ${finalB.length}건, VIP·G2G 외교 ${finalC.length}건(총 ${enriched.items.length}건)을 선별했습니다.`,
     tracks: {
       A_kai_direct: finalA,
       B_competitors: finalB,

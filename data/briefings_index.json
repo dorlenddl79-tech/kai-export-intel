@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:34:41.400Z",
+  "updated_at": "2026-12-28T15:05:57.470Z",
   "latest_date": "2026-12-28",
   "total_days": 38,
   "months": [
@@ -46,7 +46,7 @@
       "month": "2026-12",
       "ai_mode": "gemini:gemini-3-flash-preview",
       "track_a": 2,
-      "track_b": 3,
+      "track_b": 2,
       "track_c": 0,
       "headline": "2026년 KF-21·Su-75·Arrow-3 개발 현황 전망"
     },

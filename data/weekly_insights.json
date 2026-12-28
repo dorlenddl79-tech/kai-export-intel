@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:34:41.448Z",
+  "updated_at": "2026-12-28T15:05:57.514Z",
   "continents": [
     {
       "continent": "MENA",
@@ -128,7 +128,7 @@
   "competitor_board": [
     {
       "name": "F-35A",
-      "mentions": 145,
+      "mentions": 144,
       "countries": [
         "미국",
         "사우디아라비아",
@@ -149,12 +149,6 @@
       ],
       "items": [
         {
-          "title": "미국, 쿠바 정밀 타격 개시... 트럼프 군사 공격 단행",
-          "url": "https://breakingdefense.com/2026/12/us-launches-military-strikes-on-cuba-in-what-trump-calls-precision-strikes/",
-          "country": "글로벌",
-          "date": "2026-12-28"
-        },
-        {
           "title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속",
           "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
           "country": "미국",
@@ -171,6 +165,12 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWVU4R1RtVDFCcW5xaHBlOTlTVTVKc0dqVGVVb19yWkR6M0dhWXowdV9uTVplRC1PMzZOb3loNnBzRFlHcV9GamNlVUdMNndRUGMzTm0xQ0J5NHlmVU8tOVZfTkdBQXRQa2xMYTFMdERkMlBoY1I5ekpmX2lJV1ZaOXNGT2tHdDVTWV8wT1duWEZodzhWekVjWUJvWEh5WnRiNWc?oc=5",
           "country": "사우디아라비아",
           "date": "2026-12-15"
+        },
+        {
+          "title": "사우디, 243억 달러 규모 F-35A 48대 도입 협상 진행",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDVnSl9MX0pKbG5VSEo5d05ZZ1pTNWQ0eU82ZTZ4VmNuQ0dlOWVEbkJGNFNvdll5cXEyNzdIc2NjYjZBZm1La3NmS3FaR1hRRDdVRkpkTk9NYlNtWG1iamJtcU1WTnl2RTlQMTJXTHQ1ZUZiN2lNNWwxcUxQMF9KSUFsanp6QzJLRXFpSlNfalM0S2FabG5EYzJxQi0xTWlwcTlrQm1HN1h1dm5oZnI2TmxGeTBFQW5rT1MxQzV5dFJOUQ?oc=5",
+          "country": "사우디아라비아",
+          "date": "2026-12-18"
         }
       ]
     },
