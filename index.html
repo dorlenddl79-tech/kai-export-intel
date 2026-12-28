@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=9.1" />
+  <link rel="stylesheet" href="./style.css?v=10.0" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -31,6 +31,7 @@
       <button class="nav-tab active" data-tab="map" type="button">01 글로벌 시장 지도</button>
       <button class="nav-tab" data-tab="daily" type="button">02 데일리 동향</button>
       <button class="nav-tab" data-tab="countries" type="button">03 국가별 기단 현황</button>
+      <button class="nav-tab" data-tab="catalog" type="button">04 기종 도감 · 비교</button>
     </nav>
   </header>
 
@@ -381,6 +382,100 @@
         <aside class="ft-right" id="fleetRightSpec"></aside>
       </div>
     </section>
+
+    <!-- ==================== TAB 04: AIRCRAFT ENCYCLOPEDIA & COMPETITOR BATTLECARD ==================== -->
+    <section id="tab-catalog" class="tab-view">
+      <div class="sub-toolbar">
+        <div class="st-grp">
+          <span class="st-lbl">체급 선택</span>
+          <div class="seg" id="catClassGroup">
+            <button class="active p-fa50" data-class="FA-50" type="button">FA-50급 · 경전투</button>
+            <button class="p-kf21" data-class="KF-21" type="button">KF-21급 · 4.5세대</button>
+            <button class="p-kuh" data-class="KUH" type="button">KUH급 · 기동·소방</button>
+            <button class="p-lah" data-class="LAH" type="button">LAH급 · 소형무장</button>
+          </div>
+          <span class="excel-stat-pill" id="catCountPill">26개 기종 (KAI 4 · 경쟁 22)</span>
+        </div>
+        <div class="st-grp">
+          <button id="toggleGlossaryBtn" class="btn-outline" type="button">방산 용어 10선</button>
+          <button id="exportCatWordBtn" class="btn-primary" type="button">비교 배틀카드 (.doc)</button>
+        </div>
+      </div>
+
+      <div class="cat-wrap">
+        <!-- Collapsible Defense Glossary Bar -->
+        <div id="catGlossaryDrawer" class="cat-glossary" style="display:none"></div>
+
+        <!-- Real-Photo Aircraft Selector Strip -->
+        <div class="cat-strip-box">
+          <div class="cat-strip-head">
+            <strong id="catStripTitle">FA-50급 · 실기 사진 도감</strong>
+            <span>KAI 자사 기종 고정 · 비교할 경쟁기 1~2개를 클릭해 1:1 또는 3자 비교 (실기 사진: Wikimedia Commons 공개 라이선스)</span>
+          </div>
+          <div class="cat-strip" id="catPhotoStrip"></div>
+        </div>
+
+        <!-- Row 1: Selected Hero Photo Cards + 6-Axis Radar Comparison -->
+        <div class="cat-top-grid">
+          <div class="cat-hero-grid" id="catHeroCards"></div>
+          <div class="card-box cat-radar-box">
+            <div class="cb-head">
+              <h4>6대 핵심 경쟁력 비교</h4>
+              <span>KAI vs 선택 경쟁기</span>
+            </div>
+            <div id="catRadarChart" class="chart-box-270"></div>
+            <div class="cat-radar-note">※ 6축 지표(0~100): 속도·기동 / 무장·탑재 / 항전·확장 / 가성비(도입·운용) / 납기·성숙도 / 수출유연성</div>
+          </div>
+        </div>
+
+        <!-- Row 2: Side-by-Side Verified Spec & Cost Table -->
+        <div class="card-box">
+          <div class="cb-head">
+            <h4>제원 · 단가 · 수출통제 정밀 비교표</h4>
+            <span><span class="vf-tag vf-exact">공식제원</span> 제조사·공군 공개 제원 &nbsp;·&nbsp; <span class="vf-tag vf-partial">공개추정</span> 보도·계약 기준 추정 범위 분리 표기</span>
+          </div>
+          <div class="cat-tbl-scroll">
+            <table class="cat-spec-tbl" id="catSpecTable"></table>
+          </div>
+        </div>
+
+        <!-- Row 3: Sales Battlecard (Rival Strengths vs KAI Advantages & Buyer Q&A) -->
+        <div id="catBattlecard" class="cat-bc-stack"></div>
+
+        <!-- Row 4: Live Dashboard Data Integration (Competing Target Countries + 3-Year News) -->
+        <div class="cat-live-grid">
+          <div class="card-box">
+            <div class="cb-head">
+              <h4 id="catLiveCountriesTitle">현재 경합 중인 타겟국 (48개국 DB 연동)</h4>
+              <span>국가 클릭 시 01 글로벌 시장 지도로 즉시 이동</span>
+            </div>
+            <div id="catLiveCountries" class="cat-live-countries"></div>
+          </div>
+          <div class="card-box">
+            <div class="cb-head">
+              <h4 id="catLiveNewsTitle">최근 3개년 관련 동향 (뉴스 아카이브 연동)</h4>
+              <span>클릭 시 원문 기사 이동</span>
+            </div>
+            <div id="catLiveNews" class="cat-live-news"></div>
+          </div>
+        </div>
+
+        <!-- Row 5: Recent 5-Year Verified Tender Win/Loss Fact Log -->
+        <div class="card-box">
+          <div class="cb-head">
+            <h4>체급별 최근 5년 주요 입찰 승패 기록 (Fact Log)</h4>
+            <span>실제 수주·탈락 사례 기반 시장개척 시사점</span>
+          </div>
+          <div class="cat-tbl-scroll">
+            <table class="cat-tender-tbl" id="catTenderLog"></table>
+          </div>
+        </div>
+
+        <div class="ft-source-bar" style="border-radius:var(--r-md);border:1px solid var(--border)">
+          ※ 도감 출처: KAI·Lockheed Martin·Saab·Dassault·Leonardo·Airbus·Boeing·TAI·HAL 공식 공개 제원, 미 GAO/DSCA 공시, FlightGlobal WAF 2026 &nbsp;|&nbsp; ※ 실기 사진: Wikimedia Commons (Public Domain · CC BY / CC BY-SA · KOGL Type 1 — 각 카드 하단 출처·라이선스 표기)
+        </div>
+      </div>
+    </section>
   </main>
 
   <!-- Floating Score Breakdown Popover (Hover on any score pill in Tab 03!) -->
@@ -550,6 +645,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=9.1"></script>
+  <script src="./app.js?v=10.0"></script>
 </body>
 </html>

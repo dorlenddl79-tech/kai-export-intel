@@ -88,6 +88,8 @@ const state = {
   ctSortKey: 'count',
   ctSortAsc: false,
   ctSelectedIso: 'SAU',
+  catClass: 'FA-50',
+  catSelectedRivals: ['m346', 'hurjet'],
   globeRot: [-62, -20],
   ef: {
     country: '',
@@ -108,6 +110,7 @@ const state = {
 
 let geo50, countries = [], byIso = {}, mapTs = {}, vipEvents = [], airshows = [], briefingsIndex = {}, synthesisArchive = { items: [] };
 let dailyCache = {}, monthlyCache = {}, currentDaily = null, lastFilteredCountries = [];
+let aircraftCatalog = null;
 const chronCache = {};
 const periodStatsCache = {};
 
@@ -1103,7 +1106,7 @@ function renderDailyTab() {
   const chComp = getOrInitChart('dailyComp', 'dailyCompChart');
   chComp.setOption({
     animationDuration: 150,
-    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, valueFormatter: v => `${v}건` },
+    tooltip: { trigger: 'axis', axisPointer: { type: 'shadow' }, valueFormatter: v => `${v}건 (클릭 시 도감 비교)` },
     grid: { top: 14, right: 42, bottom: 22, left: 96 },
     xAxis: { type: 'value', minInterval: 1, axisLabel: { color: '#6C737E' }, splitLine: { lineStyle: { type: 'dashed', color: '#ECEAE3' } } },
     yAxis: { type: 'category', data: rankedComp.map(x => x[0]), axisLabel: { fontWeight: 700, color: '#1C2026', fontSize: 12 } },
@@ -1111,11 +1114,16 @@ function renderDailyTab() {
       name: '경쟁사 언급',
       type: 'bar',
       barMaxWidth: 18,
-      itemStyle: { color: '#8C3B48', borderRadius: [0, 3, 3, 0] },
+      itemStyle: { color: '#8C3B48', borderRadius: [0, 3, 3, 0], cursor: 'pointer' },
       label: { show: true, position: 'right', fontWeight: 700, color: '#3F4650', formatter: '{c}건' },
       data: rankedComp.map(x => x[1])
     }]
   }, true);
+  chComp.off('click');
+  chComp.on('click', params => {
+    const hit = rankedComp[params.dataIndex];
+    if (hit && hit[0]) openCatalogForRival(hit[0]);
+  });
   chComp.resize();
 
   // Bottom: Selected Day/Month 3-Column News Cards (Filtered by Platform + Sorted by Latest/Score!)
@@ -1123,13 +1131,18 @@ function renderDailyTab() {
     const filtered = sortBriefItems((items || []).filter(it => itemMatchesPlatform(it, p)));
     document.getElementById(countId).textContent = `${filtered.length}건`;
     document.getElementById(listId).innerHTML = filtered.length
-      ? filtered.map(it => `
+      ? filtered.map(it => {
+          const rivalJump = it.track === 'B' && it.competitors?.[0]
+            ? `<button type="button" class="rival-cat-btn" data-rival-jump="${esc(it.competitors[0])}" title="04 기종 도감에서 KAI 기종과 1:1 비교">도감비교</button>`
+            : '';
+          return `
           <a class="dcard" href="${esc(it.url)}" target="_blank" rel="noopener">
             ${buildVisualStamp(it)}
             <div style="min-width:0">
               <div class="dmeta">
                 <strong style="color:var(--ink)">${esc(it.country_name_ko)}</strong>
                 <span class="dmeta-right">
+                  ${rivalJump}
                   ${state.briefSort === 'score' ? buildImportanceBasisBadge(it) : ''}
                   <span>${esc((it.published_at || '').slice(2, 10).replace(/-/g, '.'))}</span>
                 </span>
@@ -1137,7 +1150,8 @@ function renderDailyTab() {
               <div class="dtitle">${esc(it.title_ko || it.title)}</div>
               <div class="dverdict">${esc(it.kai_implication)}</div>
             </div>
-          </a>`).join('')
+          </a>`;
+        }).join('')
       : `<div class="empty-state" style="padding:18px 0">${p === 'ALL' ? '해당 기간 기사 없음' : `${p} 해당 기사 없음`}</div>`;
   };
   renderCol(currentDaily.tracks?.A_kai_direct, 'trackAList', 'trackACount');
@@ -1471,6 +1485,386 @@ function bindExcelFilters() {
   });
 }
 
+// ==================== TAB 04: AIRCRAFT ENCYCLOPEDIA & COMPETITOR BATTLECARD (v10.0) ====================
+async function ensureAircraftCatalog() {
+  if (aircraftCatalog) return aircraftCatalog;
+  aircraftCatalog = await fetch('./data/aircraft_catalog.json').then(r => r.json());
+  return aircraftCatalog;
+}
+
+function getDefaultRivalsForClass(classId) {
+  const defaults = { 'FA-50': ['m346', 'hurjet'], 'KF-21': ['gripen', 'f16v'], 'KUH': ['uh60m', 'aw149'], 'LAH': ['h145m', 't129'] };
+  return defaults[classId] || [];
+}
+
+async function openCatalogForRival(rivalQuery) {
+  const cat = await ensureAircraftCatalog();
+  const q = String(rivalQuery || '').toLowerCase().trim();
+  const hit = (cat.aircraft || []).find(a =>
+    !a.is_kai && (
+      a.id === q ||
+      a.short_name.toLowerCase() === q ||
+      a.name.toLowerCase().includes(q) ||
+      (a.match_keys || []).some(k => k.toLowerCase() === q || q.includes(k.toLowerCase()) || k.toLowerCase().includes(q))
+    )
+  );
+  if (hit) {
+    state.catClass = hit.class_id;
+    state.catSelectedRivals = [hit.id];
+  }
+  document.querySelector('.nav-tab[data-tab="catalog"]')?.click();
+}
+
+function decorateGlossaryTerms(text, glossary) {
+  let out = esc(text);
+  const terms = Object.keys(glossary || {});
+  for (const term of terms) {
+    const def = glossary[term];
+    const re = new RegExp(`\\b(${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})\\b`, 'g');
+    out = out.replace(re, `<span class="gloss-tip" title="${esc(`${term}: ${def}`)}">$1</span>`);
+  }
+  return out;
+}
+
+function matchAircraftKeys(targetStrings, keys) {
+  const hay = (targetStrings || []).join(' ').toLowerCase();
+  if (!hay) return false;
+  return (keys || []).some(k => hay.includes(k.toLowerCase()));
+}
+
+async function renderCatalogTab() {
+  const cat = await ensureAircraftCatalog();
+  if (!cat) return;
+
+  document.querySelectorAll('#catClassGroup button').forEach(b => {
+    b.classList.toggle('active', b.dataset.class === state.catClass);
+  });
+
+  const clsObj = (cat.classes || []).find(x => x.id === state.catClass) || cat.classes[0];
+  const classAircraft = (cat.aircraft || []).filter(a => a.class_id === state.catClass);
+  const kaiUnit = classAircraft.find(a => a.is_kai);
+  const rivalsAll = classAircraft.filter(a => !a.is_kai);
+
+  let selIds = (state.catSelectedRivals || []).filter(id => rivalsAll.some(r => r.id === id));
+  if (!selIds.length) {
+    selIds = getDefaultRivalsForClass(state.catClass).filter(id => rivalsAll.some(r => r.id === id));
+    if (!selIds.length && rivalsAll[0]) selIds = [rivalsAll[0].id];
+    state.catSelectedRivals = selIds;
+  }
+  const selectedRivals = selIds.map(id => rivalsAll.find(r => r.id === id)).filter(Boolean);
+  const compareUnits = [kaiUnit, ...selectedRivals].filter(Boolean);
+
+  document.getElementById('catCountPill').textContent =
+    `전체 ${cat.counts.total}기종 (KAI ${cat.counts.kai} · 경쟁 ${cat.counts.rivals}) · 현재 ${clsObj.id}급 ${classAircraft.length}종`;
+  document.getElementById('catStripTitle').textContent = `${clsObj.label} — 실기 사진 도감`;
+
+  const gBox = document.getElementById('catGlossaryDrawer');
+  if (gBox && !gBox.dataset.ready) {
+    gBox.dataset.ready = '1';
+    gBox.innerHTML = `
+      <div class="cg-head"><strong>시장개척 실무 핵심 용어 10선</strong><span>비교표 내 점선 밑줄 용어에 마우스를 올려도 즉시 확인 가능</span></div>
+      <div class="cg-grid">
+        ${Object.entries(cat.glossary || {}).map(([k, v]) => `
+          <div class="cg-item"><span class="cg-term">${esc(k)}</span><span class="cg-def">${esc(v)}</span></div>
+        `).join('')}
+      </div>`;
+  }
+
+  const matCls = m => m === 'proven' ? 'mat-proven' : m === 'dev' ? 'mat-dev' : 'mat-lim';
+  const matTxt = m => m === 'proven' ? '양산·운용' : m === 'dev' ? '개발·시험' : '제한·초기';
+
+  const stripEl = document.getElementById('catPhotoStrip');
+  stripEl.innerHTML = classAircraft.map(a => {
+    const isSel = a.is_kai || selIds.includes(a.id);
+    const selOrder = a.is_kai ? 'KAI 기준' : (selIds.indexOf(a.id) >= 0 ? `비교 ${selIds.indexOf(a.id) + 1}` : '+ 비교');
+    return `
+      <button type="button" class="cat-pick-card ${a.is_kai ? 'is-kai' : ''} ${isSel ? 'selected' : ''}" data-aid="${esc(a.id)}" ${a.is_kai ? 'disabled' : ''}>
+        <div class="cp-photo-wrap">
+          <img src="${esc(a.photo_url)}" alt="${esc(a.name)}" loading="lazy" referrerpolicy="no-referrer" />
+          <span class="cp-badge ${a.is_kai ? 'b-kai' : isSel ? 'b-sel' : 'b-add'}">${selOrder}</span>
+          <span class="cp-mat ${matCls(a.maturity_tier)}">${matTxt(a.maturity_tier)}</span>
+        </div>
+        <div class="cp-info">
+          <div class="cp-name">${esc(a.short_name)}</div>
+          <div class="cp-sub">${esc(a.country)} · ${esc(a.cost.unit_usd_m.split('(')[0].trim())}</div>
+        </div>
+      </button>`;
+  }).join('');
+
+  stripEl.querySelectorAll('.cat-pick-card[data-aid]:not([disabled])').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const aid = btn.dataset.aid;
+      const cur = [...state.catSelectedRivals];
+      const idx = cur.indexOf(aid);
+      if (idx >= 0) {
+        if (cur.length > 1) cur.splice(idx, 1);
+      } else {
+        if (cur.length >= 2) cur.shift();
+        cur.push(aid);
+      }
+      state.catSelectedRivals = cur;
+      renderCatalogTab();
+    });
+  });
+
+  const heroEl = document.getElementById('catHeroCards');
+  heroEl.style.gridTemplateColumns = `repeat(${compareUnits.length}, minmax(0, 1fr))`;
+  heroEl.innerHTML = compareUnits.map((a, idx) => {
+    const tagLbl = a.is_kai ? '자사 기준 기종' : `경쟁 기종 ${idx}`;
+    const tagCls = a.is_kai ? `ptag-${a.class_id.toLowerCase().replace('-', '')}` : 'tag-rival';
+    return `
+      <div class="cat-hero-card ${a.is_kai ? 'hero-kai' : ''}">
+        <div class="ch-photo">
+          <img src="${esc(a.photo_url)}" alt="${esc(a.name)}" referrerpolicy="no-referrer" />
+          <span class="ch-pill ${tagCls}">${tagLbl}</span>
+          <span class="ch-mat ${matCls(a.maturity_tier)}">${esc(a.maturity)}</span>
+        </div>
+        <div class="ch-body">
+          <div class="ch-title-row">
+            <strong>${esc(a.name)}</strong>
+            <span class="ch-country">${esc(a.country)}</span>
+          </div>
+          <div class="ch-maker">${esc(a.manufacturer)} · ${esc(a.role)}</div>
+          <div class="ch-sum">${esc(a.battlecard.summary)}</div>
+          <div class="ch-kpi-row">
+            <div class="ch-kpi"><span>도입가 (추정)</span><b>${esc(a.cost.unit_usd_m.split('(')[0].trim())}</b></div>
+            <div class="ch-kpi"><span>운용비 (CPFH)</span><b>${esc(a.cost.cpfh_usd.split('(')[0].trim())}</b></div>
+          </div>
+          <div class="ch-links">
+            <a href="${esc(a.official_url)}" target="_blank" rel="noopener">공식 제원 ↗</a>
+            <a href="${esc(a.photo_source_url)}" target="_blank" rel="noopener" title="${esc(a.photo_credit)}">사진: ${esc(a.photo_license)} ↗</a>
+          </div>
+        </div>
+      </div>`;
+  }).join('');
+
+  const radarAxes = cat.radar_axes || [];
+  const chRadar = getOrInitChart('catRadar', 'catRadarChart');
+  const seriesColors = [clsObj.accent || '#3A5A8C', '#8C3B48', '#B87624'];
+  chRadar.setOption({
+    animationDuration: 180,
+    tooltip: { trigger: 'item' },
+    legend: { bottom: 0, textStyle: { fontSize: 11.5, color: '#3F4650', fontWeight: 700 } },
+    radar: {
+      radius: '62%',
+      center: ['50%', '45%'],
+      indicator: radarAxes.map(ax => ({ name: ax.label, max: 100 })),
+      axisName: { color: '#3F4650', fontSize: 11, fontWeight: 700 },
+      splitArea: { areaStyle: { color: ['#FAF9F6', '#F3F1EC'] } },
+      splitLine: { lineStyle: { color: '#DFDDD6' } }
+    },
+    series: [{
+      type: 'radar',
+      data: compareUnits.map((a, idx) => ({
+        name: a.short_name,
+        value: radarAxes.map(ax => a.radar?.[ax.key] ?? 50),
+        symbolSize: 5,
+        lineStyle: { width: a.is_kai ? 2.6 : 1.9, type: idx === 0 ? 'solid' : idx === 1 ? 'dashed' : 'dotted', color: seriesColors[idx] },
+        itemStyle: { color: seriesColors[idx] },
+        areaStyle: { color: seriesColors[idx], opacity: a.is_kai ? 0.18 : 0.08 }
+      }))
+    }]
+  }, true);
+  chRadar.resize();
+
+  const gloss = cat.glossary || {};
+  const specRows = [
+    { label: '도입 단가 (Flyaway)', badge: 'est', get: a => `${esc(a.cost.unit_usd_m)}<div class="cs-sub">근거: ${esc(a.cost.basis)}</div>`, raw: true },
+    { label: '시간당 비행운용비 (CPFH)', badge: 'est', get: a => a.cost.cpfh_usd },
+    { label: '최대 속도', badge: 'spec', get: a => a.specs.max_speed },
+    { label: '작전반경 · 항속거리', badge: 'spec', get: a => a.specs.combat_radius },
+    { label: '무장 · 탑재량', badge: 'spec', get: a => a.specs.payload },
+    { label: '엔진 구성', badge: 'spec', get: a => a.specs.engine },
+    { label: '레이더 · 항전', badge: 'spec', get: a => a.specs.radar_avionics },
+    { label: '주요 무장', badge: 'spec', get: a => a.specs.weapons },
+    { label: '운용국 · 수출 실적', badge: 'spec', get: a => a.specs.operators },
+    { label: '수출통제 · 정치 리스크', badge: 'risk', get: a => a.specs.export_control },
+    { label: '공식 출처', badge: '', get: a => `<a class="spec-src-link" href="${esc(a.official_url)}" target="_blank" rel="noopener">${esc(a.spec_source)} ↗</a>`, raw: true }
+  ];
+
+  const badgeHtml = b => b === 'spec' ? '<span class="vf-tag vf-exact vf-sm">공식제원</span>'
+    : b === 'est' ? '<span class="vf-tag vf-partial vf-sm">공개추정</span>'
+    : b === 'risk' ? '<span class="vf-tag vf-req vf-sm">수출리스크</span>' : '';
+
+  document.getElementById('catSpecTable').innerHTML = `
+    <thead>
+      <tr>
+        <th style="width:185px">비교 항목</th>
+        ${compareUnits.map(a => `<th class="${a.is_kai ? 'th-kai' : ''}">${esc(a.name)} <span class="th-sub">${esc(a.country)}</span></th>`).join('')}
+      </tr>
+    </thead>
+    <tbody>
+      ${specRows.map(r => `
+        <tr>
+          <td class="cs-lbl">${decorateGlossaryTerms(r.label, gloss)} ${badgeHtml(r.badge)}</td>
+          ${compareUnits.map(a => `<td class="${a.is_kai ? 'td-kai' : ''}">${r.raw ? r.get(a) : decorateGlossaryTerms(r.get(a), gloss)}</td>`).join('')}
+        </tr>`).join('')}
+    </tbody>`;
+
+  document.getElementById('catBattlecard').innerHTML = selectedRivals.map(rv => `
+    <div class="card-box cat-bc-card">
+      <div class="cb-head">
+        <h4>실전 영업 배틀카드: ${esc(kaiUnit.short_name)} vs ${esc(rv.name)}</h4>
+        <span>시장개척 제안·반론 대응 핵심 포인트</span>
+      </div>
+      <div class="cat-bc-grid">
+        <div class="bc-col bc-warn">
+          <div class="bc-col-h">경쟁기 강점 (주의 · 경계 포인트)</div>
+          <ul>${(rv.battlecard.rival_strengths || []).map(x => `<li>${decorateGlossaryTerms(x, gloss)}</li>`).join('')}</ul>
+        </div>
+        <div class="bc-col bc-win">
+          <div class="bc-col-h">KAI ${esc(kaiUnit.short_name)} 필승 논리 (공략 포인트)</div>
+          <ul>${(rv.battlecard.kai_advantages || []).map(x => `<li>${decorateGlossaryTerms(x, gloss)}</li>`).join('')}</ul>
+        </div>
+        <div class="bc-col bc-qa">
+          <div class="bc-col-h">바이어 예상 질문 & 대응 논리 (Q&A)</div>
+          ${[...(rv.battlecard.buyer_qa || []), ...(kaiUnit.battlecard.buyer_qa || []).slice(0, 1)].map(qa => `
+            <div class="qa-item">
+              <div class="qa-q">Q. ${esc(qa.q)}</div>
+              <div class="qa-a">A. ${decorateGlossaryTerms(qa.a, gloss)}</div>
+            </div>`).join('')}
+        </div>
+      </div>
+    </div>`).join('');
+
+  const rivalKeys = selectedRivals.flatMap(r => r.match_keys || []);
+  const rivalNamesLabel = selectedRivals.map(r => r.short_name).join(' · ');
+
+  const matchedCountries = countries.filter(c =>
+    matchAircraftKeys(c.competitors || [], rivalKeys) ||
+    (c.fleets || []).some(f => matchAircraftKeys([f.model], rivalKeys))
+  ).sort((a, b) => (b.platform_scores?.[state.catClass] ?? b.opportunity_score ?? 0) - (a.platform_scores?.[state.catClass] ?? a.opportunity_score ?? 0));
+
+  document.getElementById('catLiveCountriesTitle').textContent =
+    `${rivalNamesLabel} 경합·운용 타겟국 (${matchedCountries.length}개국 / 48개국 DB)`;
+  const lcEl = document.getElementById('catLiveCountries');
+  lcEl.innerHTML = matchedCountries.length
+    ? matchedCountries.slice(0, 14).map(c => {
+        const sc = c.platform_scores?.[state.catClass];
+        return `
+          <button type="button" class="lc-chip" data-jump-iso="${esc(c.iso3)}">
+            <span class="lc-name">${esc(c.name_ko)}</span>
+            <span class="lc-meta">${esc(c.stage_label)} · ${c.total_legacy_count}대${sc != null ? ` · ${state.catClass} ${sc}점` : ''}</span>
+          </button>`;
+      }).join('')
+    : `<div class="empty-state" style="padding:14px 0">48개국 DB 내 직접 매칭 경합국이 없습니다.</div>`;
+
+  lcEl.querySelectorAll('.lc-chip[data-jump-iso]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const iso = btn.dataset.jumpIso;
+      document.querySelector('.nav-tab[data-tab="map"]')?.click();
+      setTimeout(() => selectCountryOnMap(iso), 60);
+    });
+  });
+
+  const matchedNews = (synthesisArchive.items || []).filter(it =>
+    matchAircraftKeys([...(it.cp || []), it.ti || ''], rivalKeys)
+  ).slice(0, 10);
+
+  document.getElementById('catLiveNewsTitle').textContent =
+    `${rivalNamesLabel} 최근 3개년 관련 동향 (${matchedNews.length}건 표시)`;
+  document.getElementById('catLiveNews').innerHTML = matchedNews.length
+    ? matchedNews.map(it => `
+        <a class="cat-news-row" href="${esc(it.u || '#')}" target="_blank" rel="noopener">
+          <span class="cn-dt mono">${esc((it.d || '').slice(2, 10).replace(/-/g, '.'))}</span>
+          <span class="cn-ctry">${esc(it.c || '글로벌')}</span>
+          <span class="cn-title">${esc(it.ti || '')}</span>
+        </a>`).join('')
+    : `<div class="empty-state" style="padding:14px 0">최근 3개년 아카이브 내 해당 기종 관련 보도가 없습니다.</div>`;
+
+  const classTenders = (cat.tender_history || []).filter(t => t.class_id === state.catClass || selectedRivals.some(r => matchAircraftKeys([t.winner, ...(t.rivals || [])], r.match_keys)));
+  const tendersToShow = classTenders.length ? classTenders : (cat.tender_history || []);
+  const resTag = r => r === 'win' ? '<span class="vf-tag vf-exact">KAI 수주</span>'
+    : r === 'loss' ? '<span class="vf-tag vf-partial">경쟁사 선정</span>'
+    : '<span class="vf-tag vf-est">시장 참고</span>';
+
+  const tEl = document.getElementById('catTenderLog');
+  tEl.innerHTML = `
+    <thead><tr><th style="width:60px">연도</th><th style="width:90px">국가</th><th style="width:200px">사업명</th><th style="width:155px">선정 기종</th><th style="width:165px">주요 경합 기종</th><th style="width:82px">구분</th><th>시장개척 시사점</th></tr></thead>
+    <tbody>
+      ${tendersToShow.map(t => `
+        <tr>
+          <td class="mono" style="font-weight:700">${esc(t.year)}</td>
+          <td><button type="button" class="link-btn" data-t-iso="${esc(t.iso3)}">${esc(t.country)}</button></td>
+          <td style="font-weight:600">${esc(t.program)}</td>
+          <td style="font-weight:700;color:var(--ink)">${esc(t.winner)}</td>
+          <td style="color:var(--ink-2)">${esc((t.rivals || []).join(' · '))}</td>
+          <td>${resTag(t.result)}</td>
+          <td style="color:var(--ink-2)">${esc(t.note)}</td>
+        </tr>`).join('')}
+    </tbody>`;
+  tEl.querySelectorAll('button[data-t-iso]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const iso = btn.dataset.tIso;
+      if (byIso[iso]) {
+        document.querySelector('.nav-tab[data-tab="map"]')?.click();
+        setTimeout(() => selectCountryOnMap(iso), 60);
+      }
+    });
+  });
+}
+
+async function exportCatalogWordBattlecard() {
+  const cat = await ensureAircraftCatalog();
+  if (!cat) return;
+  const classAircraft = (cat.aircraft || []).filter(a => a.class_id === state.catClass);
+  const kaiUnit = classAircraft.find(a => a.is_kai);
+  const rivals = (state.catSelectedRivals || []).map(id => classAircraft.find(a => a.id === id)).filter(Boolean);
+  const units = [kaiUnit, ...rivals].filter(Boolean);
+  const titleStr = units.map(u => u.short_name).join(' vs ');
+
+  const rowsSpec = [
+    ['도입 단가 (공개추정)', u => u.cost.unit_usd_m],
+    ['시간당 운용비 CPFH (공개추정)', u => u.cost.cpfh_usd],
+    ['최대 속도 (공식제원)', u => u.specs.max_speed],
+    ['작전반경·항속거리 (공식제원)', u => u.specs.combat_radius],
+    ['무장·탑재량 (공식제원)', u => u.specs.payload],
+    ['엔진 구성 (공식제원)', u => u.specs.engine],
+    ['레이더·항전 (공식제원)', u => u.specs.radar_avionics],
+    ['주요 무장 (공식제원)', u => u.specs.weapons],
+    ['운용국·실적 (공식제원)', u => u.specs.operators],
+    ['수출통제·정치 리스크', u => u.specs.export_control]
+  ];
+
+  const htmlDoc = `<!DOCTYPE html>
+<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+<head><meta charset="utf-8" /><title>KAI 기종 비교 배틀카드 (${esc(titleStr)})</title>
+<style>
+  @page { size: A4 portrait; margin: 16mm 14mm; }
+  body { font-family: 'Malgun Gothic', '맑은 고딕', sans-serif; color: #1C2026; line-height: 1.45; }
+  table { width: 100%; border-collapse: collapse; margin-top: 8pt; font-size: 9.2pt; }
+  th, td { border: 1px solid #CBD5E1; padding: 5.5pt 6.5pt; vertical-align: top; }
+  th { background: #F1F5F9; text-align: left; }
+</style></head>
+<body>
+  <div style="background:#1C2026;color:#FFFFFF;padding:12pt 14pt;margin-bottom:10pt">
+    <div style="font-size:8.5pt;color:#2FA4CE;font-weight:bold">KAI · 한국항공우주산업 수출기획팀 기종 비교 도감</div>
+    <div style="font-size:15pt;font-weight:bold;margin-top:3pt">${esc(titleStr)} 실전 비교 배틀카드</div>
+    <div style="font-size:9pt;color:#CBD5E1;margin-top:3pt">체급: ${esc(state.catClass)}급 &nbsp;|&nbsp; 작성기준일: ${esc(cat.updated_at)}</div>
+  </div>
+  <h2 style="font-size:11pt;color:#1C2026;border-bottom:1.5pt solid #1C2026;padding-bottom:3pt">1. 제원 · 단가 · 수출리스크 비교표</h2>
+  <table>
+    <thead><tr><th style="width:22%">항목</th>${units.map(u => `<th>${esc(u.name)} (${esc(u.country)})</th>`).join('')}</tr></thead>
+    <tbody>${rowsSpec.map(([lbl, fn]) => `<tr><td style="font-weight:bold;background:#F8FAFC">${esc(lbl)}</td>${units.map(u => `<td>${esc(fn(u))}</td>`).join('')}</tr>`).join('')}</tbody>
+  </table>
+  ${rivals.map(rv => `
+    <h2 style="font-size:11pt;color:#3A5A8C;border-bottom:1.5pt solid #3A5A8C;padding-bottom:3pt;margin-top:14pt">2. 실전 승부처 & Q&A (${esc(kaiUnit.short_name)} vs ${esc(rv.short_name)})</h2>
+    <table>
+      <tr><th style="width:22%;color:#8C3B48">경쟁기 강점 (경계)</th><td>${(rv.battlecard.rival_strengths || []).map(x => `• ${esc(x)}`).join('<br/>')}</td></tr>
+      <tr><th style="color:#1F6351">KAI 필승 논리</th><td>${(rv.battlecard.kai_advantages || []).map(x => `• ${esc(x)}`).join('<br/>')}</td></tr>
+      <tr><th>바이어 Q&A 대응</th><td>${(rv.battlecard.buyer_qa || []).map(q => `<b>Q. ${esc(q.q)}</b><br/>A. ${esc(q.a)}`).join('<br/><br/>')}</td></tr>
+    </table>`).join('')}
+  <div style="margin-top:14pt;font-size:8.2pt;color:#6B7280">※ 본 자료는 각 제조사 공식 공개 제원 및 미 GAO/DSCA·FlightGlobal WAF 공개 추정치를 바탕으로 자동 생성되었습니다.</div>
+</body></html>`;
+
+  const blob = new Blob(['\uFEFF' + htmlDoc], { type: 'application/msword;charset=utf-8' });
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(blob);
+  a.download = `KAI_기종비교_배틀카드_${units.map(u => u.short_name.replace(/\s+/g, '')).join('_vs_')}.doc`;
+  a.click();
+  setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+}
+
 // ==================== DRAGGABLE COLUMN SPLITTERS (SMOOTH DRAG — REBUILDS MAP ONLY ON MOUSEUP!) ====================
 function setupSplitter(splitterId, targetEl, minW, maxW, storageKey, onLiveResize, onEndResize, invertDelta = false) {
   const sp = document.getElementById(splitterId);
@@ -1616,7 +2010,7 @@ function resizeAllCharts() {
       setTimeout(redrawMapAndCharts, 60);
     });
 
-    // Main 3-Tab Switcher
+    // Main 4-Tab Switcher
     document.getElementById('mainTabs').addEventListener('click', e => {
       const b = e.target.closest('.nav-tab'); if (!b) return;
       state.tab = b.dataset.tab;
@@ -1626,7 +2020,31 @@ function resizeAllCharts() {
         if (state.tab === 'map') { initMap(); resizeAllCharts(); }
         if (state.tab === 'daily') { renderDailyTab(); resizeAllCharts(); }
         if (state.tab === 'countries') { renderCountriesTable(); renderCountrySpec(state.ctSelectedIso, 'fleetRightSpec'); resizeAllCharts(); }
+        if (state.tab === 'catalog') { renderCatalogTab().then(() => resizeAllCharts()); }
       }, 30);
+    });
+
+    // Tab 04 Catalog Controls + Cross-Tab Rival Jump (from Tab 02 Track B cards)
+    document.getElementById('catClassGroup')?.addEventListener('click', e => {
+      const b = e.target.closest('button[data-class]'); if (!b) return;
+      state.catClass = b.dataset.class;
+      state.catSelectedRivals = getDefaultRivalsForClass(state.catClass);
+      renderCatalogTab();
+    });
+    document.getElementById('toggleGlossaryBtn')?.addEventListener('click', () => {
+      const el = document.getElementById('catGlossaryDrawer');
+      if (!el) return;
+      const open = el.style.display === 'none';
+      el.style.display = open ? 'block' : 'none';
+      document.getElementById('toggleGlossaryBtn').classList.toggle('active-btn', open);
+    });
+    document.getElementById('exportCatWordBtn')?.addEventListener('click', exportCatalogWordBattlecard);
+    document.getElementById('trackBList')?.addEventListener('click', e => {
+      const btn = e.target.closest('button[data-rival-jump]');
+      if (!btn) return;
+      e.preventDefault();
+      e.stopPropagation();
+      openCatalogForRival(btn.dataset.rivalJump);
     });
 
     // Map Controls
