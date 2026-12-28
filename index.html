@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=7.5" />
+  <link rel="stylesheet" href="./style.css?v=7.9" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -406,6 +406,134 @@
     </div>
   </div>
 
-  <script src="./app.js?v=7.6"></script>
+  <!-- Fixed Bottom-Left Trust & Methodology Floating Button -->
+  <button id="openAlgoGuideBtn" class="algo-fab" type="button" title="뉴스 수집·필터링 및 점수 산출 알고리즘 안내">
+    <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <path d="M10 2.2L16.5 4.8V9.6C16.5 13.7 13.7 16.9 10 18.1C6.3 16.9 3.5 13.7 3.5 9.6V4.8L10 2.2Z"/>
+      <path d="M7.2 10.1L9.1 12L13 8.1"/>
+    </svg>
+    <span>수집·산출 알고리즘</span>
+  </button>
+
+  <!-- Visual Algorithm & Trust Methodology Modal -->
+  <div id="algoGuideModal" class="modal-backdrop" style="display:none" role="dialog" aria-modal="true" aria-labelledby="algoModalTitle">
+    <div class="modal-box modal-algo">
+      <div class="modal-head">
+        <div>
+          <h3 id="algoModalTitle">뉴스 수집 · 필터링 · 점수 산출 알고리즘 안내</h3>
+          <div class="algo-head-sub">100% 무료 공개 OSINT 기반 · 매일 06:17 / 07:43 KST 자동 갱신 · 유료/저작권 위반 데이터 0%</div>
+        </div>
+        <button id="closeAlgoGuideBtn" class="btn-outline" type="button">닫기</button>
+      </div>
+      <div class="modal-body algo-body">
+        <!-- 1. 6-Step Visual Pipeline Flow -->
+        <div class="algo-sec">
+          <div class="algo-sec-h">
+            <strong>01. 매일 자동 뉴스 수집 · 3중 노이즈 차단 파이프라인</strong>
+            <span>원문 약 190건 스캔 → 중복·비방산·구기사 자동 제거 → 정예 항공·VIP 기사만 선별</span>
+          </div>
+          <div class="algo-flow">
+            <div class="af-step">
+              <div class="af-top"><span class="af-num">STEP 1</span><span class="af-tag">자동 수집</span></div>
+              <div class="af-title">12개 무료 공개 RSS 스캔</div>
+              <div class="af-desc">글로벌 방산 전문지 5곳(Defense News·Breaking Defense 등) + 한·영 Google News 7개 피드 수집</div>
+            </div>
+            <div class="af-step">
+              <div class="af-top"><span class="af-num">STEP 2</span><span class="af-tag warn">중복·신선도</span></div>
+              <div class="af-title">30일 중복 · 72시간 컷오프</div>
+              <div class="af-desc">최근 30일 기노출 URL·유사 제목 재노출 차단 및 발행 3.5일 초과 구기사 자동 제외</div>
+            </div>
+            <div class="af-step">
+              <div class="af-top"><span class="af-num">STEP 3</span><span class="af-tag warn">오탐 차단</span></div>
+              <div class="af-title">비방산 · 비항공 하드 게이트</div>
+              <div class="af-desc">소비재(나이키 등)·스포츠·관광·단순 사고·비항공 지상/함정 무기(전차·잠수함 등) 차단 + 단어경계 정규식</div>
+            </div>
+            <div class="af-step">
+              <div class="af-top"><span class="af-num">STEP 4</span><span class="af-tag">카테고리화</span></div>
+              <div class="af-title">3대 영역 분류 · 대표 1건화</div>
+              <div class="af-desc">자사기종·수출 / 경쟁사 동향 / VIP·G2G 외교 자동 배정 및 당일 동일 경쟁기종 중복 통합</div>
+            </div>
+            <div class="af-step">
+              <div class="af-top"><span class="af-num">STEP 5</span><span class="af-tag ai">AI 가공</span></div>
+              <div class="af-title">한국어 번역 · 1줄 핵심 시사점</div>
+              <div class="af-desc">통과 기사만 Gemini AI로 34자 헤드라인 + 52자 KAI 시사점 요약 (장애 시 로컬 엔진 폴백)</div>
+            </div>
+            <div class="af-step">
+              <div class="af-top"><span class="af-num">STEP 6</span><span class="af-tag ok">자동 배포</span></div>
+              <div class="af-title">다년 샤드 집계 · 무인 게시</div>
+              <div class="af-desc">44개국 연혁·36개월 통합 샤드·기종별 적합도 점수 자동 갱신 후 GitHub Pages 즉시 반영</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2. Visual Dual Scoring Architecture -->
+        <div class="algo-sec">
+          <div class="algo-sec-h">
+            <strong>02. 2가지 점수 산출 기준 (AI 임의 채점 금지 · 100% 공개 공식)</strong>
+            <span>모든 점수는 정해진 팩트 공식으로 계산되며, 화면의 점수에 마우스를 올리면 상세 가감점이 표시됩니다</span>
+          </div>
+          <div class="algo-score-grid">
+            <div class="as-card">
+              <div class="as-head">
+                <strong>국가 · 기종별 적합도 점수 (0~100점)</strong>
+                <span>1페이지 지도 · 3페이지 기단표</span>
+              </div>
+              <div class="as-formula">최종 점수 = 5대 기회 요인 (최대 +100) − 경쟁·자체개발 장벽 (0 ~ −20)</div>
+              <div class="as-bars">
+                <div class="as-bar-row"><span>1. 기체 노후도 (평균 기령)</span><div class="as-track"><i style="width:100%;background:#3A5A8C"></i></div><b>+4~25</b></div>
+                <div class="as-bar-row"><span>2. 대체 물량 (보유 대수)</span><div class="as-track"><i style="width:80%;background:#3A5A8C"></i></div><b>+4~20</b></div>
+                <div class="as-bar-row"><span>3. 국방예산 · 구매력</span><div class="as-track"><i style="width:80%;background:#3B7A68"></i></div><b>+3~20</b></div>
+                <div class="as-bar-row"><span>4. 사업 단계 · KAI 기수출</span><div class="as-track"><i style="width:80%;background:#3B7A68"></i></div><b>+2~20</b></div>
+                <div class="as-bar-row"><span>5. 최근 3년 동향 · VIP</span><div class="as-track"><i style="width:60%;background:#6C5B8B"></i></div><b>0~+15</b></div>
+                <div class="as-bar-row neg"><span>6. 경쟁기종 · 자체개발 차감</span><div class="as-track"><i style="width:80%;background:#8C3B48"></i></div><b>0~−20</b></div>
+              </div>
+            </div>
+
+            <div class="as-card">
+              <div class="as-head">
+                <strong>기사 중요도 점수 (2~5점)</strong>
+                <span>2페이지 브리핑 ‘중요도순’ 정렬</span>
+              </div>
+              <div class="as-formula">LLM 임의 점수 덮어쓰기 차단 · 키워드/트랙 1:1 고정 규칙</div>
+              <div class="as-tiers">
+                <div class="at-row"><span class="imp-chip s5">입찰·계약 5점</span><p>실제 계약 체결 · 추가 주문 · 구매/판매 승인 · LOA/RFP/RFI · 최종 선정</p></div>
+                <div class="at-row"><span class="imp-chip s4">핵심동향 4점</span><p>KAI 4기종 직접 동향 · 노후기 교체/개량 · 예산/도입계획 · 경쟁사 제안/비행 · 한국 방산VIP</p></div>
+                <div class="at-row"><span class="imp-chip s3">일반동향 3점</span><p>일반 항공·방산 시장 동향 · 경쟁사 일반 소식 · 외국 수뇌부 방산 행보</p></div>
+                <div class="at-row"><span class="imp-chip s3">일반외교 2점</span><p>비방산 정상·고위급 외교 접점 (후속 G2G 방산 의제화 참고용)</p></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3. Data Provenance & Transparency Guarantee -->
+        <div class="algo-sec">
+          <div class="algo-sec-h">
+            <strong>03. 데이터 출처 및 신뢰성 보증</strong>
+            <span>임의 추정 수치를 숨기지 않고 모든 출처와 기준일을 화면에 투명하게 표기합니다</span>
+          </div>
+          <div class="algo-src-grid">
+            <div class="asrc-box">
+              <strong>뉴스 · 외교 동향</strong>
+              <p>Defense News · Breaking Defense · Airforce Tech · Naval News · Army Recognition · Google News(EN/KR). 모든 카드 클릭 시 원문 기사 링크로 직접 이동.</p>
+            </div>
+            <div class="asrc-box">
+              <strong>국가별 국방예산</strong>
+              <p>World Bank Open API 공식 통계(<code>MS.MIL.XPND.CD</code>, 2020~2025) 매주 자동 동기화. 43개국 실측 반영(미공시 UAE만 공개 추정치 명시).</p>
+            </div>
+            <div class="asrc-box">
+              <strong>KAI 기수출 실적</strong>
+              <p>KAI 공식 홈페이지(koreaaero.com) 및 공개 공시 기준 9개국 236대(FA-50·KT-1·KUH) 공식 수출 이력 반영.</p>
+            </div>
+            <div class="asrc-box">
+              <strong>보유 노후기단 현황</strong>
+              <p>FlightGlobal WAF · SIPRI 공개 자료 기반 1차 OSINT 베이스라인(2026년 기준 추정치 포함). 유료 DB(Janes 등) 및 대외비 미사용.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="./app.js?v=7.9"></script>
 </body>
 </html>

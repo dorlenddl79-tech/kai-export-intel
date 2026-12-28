@@ -1615,6 +1615,25 @@ function resizeAllCharts() {
       if (e.target.id === 'scoreGuideModal') e.target.style.display = 'none';
     });
 
+    // Bottom-Left Visual Algorithm & Methodology Guide Modal
+    const algoModal = document.getElementById('algoGuideModal');
+    document.getElementById('openAlgoGuideBtn')?.addEventListener('click', () => {
+      if (algoModal) algoModal.style.display = 'flex';
+    });
+    document.getElementById('closeAlgoGuideBtn')?.addEventListener('click', () => {
+      if (algoModal) algoModal.style.display = 'none';
+    });
+    algoModal?.addEventListener('click', e => {
+      if (e.target === algoModal) algoModal.style.display = 'none';
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        if (algoModal) algoModal.style.display = 'none';
+        const sm = document.getElementById('scoreGuideModal');
+        if (sm) sm.style.display = 'none';
+      }
+    });
+
     document.getElementById('copyDailyMdBtn').addEventListener('click', async () => {
       if (!currentDaily) return;
       const isM = state.briefMode === 'monthly' || Boolean(currentDaily.is_monthly_rollup);
