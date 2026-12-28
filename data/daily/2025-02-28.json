@@ -9,6 +9,34 @@
   "tracks": {
     "A_kai_direct": [
       {
+        "id": "2025-02-24_66WY7KCc7Iq5",
+        "title": "류제승 대사 \"UAE, 韓 최우선 동반자 존중…국방·에너지·AI 전방위 협력\"",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQWQwZVYtVHlFaUo3VmRoRHNhX3RGeV8wbXdVQnRCYTZSck0xOXYyVGd6WFBXX2ItZ3NIZWloZWVncHZfUHdxOHBFSDRPQ0FMbi1YdkQ2NWdUODZ6NlhIUGlQZVpHem5YM0FaWG1QdVYtRVltSi1nU1ljRGk1cjJ2UQ?oc=5",
+        "source": "이데일리",
+        "lang": "ko",
+        "published_at": "2025-02-24T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ARE",
+        "country_name_ko": "아랍에미리트(UAE)",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "아랍에미리트(UAE) KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
+        "title_ko": "류제승 대사 \"UAE, 韓 최우선 동반자 존중…국방·에너지·AI 전방위 협력\""
+      },
+      {
         "id": "2025-02-23_66eQ66CI7J20",
         "title": "말레이시아 공군총장, FA-50 개발 상황 점검 KAI 실무 방문",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1BVENUZ25lRWN6WmY3TVBNTXAxQjRSRlJoQjdOeWp3SGMxM2s5cW1uUjNKVjljVXB6czNadEpmWnZHdjRabVVBMmdNOFYyeGpaZVBPemt3b3p5cmpiSnJ3bzdkZ08xbFZpRVlZWg?oc=5",
@@ -31,7 +59,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "말레이시아 FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "말레이시아 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 108 외 18대(32년) → FA-50",
         "title_ko": "말레이시아 공군총장, FA-50 개발 상황 점검 KAI 실무 방문"
       },
@@ -56,7 +84,7 @@
         "polarity": "중립",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 국방예산·도입계획 시그널 포착 — 항공기 잠재 수요 연결 검토",
+        "kai_implication": "글로벌 국방예산·도입계획 반영 — 항공기 중기 소요 선점 전략 필요",
         "fleet_bridge": "",
         "title_ko": "미 국방예산 매년 8% 감축"
       },
@@ -83,7 +111,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "말레이시아 FA-50 핵심 진행 동향(G2G·외교협력) — 후속 액션 점검",
+        "kai_implication": "말레이시아 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 108 외 18대(32년) → FA-50",
         "title_ko": "[단독] ‘FA-50 큰손’ 말레이시아 방한… 2차 수출 기대"
       },
@@ -110,91 +138,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "공군참모총장, 국산전투기 KF-21 첫 탑승…남해 상공 비행"
-      },
-      {
-        "id": "2025-02-20_S0YtMjEg4oCY",
-        "title": "KF-21 ‘보라매’, 공군참모총장 직접 시험비행",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wUG5XTWlucmtqbzF0LXVmRHgtcnQxZTFJSzZtT2l0dzM4Z21VRzd1VW9DLTJZWHR5M1lWc0ZEM0hFQzVEN0hxRVJFWWs1dG5DekhpUVNxV3B1cklIVUNpVURkaFBBWjB3eGxsVWJBXzFHQQ?oc=5",
-        "source": "굿모닝충청",
-        "lang": "ko",
-        "published_at": "2025-02-20T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
-        "fleet_bridge": "",
-        "title_ko": "KF-21 ‘보라매’, 공군참모총장 직접 시험비행"
-      },
-      {
-        "id": "2025-02-18_67Cp7IKw6riw",
-        "title": "방산기업 38곳 UAE 방산 전시회 참여...KF-21 등 전시",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBteWdxcUhHc3dlRXhYRjRrUTh2UUdNdmV0VlRKdHByU1Z1RlJNY2hWU3JZOVlzdFV0VTQ1MDNDZlNEU0hCTFREZklpcm41MnZvODR2SWFOSm5xUjlYQTJSQWt2ZW53a0JidkE?oc=5",
-        "source": "SPN 서울평양뉴스",
-        "lang": "ko",
-        "published_at": "2025-02-18T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "ARE",
-        "country_name_ko": "아랍에미리트(UAE)",
-        "continent": "MENA",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "아랍에미리트(UAE) KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
-        "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
-        "title_ko": "방산기업 38곳 UAE 방산 전시회 참여...KF-21 등 전시"
-      },
-      {
-        "id": "2025-02-24_66WY7KCc7Iq5",
-        "title": "류제승 대사 \"UAE, 韓 최우선 동반자 존중…국방·에너지·AI 전방위 협력\"",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQWQwZVYtVHlFaUo3VmRoRHNhX3RGeV8wbXdVQnRCYTZSck0xOXYyVGd6WFBXX2ItZ3NIZWloZWVncHZfUHdxOHBFSDRPQ0FMbi1YdkQ2NWdUODZ6NlhIUGlQZVpHem5YM0FaWG1QdVYtRVltSi1nU1ljRGk1cjJ2UQ?oc=5",
-        "source": "이데일리",
-        "lang": "ko",
-        "published_at": "2025-02-24T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "ARE",
-        "country_name_ko": "아랍에미리트(UAE)",
-        "continent": "MENA",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "아랍에미리트(UAE) G2G·외교협력 시그널 포착 — KF-21·FA-50 잠재 수요 연결 검토",
-        "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
-        "title_ko": "류제승 대사 \"UAE, 韓 최우선 동반자 존중…국방·에너지·AI 전방위 협력\""
       },
       {
         "id": "2025-02-19_WuLqOuPhV0g7",
@@ -220,9 +166,36 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "사우디아라비아 시장동향 시그널 포착 — KF-21·FA-50 잠재 수요 연결 검토",
+        "kai_implication": "사우디아라비아 KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
         "title_ko": "[단독] 한·사우디, 국제품질보증협정 체결…K-방산 수출 탄력"
+      },
+      {
+        "id": "2025-02-18_67Cp7IKw6riw",
+        "title": "방산기업 38곳 UAE 방산 전시회 참여...KF-21 등 전시",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBteWdxcUhHc3dlRXhYRjRrUTh2UUdNdmV0VlRKdHByU1Z1RlJNY2hWU3JZOVlzdFV0VTQ1MDNDZlNEU0hCTFREZklpcm41MnZvODR2SWFOSm5xUjlYQTJSQWt2ZW53a0JidkE?oc=5",
+        "source": "SPN 서울평양뉴스",
+        "lang": "ko",
+        "published_at": "2025-02-18T08:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ARE",
+        "country_name_ko": "아랍에미리트(UAE)",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "아랍에미리트(UAE) KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
+        "title_ko": "방산기업 38곳 UAE 방산 전시회 참여...KF-21 등 전시"
       },
       {
         "id": "2025-02-14_7Zek6re47IS4",
@@ -248,7 +221,7 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "필리핀 G2G·외교협력 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
+        "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "헤그세스 美 국방 \"中 억제 위해 韓·日·濠·필리핀 등과 지속 협력\""
       },
@@ -276,7 +249,7 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "요르단 G2G·외교협력 시그널 포착 — FA-50·LAH 잠재 수요 연결 검토",
+        "kai_implication": "요르단 FA-50·LAH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "AH-1E 외 26대(41년) → LAH",
         "title_ko": "군사력 약하고 자원도 없는 요르단, 어떻게 세 번째로 美 정상회담 했나"
       }
@@ -311,36 +284,6 @@
         "kai_implication": "동유럽 내 F-16 생태계 확장에 따른 FA-50의 상호운용성 및 틈새시장 공략",
         "fleet_bridge": "Su-25 외 24대(38년) → FA-50",
         "title_ko": "록히드마틴, 불가리아에 F-16 블록 70 초도기 인도"
-      },
-      {
-        "id": "2025-02-03_TG9ja2hlZWQg",
-        "title": "Lockheed Martin Delivers First F-16 Block 70 Jet to Bulgaria",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQekVZRV80MVlUZExhcmE2MXM1ZnZuQ0pGWk9oUjg2S0NkQUNUOHpyR3dvVjhmaFU3c2dRM3VxbnFiWGxROHRONlFKYW9ibWwzT2lWS3AtOGszZ0Z0LXRaWldsaDBWWEhaeHhMdS1FYWF5T1NDQkczR0tEbkdHVFJ4LWpMUHh6azFQVGVHY1loZjB2NV8xQ2ZkeTQ3WW9LbGpIdkgwMXdn?oc=5",
-        "source": "Lockheed Martin",
-        "lang": "en",
-        "published_at": "2025-02-03T08:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "BGR",
-        "country_name_ko": "불가리아",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [
-          "F-16V"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "혼재",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "F-16 도입국 대상 로우급 기종으로서 FA-50의 보완적 가치 제안 강화",
-        "fleet_bridge": "Su-25 외 24대(38년) → FA-50",
-        "title_ko": "록히드마틴, 불가리아향 F-16 블록 70 1호기 인도 완료"
       }
     ],
     "C_vip_diplomacy": [

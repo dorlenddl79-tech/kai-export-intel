@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "'분담금·기술유출' 잠재운 ‘신뢰의 힘’…KF-21 수출 관문 열까 [K-방산, 50년 런칭 파트너]"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "KF-21 첫 수출 임박…인도네시아 찍고 세계로 간다 [K-방산, 50년 런칭 파트너]"
       },
@@ -86,7 +86,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21·FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "‘차세대 전투기’ KF-21 수출 기대감 솔솔... KAI, 생산 설비 확대도 검토"
       },
@@ -113,39 +113,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "양산 돌입 차세대전투기 KF-21, 인니 발판 수출 향한 고공비행"
-      },
-      {
-        "id": "2026-03-26_S0YtMjEsICdG",
-        "title": "KF-21, 'F-35 대안'으로 부상…세계 전투기 시장 판도 흔든다",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOMjl3V3FUMzRHU2MtcDlLUDFsUG5jZENrTy1EeXdHY0FiRWZGX1RsT1NQdlJFNjE4QUh3SEdUT1hVVE5XWGdfaHp3T0JhUXpHMzAweGRfRk5McmVVa3ZwUWo2VGUxWkN4bFhBLUNxSU45VVZJbXpYeWZUa3BqVmx0YWNjdm9VQ3hl?oc=5",
-        "source": "글로벌이코노믹",
-        "lang": "ko",
-        "published_at": "2026-03-26T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "글로벌 KF-21·FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
-        "fleet_bridge": "",
-        "title_ko": "KF-21, 'F-35 대안'으로 부상…세계 전투기 시장 판도 흔든다"
       },
       {
         "id": "2026-03-23_WuLqOuPhV0g7",
@@ -170,7 +140,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "[단독] 인니, KF-21 도입 위해 韓 금융 지원 모색..수출입銀 \"적극 지원\""
       },
@@ -198,37 +168,9 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "필리핀 G2G·외교협력 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
+        "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "한·필리핀 정상회담 계기 K-소비재 1640만 달러 수출 계약 성사"
-      },
-      {
-        "id": "2026-03-04_7ZWcLe2VhOum",
-        "title": "한-필리핀 정상회담 계기…K-소비재 1600만 달러 수출계약",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5qLW1BTnR1UVZ6Rjh3eWc5ZGVJYXFHVjF0WmRZa3A1NEpPOGdRX3p6QjRITTFpWTRQWjhhYUQ5YkZxZF9HamFodkNSTkEtYkVtaFFVbzR3?oc=5",
-        "source": "지디넷코리아",
-        "lang": "ko",
-        "published_at": "2026-03-04T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "필리핀 G2G·외교협력 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "한-필리핀 정상회담 계기…K-소비재 1600만 달러 수출계약"
       },
       {
         "id": "2026-03-02_TGVvbmFyZG8g",
@@ -257,35 +199,6 @@
       }
     ],
     "B_competitors": [
-      {
-        "id": "2026-03-03_7J2464E64Sk7",
-        "title": "인도네시아, 공군력 현대화 박차… 2026년 중반 ‘라팔’ 전투기 3대 추가 도입",
-        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SX1F2M3VxNExxQUt2Xy1UU0NKZFF4ZTB0T25IUGo3eGttYTJxSEhUOHpzN3hvWGYzT25wS2h3NUItTGppZjdRQjkwNFRVQQ?oc=5",
-        "source": "한인포스트",
-        "lang": "ko",
-        "published_at": "2026-03-03T08:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "IDN",
-        "country_name_ko": "인도네시아",
-        "continent": "APAC",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [
-          "Rafale"
-        ],
-        "signal_type": "노후기교체·현대화",
-        "polarity": "위협",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
-        "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
-        "title_ko": "인도네시아, 공군력 현대화 박차… 2026년 중반 ‘라팔’ 전투기 3대 추가 도입"
-      },
       {
         "id": "2026-03-25_5L2bIOudvO2M",
         "title": "佛 라팔 뺨치는 4.5세대 초음속기…가성비에 亞·유럽 '러브콜'",
@@ -376,34 +289,33 @@
         "title_ko": "\"이란서 비상착륙 미 F-35, 적외선 탐지 미사일에 피격된 듯\""
       },
       {
-        "id": "2026-03-21_4oCc576OIEYt",
-        "title": "“美 F-35 전투기, 이란 적외선 미사일에 뚫렸나”…피격 가능성 제기",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9FRjBKTUltb3diUU1uaC11VkE3c3ZSTzFrS1I4c2JWYVpYdUZOVFd0aGEtX3NYcWxPZURtUG5FTzJnSzFDNklhUUpoYml4S0xoTUVqeVQ1dW9fN2c?oc=5",
-        "source": "경기일보",
+        "id": "2026-03-03_7J2464E64Sk7",
+        "title": "인도네시아, 공군력 현대화 박차… 2026년 중반 ‘라팔’ 전투기 3대 추가 도입",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9SX1F2M3VxNExxQUt2Xy1UU0NKZFF4ZTB0T25IUGo3eGttYTJxSEhUOHpzN3hvWGYzT25wS2h3NUItTGppZjdRQjkwNFRVQQ?oc=5",
+        "source": "한인포스트",
         "lang": "ko",
-        "published_at": "2026-03-21T07:00:00.000Z",
+        "published_at": "2026-03-03T08:00:00.000Z",
         "track": "B",
         "vip_subtype": null,
         "vip_roles": [],
         "has_korean_vip": false,
         "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
+        "country_iso3": "IDN",
+        "country_name_ko": "인도네시아",
+        "continent": "APAC",
         "target_platforms": [
-          "KF-21",
-          "FA-50"
+          "KF-21"
         ],
         "competitors": [
-          "F-35A"
+          "Rafale"
         ],
-        "signal_type": "경쟁사동향",
-        "polarity": "혼재",
-        "impact_score": 3,
+        "signal_type": "노후기교체·현대화",
+        "polarity": "위협",
+        "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "“美 F-35 전투기, 이란 적외선 미사일에 뚫렸나”…피격 가능성 제기"
+        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
+        "title_ko": "인도네시아, 공군력 현대화 박차… 2026년 중반 ‘라팔’ 전투기 3대 추가 도입"
       },
       {
         "id": "2026-03-02_VUsgYXdhcmRz",
@@ -469,36 +381,6 @@
         "title_ko": "방위사업청장 “’처’ 승격, 대통령 결정 기다려...캐나다 잠수함 수주 가능성 5대5“"
       },
       {
-        "id": "2026-03-20_67Cp7IKs7LKt",
-        "title": "방사청장, 캐나다 잠수함 수주 가능성에 “5대 5…많은 노력했다”",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1mWTBIb0IyLVh4eGRYRTA4RFNxWHNvWEhnMzA2Ujh2dHFnUGhfaHZNZFVUeDBPWXdDSVYwZmY3T29pNk9VNDNsd2VlUW5TRWNmODJQdllENEk0QdIBX0FVX3lxTE1RNFN4LWJxbUhjNElHZ09nYkJYSTM4c3JuNm0tRms5Vk51eGh3NEtYa2VodjNSQUtpdEtLdWR6MW9YTDJfSVNWT1RUUElrcUhhMWp6VTVDNXAzUGVLWlhv?oc=5",
-        "source": "경향신문",
-        "lang": "ko",
-        "published_at": "2026-03-20T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "방사청장"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "방사청장, 캐나다 잠수함 수주 가능성에 “5대 5…많은 노력했다”"
-      },
-      {
         "id": "2026-03-16_7L2U66as7JWE",
         "title": "코리아넷뉴스 - 인도네시아·프랑스 정상 잇따라 국빈 방한···이 대통령과 정상회담",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nV1dvMVRId21ITjNDOTJoaVNhWkxkcGlWQ2NsQS1lcHpmUVR4Y0J0ZHktWE1vZHY2c0NMbldKSDN3VVZSeUNCYkp3bW1UUDVfcWpITE41TWRwX3FreTBualp2UzI5dFpDYU1j?oc=5",
@@ -527,36 +409,6 @@
         "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "코리아넷뉴스 - 인도네시아·프랑스 정상 잇따라 국빈 방한···이 대통령과 정상회담"
-      },
-      {
-        "id": "2026-03-13_7J2464E64Sk7",
-        "title": "인도네시아·프랑스 정상 연속 국빈 방한…이 대통령과 정상회담",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1aWDFlelBzZWgwTXZ1UG92ZnlxcXlYcHU3a2MxbXA1S0haOWpkV25GQm0xRUE5YzdsMVJSLWR2UDhaRUpkRkN1TXFSTlM3XzNaTERKY0JEWnFLLUJRMnhEamQ5TDBURGFidFRhNA?oc=5",
-        "source": "대한민국 정책브리핑",
-        "lang": "ko",
-        "published_at": "2026-03-13T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "IDN",
-        "country_name_ko": "인도네시아",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
-        "title_ko": "인도네시아·프랑스 정상 연속 국빈 방한…이 대통령과 정상회담"
       },
       {
         "id": "2026-03-04_76eh64yA7Ya1",
@@ -616,66 +468,6 @@
         "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
         "fleet_bridge": "SF-5M Freedom Fighter 외 19대(54년) → FA-50",
         "title_ko": "스페인총리, 미 이란공격 비판…\"수백만명 걸고 러시안룰렛\""
-      },
-      {
-        "id": "2026-03-03_76eh64yA7Ya1",
-        "title": "李대통령 필리핀 도착…곧 마르코스 대통령과 정상회담",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBlQXVJYlh3aEJDVEhPQnZveVVTbkEwaUFvblF0VWExbTZXUmpQcGlpQzVuMXFiZmtQamZxNFkyV3JHTXZWQzFPN1BiX3BMODNKRVIxcFlMQnNTY1XSAWBBVV95cUxNbHBYM2RpQkRvc2ZObjJ3eVZxakFaU0RHcnJLOUZuYk5rQzVDVkhiaWo3NzR2YkZpQlRWTVhFMTlKazgtZkpZWnVGaFVRVUxDcUpXX1lSNTVDNXdLSlJCMmo?oc=5",
-        "source": "연합뉴스",
-        "lang": "ko",
-        "published_at": "2026-03-03T08:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "李대통령 필리핀 도착…곧 마르코스 대통령과 정상회담"
-      },
-      {
-        "id": "2026-03-03_7J20IOuMgO2G",
-        "title": "이 대통령, 곧 필리핀 국빈 방문...오늘 오후 정상회담",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5maV9Ya0Zjc256OWExV3dQT0ZRcTR2MWRDaWM2eU5XRDNVLTRYV1hxanVBUWM1aldjU1lubDJISTh5Uy1qQlFNbUlCUEo4ZEVLWEhtRXQ2aWdWeXl4Ml9CMG54cE9DODFUMXJfbzk5QQ?oc=5",
-        "source": "YTN",
-        "lang": "ko",
-        "published_at": "2026-03-03T08:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "이 대통령, 곧 필리핀 국빈 방문...오늘 오후 정상회담"
       }
     ]
   }

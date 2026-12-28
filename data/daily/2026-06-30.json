@@ -9,61 +9,6 @@
   "tracks": {
     "A_kai_direct": [
       {
-        "id": "2026-06-17_7ZWcwrfsupDr",
-        "title": "한·캐나다 정상회담서 방산협력 강조…한화오션 60조원 잠수함 수주전 '청신호' 주목",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16TTVGNEFWVW9kd3JwTG45SDBSaHFnTWFjeWlKSzVWU01XbDJaQ1hXSkhBR1c5Q1VLb2JKYVFfTU5COVVIUjI2RHpZbi1OelRQYU1takVoUFdhdGR0aEU2Z2RPVXFYVHVBbWZ3?oc=5",
-        "source": "해사신문",
-        "lang": "ko",
-        "published_at": "2026-06-17T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "캐나다 RFI/RFP·LOA 시그널 포착 — FA-50·KUH 잠재 수요 연결 검토",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "한·캐나다 정상회담서 방산협력 강조…한화오션 60조원 잠수함 수주전 '청신호' 주목"
-      },
-      {
-        "id": "2026-06-05_7JiI7IKwwrfn",
-        "title": "예산·美 몽니 ‘이중 파고’…KF-21, 수출 골든타임 뺏기나",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYdGRhcUU3ZTM4encwdU1PdFFjY05TZ0dHWXdvdTMzOUg4WHVTdWFDdjl0dlVpSWYyYzR4U3gzWW1UR1JxYjQ3dHc0R2JGSGwzUjhXaFFwaHpNa21mS0NMMjdrOA?oc=5",
-        "source": "쿠키뉴스",
-        "lang": "ko",
-        "published_at": "2026-06-05T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "국방예산·도입계획",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(국방예산·도입계획) — 후속 액션 점검",
-        "fleet_bridge": "",
-        "title_ko": "예산·美 몽니 ‘이중 파고’…KF-21, 수출 골든타임 뺏기나"
-      },
-      {
         "id": "2026-06-30_Wq4sO2ajV0g7",
         "title": "[기획] 한국항공우주산업, KF-21 양산 거쳐 첫 수출 정조준",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1yeXBkbi10UkFpemh4VTc4Rk5hM213YTVFSkdTUEQ1dm9nRTlDa0VBTVBGUGlwT2FpXzRwUzh3NUpILTR1cmNKVzU3VXRWQnpsVkF3bFNEcTFJTW1aNXdtdm90RVZYdXZhYm92eUZHbjVnMmc?oc=5",
@@ -86,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "[기획] 한국항공우주산업, KF-21 양산 거쳐 첫 수출 정조준"
       },
@@ -113,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "필리핀 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "필리핀 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "韓 전투기, 필리핀 바다 지킨다…KF-21 20대 수출 ‘금융·현지 MRO’ 패키지 협상"
       },
@@ -140,7 +85,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "한국·인도네시아, KF-21 시제기 인도 최종 협상 사실상 '합의'"
       },
@@ -167,36 +112,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(G2G·외교협력) — 후속 액션 점검",
+        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "한국, KF-21 전투기 사업으로 방산 협력 강화 - Indo-Pacific Defense FORUM"
-      },
-      {
-        "id": "2026-06-16_S0FJICLsnbjr",
-        "title": "KAI \"인니와 협업으로 완성한 KF-21, 복수 국가서 구매 문의 쇄도\"",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoRmhvMnoxZVhzSWpkX2hrOFA5YkxoTWloRUxSY0xiQnRfOGRYX2VabWotdFJVVi00V1dpY1drVExJME1wbzFZR2ltX0lhMkg4dUVDemZMWEg5LUpzWVE?oc=5",
-        "source": "더구루",
-        "lang": "ko",
-        "published_at": "2026-06-16T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "IDN",
-        "country_name_ko": "인도네시아",
-        "continent": "APAC",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
-        "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
-        "title_ko": "KAI \"인니와 협업으로 완성한 KF-21, 복수 국가서 구매 문의 쇄도\""
       },
       {
         "id": "2026-06-20_66mV7Iuc7L2U",
@@ -222,7 +140,7 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "멕시코 시장동향 시그널 포착 — FA-50·KUH 잠재 수요 연결 검토",
+        "kai_implication": "멕시코 FA-50·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "F-5E 외 10대(44년) → FA-50",
         "title_ko": "멕시코, 신형 전투기 12대 확보 추진…KAI 이어 사브도 가세"
       },
@@ -250,9 +168,64 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "폴란드 시장동향 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
+        "kai_implication": "폴란드 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "독일·폴란드 방위협정 맺었지만…과거사 앙금 여전"
+      },
+      {
+        "id": "2026-06-17_7ZWcwrfsupDr",
+        "title": "한·캐나다 정상회담서 방산협력 강조…한화오션 60조원 잠수함 수주전 '청신호' 주목",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16TTVGNEFWVW9kd3JwTG45SDBSaHFnTWFjeWlKSzVWU01XbDJaQ1hXSkhBR1c5Q1VLb2JKYVFfTU5COVVIUjI2RHpZbi1OelRQYU1takVoUFdhdGR0aEU2Z2RPVXFYVHVBbWZ3?oc=5",
+        "source": "해사신문",
+        "lang": "ko",
+        "published_at": "2026-06-17T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "CAN",
+        "country_name_ko": "캐나다",
+        "continent": "North America",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "캐나다 FA-50·KUH 입찰·계약 진전 — 수주 조건 및 후속 납품·지원 패키지 점검",
+        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
+        "title_ko": "한·캐나다 정상회담서 방산협력 강조…한화오션 60조원 잠수함 수주전 '청신호' 주목"
+      },
+      {
+        "id": "2026-06-16_S0FJICLsnbjr",
+        "title": "KAI \"인니와 협업으로 완성한 KF-21, 복수 국가서 구매 문의 쇄도\"",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBoRmhvMnoxZVhzSWpkX2hrOFA5YkxoTWloRUxSY0xiQnRfOGRYX2VabWotdFJVVi00V1dpY1drVExJME1wbzFZR2ltX0lhMkg4dUVDemZMWEg5LUpzWVE?oc=5",
+        "source": "더구루",
+        "lang": "ko",
+        "published_at": "2026-06-16T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "IDN",
+        "country_name_ko": "인도네시아",
+        "continent": "APAC",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
+        "title_ko": "KAI \"인니와 협업으로 완성한 KF-21, 복수 국가서 구매 문의 쇄도\""
       },
       {
         "id": "2026-06-16_7J2867O4LCDq",
@@ -278,9 +251,36 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "필리핀 시장동향 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
+        "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "일본, 구축함으로 동남아 안보망 짠다…호주·필리핀 이어 인도네시아까지"
+      },
+      {
+        "id": "2026-06-05_7JiI7IKwwrfn",
+        "title": "예산·美 몽니 ‘이중 파고’…KF-21, 수출 골든타임 뺏기나",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYdGRhcUU3ZTM4encwdU1PdFFjY05TZ0dHWXdvdTMzOUg4WHVTdWFDdjl0dlVpSWYyYzR4U3gzWW1UR1JxYjQ3dHc0R2JGSGwzUjhXaFFwaHpNa21mS0NMMjdrOA?oc=5",
+        "source": "쿠키뉴스",
+        "lang": "ko",
+        "published_at": "2026-06-05T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "국방예산·도입계획",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "글로벌 국방예산·도입계획 반영 — KF-21 중기 소요 선점 전략 필요",
+        "fleet_bridge": "",
+        "title_ko": "예산·美 몽니 ‘이중 파고’…KF-21, 수출 골든타임 뺏기나"
       },
       {
         "id": "2026-06-03_Q2hpbGUgQWly",
@@ -341,6 +341,36 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "레이더 없는 F-35 인도 시작…美 해병대 '깜깜이 전투기' 수령 파장"
+      },
+      {
+        "id": "2026-06-25_SHVuZ2FyeSBS",
+        "title": "Hungary Receives Final Gripen C Fighter Jets From Saab",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LaW1pOTRDSUlCV1c3aFhNMlVjS3BkT3dNZjdOTS1WeXNLRzlmRmdvazFXcURvbkFDckhrbnU5S1JnTGNJdnZHd3MwZWZlZ0xmVUtWNXNlSW1rUzVrOWxPOURES3VMT3JRQVlvRDhR?oc=5",
+        "source": "The Defense Post",
+        "lang": "en",
+        "published_at": "2026-06-25T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "HUN",
+        "country_name_ko": "헝가리",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Gripen"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "그리펜 추가 도입 완료에 따른 차세대 전투기(KF-21) 장기 교체 수요 선점",
+        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
+        "title_ko": "헝가리, 그리펜 C 전투기 최종 인도 완료"
       },
       {
         "id": "2026-06-20_4oCY64F66a9I",
@@ -554,36 +584,6 @@
         "title_ko": "“F-35 벗어나겠다더니”…프랑스·독일 175조 전투기 좌초 [밀리터리+]"
       },
       {
-        "id": "2026-06-09_Ri0zNSAnMzDr",
-        "title": "F-35 '30년 청구서' 25% 폭탄…한국 7조 계약도 TCO 재점검 불가피",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZjhWdU9OYmIxdnN1Z2RkWEFYX1NXTVYzeXkwaDJvcXpxMWpnTkZiVHJlbjctZmZNNDlxNlZDS1RlUExyNVpBdExQMjFKeHpibVlxNkxYS1Z3bVpPWHNFb29hRFhXbjdKa3BaVExTdG50bXRKUHJNaEE4Rm5HREpWT2tuQjRoRjg4?oc=5",
-        "source": "글로벌이코노믹",
-        "lang": "ko",
-        "published_at": "2026-06-09T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "혼재",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "F-35 '30년 청구서' 25% 폭탄…한국 7조 계약도 TCO 재점검 불가피"
-      },
-      {
         "id": "2026-06-04_IuS9myDrnbzt",
         "title": "\"佛 라팔 전투기 곧 우크라에 인도\"…서방 기종이 공군 주력으로",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE8zeTZ4M2dTOXd1NUNPYmR3R2FlYy1USXRmR2VFWkRzMHRLWkJrRDdBNXdMamdMZ3g3UFFJS3QyekQ2UjdwS2xkWXVEMmhJVUpMU25n?oc=5",
@@ -611,159 +611,9 @@
         "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "\"佛 라팔 전투기 곧 우크라에 인도\"…서방 기종이 공군 주력으로"
-      },
-      {
-        "id": "2026-06-25_SHVuZ2FyeSBS",
-        "title": "Hungary Receives Final Gripen C Fighter Jets From Saab",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LaW1pOTRDSUlCV1c3aFhNMlVjS3BkT3dNZjdOTS1WeXNLRzlmRmdvazFXcURvbkFDckhrbnU5S1JnTGNJdnZHd3MwZWZlZ0xmVUtWNXNlSW1rUzVrOWxPOURES3VMT3JRQVlvRDhR?oc=5",
-        "source": "The Defense Post",
-        "lang": "en",
-        "published_at": "2026-06-25T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "HUN",
-        "country_name_ko": "헝가리",
-        "continent": "Europe",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "Gripen"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "위협",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "그리펜 추가 도입 완료에 따른 차세대 전투기(KF-21) 장기 교체 수요 선점",
-        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
-        "title_ko": "헝가리, 그리펜 C 전투기 최종 인도 완료"
-      },
-      {
-        "id": "2026-06-24_U2FhYiBkZWxp",
-        "title": "Saab delivers last two defense contracted Gripen fighters to Hungary",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONzd2NlV5aWdJZzMyZFE0LVdGOGdhR3RmVnJnazdLZUhnU3MzRFd4VDJwZ3lOMHJMS1hPd0FBUmNRWExLbnh5ZXBYMUZHSWFHUkdSSHdqYTZiTlh4dkdSN011b3lRMjBZMWl6anZJTV9QVVdzamVWT29fbWJ2eFZENjRBY3RRR0VyeVEyRjVfd0VNNVdfaTNPbWdEOTBwNXB3REpMV2FB0gGrAUFVX3lxTE9WN0ZPdzBzYk5YNTJ6WW4yZ211TmViV2FJZWs4eHhiblZzdGJiTzVoY2FWdXN1ZEhuanNkb05ZckNPM2gwa3ZvR1htdjBoZ1E3aXJ1TWZmNmRWQ0tLX1NJNFllSXJnalhIYkF0VzhNNmtDX0daZkdGaGVNZy16MjlQSE9jOFctQXIwS0xSSG1OWVN1bk81LVRxQ25Xc0VnejZDNDE3SzZ3akxhQQ?oc=5",
-        "source": "AeroTime",
-        "lang": "en",
-        "published_at": "2026-06-24T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "HUN",
-        "country_name_ko": "헝가리",
-        "continent": "Europe",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "Gripen"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "위협",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "경쟁 기종 인도 완료 후 헝가리 공군 차기 전력 증강 계획 내 KF-21 포지셔닝",
-        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
-        "title_ko": "사브, 헝가리에 그리펜 전투기 마지막 2대 인도"
-      },
-      {
-        "id": "2026-06-24_U2FhYiBjb21w",
-        "title": "Saab completes final Gripen C deliveries to Hungary, expanding fleet to 18 aircraft for national and NATO air policing",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOYjdpQnRfcE8yeUJyVHVKUHpPUC1GOXdZUl80LWswSVBaLXd3emt2ZVdieWcxU1pWbEwzcGtsWGFQSlc3YmcxdHdTcEtsQ0Z3M1NDQ2pCMzQtb0l4d2dRRHhiaks3N2xkRXNXeGc4aEh2RVc5a0dNc2NRajdvbkV4dWR1eEdqbVE?oc=5",
-        "source": "Defence Industry Europe",
-        "lang": "en",
-        "published_at": "2026-06-24T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "HUN",
-        "country_name_ko": "헝가리",
-        "continent": "Europe",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "Gripen"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "위협",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "나토 공중치안 임무 확대에 따른 추가 기종 수요 발생 시 FA-50 연계 제안",
-        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
-        "title_ko": "헝가리 그리펜 C 인도 완료, 총 18대 운용"
       }
     ],
     "C_vip_diplomacy": [
-      {
-        "id": "2026-06-17_7J20IOuMgO2G",
-        "title": "이 대통령, “방산 강국 한국, 캐나다 안보 기여 준비돼 있다”…잠수함 수주전 속 한·캐나다 정상회담",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rRl9Nc0p0QnJLUTJmWHdzZUJ3a3ZSalpTWnQyT3ZHNkhWOXg1MUF6SkhKZ1pJSGpnT3B3ckg4LUo1MDNSLW16ZW5PUWg1bnd4RnFCUk5BbC1FZw?oc=5",
-        "source": "경향신문",
-        "lang": "ko",
-        "published_at": "2026-06-17T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "이 대통령, “방산 강국 한국, 캐나다 안보 기여 준비돼 있다”…잠수함 수주전 속 한·캐나다 정상회담"
-      },
-      {
-        "id": "2026-06-05_7ZWcwrfsupAg",
-        "title": "한·캐 국방장관 통화…캐나다 잠수함 수주전 지원사격 나서",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB0SlVMalBGZFN5VGhpUnUyZ0JGa3VIa000dUJ1Z3N3cmJscWJHNHZfMlFpaVQtX2tpZkxwY3BPcVplQWo2Qks4VEgxOG5vNjhYczNEQVhCYUVpdmNfZkIxZVd3WEQ4QUVnc0Zv?oc=5",
-        "source": "해사신문",
-        "lang": "ko",
-        "published_at": "2026-06-05T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "한·캐 국방장관 통화…캐나다 잠수함 수주전 지원사격 나서"
-      },
       {
         "id": "2026-06-30_7LqQ64KY64uk",
         "title": "캐나다 잠수함 韓·獨 분할발주?…국방장관 “가능성 낮아”",
@@ -795,6 +645,36 @@
         "title_ko": "캐나다 잠수함 韓·獨 분할발주?…국방장관 “가능성 낮아”"
       },
       {
+        "id": "2026-06-17_7J20IOuMgO2G",
+        "title": "이 대통령, “방산 강국 한국, 캐나다 안보 기여 준비돼 있다”…잠수함 수주전 속 한·캐나다 정상회담",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rRl9Nc0p0QnJLUTJmWHdzZUJ3a3ZSalpTWnQyT3ZHNkhWOXg1MUF6SkhKZ1pJSGpnT3B3ckg4LUo1MDNSLW16ZW5PUWg1bnd4RnFCUk5BbC1FZw?oc=5",
+        "source": "경향신문",
+        "lang": "ko",
+        "published_at": "2026-06-17T07:00:00.000Z",
+        "track": "C",
+        "vip_subtype": "방산·안보 의제",
+        "vip_roles": [
+          "대통령·정상"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "CAN",
+        "country_name_ko": "캐나다",
+        "continent": "North America",
+        "target_platforms": [
+          "FA-50",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
+        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
+        "title_ko": "이 대통령, “방산 강국 한국, 캐나다 안보 기여 준비돼 있다”…잠수함 수주전 속 한·캐나다 정상회담"
+      },
+      {
         "id": "2026-06-12_4oCZ7KSR6rWt",
         "title": "’중국 위협’ 발언 뒤 제재당한 필리핀 국방장관, “사악한 행위“ 반발",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiZXlkTHBlUXpkTVVtNFlYY0dJV1Izd2otWVpCWEVLMUY4YjdZV1BydUY4VTZ4ZDAxZEJ6OG5WSUhGWHFYYVBRcnNzOURXeXRaYW9UUkNiNDVvR1B1TEVqZDRya3FjTFE?oc=5",
@@ -823,66 +703,6 @@
         "kai_implication": "한-필리핀 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "’중국 위협’ 발언 뒤 제재당한 필리핀 국방장관, “사악한 행위“ 반발"
-      },
-      {
-        "id": "2026-06-12_64Ko7KSR6rWt",
-        "title": "남중국해 갈등 속…중국, 필리핀 국방장관 제재",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UZFMzTHlqUWNraHZZU2ZEN24wbzREMEFKTzhyMzR3NTU0SnVqNEpUQjNPRE5hc3VDeEx1cTFhV3NaaS15bTJKN1YzMjNjWTVxNWlZVEJHVFA2LU0?oc=5",
-        "source": "KBS 뉴스",
-        "lang": "ko",
-        "published_at": "2026-06-12T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "한-필리핀 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "남중국해 갈등 속…중국, 필리핀 국방장관 제재"
-      },
-      {
-        "id": "2026-06-12_5LitLCDtlYTr",
-        "title": "中, 필리핀 국방장관 제재...대만 동쪽 해역, 해양 갈등 최전선으로",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WOXBLcGJGQXRlWkFoVWNydmJTdnV5MDM0X0FDSGZTekR6U3dJOFlHRlpmOExFWWQzQWFtcVdPVFJxU0VuWkZDc2VYOWZ4WG1lcENnZTRwRzl6Y3Myd2ZoeUxMa3ZnaURIeTF3VWtB0gFzQVVfeXFMUFBQbThoWkxnZFhuUWJYOU1DY3BZRllmT0NGbUE1X2kyLVVoWEoyWDdaUFVMZlE1c1U0ekE0dWdxbFJEUDB5UDZTeElONjB4SXpvcUxCNlAwS0RJSUx3d0xDa1JCMDFuVmlqWmdESXplZXpWRQ?oc=5",
-        "source": "한국일보",
-        "lang": "ko",
-        "published_at": "2026-06-12T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "한-필리핀 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "中, 필리핀 국방장관 제재...대만 동쪽 해역, 해양 갈등 최전선으로"
       },
       {
         "id": "2026-06-01_7JWI6rec67Cx",

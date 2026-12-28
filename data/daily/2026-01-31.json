@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "말레이시아 FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "말레이시아 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 108 외 18대(32년) → FA-50",
         "title_ko": "말레이시아, 신형 전투기 확보 총력 공식화…한국산 FA-50 도입 유력"
       },
@@ -60,7 +60,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "KF-21 함께 만들던 인니, 왜 칸 전투기에도 조건을 달았나"
       },
@@ -92,33 +92,6 @@
         "title_ko": "한국형 전투기 KF-21 보라매, 비행 시험 프로그램 완료"
       },
       {
-        "id": "2026-01-14_S0YtMjEg6rCc",
-        "title": "KF-21 개발 비행시험 완료…올해 하반기 전력화 착수",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5aOXdSTF81ekM4dEtfU3ltSnQ5cnI2Qk1aRzdydTFxZ212REtqMWRFN3p3VDUwb1pqSkI1OG45ZlFGck50d045NGVLaDBLZ2FZTkt0cDFvYnEzUi1LYkt2eENLZWpaN00?oc=5",
-        "source": "연합뉴스TV",
-        "lang": "ko",
-        "published_at": "2026-01-14T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
-        "fleet_bridge": "",
-        "title_ko": "KF-21 개발 비행시험 완료…올해 하반기 전력화 착수"
-      },
-      {
         "id": "2026-01-14_W0vrsKnsgrAg",
         "title": "[K방산 수출전망-KAI] FA-50·수리온·헬리콥터 패키지로 글로벌 시장 공략",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5aZGpMcTd5N0N2UnJ5UmVPTmlnYkpmaFR5UlN1WU4wNVZNS3llNnI4TVVDQnhEZ0QxM0FaVVB5ckNuNlhUNkhiSGkxaWpvdUg1c2xjdHkwM25pajdhVG01ZFYyWTRkMEF0Z2FLaWI0SzRLZw?oc=5",
@@ -142,7 +115,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 FA-50·KUH 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 FA-50·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "[K방산 수출전망-KAI] FA-50·수리온·헬리콥터 패키지로 글로벌 시장 공략"
       },
@@ -169,7 +142,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "이라크 KUH 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "이라크 KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
         "title_ko": "[단독]KAI '수리온', 이라크 추가 수출 초읽기"
       },
@@ -196,7 +169,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "[단독] 인도네시아, 공대지 능력 추가 'KF-21 블록2' 16대 도입 추진"
       }
@@ -289,36 +262,6 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
         "title_ko": "프랫앤휘트니, F-35 엔진 창정비 16억 달러 계약"
-      },
-      {
-        "id": "2026-01-21_WuLqOuPhV0g5",
-        "title": "[단독] 美 F-35 전투기 사무국, 한화에어로 뉴잉턴사업장 방문…협력 확대 논의",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSWkZtc29qczNleHRHWU5wRDE1S1hmTm1fbVJ6ellGYm9UV0Z0NVV2YUUyM3ZRd3BlTFZFVW9pVEJBbVNSSklpS3NsZEVJUXMwbjgwQnVSaUNtd0tJ?oc=5",
-        "source": "더구루",
-        "lang": "ko",
-        "published_at": "2026-01-21T08:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "G2G·외교협력",
-        "polarity": "혼재",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "[단독] 美 F-35 전투기 사무국, 한화에어로 뉴잉턴사업장 방문…협력 확대 논의"
       },
       {
         "id": "2026-01-21_6ZTIOy1nOy0i",
@@ -440,6 +383,36 @@
         "title_ko": "노스롭 그루먼, F-35 스텔스 전투기 중앙동체 1,500번째 납품"
       },
       {
+        "id": "2026-01-16_SHVuZ2FyeSBy",
+        "title": "Hungary reveals first additional Gripen fighter assembled by Saab",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV2tPTmRzaWt0aWtRVnFwNmhsU3NqdnpDbFF4VEdvRnlxOWxkTmVRbWlqZS1XcE9VZUotM2hwUVlDY0ZyUVpMN24zR3JRZTJ5TGVzS09CUE9DNGUtWmxVREtDV1Axdjd5T0RtVmJUQUFiSGZuUHpqMk8yejJJdzc0cjU3S1ctYW4tV2NmOVNoTHBqN2hXTXB1azV3?oc=5",
+        "source": "Air Data News",
+        "lang": "en",
+        "published_at": "2026-01-16T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "HUN",
+        "country_name_ko": "헝가리",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "Gripen"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "헝가리-스웨덴 밀착 행보 주시 및 FA-50의 유럽 내 추가 거점 확보 전략 수립 필요",
+        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
+        "title_ko": "헝가리, 사브에서 조립된 추가 도입 그리펜 전투기 공개"
+      },
+      {
         "id": "2026-01-11_65287YyULCDs",
         "title": "라팔, 추력 20% 높인 '슈퍼 라팔'로 美 F-35에 반격",
         "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPM2lXLWk3bnNKZDBrV1UyaGpLZHVJQTkycDNjMUJpWURIcHZLWmVCZHB5QWdFbDlscjE4VHNCTE5uYkhfdXFsZUpxb0VnSmlZVS1vdWQtUFRfeno5Q1RTbURaVGNtM09TU040SkpNNHRSZzJLNnJWQ2d6V0VvRUtVU1ZQQnZ1bHVZ?oc=5",
@@ -469,36 +442,6 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
         "title_ko": "라팔, 추력 20% 높인 '슈퍼 라팔'로 美 F-35에 반격"
-      },
-      {
-        "id": "2026-01-16_SHVuZ2FyeSBy",
-        "title": "Hungary reveals first additional Gripen fighter assembled by Saab",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQV2tPTmRzaWt0aWtRVnFwNmhsU3NqdnpDbFF4VEdvRnlxOWxkTmVRbWlqZS1XcE9VZUotM2hwUVlDY0ZyUVpMN24zR3JRZTJ5TGVzS09CUE9DNGUtWmxVREtDV1Axdjd5T0RtVmJUQUFiSGZuUHpqMk8yejJJdzc0cjU3S1ctYW4tV2NmOVNoTHBqN2hXTXB1azV3?oc=5",
-        "source": "Air Data News",
-        "lang": "en",
-        "published_at": "2026-01-16T08:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "HUN",
-        "country_name_ko": "헝가리",
-        "continent": "Europe",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "Gripen"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "위협",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "헝가리-스웨덴 밀착 행보 주시 및 FA-50의 유럽 내 추가 거점 확보 전략 수립 필요",
-        "fleet_bridge": "JAS-39C 외 18대(19년) → FA-50·KF-21",
-        "title_ko": "헝가리, 사브에서 조립된 추가 도입 그리펜 전투기 공개"
       }
     ],
     "C_vip_diplomacy": [

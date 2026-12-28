@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "이라크 KUH 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "이라크 KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
         "title_ko": "한서대, 이라크 헬기 조종사 양성.. 국산 첫 수출 헬기 ‘수리온’ 위탁교육"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "KAI “쉴드AI와 계약, 적법하게 진행… KF-21과도 무관”"
       },
@@ -85,7 +85,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "[단독] \"KF-21 수출 망친다\"‥모두가 반대했던 이상한 방산 계약"
       },
@@ -112,36 +112,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "[단독] FA-50 수출 적신호?…납기 못 맞추자 계약 수정"
-      },
-      {
-        "id": "2025-05-16_WuLqOuPhV0gR",
-        "title": "[단독] FA-50 폴란드 수출 '적신호'?…납기 지연에 '수정 계약'",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9CTGtseERTWU1CVXFHZTZKLTZrTS1lVUJYRUVWOElnUThvZi02aFkwS1pUTDYzSld0WDNueVJHUXkzUFlJVnFxYmp4dU1oRnEzWi1SNWU2M1lEZTkzYzFqb2NPWDNZYnRKanc?oc=5",
-        "source": "SBS 뉴스",
-        "lang": "ko",
-        "published_at": "2025-05-16T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "POL",
-        "country_name_ko": "폴란드",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "폴란드 FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
-        "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-        "title_ko": "[단독] FA-50 폴란드 수출 '적신호'?…납기 지연에 '수정 계약'"
       },
       {
         "id": "2025-05-09_Wy0iOygkF0g7",
@@ -169,9 +142,37 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "캐나다 KF-21·FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "캐나다 KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
         "title_ko": "[초점] 캐나다, 美 F-35 의존 탈피 모색…한국 KF-21 전투기 '대안'으로 부상?"
+      },
+      {
+        "id": "2025-05-09_7LCp7IiYIDbr",
+        "title": "착수 6년 만에 ‘헬기 독립’… 이라크에 1억달러 수출도",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXhCdFd3Y0pqdjlpT0g5bUs5NTYzbFk2V0ptVmpFNHVCYWRVb2dZLXViZ1lDdjRmT0NrYy1sSzg4cUNrUWZZSTdiT2daaWE2eXA0VEpjTV9ZLWlvU003RTBWbWFTVnViMWN0VWRpSDFsaWZhalhJV1RobE5jY19mRUY2MmNjdkIzU1R4elVQYw?oc=5",
+        "source": "조선일보",
+        "lang": "ko",
+        "published_at": "2025-05-09T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "IRQ",
+        "country_name_ko": "이라크",
+        "continent": "MENA",
+        "target_platforms": [
+          "KUH",
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "이라크 KUH·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
+        "title_ko": "착수 6년 만에 ‘헬기 독립’… 이라크에 1억달러 수출도"
       },
       {
         "id": "2025-05-07_7ZWc6rWt7ZWt",
@@ -196,7 +197,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "한국항공우주, FA-50 수출 본격화로 '우상향'만 남았다"
       },
@@ -223,7 +224,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "이라크 FA-50 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "이라크 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
         "title_ko": "KAI \"이라크 수출형 FA-50, 스나이퍼 타깃팅 포드 탑재 추진\""
       },
@@ -250,37 +251,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KUH 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "[김대영의 방산인사이드] 산불진화 에이스로 떠오른 국산 ‘수리온’"
-      },
-      {
-        "id": "2025-05-09_7LCp7IiYIDbr",
-        "title": "착수 6년 만에 ‘헬기 독립’… 이라크에 1억달러 수출도",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYXhCdFd3Y0pqdjlpT0g5bUs5NTYzbFk2V0ptVmpFNHVCYWRVb2dZLXViZ1lDdjRmT0NrYy1sSzg4cUNrUWZZSTdiT2daaWE2eXA0VEpjTV9ZLWlvU003RTBWbWFTVnViMWN0VWRpSDFsaWZhalhJV1RobE5jY19mRUY2MmNjdkIzU1R4elVQYw?oc=5",
-        "source": "조선일보",
-        "lang": "ko",
-        "published_at": "2025-05-09T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "IRQ",
-        "country_name_ko": "이라크",
-        "continent": "MENA",
-        "target_platforms": [
-          "KUH",
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "이라크 시장동향 시그널 포착 — KUH·FA-50 잠재 수요 연결 검토",
-        "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
-        "title_ko": "착수 6년 만에 ‘헬기 독립’… 이라크에 1억달러 수출도"
       }
     ],
     "B_competitors": [

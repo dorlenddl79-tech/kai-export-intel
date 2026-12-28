@@ -31,173 +31,9 @@
         "polarity": "기회",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(RFI/RFP·LOA) — 후속 액션 점검",
+        "kai_implication": "글로벌 KF-21 입찰·계약 진전 — 수주 조건 및 후속 납품·지원 패키지 점검",
         "fleet_bridge": "",
         "title_ko": "KAI, KF-21 20대 최초 양산 잔여 계약 체결…내년 말부터 공군 전력화"
-      },
-      {
-        "id": "2025-06-18_7YqA66W07YKk",
-        "title": "튀르키예 칸 전투기, 인도네시아 이어 사우디 수출 임박…한국 KF-21과 글로벌 경쟁 본격화",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VQjR4eXJ3RWx1ZHoteFVaTldCSzRCVkEtbjAxTFVfWUtiR3ozZEFpdDE1WDJZMjdFZlpYZXVack9vY1l4ZGVxX2V4UjNDNjV2bXJKcG9Hb1RLaUp3NFR0VXprS1Z2YS1OMXVpSU5nODRJZw?oc=5",
-        "source": "글로벌이코노믹",
-        "lang": "ko",
-        "published_at": "2025-06-18T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "IDN",
-        "country_name_ko": "인도네시아",
-        "continent": "APAC",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [
-          "KAAN"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 핵심 진행 동향(경쟁사동향) — 후속 액션 점검",
-        "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
-        "title_ko": "튀르키예 칸 전투기, 인도네시아 이어 사우디 수출 임박…한국 KF-21과 글로벌 경쟁 본격화"
-      },
-      {
-        "id": "2025-06-04_7ZWE66as7ZWA",
-        "title": "필리핀에 FA-50 12대 추가 수출 계약 체결…1조원 규모(종합2보)",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93U1pucFdzZDE4bDdNRmgxYVVDelBvYjBsZ1AtNXhBYnlsSXRZWi1yZUcza3BDT1NRcktYUTkwSzd2dXJQZE1hZ2dteFpGeEkzU2FFd28wOFBXNVnSAWBBVV95cUxQZFMyWksybno4SER3MFUzUlBHVmdJcXdXa2VOQ21hS19nVXhVcnR5SlNheGtBRzhMRWpid19JdzcyY3RwMUl3YW05b0ZLSzJLeWhsamwyclMxRGFWZS1TZ1Q?oc=5",
-        "source": "연합뉴스",
-        "lang": "ko",
-        "published_at": "2025-06-04T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "필리핀 FA-50 핵심 진행 동향(RFI/RFP·LOA) — 후속 액션 점검",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "필리핀에 FA-50 12대 추가 수출 계약 체결…1조원 규모(종합2보)"
-      },
-      {
-        "id": "2025-06-04_S0FJLCDtlYTr",
-        "title": "KAI, 필리핀에 FA-50 12대 수출 계약 체결…1조원 규모",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5iZi01SG83OHE2Qk1SZ2NjblVRRjltSXd2MG9sR1cwTXhSMEo4X2RFY1lET25xSEF5R1NkLWVhT1g1ZUJ2WWVpYTluYWwySGptRUQ2NWZQNTByblh1N1F3T25nU0ptN2s?oc=5",
-        "source": "연합뉴스TV",
-        "lang": "ko",
-        "published_at": "2025-06-04T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "필리핀 FA-50 핵심 진행 동향(RFI/RFP·LOA) — 후속 액션 점검",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "KAI, 필리핀에 FA-50 12대 수출 계약 체결…1조원 규모"
-      },
-      {
-        "id": "2025-06-04_7ZWE66as7ZWA",
-        "title": "필리핀에 ‘1조원 규모’ FA-50 12대 추가 수출계약 체결",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1HZThEWEtRbUZXSGJSYXpodzFtVEZxeHNGeFRIV1hIOGhZeVltOHF2UmhWcHRwdjNlMFhwUnBzZ0VxY2JScUFCa1F6NzlvQUhXNTdxTVBmRXA3Z9IBX0FVX3lxTE9WZjNOUXhZTXY5VTN1V09XV3k0MHZ5eGZGU0JZbGV0QW10NzQ5ZnJvMlJGeUhIODhnVTFMc09UVlNFT0RqcExuTEFuRU1SVjlSWDVlM1NvMXVkdjJsdUtJ?oc=5",
-        "source": "경향신문",
-        "lang": "ko",
-        "published_at": "2025-06-04T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "필리핀 FA-50 핵심 진행 동향(RFI/RFP·LOA) — 후속 액션 점검",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "필리핀에 ‘1조원 규모’ FA-50 12대 추가 수출계약 체결"
-      },
-      {
-        "id": "2025-06-26_7ZWc6rWt7ZiV",
-        "title": "한국형 전투기 ‘KF-21’ 추가 20대 계약 …첫 양산 40대 계약 완료",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqVk44VGNoZkJpU20zTnpaYUVVc09mU1ZENE15NTZfM3UtWmFvM2M5QkJUcVFMMXMxUTJpOTgyWEp6aHMtS3NWR1J2ZlRvb085cDVNZnRnSkoyUdIBX0FVX3lxTFBWRTctb3g5SE9fNGJtY0ZhUE9iZlM0ZkhkUmZoN3Q4ZGl4VUtmOGlrVGs1eUFSbmVtdUk0c1JGLVhacE8xN0lrZk5nNTdlcVg1bWtwWlNoRnYxYUNPcC1z?oc=5",
-        "source": "경향신문",
-        "lang": "ko",
-        "published_at": "2025-06-26T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
-        "fleet_bridge": "",
-        "title_ko": "한국형 전투기 ‘KF-21’ 추가 20대 계약 …첫 양산 40대 계약 완료"
-      },
-      {
-        "id": "2025-06-26_S0FJwrftlZzt",
-        "title": "KAI·한화에어로, KF-21 추가 계약",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPNmN2NVlsNmdubGkwM01MUU5DQmxHODgwZUV4MHpsX0xTamplRHRTMFdLcE1WekxRTjZlWlA5NWxDYjQ3U21sSUlWRUg0Mi1lLVotcnNfdnd0UQ?oc=5",
-        "source": "한국경제",
-        "lang": "ko",
-        "published_at": "2025-06-26T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
-        "fleet_bridge": "",
-        "title_ko": "KAI·한화에어로, KF-21 추가 계약"
       },
       {
         "id": "2025-06-24_7Y0656A65OcI",
@@ -222,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 KF-21 핵심 진행 동향(G2G·외교협력) — 후속 액션 점검",
+        "kai_implication": "폴란드 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "폴란드 공군사령관, KF-21 탑승해 비행…추가 방산협력 논의"
       },
@@ -249,9 +85,38 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "인도네시아 KF-21분담금 ‘먹튀’ 현실화에…‘저자세’ 침묵하는 방사청[이현호의 밀리터리!톡]"
+      },
+      {
+        "id": "2025-06-18_7YqA66W07YKk",
+        "title": "튀르키예 칸 전투기, 인도네시아 이어 사우디 수출 임박…한국 KF-21과 글로벌 경쟁 본격화",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1VQjR4eXJ3RWx1ZHoteFVaTldCSzRCVkEtbjAxTFVfWUtiR3ozZEFpdDE1WDJZMjdFZlpYZXVack9vY1l4ZGVxX2V4UjNDNjV2bXJKcG9Hb1RLaUp3NFR0VXprS1Z2YS1OMXVpSU5nODRJZw?oc=5",
+        "source": "글로벌이코노믹",
+        "lang": "ko",
+        "published_at": "2025-06-18T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "IDN",
+        "country_name_ko": "인도네시아",
+        "continent": "APAC",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [
+          "KAAN"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
+        "title_ko": "튀르키예 칸 전투기, 인도네시아 이어 사우디 수출 임박…한국 KF-21과 글로벌 경쟁 본격화"
       },
       {
         "id": "2025-06-13_S0YtMjEg6rCc",
@@ -276,9 +141,36 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "KF-21 개발 인도네시아 분담금 6천억원으로 최종 합의"
+      },
+      {
+        "id": "2025-06-04_7ZWE66as7ZWA",
+        "title": "필리핀에 FA-50 12대 추가 수출 계약 체결…1조원 규모(종합2보)",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE93U1pucFdzZDE4bDdNRmgxYVVDelBvYjBsZ1AtNXhBYnlsSXRZWi1yZUcza3BDT1NRcktYUTkwSzd2dXJQZE1hZ2dteFpGeEkzU2FFd28wOFBXNVnSAWBBVV95cUxQZFMyWksybno4SER3MFUzUlBHVmdJcXdXa2VOQ21hS19nVXhVcnR5SlNheGtBRzhMRWpid19JdzcyY3RwMUl3YW05b0ZLSzJLeWhsamwyclMxRGFWZS1TZ1Q?oc=5",
+        "source": "연합뉴스",
+        "lang": "ko",
+        "published_at": "2025-06-04T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "PHL",
+        "country_name_ko": "필리핀",
+        "continent": "APAC",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "필리핀 FA-50 입찰·계약 진전 — 수주 조건 및 후속 납품·지원 패키지 점검",
+        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
+        "title_ko": "필리핀에 FA-50 12대 추가 수출 계약 체결…1조원 규모(종합2보)"
       }
     ],
     "B_competitors": [
@@ -578,96 +470,6 @@
         "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
         "fleet_bridge": "F-5E 외 10대(44년) → FA-50",
         "title_ko": "이 대통령, 멕시코 대통령과 정상회담…\"양국 관계 강화 노력\""
-      },
-      {
-        "id": "2025-06-18_W0c37KCV7IOB",
-        "title": "[G7정상회의] 李대통령, 멕시코 대통령과 정상회담…경주 APEC 초청",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wUllUVERESU15aU05aENNYVU5ajZaWjFEZTVRb25JR2R6ZFNxdUUzWW05VVp6Z3V5eldhYWxjTHpXVUJWT3hpRjRLNThkN2pRbWEzd3lILVBiX2hy?oc=5",
-        "source": "뉴스핌",
-        "lang": "ko",
-        "published_at": "2025-06-18T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "MEX",
-        "country_name_ko": "멕시코",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "F-5E 외 10대(44년) → FA-50",
-        "title_ko": "[G7정상회의] 李대통령, 멕시코 대통령과 정상회담…경주 APEC 초청"
-      },
-      {
-        "id": "2025-06-18_5p2O64yA7Ya1",
-        "title": "李대통령, 셰인바움 멕시코 대통령과 정상회담",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lNE8xVVhva0dNY003bEFMUXNqYTNFeVVlR2lyTU84Z2FFSEd6TFNZeTBCX2tZQ2t5Z1Z4MGIxQW4tVUU4RndSeS01b3BnakhPYWV0el9KcXJ4cndQX0c5dlNhSDRZb3VRbmc?oc=5",
-        "source": "SPN 서울평양뉴스",
-        "lang": "ko",
-        "published_at": "2025-06-18T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "MEX",
-        "country_name_ko": "멕시코",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "F-5E 외 10대(44년) → FA-50",
-        "title_ko": "李대통령, 셰인바움 멕시코 대통령과 정상회담"
-      },
-      {
-        "id": "2025-06-18_7J20IOuMgO2G",
-        "title": "이 대통령, 캐나다 총리와 정상회담…\"양국간 안보·방산 협력 심화\"",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80WlpnVHVhZjVabHQzMURFWFNfYzh4ZklzNktpb3V1TVZpLUtVZWhkMGZBU3lTNGJ4MjF6dExXbm1zSE11dUhCb3JCMlZfcHp4T0sxbUtEZ1JkdVBBWkNVR2VkZWJMVG1fbFhFSA?oc=5",
-        "source": "대한민국 정책브리핑",
-        "lang": "ko",
-        "published_at": "2025-06-18T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "이 대통령, 캐나다 총리와 정상회담…\"양국간 안보·방산 협력 심화\""
       }
     ]
   }

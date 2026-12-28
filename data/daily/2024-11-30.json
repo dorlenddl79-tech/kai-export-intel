@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "KF-21, 무사고 비행 ‘1000소티’ 달성…2026년 전력화 순항"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "한화에어로스페이스, KF-21 보조엔진 등 4731억원 규모 계약"
       },
@@ -83,7 +83,7 @@
         "polarity": "중립",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 국방예산·도입계획 시그널 포착 — 항공기 잠재 수요 연결 검토",
+        "kai_implication": "글로벌 국방예산·도입계획 반영 — 항공기 중기 소요 선점 전략 필요",
         "fleet_bridge": "",
         "title_ko": "[자막뉴스] \"아직도 전투기 만드는 멍청이들이 있나\"…머스크, 국방부 예산부터 깎나?"
       },
@@ -110,7 +110,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "페루 KF-21 핵심 진행 동향(G2G·외교협력) — 후속 액션 점검",
+        "kai_implication": "페루 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
         "title_ko": "‘K-방산’ 중남미까지…한·페루, 지상장비·잠수함·KF-21 MOU 체결"
       },
@@ -138,37 +138,9 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "페루 G2G·외교협력 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
+        "kai_implication": "페루 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
         "title_ko": "중남미로 가는 韓방산… 페루와 육·해·공 수출 MOU 체결"
-      },
-      {
-        "id": "2024-11-17_7ZWcLe2OmOuj",
-        "title": "한-페루 정상회담, ‘공동선언문’ 채택…방산·인프라 등 협력 강화",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpRjE3WkYzTzFocjd5Nng2amZDY21DbUdNNHM3c0hqakNqRjAzUTdRczFCNUw4bG94Sjh1SXVmYXE4SHVwV0lXaXdVN2V0MGJKb3dsLXdlTFoxTHJBT0I0ZERYdFR3QWEyLTJJNg?oc=5",
-        "source": "대한민국 정책브리핑",
-        "lang": "ko",
-        "published_at": "2024-11-17T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PER",
-        "country_name_ko": "페루",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "페루 G2G·외교협력 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
-        "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
-        "title_ko": "한-페루 정상회담, ‘공동선언문’ 채택…방산·인프라 등 협력 강화"
       },
       {
         "id": "2024-11-11_7Iqk7Juo6420",
@@ -194,37 +166,9 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "브라질 G2G·외교협력 시그널 포착 — FA-50·LAH 잠재 수요 연결 검토",
+        "kai_implication": "브라질 FA-50·LAH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "F-5EM 외 58대(38년) → FA-50",
         "title_ko": "스웨덴,브라질에서 국방상호 협력으로 C390 도입 예정"
-      },
-      {
-        "id": "2024-11-02_7Jm46rWQwrfq",
-        "title": "외교·국방 장관 캐나다 6.25 참전 기념비 헌화",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3eGhXZkJYV2hBNUxZYVBfY1lPM082THlaNzZGMnotTmRQaVhkODJSOVhjVHhEN0IyRTNCMkhHZUR5c2dyQnlETUgwTGVhcl90SEExQUlDODE3a2_SAWBBVV95cUxNcG5pMFF1Umt4RHBWSjE4Wk5aZUdvams0cWgtdXV4U2xtb3QzTlI0NmIwcXVrRVZWZnBQM3lwY1ZTSGpIclhsbE9ZMy0wT0lRbHJWaXMtNWdwNzdlaS1HRjU?oc=5",
-        "source": "연합뉴스",
-        "lang": "ko",
-        "published_at": "2024-11-02T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "캐나다 시장동향 시그널 포착 — FA-50·KUH 잠재 수요 연결 검토",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "외교·국방 장관 캐나다 6.25 참전 기념비 헌화"
       },
       {
         "id": "2024-11-05_UmVhZG91dCBv",
@@ -253,39 +197,37 @@
         "kai_implication": "미-에콰도르 안보 협력 강화 기조 속 FA-50의 미국 연계 마케팅 활용 검토",
         "fleet_bridge": "Atlas Cheetah 외 16대(34년) → FA-50",
         "title_ko": "미-에콰도르 제2차 국방 실무그룹 회의 개최"
-      }
-    ],
-    "B_competitors": [
+      },
       {
-        "id": "2024-11-27_66i47Iqk7YGs",
-        "title": "머스크 “아직 F-35 만드는 멍청이들”…국방예산 삭감 정조준",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QZV95NkowSnpmN0luX2NSRS1NM3RwMW96ZDVZZ1ppS3pUVlctejNoQUV4Qnh0bjNaTFhaN252MjM0WW5iNUJaQlNXamk1aEQ3SG14cUI4cVNqV3ZRSjVyZmdsR1RWTEdFTlpoNWhBOA?oc=5",
-        "source": "한겨레",
+        "id": "2024-11-02_7Jm46rWQwrfq",
+        "title": "외교·국방 장관 캐나다 6.25 참전 기념비 헌화",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA3eGhXZkJYV2hBNUxZYVBfY1lPM082THlaNzZGMnotTmRQaVhkODJSOVhjVHhEN0IyRTNCMkhHZUR5c2dyQnlETUgwTGVhcl90SEExQUlDODE3a2_SAWBBVV95cUxNcG5pMFF1Umt4RHBWSjE4Wk5aZUdvams0cWgtdXV4U2xtb3QzTlI0NmIwcXVrRVZWZnBQM3lwY1ZTSGpIclhsbE9ZMy0wT0lRbHJWaXMtNWdwNzdlaS1HRjU?oc=5",
+        "source": "연합뉴스",
         "lang": "ko",
-        "published_at": "2024-11-27T08:00:00.000Z",
-        "track": "B",
+        "published_at": "2024-11-02T07:00:00.000Z",
+        "track": "A",
         "vip_subtype": null,
         "vip_roles": [],
         "has_korean_vip": false,
         "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
+        "country_iso3": "CAN",
+        "country_name_ko": "캐나다",
+        "continent": "North America",
         "target_platforms": [
-          "KF-21",
-          "FA-50"
+          "FA-50",
+          "KUH"
         ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "국방예산·도입계획",
-        "polarity": "혼재",
-        "impact_score": 4,
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "중립",
+        "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "머스크 “아직 F-35 만드는 멍청이들”…국방예산 삭감 정조준"
-      },
+        "kai_implication": "캐나다 FA-50·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
+        "title_ko": "외교·국방 장관 캐나다 6.25 참전 기념비 헌화"
+      }
+    ],
+    "B_competitors": [
       {
         "id": "2024-11-30_66i47Iqk7YGs",
         "title": "머스크 F-35 만들면 바보라는데…20대 더 사는 한국은?[박응진의 군필]",
@@ -317,12 +259,12 @@
         "title_ko": "머스크 F-35 만들면 바보라는데…20대 더 사는 한국은?[박응진의 군필]"
       },
       {
-        "id": "2024-11-29_7KSR6rWtLCBG",
-        "title": "중국, F-35 베낀 J-35 공개했지만 의문투성이",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBRRDctdktqWDFEM0RydFVKRDRpVE03Y3B2RXhCSDRVcnpwaFdISVZMaUhvcUt1V0pwcFpyQUJzRElNSGpwcEJjbUNLbXlJRXlxMWJ6Y29GWlhLQlJSZEQ0M3pVUUVTVnk1UnlN?oc=5",
-        "source": "주간조선",
+        "id": "2024-11-27_66i47Iqk7YGs",
+        "title": "머스크 “아직 F-35 만드는 멍청이들”…국방예산 삭감 정조준",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1QZV95NkowSnpmN0luX2NSRS1NM3RwMW96ZDVZZ1ppS3pUVlctejNoQUV4Qnh0bjNaTFhaN252MjM0WW5iNUJaQlNXamk1aEQ3SG14cUI4cVNqV3ZRSjVyZmdsR1RWTEdFTlpoNWhBOA?oc=5",
+        "source": "한겨레",
         "lang": "ko",
-        "published_at": "2024-11-29T08:00:00.000Z",
+        "published_at": "2024-11-27T08:00:00.000Z",
         "track": "B",
         "vip_subtype": null,
         "vip_roles": [],
@@ -338,43 +280,13 @@
         "competitors": [
           "F-35A"
         ],
-        "signal_type": "경쟁사동향",
+        "signal_type": "국방예산·도입계획",
         "polarity": "혼재",
-        "impact_score": 3,
+        "impact_score": 4,
         "summary_ko": "",
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
-        "title_ko": "중국, F-35 베낀 J-35 공개했지만 의문투성이"
-      },
-      {
-        "id": "2024-11-01_7KSR6rWtIDXs",
-        "title": "중국 5세대 스텔스 전투기 출현으로 호적수 만난 미국 공군기 F-35",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EZGFfb044dUpSVXVNcTFfS0pWcldiUThSRnU2ZllMbldUWnFLTHY1Zm02UFdHbkNUdGxZNG9KR1FmQnNpeHdpZ0w0Njhicm5jSWU1SGl1YkV0QQ?oc=5",
-        "source": "파이낸셜뉴스",
-        "lang": "ko",
-        "published_at": "2024-11-01T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "USA",
-        "country_name_ko": "미국",
-        "continent": "North America",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "혼재",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
-        "title_ko": "중국 5세대 스텔스 전투기 출현으로 호적수 만난 미국 공군기 F-35"
+        "title_ko": "머스크 “아직 F-35 만드는 멍청이들”…국방예산 삭감 정조준"
       },
       {
         "id": "2024-11-06_U2FhYiBGLTM5",
@@ -405,6 +317,36 @@
         "kai_implication": "경쟁 기종의 시장 영향력 확대 주시 및 FA-50·KF-21의 성능 우위 마케팅 강화",
         "fleet_bridge": "",
         "title_ko": "사브 그리펜, 남미 최대 군사훈련서 실전 능력 과시"
+      },
+      {
+        "id": "2024-11-01_7KSR6rWtIDXs",
+        "title": "중국 5세대 스텔스 전투기 출현으로 호적수 만난 미국 공군기 F-35",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5EZGFfb044dUpSVXVNcTFfS0pWcldiUThSRnU2ZllMbldUWnFLTHY1Zm02UFdHbkNUdGxZNG9KR1FmQnNpeHdpZ0w0Njhicm5jSWU1SGl1YkV0QQ?oc=5",
+        "source": "파이낸셜뉴스",
+        "lang": "ko",
+        "published_at": "2024-11-01T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "USA",
+        "country_name_ko": "미국",
+        "continent": "North America",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
+        "title_ko": "중국 5세대 스텔스 전투기 출현으로 호적수 만난 미국 공군기 F-35"
       }
     ],
     "C_vip_diplomacy": [
@@ -467,66 +409,6 @@
         "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
         "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
         "title_ko": "윤 대통령, 페루 APEC 마치고 G20 정상회의 참석차 브라질 향발"
-      },
-      {
-        "id": "2024-11-18_7Y6Y66OoIOyI",
-        "title": "페루 순방 마친 윤석열 대통령… 북·러엔 ‘단호’, 미·일·중과는 ‘협력’",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA4TWN0eExSWmYtWnVuRldpMi1JWGs2QzB3dmdJOVplZ3VSSVNnUFVEN0lfSm1jTEdsci1aaENFRW9maWdlR2h2Ty1VcGRrRDJlTDhFTy1RbEt1dTJqYXNPSUhXX05SM0QyQ3RB0gFvQVVfeXFMUGlYelk1bV93akRrM1FkcndwLVY5Q2pZZ3o1b1pMelVCdXhoR1Q5Q0pMTlB5TUhTaXZ0SkpqV2lMbFlSZFItMmJxVjNwbkJvdUE2cUVHSWNQdHZTb0E2SW12c1QwbFI2WkJ0MFAxNHJj?oc=5",
-        "source": "시사위크",
-        "lang": "ko",
-        "published_at": "2024-11-18T08:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "PER",
-        "country_name_ko": "페루",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
-        "title_ko": "페루 순방 마친 윤석열 대통령… 북·러엔 ‘단호’, 미·일·중과는 ‘협력’"
-      },
-      {
-        "id": "2024-11-15_5bC564yA7Ya1",
-        "title": "尹대통령, 페루 리마 도착…APEC, 한·미·일 정상회의 참석",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9vWTVVWVR0MFFsVnVVdExyUFpMd2VldUtsX0tZbTZ5YU4xeXpRU3R1VmpBZlpzY1l3ZHRNeENTbVBMVExCVDE4ODl0VUFKUFhoTlhLWTByd0R0NnZUT3ZuRi1FMUJJWnkza1dWMTRVVdIBc0FVX3lxTE1CM0dkbTYxSUlXMmtVWTlfVzluWENSaEpiUzNuSjlySXdkRjFleE1aRVRWQzdjYlk4eWFsT1Mtb256TUhJWDJSTzNMWWI1TGhGVU5hVk82akNIeFdlc0dVR3Y3RVNnd2NtUVkxaU0tX3FIZUE?oc=5",
-        "source": "시사저널",
-        "lang": "ko",
-        "published_at": "2024-11-15T08:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "PER",
-        "country_name_ko": "페루",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
-        "title_ko": "尹대통령, 페루 리마 도착…APEC, 한·미·일 정상회의 참석"
       },
       {
         "id": "2024-11-14_5bC564yA7Ya1",

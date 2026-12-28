@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T15:05:57.498Z",
+  "updated_at": "2026-12-28T15:36:47.855Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -9,8 +9,8 @@
         19.14,
         51.92
       ],
-      "vip_count": 27,
-      "kr_vip": 26,
+      "vip_count": 18,
+      "kr_vip": 17,
       "vip_roles": [
         "대통령·정상",
         "국방장관",
@@ -28,8 +28,8 @@
         113.92,
         -0.79
       ],
-      "vip_count": 11,
-      "kr_vip": 11,
+      "vip_count": 6,
+      "kr_vip": 6,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
@@ -44,29 +44,13 @@
         100.99,
         15.87
       ],
-      "vip_count": 10,
-      "kr_vip": 10,
+      "vip_count": 7,
+      "kr_vip": 7,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
       ],
       "latest_title": "이재명-아누틴, 한-태국 정상회담 \"CEPA 협상 가속페달\""
-    },
-    {
-      "iso3": "PER",
-      "name": "페루",
-      "continent": "Latin America",
-      "coords": [
-        -75.02,
-        -9.19
-      ],
-      "vip_count": 9,
-      "kr_vip": 9,
-      "vip_roles": [
-        "대통령·정상",
-        "국방장관"
-      ],
-      "latest_title": "尹 대통령, 페루 순방 마치고 귀국… 방산 외교 성과 기대"
     },
     {
       "iso3": "PHL",
@@ -76,13 +60,29 @@
         121.77,
         12.88
       ],
-      "vip_count": 27,
-      "kr_vip": 23,
+      "vip_count": 14,
+      "kr_vip": 12,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
       ],
       "latest_title": "이 대통령, 필리핀 일정 마치고 중국 선전으로 출발…APEC 정상회의 참석"
+    },
+    {
+      "iso3": "PER",
+      "name": "페루",
+      "continent": "Latin America",
+      "coords": [
+        -75.02,
+        -9.19
+      ],
+      "vip_count": 6,
+      "kr_vip": 6,
+      "vip_roles": [
+        "대통령·정상",
+        "국방장관"
+      ],
+      "latest_title": "尹 대통령, 페루 순방 마치고 귀국… 방산 외교 성과 기대"
     },
     {
       "iso3": "MYS",
@@ -107,8 +107,8 @@
         43.68,
         33.22
       ],
-      "vip_count": 5,
-      "kr_vip": 5,
+      "vip_count": 4,
+      "kr_vip": 4,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
@@ -123,8 +123,8 @@
         45.08,
         23.89
       ],
-      "vip_count": 21,
-      "kr_vip": 18,
+      "vip_count": 14,
+      "kr_vip": 12,
       "vip_roles": [
         "대통령·정상",
         "국방장관",
@@ -140,12 +140,11 @@
         -98.58,
         39.83
       ],
-      "vip_count": 7,
-      "kr_vip": 4,
+      "vip_count": 5,
+      "kr_vip": 3,
       "vip_roles": [
         "국방장관",
-        "대통령·정상",
-        "외교장관"
+        "대통령·정상"
       ],
       "latest_title": "국방장관 방미, 미 국방부와 한미 방산 협력 강화 논의"
     },
@@ -157,8 +156,8 @@
         -74.3,
         4.57
       ],
-      "vip_count": 2,
-      "kr_vip": 2,
+      "vip_count": 1,
+      "kr_vip": 1,
       "vip_roles": [
         "대통령·정상"
       ],
@@ -187,8 +186,8 @@
         30.8,
         26.82
       ],
-      "vip_count": 2,
-      "kr_vip": 2,
+      "vip_count": 1,
+      "kr_vip": 1,
       "vip_roles": [
         "대통령·정상"
       ],
@@ -217,8 +216,8 @@
         -106.35,
         56.13
       ],
-      "vip_count": 21,
-      "kr_vip": 21,
+      "vip_count": 14,
+      "kr_vip": 14,
       "vip_roles": [
         "대통령·정상",
         "방사청장",
@@ -235,8 +234,8 @@
         24.97,
         45.94
       ],
-      "vip_count": 4,
-      "kr_vip": 4,
+      "vip_count": 3,
+      "kr_vip": 3,
       "vip_roles": [
         "국방장관",
         "대통령·정상"
@@ -251,8 +250,8 @@
         53.85,
         23.42
       ],
-      "vip_count": 12,
-      "kr_vip": 12,
+      "vip_count": 7,
+      "kr_vip": 7,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
@@ -282,8 +281,8 @@
         -102.55,
         23.63
       ],
-      "vip_count": 6,
-      "kr_vip": 6,
+      "vip_count": 2,
+      "kr_vip": 2,
       "vip_roles": [
         "대통령·정상"
       ],
@@ -345,7 +344,7 @@
         19.14,
         51.92
       ],
-      "comp_count": 8,
+      "comp_count": 5,
       "competitors": [
         "Gripen",
         "F-35A"
@@ -405,7 +404,7 @@
         45.08,
         23.89
       ],
-      "comp_count": 12,
+      "comp_count": 9,
       "competitors": [
         "F-35A",
         "Eurofighter",
@@ -421,7 +420,7 @@
         -98.58,
         39.83
       ],
-      "comp_count": 14,
+      "comp_count": 12,
       "competitors": [
         "F-35A",
         "Gripen",
@@ -437,7 +436,7 @@
         -74.3,
         4.57
       ],
-      "comp_count": 4,
+      "comp_count": 3,
       "competitors": [
         "Gripen"
       ],
@@ -467,7 +466,7 @@
         30.8,
         26.82
       ],
-      "comp_count": 2,
+      "comp_count": 1,
       "competitors": [
         "Rafale"
       ],
@@ -554,7 +553,7 @@
         25.49,
         42.73
       ],
-      "comp_count": 2,
+      "comp_count": 1,
       "competitors": [
         "F-16V"
       ],
@@ -583,25 +582,11 @@
         90.36,
         23.68
       ],
-      "comp_count": 2,
+      "comp_count": 1,
       "competitors": [
         "Rafale"
       ],
       "latest_title": "중국산 전투기 택한 방글라데시, 라팔 제치고 23억 달러 계약"
-    },
-    {
-      "iso3": "CHL",
-      "name": "칠레",
-      "continent": "Latin America",
-      "coords": [
-        -71.54,
-        -35.68
-      ],
-      "comp_count": 1,
-      "competitors": [
-        "H145M / H225M"
-      ],
-      "latest_title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
     },
     {
       "iso3": "KWT",
@@ -616,6 +601,20 @@
         "Eurofighter"
       ],
       "latest_title": "레오나르도, 쿠웨이트 유로파이터 프로그램 관리 지속"
+    },
+    {
+      "iso3": "CHL",
+      "name": "칠레",
+      "continent": "Latin America",
+      "coords": [
+        -71.54,
+        -35.68
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "H145M / H225M"
+      ],
+      "latest_title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
     },
     {
       "iso3": "GRC",
@@ -639,7 +638,7 @@
         25.75,
         61.92
       ],
-      "comp_count": 7,
+      "comp_count": 3,
       "competitors": [
         "F-35A"
       ],
@@ -681,7 +680,7 @@
         36.24,
         30.59
       ],
-      "comp_count": 3,
+      "comp_count": 1,
       "competitors": [
         "F-35A"
       ],
@@ -723,7 +722,7 @@
         19.5,
         47.16
       ],
-      "comp_count": 8,
+      "comp_count": 5,
       "competitors": [
         "Gripen",
         "H145M / H225M"
@@ -738,7 +737,7 @@
         78.96,
         20.59
       ],
-      "comp_count": 23,
+      "comp_count": 22,
       "competitors": [
         "F-35A",
         "Rafale",
@@ -754,7 +753,7 @@
         35.24,
         38.96
       ],
-      "comp_count": 17,
+      "comp_count": 13,
       "competitors": [
         "KAAN",
         "F-35A",

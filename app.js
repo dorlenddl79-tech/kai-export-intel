@@ -79,6 +79,9 @@ const state = {
   dailyPlatform: 'ALL',
   dailyPeriod: 'ALL',
   dailyChartMode: 'compare',
+  briefMode: 'daily',    // 'daily' | 'monthly'
+  briefSort: 'latest',   // 'latest' | 'score'
+  briefMonth: null,
   dailyDate: null,
   ctSortKey: 'count',
   ctSortAsc: false,
@@ -102,7 +105,7 @@ const state = {
 };
 
 let geo50, countries = [], byIso = {}, mapTs = {}, vipEvents = [], airshows = [], briefingsIndex = {}, synthesisArchive = { items: [] };
-let dailyCache = {}, currentDaily = null, lastFilteredCountries = [];
+let dailyCache = {}, monthlyCache = {}, currentDaily = null, lastFilteredCountries = [];
 const chronCache = {};
 const periodStatsCache = {};
 
@@ -791,24 +794,115 @@ function renderAirshowRail() {
   `).join('');
 }
 
-// ==================== TAB 02: CHARTS-FIRST DAILY BRIEFING + PLATFORM FILTER ====================
+// ==================== TAB 02: CHARTS-FIRST DAILY / MONTHLY BRIEFING + SORT CONTROL ====================
+function getLiveDailyEntries(ym) {
+  return (briefingsIndex.dates || []).filter(x => x.month === ym && !x.is_historical_archive);
+}
+
+function getLatestDailyEntry() {
+  return (briefingsIndex.dates || []).find(x => !x.is_historical_archive) || (briefingsIndex.dates || [])[0] || null;
+}
+
+function syncBriefModeButtons() {
+  document.querySelectorAll('#briefModeGroup button').forEach(b => {
+    b.classList.toggle('active', b.dataset.bmode === state.briefMode);
+  });
+  document.querySelectorAll('#briefSortGroup button').forEach(b => {
+    b.classList.toggle('active', b.dataset.bsort === state.briefSort);
+  });
+  const dSel = document.getElementById('dailyDateSelect');
+  if (dSel) dSel.classList.toggle('hidden', state.briefMode !== 'daily');
+}
+
 function initDailySelectors() {
   const mSel = document.getElementById('dailyMonthSelect');
   const dSel = document.getElementById('dailyDateSelect');
   const months = briefingsIndex.months || [];
-  mSel.innerHTML = months.map(m => `<option value="${m}">${m}</option>`).join('');
+  const mCounts = briefingsIndex.month_counts || {};
 
-  const fillDates = ym => {
-    const dts = (briefingsIndex.dates || []).filter(x => x.month === ym);
+  mSel.innerHTML = months.map(m => {
+    const cnt = mCounts[m];
+    return `<option value="${m}">${cnt != null ? `${m} (${cnt}건)` : m}</option>`;
+  }).join('');
+
+  const populateLiveDates = ym => {
+    const dts = getLiveDailyEntries(ym);
     dSel.innerHTML = dts.map(x => `<option value="${x.date}">${x.date} (${x.track_a + x.track_b + x.track_c}건)</option>`).join('');
+    return dts;
   };
-  if (months[0]) fillDates(months[0]);
+
+  const latestLive = getLatestDailyEntry();
+  state.briefMonth = latestLive ? latestLive.month : (months[0] || null);
+  state.briefMode = latestLive && !latestLive.is_historical_archive ? 'daily' : 'monthly';
+  if (state.briefMonth) {
+    mSel.value = state.briefMonth;
+    const dts = populateLiveDates(state.briefMonth);
+    if (dts[0]) dSel.value = dts[0].date;
+  }
+  syncBriefModeButtons();
+
+  // Mode toggle: [일간] vs [월간]
+  document.getElementById('briefModeGroup').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    const nextMode = b.dataset.bmode;
+    if (nextMode === state.briefMode) return;
+    state.briefMode = nextMode;
+
+    if (nextMode === 'daily') {
+      // If current month has no daily files (historical archive month), jump to latest live daily month
+      let dts = getLiveDailyEntries(mSel.value);
+      if (!dts.length) {
+        const ll = getLatestDailyEntry();
+        if (ll && !ll.is_historical_archive) {
+          mSel.value = ll.month;
+          state.briefMonth = ll.month;
+          dts = populateLiveDates(ll.month);
+        }
+      } else {
+        populateLiveDates(mSel.value);
+      }
+      syncBriefModeButtons();
+      if (dts[0]) {
+        dSel.value = dts[0].date;
+        loadDailyDate(dts[0].date);
+      }
+    } else {
+      state.briefMonth = mSel.value;
+      syncBriefModeButtons();
+      loadMonthlyRollup(state.briefMonth);
+    }
+  });
+
+  // Sort toggle: [최신순] vs [중요도순]
+  document.getElementById('briefSortGroup').addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    state.briefSort = b.dataset.bsort;
+    syncBriefModeButtons();
+    renderDailyTab();
+  });
 
   mSel.addEventListener('change', () => {
-    fillDates(mSel.value);
+    state.briefMonth = mSel.value;
+    if (state.briefMode === 'monthly') {
+      syncBriefModeButtons();
+      loadMonthlyRollup(state.briefMonth);
+    } else {
+      const dts = populateLiveDates(state.briefMonth);
+      if (dts.length) {
+        syncBriefModeButtons();
+        loadDailyDate(dts[0].date);
+      } else {
+        // Past months before daily automation started -> seamlessly open Monthly view
+        state.briefMode = 'monthly';
+        syncBriefModeButtons();
+        loadMonthlyRollup(state.briefMonth);
+      }
+    }
+  });
+
+  dSel.addEventListener('change', () => {
     if (dSel.value) loadDailyDate(dSel.value);
   });
-  dSel.addEventListener('change', () => loadDailyDate(dSel.value));
 }
 
 async function loadDailyDate(dateStr) {
@@ -819,6 +913,48 @@ async function loadDailyDate(dateStr) {
   }
   currentDaily = dailyCache[dateStr];
   renderDailyTab();
+}
+
+async function loadMonthlyRollup(ym) {
+  if (!ym) return;
+  state.briefMonth = ym;
+  if (!monthlyCache[ym]) {
+    monthlyCache[ym] = await fetch(`./data/monthly/${ym}.json`).then(r => r.json());
+  }
+  currentDaily = monthlyCache[ym];
+  renderDailyTab();
+}
+
+function sortBriefItems(items) {
+  const arr = [...(items || [])];
+  if (state.briefSort === 'score') {
+    arr.sort((a, b) => {
+      const ds = (Number(b.impact_score) || 3) - (Number(a.impact_score) || 3);
+      if (ds !== 0) return ds;
+      return Date.parse(b.published_at || b.briefing_date || 0) - Date.parse(a.published_at || a.briefing_date || 0);
+    });
+  } else {
+    arr.sort((a, b) => Date.parse(b.published_at || b.briefing_date || 0) - Date.parse(a.published_at || a.briefing_date || 0));
+  }
+  return arr;
+}
+
+function buildImportanceBasisBadge(it) {
+  const sc = Math.max(1, Math.min(5, Number(it.impact_score) || 3));
+  const sig = it.signal_type || '';
+  let lbl = '시장동향';
+  if (sig === 'RFI/RFP·LOA') lbl = '입찰·계약';
+  else if (sig === '노후기교체·현대화') lbl = '교체·개량';
+  else if (sig === '국방예산·도입계획') lbl = '예산·계획';
+  else if (it.track === 'B' || sig === '경쟁사동향') lbl = '경쟁사';
+  else if (it.track === 'C') lbl = it.is_defense_agenda ? '방산VIP' : '일반외교';
+  else if ((it.target_platforms || []).length && sc >= 4) lbl = '자사기종';
+
+  const tip = `기사 중요도 ${sc}/5점 · 산정 근거: ${lbl}` +
+    ((it.target_platforms || []).length ? ` · 대상기종(${it.target_platforms.join(', ')})` : '') +
+    ((it.competitors || []).length ? ` · 경쟁사(${it.competitors.join(', ')})` : '');
+  const cls = sc >= 5 ? 's5' : sc === 4 ? 's4' : 's3';
+  return `<span class="imp-chip ${cls}" title="${esc(tip)}">${lbl} ${sc}점</span>`;
 }
 
 function itemMatchesPlatform(it, plat) {
@@ -842,9 +978,16 @@ function renderDailyTab() {
   const per = state.dailyPeriod;
   const perLbl = per === 'ALL' ? `2024.01 ~ ${briefingsIndex.latest_date || '현재'} (3개년 누적)` : `${per}년 누적`;
   const rawCnt = currentDaily.stats?.raw_scanned || currentDaily.total_raw_scanned || 0;
+  const sortLbl = state.briefSort === 'score' ? '중요도순' : '최신순';
 
-  document.getElementById('dailyScanStat').textContent =
-    `${currentDaily.is_historical_archive ? '월간 아카이브' : '일간 브리핑'} · 원문 ${rawCnt.toLocaleString()}건 스캔 · 기준일 ${currentDaily.date}`;
+  if (state.briefMode === 'monthly' || currentDaily.is_monthly_rollup) {
+    const mTot = (currentDaily.tracks?.A_kai_direct?.length || 0) + (currentDaily.tracks?.B_competitors?.length || 0) + (currentDaily.tracks?.C_vip_diplomacy?.length || 0);
+    document.getElementById('dailyScanStat').textContent =
+      `월간 종합 (${currentDaily.month || state.briefMonth}) · 총 ${mTot}건 (중복 제거) · ${sortLbl}`;
+  } else {
+    document.getElementById('dailyScanStat').textContent =
+      `일간 브리핑 · 원문 ${rawCnt.toLocaleString()}건 스캔 · 기준일 ${currentDaily.date} · ${sortLbl}`;
+  }
 
   const srcNoteEl = document.getElementById('dailyChartSourceNote');
   if (srcNoteEl) {
@@ -924,21 +1067,27 @@ function renderDailyTab() {
   }, true);
   chComp.resize();
 
-  // Bottom: Selected Day/Month 3-Column News Cards (Filtered by Platform!)
+  // Bottom: Selected Day/Month 3-Column News Cards (Filtered by Platform + Sorted by Latest/Score!)
   const renderCol = (items, listId, countId) => {
-    const filtered = (items || []).filter(it => itemMatchesPlatform(it, p));
+    const filtered = sortBriefItems((items || []).filter(it => itemMatchesPlatform(it, p)));
     document.getElementById(countId).textContent = `${filtered.length}건`;
     document.getElementById(listId).innerHTML = filtered.length
       ? filtered.map(it => `
           <a class="dcard" href="${esc(it.url)}" target="_blank" rel="noopener">
             ${buildVisualStamp(it)}
             <div style="min-width:0">
-              <div class="dmeta"><strong style="color:var(--ink)">${esc(it.country_name_ko)}</strong><span>${esc((it.published_at || '').slice(2, 10).replace(/-/g, '.'))}</span></div>
+              <div class="dmeta">
+                <strong style="color:var(--ink)">${esc(it.country_name_ko)}</strong>
+                <span class="dmeta-right">
+                  ${state.briefSort === 'score' ? buildImportanceBasisBadge(it) : ''}
+                  <span>${esc((it.published_at || '').slice(2, 10).replace(/-/g, '.'))}</span>
+                </span>
+              </div>
               <div class="dtitle">${esc(it.title_ko || it.title)}</div>
               <div class="dverdict">${esc(it.kai_implication)}</div>
             </div>
           </a>`).join('')
-      : `<div class="empty-state" style="padding:18px 0">${p} 해당 기사 없음</div>`;
+      : `<div class="empty-state" style="padding:18px 0">${p === 'ALL' ? '해당 기간 기사 없음' : `${p} 해당 기사 없음`}</div>`;
   };
   renderCol(currentDaily.tracks?.A_kai_direct, 'trackAList', 'trackACount');
   renderCol(currentDaily.tracks?.B_competitors, 'trackBList', 'trackBCount');
@@ -1059,9 +1208,14 @@ function exportDailyWordReport() {
   if (!currentDaily) return;
   const p = state.dailyPlatform;
   const pLabel = p === 'ALL' ? '전체 4기종 (FA-50 · KF-21 · KUH · LAH)' : `${p} 전용`;
-  const fA = (currentDaily.tracks?.A_kai_direct || []).filter(it => itemMatchesPlatform(it, p));
-  const fB = (currentDaily.tracks?.B_competitors || []).filter(it => itemMatchesPlatform(it, p));
-  const fC = (currentDaily.tracks?.C_vip_diplomacy || []).filter(it => itemMatchesPlatform(it, p));
+  const isMonthly = state.briefMode === 'monthly' || Boolean(currentDaily.is_monthly_rollup);
+  const periodTitle = isMonthly ? '월간 종합 동향 보고서' : '일일 동향 보고서';
+  const periodTag = isMonthly ? `${currentDaily.month || state.briefMonth}` : currentDaily.date;
+  const sortLbl = state.briefSort === 'score' ? '중요도순' : '최신순';
+
+  const fA = sortBriefItems((currentDaily.tracks?.A_kai_direct || []).filter(it => itemMatchesPlatform(it, p)));
+  const fB = sortBriefItems((currentDaily.tracks?.B_competitors || []).filter(it => itemMatchesPlatform(it, p)));
+  const fC = sortBriefItems((currentDaily.tracks?.C_vip_diplomacy || []).filter(it => itemMatchesPlatform(it, p)));
   const allToday = [...fA, ...fB, ...fC];
 
   const makeTrackTable = (title, accent, items) => {
@@ -1114,7 +1268,7 @@ function exportDailyWordReport() {
 <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
 <head>
   <meta charset="utf-8" />
-  <title>K-Aero 일일 수출기획 동향 보고서 (${esc(currentDaily.date)})</title>
+  <title>KAI 수출기획팀 ${esc(periodTitle)} (${esc(periodTag)})</title>
   <!--[if gte mso 9]><xml><w:WordDocument><w:View>Print</w:View><w:Zoom>100</w:Zoom><w:DoNotOptimizeForBrowser/></w:WordDocument></xml><![endif]-->
   <style>
     @page { size: A4 portrait; margin: 18mm 15mm 18mm 15mm; }
@@ -1127,13 +1281,13 @@ function exportDailyWordReport() {
 <body>
   <div style="background:#1C2026;color:#FFFFFF;padding:14pt 16pt;margin-bottom:12pt">
     <div style="font-size:9pt;color:#2FA4CE;font-weight:bold;letter-spacing:1pt">KAI · 한국항공우주산업 수출기획팀</div>
-    <div style="font-size:17pt;font-weight:bold;margin-top:3pt">글로벌 수출시장 일일 동향 보고서</div>
-    <div style="font-size:9.5pt;color:#CBD5E1;margin-top:4pt">기준일자: ${esc(currentDaily.date)} &nbsp;|&nbsp; 조회 범위: ${esc(pLabel)} &nbsp;|&nbsp; 스캔 원문: ${(currentDaily.stats?.raw_scanned || currentDaily.total_raw_scanned || 0).toLocaleString()}건</div>
+    <div style="font-size:17pt;font-weight:bold;margin-top:3pt">글로벌 수출시장 ${esc(periodTitle)}</div>
+    <div style="font-size:9.5pt;color:#CBD5E1;margin-top:4pt">기준: ${esc(periodTag)} &nbsp;|&nbsp; 조회 범위: ${esc(pLabel)} &nbsp;|&nbsp; 정렬: ${esc(sortLbl)}</div>
   </div>
 
   <table border="1" cellspacing="0" cellpadding="7" style="width:100%;margin-bottom:12pt;font-size:9.5pt;text-align:center">
     <tr style="background:#F8FAFC">
-      <th style="width:25%">금일 핵심 선별</th>
+      <th style="width:25%">선별 합계</th>
       <th style="width:25%">자사기종 · 수출 동향</th>
       <th style="width:25%">경쟁사 동향</th>
       <th style="width:25%">VIP · G2G 외교</th>
@@ -1174,7 +1328,7 @@ function exportDailyWordReport() {
   const blob = new Blob(['\uFEFF' + htmlDoc], { type: 'application/msword;charset=utf-8' });
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
-  a.download = `KAI_수출기획팀_일일동향보고서_${currentDaily.date}${p === 'ALL' ? '' : '_' + p}.doc`;
+  a.download = `KAI_수출기획팀_${isMonthly ? '월간종합' : '일일동향'}보고서_${periodTag}${p === 'ALL' ? '' : '_' + p}.doc`;
   a.click();
   setTimeout(() => URL.revokeObjectURL(a.href), 2000);
 }
@@ -1460,17 +1614,20 @@ function resizeAllCharts() {
 
     document.getElementById('copyDailyMdBtn').addEventListener('click', async () => {
       if (!currentDaily) return;
-      const lines = [`# KAI 수출기획팀 일일 동향 (${currentDaily.date})`, ''];
+      const isM = state.briefMode === 'monthly' || Boolean(currentDaily.is_monthly_rollup);
+      const tag = isM ? `${currentDaily.month || state.briefMonth} 월간 종합` : `${currentDaily.date} 일일 동향`;
+      const lines = [`# KAI 수출기획팀 ${tag} (${state.briefSort === 'score' ? '중요도순' : '최신순'})`, ''];
       [['자사기종 · 수출 동향', currentDaily.tracks?.A_kai_direct], ['경쟁사 동향', currentDaily.tracks?.B_competitors], ['VIP · G2G 외교', currentDaily.tracks?.C_vip_diplomacy]]
         .forEach(([h, arr]) => {
           lines.push(`## ${h}`);
-          (arr || []).filter(it => itemMatchesPlatform(it, state.dailyPlatform)).forEach(it => lines.push(`- [${it.country_name_ko}] ${it.title_ko || it.title} — ${it.kai_implication}`));
+          sortBriefItems((arr || []).filter(it => itemMatchesPlatform(it, state.dailyPlatform)))
+            .forEach(it => lines.push(`- [${(it.published_at || '').slice(2, 10)} · ${it.country_name_ko}] ${it.title_ko || it.title} — ${it.kai_implication}`));
           lines.push('');
         });
       await navigator.clipboard.writeText(lines.join('\n')).catch(() => {});
       const btn = document.getElementById('copyDailyMdBtn');
       btn.textContent = '복사 완료';
-      setTimeout(() => { btn.textContent = '브리핑 복사'; }, 1400);
+      setTimeout(() => { btn.textContent = '텍스트 복사'; }, 1400);
     });
 
     // Excel-Grade Fleet Table Controls & Filtered CSV Export

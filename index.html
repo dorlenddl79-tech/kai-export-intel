@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=7.2" />
+  <link rel="stylesheet" href="./style.css?v=7.5" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -173,12 +173,20 @@
 
         <div class="src-note" id="dailyChartSourceNote">※ 집계 출처: Defense News · Breaking Defense · Airforce Tech · Google News(EN/KR) RSS 수집 아카이브</div>
 
-        <!-- LOWER: DAILY / MONTHLY BRIEFING CARDS (OWNED DATE SELECTOR & WORD EXPORT) -->
+        <!-- LOWER: DAILY / MONTHLY BRIEFING CARDS (OWNED MODE, DATE, SORT & WORD EXPORT) -->
         <div class="daily-sec-bar">
           <div class="st-grp">
-            <strong class="dsb-title">일일 · 월간 브리핑</strong>
+            <strong class="dsb-title">브리핑</strong>
+            <div class="seg" id="briefModeGroup" title="일간(하루 신규) / 월간(해당 월 전체 최신순)">
+              <button class="active" data-bmode="daily" type="button">일간</button>
+              <button data-bmode="monthly" type="button">월간</button>
+            </div>
             <select id="dailyMonthSelect" class="sel-inp" title="연·월 선택"></select>
             <select id="dailyDateSelect" class="sel-inp" title="일자 선택"></select>
+            <div class="seg" id="briefSortGroup" title="기사 정렬 기준 (중요도순 선택 시 산정 근거 표시)">
+              <button class="active" data-bsort="latest" type="button">최신순</button>
+              <button data-bsort="score" type="button">중요도순</button>
+            </div>
             <span id="dailyScanStat" class="st-muted"></span>
           </div>
           <div class="st-grp">
@@ -398,6 +406,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=7.2"></script>
+  <script src="./app.js?v=7.5"></script>
 </body>
 </html>

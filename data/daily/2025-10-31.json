@@ -32,90 +32,9 @@
         "polarity": "기회",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "캐나다 RFI/RFP·LOA 시그널 포착 — FA-50·KUH 잠재 수요 연결 검토",
+        "kai_implication": "캐나다 FA-50·KUH 입찰·계약 진전 — 수주 조건 및 후속 납품·지원 패키지 점검",
         "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
         "title_ko": "60조 잠수함 수주전 앞…한-캐나다 ‘국방·안보 전략적 동반자’로"
-      },
-      {
-        "id": "2025-10-22_S0FJLCBLRi0y",
-        "title": "KAI, KF-21 수출 경쟁력 강화 팔 걷었다",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuOGJfb0k2eDBLYzZ0QUY5X21NOEpnVFFVNlBxLXRxd3VMZnpMSGRUX0loNWtaVER5QWxGaXA0Yy1RdkRnNXg3QTdndTVxcjlGaXl0Vk5PQlBjT3RjY2EzeHYzSjk1OV9VZ1F3?oc=5",
-        "source": "경남일보",
-        "lang": "ko",
-        "published_at": "2025-10-22T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "경쟁사동향",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(경쟁사동향) — 후속 액션 점검",
-        "fleet_bridge": "",
-        "title_ko": "KAI, KF-21 수출 경쟁력 강화 팔 걷었다"
-      },
-      {
-        "id": "2025-10-21_S0FJLeuwqeyC",
-        "title": "KAI-방산 3사, KF-21 수출 경쟁력 강화 협약",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4tT2s0VkVRTW5vcHRSbDFVWTRIZnhlVTFfZHZoclEzUFpMZ1FYMF9yMlBwX2lYUnctUnJFb2VTUjBPZ3RKZjZkbnlRenZtMnJzTzhTOHllb0I3RVRoTFpYV1Nlb2xrVjluOXVBSGs0QdIBc0FVX3lxTE54bkZfNDZpNXNfM3BscmQzY0Y5S0VhTVA3S0t6NnlfRndTZlJwTzBsOS1HOWVrWkxCcEF5Mk1YUlNtTDJHWmhfaHZSbXpCNHdIeGZlVDdLRW81dEVXYk5DVnZNbFE0ZDI5WGQtZ3FuVXk5aFk?oc=5",
-        "source": "시사저널",
-        "lang": "ko",
-        "published_at": "2025-10-21T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "경쟁사동향",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(경쟁사동향) — 후속 액션 점검",
-        "fleet_bridge": "",
-        "title_ko": "KAI-방산 3사, KF-21 수출 경쟁력 강화 협약"
-      },
-      {
-        "id": "2025-10-21_S0FJLCDtlZzt",
-        "title": "KAI, 한화·LIG넥스원과 KF-21 수출 경쟁력 강화 협력",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RR2FlMUgwWmg2MHFxWW1vdDRxNkxWVkREd3huVEZfVDlycFBpV3YtSnh3UjZFc1kzczU4UzJkZGM0Vk9jQkZQbnMtMV9fSXI1UThoRzBn?oc=5",
-        "source": "지디넷코리아",
-        "lang": "ko",
-        "published_at": "2025-10-21T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "경쟁사동향",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(경쟁사동향) — 후속 액션 점검",
-        "fleet_bridge": "",
-        "title_ko": "KAI, 한화·LIG넥스원과 KF-21 수출 경쟁력 강화 협력"
       },
       {
         "id": "2025-10-28_7ZWE66as7ZWA",
@@ -141,65 +60,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "필리핀 FA-50·KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "필리핀, FA-50 이어 한국산 KF-21 추가 도입 추진"
-      },
-      {
-        "id": "2025-10-22_WuLqOuPhV0gS",
-        "title": "[단독] KAI, 이라크와 KF-21·무인기 수출 협상 착수…수리온도 추가 공급",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hSGpCQ3d1ckJjUWw4akJHMkE4Q21uM0NqYUJnU2tpTlJHQl9wZEZHN3JvWmJqcmlya1VhTTdjWUpyYm82M192Y3Q3N29ROHN5bEstd0JlSkxoVExvNjA1TjhB?oc=5",
-        "source": "더구루",
-        "lang": "ko",
-        "published_at": "2025-10-22T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "IRQ",
-        "country_name_ko": "이라크",
-        "continent": "MENA",
-        "target_platforms": [
-          "KF-21",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "이라크 KF-21·KUH 핵심 진행 동향(시장동향) — 후속 액션 점검",
-        "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
-        "title_ko": "[단독] KAI, 이라크와 KF-21·무인기 수출 협상 착수…수리온도 추가 공급"
-      },
-      {
-        "id": "2025-10-30_7ZWcLey6kOuC",
-        "title": "한-캐나다, 군사·국방 비밀정보보호 협정 타결…국방 협력 심화",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93dWNTeEZJUWxYSGVjMFZsRnUyNGZvUncyUklmT3dxZldRelo0dGt3SkFnbmRUbk1DMjJyT2UtdHVwUkMzZkxXLVB4NzVGOXZhUHlSNFRuckhuSVBjQlc1WG5SWHFnMjE5WWtUYw?oc=5",
-        "source": "대한민국 정책브리핑",
-        "lang": "ko",
-        "published_at": "2025-10-30T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "캐나다 G2G·외교협력 시그널 포착 — FA-50·KUH 잠재 수요 연결 검토",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "한-캐나다, 군사·국방 비밀정보보호 협정 타결…국방 협력 심화"
       },
       {
         "id": "2025-10-28_7YyU656A7Yuw",
@@ -225,9 +88,64 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "폴란드 시장동향 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
+        "kai_implication": "폴란드 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "팔란티어, 폴란드 국방부와 軍 통합 정보 시스템 구축 LOI 체결"
+      },
+      {
+        "id": "2025-10-22_S0FJLCBLRi0y",
+        "title": "KAI, KF-21 수출 경쟁력 강화 팔 걷었다",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBuOGJfb0k2eDBLYzZ0QUY5X21NOEpnVFFVNlBxLXRxd3VMZnpMSGRUX0loNWtaVER5QWxGaXA0Yy1RdkRnNXg3QTdndTVxcjlGaXl0Vk5PQlBjT3RjY2EzeHYzSjk1OV9VZ1F3?oc=5",
+        "source": "경남일보",
+        "lang": "ko",
+        "published_at": "2025-10-22T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "경쟁사동향",
+        "polarity": "기회",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "",
+        "title_ko": "KAI, KF-21 수출 경쟁력 강화 팔 걷었다"
+      },
+      {
+        "id": "2025-10-22_WuLqOuPhV0gS",
+        "title": "[단독] KAI, 이라크와 KF-21·무인기 수출 협상 착수…수리온도 추가 공급",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5hSGpCQ3d1ckJjUWw4akJHMkE4Q21uM0NqYUJnU2tpTlJHQl9wZEZHN3JvWmJqcmlya1VhTTdjWUpyYm82M192Y3Q3N29ROHN5bEstd0JlSkxoVExvNjA1TjhB?oc=5",
+        "source": "더구루",
+        "lang": "ko",
+        "published_at": "2025-10-22T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "IRQ",
+        "country_name_ko": "이라크",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "KUH"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "이라크 KF-21·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
+        "title_ko": "[단독] KAI, 이라크와 KF-21·무인기 수출 협상 착수…수리온도 추가 공급"
       }
     ],
     "B_competitors": [
@@ -409,36 +327,6 @@
         "title_ko": "부산 기업 ‘시울프마린’, 가짜 F-35 전투기 디코이로 전 세계 주목"
       },
       {
-        "id": "2025-10-03_65sIOuTnOuho",
-        "title": "러 드론 격추했다고…최신예 F-35 전투기에 ‘킬 마크’ 새겨졌다",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05V1EzbDNHMUlkWnRub1VzQzhyaUZBNjNKOFRWTmxEVWFkckF4Qzd1UVpVYmRTREszbXJidWlsXzZyY21vR0xRTTJ3THVITkpxaURjQi1xaTdzZWxFTkZpUDgxMjY1c2ZiNUQ1elBPUnk?oc=5",
-        "source": "나우뉴스",
-        "lang": "ko",
-        "published_at": "2025-10-03T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "혼재",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "러 드론 격추했다고…최신예 F-35 전투기에 ‘킬 마크’ 새겨졌다"
-      },
-      {
         "id": "2025-10-01_TGVvbmFyZG8g",
         "title": "Leonardo to Continue Eurofighter Typhoon Support Services for Kuwait",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9LUGROSEhOSlBvYjBORXgwMVdncDVueDdmakZkNjRWdWJ5R2xIZ0tfcnpwM3kxYlFzS0dpczBDRDRoa1k5YzQ0aXg3cEs5aWhFZDdEUmFkeEk4YTd5OTVxbklSWnFzdUludXNCTTA3VVI5aFZabDRIcUhtVFAyTlE?oc=5",
@@ -500,66 +388,6 @@
         "title_ko": "이 대통령, 필리핀·칠레 정상회담…“스캠 대응 공조” “상호호혜적 FTA”"
       },
       {
-        "id": "2025-10-31_7J20IOuMgO2G",
-        "title": "이 대통령, 필리핀·칠레 대통령과 연쇄 정상회담…UAE 왕세자와 면담도",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5RblVlM1pISHdMN3dpMWlyVzJTVGtZa2ZNNGFOR1ZxcnUwNFpicDFqV1Iwb094TUw4V0tkMnFxT0M2Mm1xSkgyQVhZQ19IOTNaU0FXc21aUTJLdjRlVkdMaktwUnNUTjRhRzliQw?oc=5",
-        "source": "대한민국 정책브리핑",
-        "lang": "ko",
-        "published_at": "2025-10-31T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "이 대통령, 필리핀·칠레 대통령과 연쇄 정상회담…UAE 왕세자와 면담도"
-      },
-      {
-        "id": "2025-10-31_7J207J6s66qF",
-        "title": "이재명 대통령, 필리핀 대통령과 정상회담",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1VUV9PbWR4ajFVMURVQ3dNVVozaDRVSl9sVTNlM0o4YlZ2SGxZS1pfTFVsTGtQMVNKZ19sakk5SHprb0o2U2RURHVhem9nYmZpVW8wa0lDb2xNc2fSAWBBVV95cUxQT2ZGNE1ha3NhcHR3UmtNQmJoS2dvenFHVmt2cVE5TnpSZTVKd3FVN3lXSVNRYkZhdDYydE83M2p1SWNmY0RxRXh1QURpc0VjQkpfNlZHWTlOVFFBTkYtLWU?oc=5",
-        "source": "연합뉴스",
-        "lang": "ko",
-        "published_at": "2025-10-31T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "이재명 대통령, 필리핀 대통령과 정상회담"
-      },
-      {
         "id": "2025-10-31_W0FQRUMgNuqw",
         "title": "[APEC 6개국 정상회담 정리] 이재명 대통령, 캐나다와는 ‘60조 잠수함 사업’ 수주 얘기 나눴다? 🇰🇷🤝",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJZXdEbTV3STNUTVhhLUt3R05NTW5CV0I0SVdpWXJfR3RnS0VpNE1iMFVsa3R4RWFLMlh2eEpQNXRhNzlKWGN1eGZ6cXRkRmMtODU4?oc=5",
@@ -590,36 +418,6 @@
         "title_ko": "[APEC 6개국 정상회담 정리] 이재명 대통령, 캐나다와는 ‘60조 잠수함 사업’ 수주 얘기 나눴다? 🇰🇷🤝"
       },
       {
-        "id": "2025-10-31_7LqQ64KY64uk",
-        "title": "캐나다 총리, 한화오션 방문…최대 60조 차세대 잠수함 수주 '청신호'",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1adlBXUjJsUkstaGhGSFBObVU1UGlRcEw3SUVIZVBxYzE5TnF5X05lM3JZZncwVlY1RjlEaFdNRWxTVVFFS1lKWjctMXdLOTdreGo3Rmc5QVBlM3dCZ25GaEdSUlJ6VjBEejEw?oc=5",
-        "source": "해사신문",
-        "lang": "ko",
-        "published_at": "2025-10-31T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "캐나다 총리, 한화오션 방문…최대 60조 차세대 잠수함 수주 '청신호'"
-      },
-      {
         "id": "2025-10-30_7ISd7KKF6rG0",
         "title": "석종건 방사청장, '중동 최대 방산파트너' 사우디 GAMI 수장과 회동…올해만 네 번째",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTOEx1Tm9fYm1aUnVQTEpBYzFoVXBWaGdGbUpaOFdkbndPZkxlaXV6X1luLXc0WHE0dzJpTVlWSVFUTmtQOGhUVVk1UFp4eHJ2RXlmNkVkOXBzWVhY?oc=5",
@@ -648,36 +446,6 @@
         "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
         "title_ko": "석종건 방사청장, '중동 최대 방산파트너' 사우디 GAMI 수장과 회동…올해만 네 번째"
-      },
-      {
-        "id": "2025-10-30_7J20IOuMgO2G",
-        "title": "이 대통령, 오늘 방한 캐나다 총리와 정상회담",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wSmNfeXZQS0t6WGJ0UDc5WTd4NVIxcDJ4TDl5U182WjlFeV9nV1pSeEd0QTROTnZsWW1BZVNFcThiT2ZaMW10cEk5Nm1yRk1fWTR5bDlVbGZxbVk?oc=5",
-        "source": "KBS 뉴스",
-        "lang": "ko",
-        "published_at": "2025-10-30T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "이 대통령, 오늘 방한 캐나다 총리와 정상회담"
       },
       {
         "id": "2025-10-21_J0vrsKnsgrAg",

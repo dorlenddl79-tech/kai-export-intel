@@ -31,63 +31,9 @@
         "polarity": "기회",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(경쟁사동향) — 후속 액션 점검",
+        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "첫 양산돌입 KF-21 대당 1100여억원 가격경쟁력 있을까"
-      },
-      {
-        "id": "2024-06-25_7ZWc6rWt7ZWt",
-        "title": "한국항공우주산업, 2조원 규모 KF-21 양산 계약 체결",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OT3FILUpOaXdyVmlOT2lpYk9HRWl6QXBHcXBGYlpzOGE2SDFRRzEteUVGRWpNWXpMMFhUWU5rVElmclMyaDFpR19qRVRyNEhOVDhDcTR3?oc=5",
-        "source": "중앙일보",
-        "lang": "ko",
-        "published_at": "2024-06-25T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(RFI/RFP·LOA) — 후속 액션 점검",
-        "fleet_bridge": "",
-        "title_ko": "한국항공우주산업, 2조원 규모 KF-21 양산 계약 체결"
-      },
-      {
-        "id": "2024-06-25_S0FJLCDrsKns",
-        "title": "KAI, 방사청과 KF-21 최초 양산 계약 체결…2026년 말 납품 계획",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xXzBOVVRKR3JTcXhUazlQa3JBWTRfQ1FPeHNVei1fVWtSV3pPYzlVMVdTd2ZvTXpBamRweEVGZDNBOUoxZFZEN1p2S3FNN283RTg5bWRtWXBlUdIBX0FVX3lxTE5jVzVleDFkM08zUGpTbGFxUm5scjlNSWdpX19WQkFhdGV4dU5aZmVYYkhtTGk2eDJRMHZMeVlEQ2JkSkVrZXZpMkZRZnBjeWRncTBSQlgwQVB1S1pkVG9r?oc=5",
-        "source": "경향신문",
-        "lang": "ko",
-        "published_at": "2024-06-25T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "기회",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 핵심 진행 동향(RFI/RFP·LOA) — 후속 액션 점검",
-        "fleet_bridge": "",
-        "title_ko": "KAI, 방사청과 KF-21 최초 양산 계약 체결…2026년 말 납품 계획"
       },
       {
         "id": "2024-06-22_W2Kue2MjOybk",
@@ -112,36 +58,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
+        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "[특파원 시선] 삐걱대는 KF-21 공동개발, 인도네시아 속내는?"
-      },
-      {
-        "id": "2024-06-04_7IKs7Jqw65SU",
-        "title": "사우디와 관계 개선 나선 미국, KF-21 수출 청신호",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40Szg3NGNwTi1GUndCOVhXZi1EX3ZZMlZkRmVMcVJqUHU1N19oQzg4aTQtZzFic2hMYnFVMnVyTUhiRURTNVZhRzRYSFBVZWlfS3V4eXl0TER0SHhvOXY2bHBLZHh4RjY5SUE?oc=5",
-        "source": "주간동아",
-        "lang": "ko",
-        "published_at": "2024-06-04T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "SAU",
-        "country_name_ko": "사우디아라비아",
-        "continent": "MENA",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "사우디아라비아 KF-21 핵심 진행 동향(시장동향) — 후속 액션 점검",
-        "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "사우디와 관계 개선 나선 미국, KF-21 수출 청신호"
       },
       {
         "id": "2024-06-20_7ZWc7ZmU7JeQ",
@@ -167,37 +86,9 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "루마니아 시장동향 시그널 포착 — FA-50·KUH 잠재 수요 연결 검토",
+        "kai_implication": "루마니아 FA-50·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "IAR-99 Soim 훈련기 외 21대(35년) → FA-50",
         "title_ko": "한화에어로스페이스, 루마니아에 K9 자주포 수출"
-      },
-      {
-        "id": "2024-06-20_7L2U66as7JWE",
-        "title": "코리아넷뉴스 - 한국산 K9 자주포 루마니아에 수출···1조3000억 규모",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5rSTlNc0E4MkxKX1pFNmRYQ0RDTnpYWktVM2ZXZTdPS2xReUFQd2ZNVXUxWTZQM0VIdHJMTkNQVmhwQnlPUjV4Vk0wSDhFSWl4MXNfNFhCTXFPbnNueUxZTG4zOUNCeGVjMW1R?oc=5",
-        "source": "문화체육관광부 한국문화원",
-        "lang": "ko",
-        "published_at": "2024-06-20T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "ROU",
-        "country_name_ko": "루마니아",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "루마니아 시장동향 시그널 포착 — FA-50·KUH 잠재 수요 연결 검토",
-        "fleet_bridge": "IAR-99 Soim 훈련기 외 21대(35년) → FA-50",
-        "title_ko": "코리아넷뉴스 - 한국산 K9 자주포 루마니아에 수출···1조3000억 규모"
       },
       {
         "id": "2024-06-07_6646rWtIOygn",
@@ -222,12 +113,69 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "미국 시장동향 시그널 포착 — FA-50 잠재 수요 연결 검토",
+        "kai_implication": "미국 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
         "title_ko": "미국 제너럴 일렉트릭(GE), 미공군 6세대 전투기 엔진 도전"
+      },
+      {
+        "id": "2024-06-04_7IKs7Jqw65SU",
+        "title": "사우디와 관계 개선 나선 미국, KF-21 수출 청신호",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE40Szg3NGNwTi1GUndCOVhXZi1EX3ZZMlZkRmVMcVJqUHU1N19oQzg4aTQtZzFic2hMYnFVMnVyTUhiRURTNVZhRzRYSFBVZWlfS3V4eXl0TER0SHhvOXY2bHBLZHh4RjY5SUE?oc=5",
+        "source": "주간동아",
+        "lang": "ko",
+        "published_at": "2024-06-04T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "SAU",
+        "country_name_ko": "사우디아라비아",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "사우디아라비아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
+        "title_ko": "사우디와 관계 개선 나선 미국, KF-21 수출 청신호"
       }
     ],
     "B_competitors": [
+      {
+        "id": "2024-06-22_7Iux6rCA7Ys6",
+        "title": "싱가포르 공군, 전략적 현대화의 일환으로 F-35 추가 도입 - Indo-Pacific Defense FORUM",
+        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOZ2hBSUFaNE9OekFLLXlwZVo0RnFkelhuRjhrRWRVbWFCMHlYMVRMNmlaVlRLOENjYjdkaGlDOW1PNnVIMDFoUWpzVWN2RHlmZC16UEZYREh0UXBpNVBzNUdVZkpxOGRkV1MtNXNKb0VwNUdTWldtU2hVMlROY1lZanJoRDZfUHFWc0YtUTNhZWZ6ZlROZll2eG5iVnRTS29MZEl5TDcxU1JaZmR5Wl9EQmxkMENraDVnRGMwaXE2cDVEbTVQMnNjNVlLN0NMX0x3TTIxRWFfemF3SVhPa0Z6cmdOUWRHSU9TdGdYQWdyNERKTll0TUpSWEp5dUNZYW5MYU93SWhLNkZlMnVxY0xKM19XaUxOSWlIWjNFUGpUQVFiNmdJTjFRekhEc3V5NTgyRFktdk1hcWh6MWNmUFZ0UzNYUmdNTGFUUDdBLUt3dw?oc=5",
+        "source": "Indo-Pacific Defense FORUM",
+        "lang": "ko",
+        "published_at": "2024-06-22T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "노후기교체·현대화",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "fleet_bridge": "",
+        "title_ko": "싱가포르 공군, 전략적 현대화의 일환으로 F-35 추가 도입 - Indo-Pacific Defense FORUM"
+      },
       {
         "id": "2024-06-08_576O6rO16rWw",
         "title": "美공군, 콩스버그와 첫 F-35용 JSM 합동타격미사일 계약 체결",
@@ -287,126 +235,6 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "",
         "title_ko": "이스라엘 “F-35 전투기 25대 추가 도입 계약 체결”"
-      },
-      {
-        "id": "2024-06-22_7Iux6rCA7Ys6",
-        "title": "싱가포르 공군, 전략적 현대화의 일환으로 F-35 추가 도입 - Indo-Pacific Defense FORUM",
-        "url": "https://news.google.com/rss/articles/CBMizwJBVV95cUxOZ2hBSUFaNE9OekFLLXlwZVo0RnFkelhuRjhrRWRVbWFCMHlYMVRMNmlaVlRLOENjYjdkaGlDOW1PNnVIMDFoUWpzVWN2RHlmZC16UEZYREh0UXBpNVBzNUdVZkpxOGRkV1MtNXNKb0VwNUdTWldtU2hVMlROY1lZanJoRDZfUHFWc0YtUTNhZWZ6ZlROZll2eG5iVnRTS29MZEl5TDcxU1JaZmR5Wl9EQmxkMENraDVnRGMwaXE2cDVEbTVQMnNjNVlLN0NMX0x3TTIxRWFfemF3SVhPa0Z6cmdOUWRHSU9TdGdYQWdyNERKTll0TUpSWEp5dUNZYW5MYU93SWhLNkZlMnVxY0xKM19XaUxOSWlIWjNFUGpUQVFiNmdJTjFRekhEc3V5NTgyRFktdk1hcWh6MWNmUFZ0UzNYUmdNTGFUUDdBLUt3dw?oc=5",
-        "source": "Indo-Pacific Defense FORUM",
-        "lang": "ko",
-        "published_at": "2024-06-22T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "노후기교체·현대화",
-        "polarity": "혼재",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "싱가포르 공군, 전략적 현대화의 일환으로 F-35 추가 도입 - Indo-Pacific Defense FORUM"
-      },
-      {
-        "id": "2024-06-20_7KCV67aALCBG",
-        "title": "정부, F-35 전투기 구입 관련 6900억대 국제소송 승소",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWFJNZG9ZNTcwcHV2YjA3SFZEU254T0pSeDdOUGV6QTZ0NWhIMDVWdjQ3WTFJUHJvVmNPRnFzQmFVVy1ybkVqaTRVTlYxeVU2MW9Ed3R1bjBVTmUtdjZBU2ptZ0xDODNEZ0dhNUllSkRCd0VMbDFpa2d6WlhvQkZPbENuYUIySTQ?oc=5",
-        "source": "조선일보",
-        "lang": "ko",
-        "published_at": "2024-06-20T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "혼재",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "정부, F-35 전투기 구입 관련 6900억대 국제소송 승소"
-      },
-      {
-        "id": "2024-06-20_7KCV67aALCAn",
-        "title": "정부, 'F-35 전투기 구입' 6900억 원 방위산업 국제소송 승소",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9CVi1yOG5mV0dzQzhOVFlMYWQ4YnhjT0hWUUYtS3N5WkcxbUpxTVIxbGUyY3oyNVM2TjJYSUhsZ2QtOEs4MUtHa2dERENsZlEtd29iNFpGVzJxRzdBOF8zclBHZ25nSFRqeDctbjFB?oc=5",
-        "source": "법률신문",
-        "lang": "ko",
-        "published_at": "2024-06-20T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "혼재",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "정부, 'F-35 전투기 구입' 6900억 원 방위산업 국제소송 승소"
-      },
-      {
-        "id": "2024-06-05_7J207Iqk6528",
-        "title": "이스라엘 \"美록히드마틴 F-35 전투기 25대 추가 구매 계약\"",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55TkdTZ2JjdERINWthaHpraFRrcjhJMFpXSWNNM3RuMlZqNm1rZ0x1ZTI5dnZaNUFYZUc5MUt2aWs1UnF5a012Mk5scW5ScDBKaHZKTW95azVIMkpqM3dKcdIBeEFVX3lxTE1SSUloLTBIM0FpTnVsTTUzX3Zwb0picV91X0xwUDZZNkhldFNBeGF0REdOa3l2NWhfWURLMTgzd283RUxqRFVfOVUxRDFiaVQ4eVU5VkVUQlZ1S2FteG1JaDVQcGw5RXNSZElLcFZYa3lPZVlQRF9KbA?oc=5",
-        "source": "뉴시스",
-        "lang": "ko",
-        "published_at": "2024-06-05T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "F-35A"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "혼재",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
-        "fleet_bridge": "",
-        "title_ko": "이스라엘 \"美록히드마틴 F-35 전투기 25대 추가 구매 계약\""
       }
     ],
     "C_vip_diplomacy": [
@@ -469,36 +297,6 @@
         "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "폴란드 국방장관 \"9월 한국과 무기 거래 체결 가능성 있다\""
-      },
-      {
-        "id": "2024-06-20_7ISd7KKF6rG0",
-        "title": "석종건 방사청장 \"폴란드에 K-2 전차 추가 수출 계약 가능성\"",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1uU05OMEw3T3FWT1lfWW96YWZFNFJNYmhrMTNtV0xTdlBnU0hlemhocjBwa0pUMDFnYnNtZDZ6dkJHaWkxSUNMZmdfRjBKWHhZbzNiNG1ZQjM?oc=5",
-        "source": "세계일보",
-        "lang": "ko",
-        "published_at": "2024-06-20T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "방사청장"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "POL",
-        "country_name_ko": "폴란드",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-        "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-        "title_ko": "석종건 방사청장 \"폴란드에 K-2 전차 추가 수출 계약 가능성\""
       },
       {
         "id": "2024-06-19_7JWF7IiY7ZWY",

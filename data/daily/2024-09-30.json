@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "필리핀 KF-21 핵심 진행 동향(경쟁사동향) — 후속 액션 점검",
+        "kai_implication": "필리핀 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "사브, 필리핀 전투기 도입 사업에 KF-21과 경쟁"
       },
@@ -56,7 +56,7 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "글로벌 시장동향 시그널 포착 — 항공기 잠재 수요 연결 검토",
+        "kai_implication": "글로벌 항공기 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "",
         "title_ko": "4분의1 값에도 안 산다… 中전투기, 친중국가도 외면한 이유"
       },
@@ -84,7 +84,7 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "폴란드 시장동향 시그널 포착 — FA-50·KF-21 잠재 수요 연결 검토",
+        "kai_implication": "폴란드 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "\"국방비 2배로\" 군사력에 목숨 건 폴란드… 'K방산 대박' 걱정되는 까닭 [이철재의 밀담]"
       }
@@ -348,33 +348,6 @@
         "kai_implication": "한-글로벌 방산·안보 고위급 접촉 — KAI 세일즈 모멘텀",
         "fleet_bridge": "",
         "title_ko": "두 번째 ‘한·유엔사 회원국 국방장관 회의’ 오는 10일 열려"
-      },
-      {
-        "id": "2024-09-05_MTDsnbwg7ZWc",
-        "title": "10일 한·유엔사회원국 국방장관 회의",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9zOU9rVTVzY21qZ3NrU2xFOUtsWFpiVjhXR21HZFBLMjZ6cW5YUThVTXVyN25aWm5fSzNIMU40ZTF1U3ljZE5YSXotVmdoajNzdWpZbDBxRkstbVR6bFpOWnI2NFJfLUQt?oc=5",
-        "source": "한겨레",
-        "lang": "ko",
-        "published_at": "2024-09-05T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "한-글로벌 방산·안보 고위급 접촉 — KAI 세일즈 모멘텀",
-        "fleet_bridge": "",
-        "title_ko": "10일 한·유엔사회원국 국방장관 회의"
       }
     ]
   }

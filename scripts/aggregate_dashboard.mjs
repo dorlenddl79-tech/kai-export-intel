@@ -18,7 +18,21 @@ const DATA_DIR = path.resolve(__dirname, '../data');
 const DAILY_DIR = path.join(DATA_DIR, 'daily');
 const CHRONICLES_DIR = path.join(DATA_DIR, 'chronicles');
 const VIP_ARCHIVE_DIR = path.join(DATA_DIR, 'vip_archive');
+const MONTHLY_DIR = path.join(DATA_DIR, 'monthly');
 const BASELINE_PATH = path.join(DATA_DIR, 'fleet_baseline.json');
+
+function normTitle(t) {
+  return String(t || '').replace(/\s+[-|·]\s+[^-|·]{2,30}$/, '').replace(/[^a-z0-9가-힣]/gi, '').toLowerCase();
+}
+function diceSim(a, b) {
+  if (!a || !b || a.length < 4 || b.length < 4) return 0;
+  if (a === b) return 1;
+  const s = new Set();
+  for (let i = 0; i < a.length - 1; i++) s.add(a.slice(i, i + 2));
+  let hit = 0;
+  for (let i = 0; i < b.length - 1; i++) if (s.has(b.slice(i, i + 2))) hit++;
+  return (2 * hit) / (a.length - 1 + b.length - 1);
+}
 
 const CURRENT_YEAR = 2026;
 const PLATFORMS = ['FA-50', 'KF-21', 'KUH', 'LAH'];
@@ -169,6 +183,7 @@ export function aggregateAll() {
   fs.mkdirSync(DAILY_DIR, { recursive: true });
   fs.mkdirSync(CHRONICLES_DIR, { recursive: true });
   fs.mkdirSync(VIP_ARCHIVE_DIR, { recursive: true });
+  fs.mkdirSync(MONTHLY_DIR, { recursive: true });
 
   const dailyFiles = fs.readdirSync(DAILY_DIR)
     .filter((f) => /^\d{4}-\d{2}-\d{2}\.json$/.test(f))
@@ -177,7 +192,7 @@ export function aggregateAll() {
 
   const dailies = dailyFiles.map((f) => JSON.parse(fs.readFileSync(path.join(DAILY_DIR, f), 'utf8')));
 
-  // 1. briefings_index.json (with YYYY-MM month grouping for multi-year scalability)
+  // 1. briefings_index.json (with YYYY-MM month grouping + explicit daily vs archive flag)
   const monthsSet = new Set();
   const dateEntries = dailies.map((d) => {
     const ym = d.date.slice(0, 7);
@@ -185,6 +200,7 @@ export function aggregateAll() {
     return {
       date: d.date,
       month: ym,
+      is_historical_archive: Boolean(d.is_historical_archive),
       ai_mode: d.ai_mode,
       track_a: d.tracks?.A_kai_direct?.length || 0,
       track_b: d.tracks?.B_competitors?.length || 0,
@@ -193,11 +209,14 @@ export function aggregateAll() {
     };
   });
 
+  const latestLiveDate = dateEntries.find((x) => !x.is_historical_archive)?.date || dailies[0]?.date || null;
+
   const briefingsIndex = {
     updated_at: new Date().toISOString(),
-    latest_date: dailies[0]?.date || null,
+    latest_date: latestLiveDate,
     total_days: dailies.length,
     months: [...monthsSet].sort().reverse(),
+    month_counts: {},
     dates: dateEntries
   };
 
@@ -439,6 +458,66 @@ export function aggregateAll() {
       vr: it.vip_roles || []
     }))
   };
+
+  // 6b. Pre-merged, deduplicated monthly briefing shards (data/monthly/YYYY-MM.json)
+  // Combines ALL daily + archive items for each YYYY-MM, sorted newest-first (published_at DESC) for 1-request monthly browsing!
+  const byMonthItems = {};
+  for (const it of allItems) {
+    const ym = (it.published_at || it.briefing_date || '').slice(0, 7);
+    if (!/^\d{4}-\d{2}$/.test(ym)) continue;
+    if (!byMonthItems[ym]) byMonthItems[ym] = [];
+    byMonthItems[ym].push(it);
+  }
+  const dedupeTrackMonth = (list) => {
+    const sorted = [...list].sort((a, b) => Date.parse(b.published_at || b.briefing_date) - Date.parse(a.published_at || a.briefing_date));
+    const kept = [];
+    for (const it of sorted) {
+      const nRaw = normTitle(it.title);
+      const nKo = normTitle(it.title_ko);
+      const iso = it.country_iso3 || 'GLB';
+      const urlClean = (it.url || '').split('?')[0].toLowerCase();
+      const pubMs = Date.parse(it.published_at || it.briefing_date) || 0;
+      const plat0 = it.target_platforms?.[0] || '';
+      const comp0 = it.competitors?.[0] || '';
+
+      const isDup = kept.some((k) => {
+        if (urlClean && (k.url || '').split('?')[0].toLowerCase() === urlClean) return true;
+        const kIso = k.country_iso3 || 'GLB';
+        const th = kIso === iso ? 0.42 : 0.62;
+        if (nRaw.length >= 6 && diceSim(nRaw, normTitle(k.title)) >= th) return true;
+        if (nKo.length >= 6 && diceSim(nKo, normTitle(k.title_ko)) >= th) return true;
+        const kMs = Date.parse(k.published_at || k.briefing_date) || 0;
+        if (Math.abs(pubMs - kMs) <= 48 * 3600000) {
+          if (it.track === 'B' && comp0 && k.competitors?.[0] === comp0 && kIso === iso) return true;
+          if (it.track === 'A' && iso !== 'GLB' && kIso === iso && plat0 && k.target_platforms?.[0] === plat0) return true;
+        }
+        return false;
+      });
+      if (!isDup) kept.push(it);
+    }
+    return kept;
+  };
+  for (const ym of briefingsIndex.months) {
+    const rawM = byMonthItems[ym] || [];
+    const mA = dedupeTrackMonth(rawM.filter((x) => x.track === 'A'));
+    const mB = dedupeTrackMonth(rawM.filter((x) => x.track === 'B'));
+    const mC = dedupeTrackMonth(rawM.filter((x) => x.track === 'C'));
+    const totalM = mA.length + mB.length + mC.length;
+    briefingsIndex.month_counts[ym] = totalM;
+    const monthPayload = {
+      month: ym,
+      date: ym,
+      is_monthly_rollup: true,
+      updated_at: new Date().toISOString(),
+      total_items: totalM,
+      tracks: {
+        A_kai_direct: mA,
+        B_competitors: mB,
+        C_vip_diplomacy: mC
+      }
+    };
+    fs.writeFileSync(path.join(MONTHLY_DIR, `${ym}.json`), JSON.stringify(monthPayload), 'utf8');
+  }
 
   fs.writeFileSync(path.join(DATA_DIR, 'briefings_index.json'), JSON.stringify(briefingsIndex, null, 2), 'utf8');
   fs.writeFileSync(path.join(DATA_DIR, 'countries_summary.json'), JSON.stringify({ updated_at: new Date().toISOString(), countries: countriesSummary }, null, 2), 'utf8');
