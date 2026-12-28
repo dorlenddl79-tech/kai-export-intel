@@ -963,3 +963,55 @@ body {
   .algo-src-grid { grid-template-columns: 1fr; }
   .as-bar-row { grid-template-columns: 125px minmax(0, 1fr) 44px; font-size: 11px; }
 }
+
+/* Per-Fleet OSINT Verification Badges & Raw Citation Breakdown (v9.1 — All Viewports) */
+.sp-basis-row {
+  margin-top: 2px;
+  line-height: 1.42;
+}
+.sp-vdetail {
+  font-size: 10.5px;
+  color: #5C6573;
+  margin-top: 1px;
+  padding-left: 6px;
+  line-height: 1.32;
+  word-break: keep-all;
+}
+.vf-tag {
+  display: inline-flex;
+  align-items: center;
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 3px;
+  letter-spacing: -0.02em;
+  vertical-align: middle;
+  cursor: help;
+  white-space: nowrap;
+  line-height: 1.35;
+}
+.vf-tag.vf-sm {
+  font-size: 9px;
+  padding: 0 4px;
+  margin-left: 2px;
+}
+.vf-exact {
+  background: #E5F2EE;
+  color: #1F6351;
+  border: 1px solid #BBDCD2;
+}
+.vf-req {
+  background: #E7EEF7;
+  color: #2B4C7E;
+  border: 1px solid #C2D2E8;
+}
+.vf-partial {
+  background: #F6EFE2;
+  color: #825617;
+  border: 1px solid #E3CFA8;
+}
+.vf-est {
+  background: #EFEFE9;
+  color: #6B7280;
+  border: 1px solid #DADAD0;
+}

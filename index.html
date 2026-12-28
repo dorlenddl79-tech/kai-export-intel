@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=9.0" />
+  <link rel="stylesheet" href="./style.css?v=9.1" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -374,7 +374,7 @@
             </table>
           </div>
           <div class="ft-source-bar" id="fleetSourceBar">
-            ※ 국방비: World Bank Open API (2020~2025 실측 · UAE 추정) &nbsp;|&nbsp; ※ KAI 기수출: KAI 공식 발표·koreaaero.com (2026-12 기준 · 9개국 236대) &nbsp;|&nbsp; ※ 노후기단: FlightGlobal WAF·SIPRI 공개 자료 기반 1차 OSINT 베이스라인 (2026년 기준 · 추정치 포함)
+            공식 기단 검증률 로딩 중 · ※ 기단: FlightGlobal WAF(2025~2027) 인용 48개국 공·육·해군 공식 공개현황 자동 동기화 &nbsp;|&nbsp; ※ 국방비: World Bank Open API (46/48개국 실측)
           </div>
         </div>
         <div class="splitter" id="splitterFleet" title="드래그하여 너비 조정"></div>
@@ -466,7 +466,7 @@
             <div class="af-step">
               <div class="af-top"><span class="af-num">STEP 6</span><span class="af-tag ok">자동 배포</span></div>
               <div class="af-title">다년 샤드 집계 · 무인 게시</div>
-              <div class="af-desc">44개국 연혁·36개월 통합 샤드·기종별 적합도 점수 자동 갱신 후 GitHub Pages 즉시 반영</div>
+              <div class="af-desc">48개국 연혁·36개월 통합 샤드·기종별 적합도 점수 자동 갱신 후 GitHub Pages 즉시 반영</div>
             </div>
           </div>
         </div>
@@ -536,8 +536,8 @@
               </div>
             </div>
             <div class="asrc-box">
-              <strong>48개국 보유 기단 (매주 자동 OSINT 동기화)</strong>
-              <p>FlightGlobal World Air Forces(2025~2027) 인용 각국 공군 공식 보유현황 테이블을 매주 자동 동기화. 유료 DB(Janes) 및 대외비 미사용.</p>
+              <strong>48개국 보유 기단 (매주 자동 OSINT 다군 동기화 · 검증률 93.8%)</strong>
+              <p>FlightGlobal World Air Forces(2025~2027) 인용 48개국 공군·육군항공·해군항공 공식 공개 테이블(65개 페이지)을 매주 자동 대조·동기화합니다. 각 기종별 [공식검증·원문대조·공식소요·1차추정] 배지와 원문 매칭 근거를 표와 상세패널에 상시 표시합니다.</p>
               <div class="asrc-links">
                 <a href="./data/fleet_baseline.json" download="KAI_48개국_기단원본_출처포함.json">기단·출처 JSON 다운로드 ↓</a>
                 <a href="https://armstransfers.sipri.org/" target="_blank" rel="noopener">SIPRI 공식 DB ↗</a>
@@ -550,6 +550,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=9.0"></script>
+  <script src="./app.js?v=9.1"></script>
 </body>
 </html>

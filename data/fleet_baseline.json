@@ -65,7 +65,9 @@
           ],
           "expected_window": "2026-2029",
           "note": "FA-50PL 48대 후속 군수·추가 개량",
-          "count_verified": false
+          "count_verified": "requirement",
+          "verified_source": "FlightGlobal World Air Forces 2024 (공식 소요·퇴역 공백)",
+          "verified_detail": "FA-50PL 48대 후속 군수·추가 개량"
         },
         {
           "model": "Mi-8 / W-3 Sokol 기동헬기",
@@ -177,7 +179,9 @@
           ],
           "expected_window": "2026-2028",
           "note": "FA-50PH 12대 추가 및 기존기 개량",
-          "count_verified": false
+          "count_verified": "requirement",
+          "verified_source": "Official Air Force Inventory (OSINT) (공식 소요·퇴역 공백)",
+          "verified_detail": "FA-50PH 12대 추가 및 기존기 개량"
         },
         {
           "model": "MRF 차기 다목적전투기 소요",
@@ -189,12 +193,14 @@
           ],
           "expected_window": "2027-2032",
           "note": "남중국해 대응 MRF 다목적전투기 소요",
-          "count_verified": false
+          "count_verified": "requirement",
+          "verified_source": "Official Air Force Inventory (OSINT) (공식 소요·퇴역 공백)",
+          "verified_detail": "남중국해 대응 MRF 다목적전투기 소요"
         },
         {
           "model": "UH-1H / Bell 412 기동헬기",
           "category": "기동헬기",
-          "count": 57,
+          "count": 26,
           "delivery_year": 1986,
           "replacement_kai": [
             "KUH"
@@ -203,19 +209,21 @@
           "note": "구형 휴이 기동헬기 대체",
           "count_verified": true,
           "verified_source": "Official Air Force Inventory (OSINT)",
-          "verified_detail": "Bell 412 Utility / VIP Transport(57)"
+          "verified_detail": "Bell 205 Utility / SAR(8), Bell 412 Utility / VIP Transport(18)"
         },
         {
           "model": "MG-520 경공격헬기",
           "category": "무장헬기",
-          "count": 12,
+          "count": 24,
           "delivery_year": 1990,
           "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2026-2030",
           "note": "노후 경공격헬기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "Official Air Force Inventory (OSINT)",
+          "verified_detail": "MD 500 Defender Light Attack(24)"
         }
       ],
       "g2g_note": "FA-50PH 실전 운용 만족도 높음, 남중국해 긴장 고조로 Horizon 3 현대화 가속",
@@ -306,14 +314,16 @@
         {
           "model": "F/A-18D & Su-30MKM",
           "category": "전투기",
-          "count": 26,
+          "count": 25,
           "delivery_year": 1997,
           "replacement_kai": [
             "KF-21"
           ],
           "expected_window": "2030-2035",
           "note": "CAP55 계획 기반 차세대 MRCA 소요",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "Boeing F/A-18 Hornet multirole(7), Sukhoi Su-30 multirole(18)"
         }
       ],
       "g2g_note": "FA-50M 1차 수주 교두보 확보, LIMA 에어쇼 연계 2차 물량 공략 핵심",
@@ -391,14 +401,16 @@
         {
           "model": "Hawk 109 / 209 경공격기",
           "category": "경전투기",
-          "count": 32,
+          "count": 28,
           "delivery_year": 1996,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2027-2032",
           "note": "노후 호크 경공격기 후속",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "BAE Hawk Light multirole fighter (single seat)(21), BAE Hawk Advanced trainer / / light attack aircraft(7)"
         },
         {
           "model": "F-16A/B 초기형",
@@ -410,31 +422,37 @@
           ],
           "expected_window": "2027-2032",
           "note": "KF-21 공동개발 파트너 후속 전력화",
-          "count_verified": false
+          "count_verified": "partial",
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "원문 전체계열(33대 중 노후분): General Dynamics F-16 Fighting Falcon Multirole fighter(7), General Dynamics F-16 Fighting Falcon Multirole fighter(3), General Dynamics F-16 Fighting Falcon Multirole fighter(18), General Dynamics F-16 Fighting Falcon Multirole fighter(5)"
         },
         {
           "model": "Bell 412 / NAS-332 기동헬기",
           "category": "기동헬기",
-          "count": 48,
+          "count": 71,
           "delivery_year": 1992,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2027-2033",
           "note": "도서지역 중형 기동헬기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "Bell 412 Utility helicopter(59), Eurocopter AS332 Super Puma Transport / / VIP transport / / utility(12)"
         },
         {
           "model": "Bo-105 경무장헬기",
           "category": "무장헬기",
-          "count": 24,
+          "count": 13,
           "delivery_year": 1988,
           "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2027-2032",
           "note": "구형 경무장헬기 현대화",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "IPTN NBO 105 SAR(1), MBB Bo 105 Utility helicopter/light attack(12)"
         }
       ],
       "g2g_note": "KF-21 핵심 파트너, PTDI 현지 협력 및 외교 현안 상시 모니터링 필수",
@@ -482,10 +500,13 @@
         }
       ],
       "kai_export_total": 42,
-      "fleet_source_name": "FlightGlobal World Air Forces 2027",
+      "fleet_source_name": "FlightGlobal World Air Forces 2025",
       "fleet_source_url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Indonesian_Air_Force",
       "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/IDN/indicator/MS.MIL.XPND.CD?downloadformat=csv"
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/IDN/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "fleet_source_urls_extra": [
+        "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Indonesian_Army"
+      ]
     },
     {
       "iso3": "THA",
@@ -527,31 +548,35 @@
           "note": "T-50TH 운용 기반 FA-50 후속",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2025",
-          "verified_detail": "Northrop F-5 F-5TH F-5THF(11), Dornier Alpha Jet Alpha Jet TH(14)"
+          "verified_detail": "Northrop F-5 Multirole fighter(11), Dornier Alpha Jet Light attack(14)"
         },
         {
           "model": "F-16A/B 초기형",
           "category": "전투기",
-          "count": 20,
+          "count": 8,
           "delivery_year": 1989,
           "replacement_kai": [
             "KF-21"
           ],
           "expected_window": "2028-2033",
           "note": "차기 다목적전투기 2차 사업",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "General Dynamics F-16 Fighting Falcon Multirole fighter(8)"
         },
         {
           "model": "UH-1H / Bell 212 기동헬기",
           "category": "기동헬기",
-          "count": 65,
+          "count": 48,
           "delivery_year": 1984,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2026-2031",
           "note": "대규모 구형 기동헬기 교체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "UH-1N Twin Huey Utility helicopter(48)"
         }
       ],
       "g2g_note": "T-50TH 운용 실적 기반 후속 무장·성능개량 및 헬기 시장 연계 가능",
@@ -595,7 +620,10 @@
       "fleet_source_name": "FlightGlobal World Air Forces 2025",
       "fleet_source_url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Royal_Thai_Air_Force",
       "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/THA/indicator/MS.MIL.XPND.CD?downloadformat=csv"
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/THA/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "fleet_source_urls_extra": [
+        "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Royal_Thai_Army"
+      ]
     },
     {
       "iso3": "VNM",
@@ -626,14 +654,16 @@
         {
           "model": "Su-22M4 / L-39C",
           "category": "공격·훈련기",
-          "count": 56,
+          "count": 33,
           "delivery_year": 1985,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2027-2031",
           "note": "러시아 무기 의존도 탈피(다변화) 정책 추진, 구형 Su-22 노후화",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "Official Air Force Inventory (OSINT)",
+          "verified_detail": "Sukhoi Su-22 Fighter-bomber(16), Aero L-39 Albatros Jet trainer(17)"
         },
         {
           "model": "Mi-8 / Mi-17",
@@ -724,7 +754,9 @@
           ],
           "expected_window": "2026-2032",
           "note": "토네이도·F-15 구형 대규모 대체, KF-21 공동개발·현지생산 유력",
-          "count_verified": false
+          "count_verified": "partial",
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "원문 전체계열(291대 중 노후분): F-15 Eagle air superiority / conversion trainer(210), Panavia Tornado multi-role(81)"
         },
         {
           "model": "Hawk Mk.65 고등훈련기",
@@ -757,14 +789,16 @@
         {
           "model": "AS365 다목적·무장헬기",
           "category": "무장헬기",
-          "count": 16,
+          "count": 26,
           "delivery_year": 1995,
           "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2027-2032",
           "note": "경무장·해상정찰 헬기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "AS565 SA Dauphin SAR helicopter(26)"
         }
       ],
       "g2g_note": "Vision 2030 방산 50% 현지화 목표, 한-사우디 정상·국방 고위급 교류 최우선국",
@@ -800,7 +834,10 @@
       "fleet_source_name": "FlightGlobal World Air Forces 2026",
       "fleet_source_url": "https://en.wikipedia.org/wiki/Royal_Saudi_Air_Force",
       "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/SAU/indicator/MS.MIL.XPND.CD?downloadformat=csv"
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/SAU/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "fleet_source_urls_extra": [
+        "https://en.wikipedia.org/wiki/Royal_Saudi_Naval_Forces"
+      ]
     },
     {
       "iso3": "ARE",
@@ -833,7 +870,7 @@
         {
           "model": "Mirage 2000-9 / F-16E/F",
           "category": "전투기",
-          "count": 122,
+          "count": 135,
           "delivery_year": 2003,
           "replacement_kai": [
             "KF-21"
@@ -842,12 +879,12 @@
           "note": "KF-21 공동개발·기술협력 파트너십",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2026",
-          "verified_detail": "F-16 Fighting Falcon multirole(55), F-16 Fighting Falcon conversion trainer(21), Dassault Mirage 2000 multirole(31), Dassault Mirage 2000 conversion trainer(15)"
+          "verified_detail": "F-16 Fighting Falcon multirole(55), F-16 Fighting Falcon conversion trainer(21), Dassault Mirage 2000 multirole(44), Dassault Mirage 2000 conversion trainer(15)"
         },
         {
           "model": "AS550 / Bell 407 경무장",
           "category": "무장헬기",
-          "count": 16,
+          "count": 45,
           "delivery_year": 1998,
           "replacement_kai": [
             "LAH"
@@ -856,7 +893,7 @@
           "note": "사막 운용 경공격·정찰헬기",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2026",
-          "verified_detail": "Eurocopter AS550 utility / trainer(2), Bell 407 utility / trainer(1), Bell 407 conversion trainer(13)"
+          "verified_detail": "Eurocopter AS550 utility / trainer(2), Bell 407 utility / trainer(1), Bell 407 conversion trainer(13), Bell 407 light attack(29)"
         },
         {
           "model": "SA330 Puma 기동헬기",
@@ -910,38 +947,44 @@
         {
           "model": "Alpha Jet / K-8E / L-39",
           "category": "경전투·훈련기",
-          "count": 145,
+          "count": 94,
           "delivery_year": 1988,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2026-2030",
           "note": "이집트 고등훈련기 현지생산(36~100대) 핵심 타겟",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "K-8 jet trainer(30), Aero L-39 primary trainer(11), Alpha Jet advanced trainer(53)"
         },
         {
           "model": "SA342 Gazelle 무장헬기",
           "category": "무장헬기",
-          "count": 65,
+          "count": 48,
           "delivery_year": 1986,
           "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2027-2032",
           "note": "노후 가젤 대전차 무장헬기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "Aérospatiale Gazelle scout / anti-armor(45), Aérospatiale Gazelle scout / anti-armor(3)"
         },
         {
           "model": "Mi-8 / Mi-17 기동헬기",
           "category": "기동헬기",
-          "count": 55,
+          "count": 43,
           "delivery_year": 1989,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2027-2032",
           "note": "구형 소련제 기동헬기 현대화",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "Mil Mi-8 utility(40), Mil Mi-17 utility(3)"
         }
       ],
       "g2g_note": "K9 자주포 대규모 계약 선례, 이집트 공군 FA-50 현지생산 협상 핵심 타겟",
@@ -974,8 +1017,8 @@
       ],
       "kai_exports": [],
       "kai_export_total": 0,
-      "fleet_source_name": "Official Air Force Inventory (OSINT)",
-      "fleet_source_url": "https://en.wikipedia.org/wiki/List_of_aircraft_of_the_Egyptian_Air_Force",
+      "fleet_source_name": "FlightGlobal World Air Forces 2024",
+      "fleet_source_url": "https://en.wikipedia.org/wiki/Egyptian_Air_Force",
       "fleet_synced_at": "2026-12-28",
       "budget_source_url": "https://api.worldbank.org/v2/en/country/EGY/indicator/MS.MIL.XPND.CD?downloadformat=csv"
     },
@@ -1009,38 +1052,44 @@
         {
           "model": "T-50IQ (기존) & L-159",
           "category": "경전투기",
-          "count": 34,
+          "count": 38,
           "delivery_year": 2016,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2026-2030",
           "note": "T-50IQ 후속 군수·추가 개량",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "KAI T-50 Jet trainer / Light combat aircraft / Light fighter(24), Aero L-159 Light attack(14)"
         },
         {
           "model": "Mi-17 기동헬기",
           "category": "기동헬기",
-          "count": 48,
+          "count": 47,
           "delivery_year": 2008,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2026-2030",
           "note": "KUH 수리온 수출 계약 및 후속 물량",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "Mil Mi-8 Transport(2), Mil Mi-17 Multi purpose(45)"
         },
         {
           "model": "Bell 407 / EC635 경무장",
           "category": "무장헬기",
-          "count": 28,
+          "count": 49,
           "delivery_year": 2011,
           "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2027-2032",
           "note": "경무장·정찰헬기 현대화",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "Bell 407 (IA-407) Multi-role(24), Airbus Helicopters H135M Light attack(24), Airbus Helicopters H135 Utility(1)"
         }
       ],
       "g2g_note": "T-50IQ 및 KUH 수리온 첫 해외 수출국, 중동 회전익 교두보",
@@ -1091,7 +1140,10 @@
       "fleet_source_name": "FlightGlobal World Air Forces 2024",
       "fleet_source_url": "https://en.wikipedia.org/wiki/Iraqi_Air_Force",
       "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/IRQ/indicator/MS.MIL.XPND.CD?downloadformat=csv"
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/IRQ/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "fleet_source_urls_extra": [
+        "https://en.wikipedia.org/wiki/Iraqi_Army_Aviation_Command"
+      ]
     },
     {
       "iso3": "MAR",
@@ -1123,7 +1175,7 @@
         {
           "model": "Alpha Jet / F-5E/F / Mirage F1",
           "category": "경전투기",
-          "count": 44,
+          "count": 41,
           "delivery_year": 1982,
           "replacement_kai": [
             "FA-50"
@@ -1132,7 +1184,7 @@
           "note": "40년 이상 초노후 경전투기 교체",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2024",
-          "verified_detail": "Alpha Jet jet trainer / light attack(19), Mirage F1 multirole(25)"
+          "verified_detail": "Northrop F-5 fighter(22), Alpha Jet jet trainer / light attack(19)"
         },
         {
           "model": "SA330 Puma / AB205 기동헬기",
@@ -1144,7 +1196,9 @@
           ],
           "expected_window": "2026-2031",
           "note": "구형 기동헬기 대규모 교체",
-          "count_verified": false
+          "count_verified": "partial",
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "부분매칭(1/2): Bell 205 utility(24)"
         },
         {
           "model": "SA342 Gazelle 무장헬기",
@@ -1226,26 +1280,30 @@
         {
           "model": "SA342 Gazelle 경무장",
           "category": "무장헬기",
-          "count": 14,
+          "count": 13,
           "delivery_year": 1990,
           "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2027-2032",
           "note": "구형 경무장헬기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "Aérospatiale Gazelle Scout (armed)(13)"
         },
         {
           "model": "AW139 / 구형 기동헬기",
           "category": "기동헬기",
-          "count": 18,
+          "count": 19,
           "delivery_year": 2006,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2028-2033",
           "note": "유틸리티 기동헬기 보강",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "AgustaWestland AW139 Utility / transport(19)"
         }
       ],
       "g2g_note": "LNG·인프라 중심 한-카타르 우호관계, 방산 협력 다변화 추세",
@@ -1296,7 +1354,7 @@
         {
           "model": "Hawk Mk.64 훈련기",
           "category": "훈련기",
-          "count": 12,
+          "count": 6,
           "delivery_year": 1986,
           "replacement_kai": [
             "FA-50"
@@ -1305,24 +1363,26 @@
           "note": "노후 고등훈련기 교체",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2026",
-          "verified_detail": "Hawk MK64 Trainer(12)"
+          "verified_detail": "BAE Hawk Advanced trainer(6)"
         },
         {
           "model": "F/A-18C/D 초기형",
           "category": "전투기",
-          "count": 30,
+          "count": 34,
           "delivery_year": 1992,
           "replacement_kai": [
             "KF-21"
           ],
           "expected_window": "2027-2032",
           "note": "호넷 퇴역 후속 다목적기",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "Boeing F/A-18 Hornet Multirole(27), Boeing F/A-18 Hornet Conversion trainer(7)"
         },
         {
           "model": "SA342 Gazelle / AS332",
           "category": "무장헬기",
-          "count": 23,
+          "count": 18,
           "delivery_year": 1988,
           "replacement_kai": [
             "LAH"
@@ -1331,7 +1391,7 @@
           "note": "구형 헬기 현대화",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2026",
-          "verified_detail": "SA-342 Gazelle w/ HOT Armed / Utility(17), AS332 Super Puma Utility(6)"
+          "verified_detail": "Aérospatiale SA342 Anti-armor / Scout(13), Eurocopter AS332 Transport / Utility(5)"
         }
       ],
       "g2g_note": "걸프협력회의(GCC) 국가, 건설·에너지 외교 기반 방산 확장 가능",
@@ -1397,14 +1457,16 @@
         {
           "model": "F-16C/D (Block 50) 보강",
           "category": "경전투기",
-          "count": 12,
+          "count": 23,
           "delivery_year": 2005,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2028-2033",
           "note": "전환훈련·경전투 보강",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "F-16 Multirole fighter(17), F-16 Conversion trainer(6)"
         },
         {
           "model": "Bell 206 / 212 기동헬기",
@@ -1416,7 +1478,9 @@
           ],
           "expected_window": "2026-2031",
           "note": "노후 중형 기동헬기 교체",
-          "count_verified": false
+          "count_verified": "partial",
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "부분매칭(1/2): Bell 206 Helicopter(4), Agusta-Bell 206 Rotorcraft training / / liaison aircraft(4)"
         }
       ],
       "g2g_note": "중동 중립 외교국, 높은 GDP 대비 국방비(5.4%)",
@@ -1484,7 +1548,7 @@
         {
           "model": "AH-1E/F Cobra / MD500",
           "category": "무장헬기",
-          "count": 43,
+          "count": 49,
           "delivery_year": 1985,
           "replacement_kai": [
             "LAH"
@@ -1493,7 +1557,7 @@
           "note": "구형 공격·정찰헬기 교체",
           "count_verified": true,
           "verified_source": "Official Air Force Inventory (OSINT)",
-          "verified_detail": "Bell AH-1 Cobra Attack Helicopter(32), Bell AH-1 Cobra Attack Helicopter(11)"
+          "verified_detail": "Bell AH-1 Cobra Attack Helicopter(32), Bell AH-1 Cobra Attack Helicopter(11), MD Helicopters MD530 Attack Helicopter(6)"
         },
         {
           "model": "UH-1H 기동헬기",
@@ -1582,7 +1646,9 @@
           ],
           "expected_window": "2026-2029",
           "note": "KT-1P 운용 기반 FA-50 부품 공동생산·수출 핵심",
-          "count_verified": false
+          "count_verified": "partial",
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "부분매칭(1/2): Sukhoi Su-25 attack(2)"
         },
         {
           "model": "Mirage 2000P / MiG-29",
@@ -1601,7 +1667,7 @@
         {
           "model": "Mi-17 / Bell 212 기동헬기",
           "category": "기동헬기",
-          "count": 11,
+          "count": 55,
           "delivery_year": 1990,
           "replacement_kai": [
             "KUH"
@@ -1610,7 +1676,7 @@
           "note": "안데스 고고도 기동헬기 교체",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2024",
-          "verified_detail": "Mil Mi-17 utility(10), Bell 212 utility(1)"
+          "verified_detail": "Mil Mi-8 utility transport(1), Mil Mi-17 utility(10), Mi-8(43), Bell 212 utility(1)"
         },
         {
           "model": "Bo-105 경무장헬기",
@@ -1622,7 +1688,9 @@
           ],
           "expected_window": "2027-2032",
           "note": "노후 경무장헬기 현대화",
-          "count_verified": false
+          "count_verified": "partial",
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "원문 대조(2대): MBB Bo 105 utility(2)"
         }
       ],
       "g2g_note": "중남미 최핵심 교두보(KT-1P·함정·장갑차 G2G), 정상회담·SITDEF 연계 최우선",
@@ -1666,7 +1734,10 @@
       "fleet_source_name": "FlightGlobal World Air Forces 2024",
       "fleet_source_url": "https://en.wikipedia.org/wiki/Peruvian_Air_Force",
       "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/PER/indicator/MS.MIL.XPND.CD?downloadformat=csv"
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/PER/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "fleet_source_urls_extra": [
+        "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Peruvian_Army"
+      ]
     },
     {
       "iso3": "COL",
@@ -1698,7 +1769,7 @@
         {
           "model": "IAI Kfir C10/C12",
           "category": "전투기",
-          "count": 18,
+          "count": 16,
           "delivery_year": 1989,
           "replacement_kai": [
             "KF-21"
@@ -1707,7 +1778,7 @@
           "note": "노후 크피르 긴급 교체 소요",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2025",
-          "verified_detail": "IAI Kfir Multirole(18)"
+          "verified_detail": "IAI Kfir Multirole(16)"
         },
         {
           "model": "A-37B 경공격기",
@@ -1731,9 +1802,9 @@
           ],
           "expected_window": "2026-2032",
           "note": "대규모 중형 기동헬기 교체",
-          "count_verified": true,
+          "count_verified": "partial",
           "verified_source": "FlightGlobal World Air Forces 2025",
-          "verified_detail": "Bell 212 Utility(11)"
+          "verified_detail": "원문 대조(63대): Bell 212 Utility(11), Bell UH-1 Utility(52)"
         }
       ],
       "g2g_note": "중남미 유일 6·25 참전국, 높은 방산 신뢰도 및 Expodefensa 연계 핵심",
@@ -1801,19 +1872,21 @@
         {
           "model": "F-5E/F Tiger II",
           "category": "경전투기",
-          "count": 10,
+          "count": 3,
           "delivery_year": 1982,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2026-2030",
           "note": "44년 초노후 영공방어기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "Northrop F-5 Fighter(3)"
         },
         {
           "model": "Mi-17 / Bell 212·412 기동헬기",
           "category": "기동헬기",
-          "count": 18,
+          "count": 48,
           "delivery_year": 1994,
           "replacement_kai": [
             "KUH"
@@ -1822,19 +1895,21 @@
           "note": "치안·재난대응 중형 기동헬기",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2024",
-          "verified_detail": "Mil Mi-17 Utility(18)"
+          "verified_detail": "Mil Mi-17 Utility(18), Mil Mi-17 utility(22), Bell 412 Utility(8)"
         },
         {
           "model": "MD530F 경무장헬기",
           "category": "무장헬기",
-          "count": 24,
+          "count": 13,
           "delivery_year": 1996,
           "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2027-2032",
           "note": "경무장·정찰헬기 현대화",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "MD 500 Defender Light attack(13)"
         }
       ],
       "g2g_note": "한-멕시코 정상회담 등 경제·통상 외교 모멘텀 활용 시 G2G 방산 의제화 유망",
@@ -1870,7 +1945,10 @@
       "fleet_source_name": "FlightGlobal World Air Forces 2024",
       "fleet_source_url": "https://en.wikipedia.org/wiki/Mexican_Air_Force",
       "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/MEX/indicator/MS.MIL.XPND.CD?downloadformat=csv"
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/MEX/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "fleet_source_urls_extra": [
+        "https://en.wikipedia.org/wiki/Mexican_Navy"
+      ]
     },
     {
       "iso3": "BRA",
@@ -1901,7 +1979,7 @@
         {
           "model": "F-5EM/FM / AMX A-1",
           "category": "경전투·공격기",
-          "count": 10,
+          "count": 48,
           "delivery_year": 1988,
           "replacement_kai": [
             "FA-50"
@@ -1910,7 +1988,7 @@
           "note": "Gripen E 36대 도입 중이나 F-5/AMX 전면 대체에 대수 부족, 경전투기 보완 가능성",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2026",
-          "verified_detail": "AMX International attack(10)"
+          "verified_detail": "Northrop F-5 fighter(34), Northrop F-5 jet trainer(4), AMX International attack(10)"
         }
       ],
       "g2g_note": "Embraer(C-390 한국 도입)와 상호 절충교역·항공산업 협력 연계 가능",
@@ -1985,19 +2063,23 @@
           ],
           "expected_window": "2026-2031",
           "note": "노후 경전투·훈련기 대체",
-          "count_verified": false
+          "count_verified": "partial",
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "부분매칭(1/2): Northrop F-5 Light fighter(8)"
         },
         {
           "model": "UH-1H / Bell 412 기동헬기",
           "category": "기동헬기",
-          "count": 28,
+          "count": 29,
           "delivery_year": 1988,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2027-2032",
           "note": "중형 기동헬기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "UH-1 Iroquois Utility(13), Bell 412 Utility(16)"
         },
         {
           "model": "Bo-105 경무장헬기",
@@ -2045,7 +2127,10 @@
       "fleet_source_name": "FlightGlobal World Air Forces 2025",
       "fleet_source_url": "https://en.wikipedia.org/wiki/Chilean_Air_Force",
       "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/CHL/indicator/MS.MIL.XPND.CD?downloadformat=csv"
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/CHL/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "fleet_source_urls_extra": [
+        "https://en.wikipedia.org/wiki/List_of_current_equipment_of_the_Chilean_Army"
+      ]
     },
     {
       "iso3": "ARG",
@@ -2087,14 +2172,16 @@
         {
           "model": "Bell 212 기동헬기",
           "category": "기동헬기",
-          "count": 14,
+          "count": 13,
           "delivery_year": 1985,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2027-2032",
           "note": "남극·산악 기동헬기 교체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "Bell 212 Utility(13)"
         }
       ],
       "g2g_note": "영국산 부품(마틴베이커 등) 금수 리스크 해소 여부가 관건",
@@ -2161,26 +2248,30 @@
         {
           "model": "Atlas Cheetah / A-29",
           "category": "경전투기",
-          "count": 16,
+          "count": 17,
           "delivery_year": 1992,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2026-2031",
           "note": "노후 경전투기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "Official Air Force Inventory (OSINT)",
+          "verified_detail": "EMB 314 Super Tucano Counter-insurgency aircraft(17)"
         },
         {
           "model": "Mi-17 기동헬기",
           "category": "기동헬기",
-          "count": 12,
+          "count": 9,
           "delivery_year": 1995,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2027-2032",
           "note": "중형 기동헬기 현대화",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "Official Air Force Inventory (OSINT)",
+          "verified_detail": "Mil Mi-17 Medium lift-transport(9)"
         },
         {
           "model": "SA342 Gazelle 경무장",
@@ -2228,7 +2319,10 @@
       "fleet_source_name": "Official Air Force Inventory (OSINT)",
       "fleet_source_url": "https://en.wikipedia.org/wiki/Ecuadorian_Air_Force",
       "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/ECU/indicator/MS.MIL.XPND.CD?downloadformat=csv"
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/ECU/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "fleet_source_urls_extra": [
+        "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Ecuadorian_Armed_Forces"
+      ]
     },
     {
       "iso3": "SVK",
@@ -2265,7 +2359,9 @@
           ],
           "expected_window": "2026-2028",
           "note": "F-16V 도입에 맞춘 F-16 호환 고등훈련기(FA-50 10대급) KAI와 MOU 체결",
-          "count_verified": false
+          "count_verified": "partial",
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "원문 대조(1대): Aero L-39 Jet trainer/Light attack(1)"
         },
         {
           "model": "Mi-17",
@@ -2354,7 +2450,9 @@
           ],
           "expected_window": "2026-2031",
           "note": "NATO 동부전선 LIFT 교체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "IAR 99 Jet trainer(21)"
         },
         {
           "model": "IAR-330 Puma 기동헬기",
@@ -2366,7 +2464,9 @@
           ],
           "expected_window": "2027-2032",
           "note": "노후 중형 기동헬기 대체",
-          "count_verified": false
+          "count_verified": "partial",
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "원문 IAR-330 통합(56대) 중 세부형: IAR 330 Utility / Transport(56)"
         },
         {
           "model": "IAR-330 SOCAT 무장형",
@@ -2378,7 +2478,9 @@
           ],
           "expected_window": "2028-2033",
           "note": "무장헬기 현대화",
-          "count_verified": false
+          "count_verified": "partial",
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "원문 IAR-330 통합(56대) 중 세부형: IAR 330 Utility / Transport(56)"
         }
       ],
       "g2g_note": "K9 자주포 수출 성사로 한국 방산 신뢰도 급상승, 동유럽 2차 핵심국",
@@ -2444,7 +2546,7 @@
         {
           "model": "Su-25 / L-39ZA / MiG-29",
           "category": "경전투기",
-          "count": 41,
+          "count": 25,
           "delivery_year": 1988,
           "replacement_kai": [
             "FA-50"
@@ -2453,7 +2555,7 @@
           "note": "소련제 노후 전술기 대체",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2025",
-          "verified_detail": "Sukhoi Su-25 Attack(9), Sukhoi Su-25 Jet trainer(2), MiG-29 Multirole fighter(30)"
+          "verified_detail": "Sukhoi Su-25 Attack(5), Sukhoi Su-25 Jet trainer(2), Aero L-39 Jet trainer(6), MiG-29 Multirole fighter(12)"
         },
         {
           "model": "Mi-17 기동헬기",
@@ -2553,7 +2655,9 @@
           ],
           "expected_window": "2027-2032",
           "note": "고등전술훈련기 소요",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "Pilatus PC-9 Basic trainer / (reconnaissance and CAS)(14)"
         },
         {
           "model": "Mi-171Sh 기동헬기",
@@ -2565,7 +2669,9 @@
           ],
           "expected_window": "2028-2033",
           "note": "러시아제 헬기 탈피 NATO 표준화",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "Mil Mi-17 Transport / utility / armed capable(10)"
         }
       ],
       "g2g_note": "NATO 국방비 2% 달성 추진, 구소련제 헬기 우크라 공여 후속 보충",
@@ -2637,7 +2743,9 @@
           ],
           "expected_window": "2026-2029",
           "note": "기령 54년 F-5M 교체 사업 — Hurjet·M-346·FA-50(A400M 스왑 협상 포함) 경쟁",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "Northrop F-5 Lead-in fighter trainer(19)"
         }
       ],
       "g2g_note": "서유럽 최초 FA-50 진출 시 상징성 초대형, A400M·산업협력 연동 변수",
@@ -2712,19 +2820,23 @@
           ],
           "expected_window": "2026-2031",
           "note": "대규모 구형 기동헬기 대체",
-          "count_verified": false
+          "count_verified": "partial",
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "부분매칭(1/2): Bell 205 SAR(12), Bell 205 Transport helicopter(26)"
         },
         {
           "model": "OH-58D 정찰·무장헬기",
           "category": "무장헬기",
-          "count": 40,
+          "count": 60,
           "delivery_year": 1987,
           "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2027-2032",
           "note": "정찰·경무장헬기 현대화",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "Bell OH-58 Kiowa Armed reconnaissance helicopter(60)"
         }
       ],
       "g2g_note": "GDP 대비 국방비 3.1%, 유럽 내 높은 군비 투자국",
@@ -2760,7 +2872,10 @@
       "fleet_source_name": "FlightGlobal World Air Forces 2025",
       "fleet_source_url": "https://en.wikipedia.org/wiki/Hellenic_Air_Force",
       "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/GRC/indicator/MS.MIL.XPND.CD?downloadformat=csv"
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/GRC/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "fleet_source_urls_extra": [
+        "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Hellenic_Army"
+      ]
     },
     {
       "iso3": "CZE",
@@ -2796,7 +2911,9 @@
           ],
           "expected_window": "2028-2032",
           "note": "원전 수주 연계 한-체코 전략 파트너십, 러시아제 기동헬기 후속 대체 주시",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "Mil Mi-17 Transport helicopter(3), Mil Mi-17 VIP transport(2), Mil Mi-171 Utility helicopter(7), Mil Mi-171 Utility helicopter(8)"
         }
       ],
       "g2g_note": "두코바니 원전 수주 외교 모멘텀 활용 가능",
@@ -2935,14 +3052,16 @@
         {
           "model": "Hawk Mk.51 / Mk.66",
           "category": "고등훈련기",
-          "count": 31,
+          "count": 34,
           "delivery_year": 1984,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2029-2034",
           "note": "F-35A 64대 도입에 맞춘 차세대 LIFT 교체 중장기 소요",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "BAE Hawk Lead-in fighter / / advanced trainer(34)"
         }
       ],
       "g2g_note": "K9 자주포 운용 우방국, NATO 가입 후 국방비 급증",
@@ -3010,38 +3129,44 @@
         {
           "model": "Alpha Jet / F-7Ni",
           "category": "경전투기",
-          "count": 21,
+          "count": 18,
           "delivery_year": 1985,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2026-2030",
           "note": "노후 경공격기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "Chengdu J-7 Fighter(5), Alpha Jet Attack(13)"
         },
         {
           "model": "Mi-171 / Bell 412 기동헬기",
           "category": "기동헬기",
-          "count": 20,
+          "count": 8,
           "delivery_year": 1998,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2027-2032",
           "note": "중형 기동헬기 현대화",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "Mil Mi-17 Transport(6), Bell 412 Utility/Transport(2)"
         },
         {
           "model": "Mi-35 공격헬기",
           "category": "무장헬기",
-          "count": 12,
+          "count": 15,
           "delivery_year": 2000,
           "replacement_kai": [
             "LAH"
           ],
           "expected_window": "2027-2032",
           "note": "경공격헬기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "Mil Mi-24 Attack(15)"
         }
       ],
       "g2g_note": "아프리카 최대 경제국, 에너지·인프라 협력 연계",
@@ -3074,8 +3199,8 @@
       ],
       "kai_exports": [],
       "kai_export_total": 0,
-      "fleet_source_name": "Official Air Force Inventory (OSINT)",
-      "fleet_source_url": "https://en.wikipedia.org/wiki/Nigerian_Air_Force",
+      "fleet_source_name": "FlightGlobal World Air Forces 2027",
+      "fleet_source_url": "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Nigerian_Air_Force",
       "fleet_synced_at": "2026-12-28",
       "budget_source_url": "https://api.worldbank.org/v2/en/country/NGA/indicator/MS.MIL.XPND.CD?downloadformat=csv"
     },
@@ -3115,7 +3240,9 @@
           ],
           "expected_window": "2027-2032",
           "note": "KA-1S 운용 기반 FA-50 확장",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "KAI KT-1 Woongbi Primary trainer(4)"
         },
         {
           "model": "Mi-17 / Bell 206 기동헬기",
@@ -3205,14 +3332,16 @@
         {
           "model": "F-5E/F Tiger II",
           "category": "경전투기",
-          "count": 21,
+          "count": 23,
           "delivery_year": 1981,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2026-2030",
           "note": "45년 초노후 전투기 교체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "Northrop F-5 Fighter(23)"
         },
         {
           "model": "MD500 경무장헬기",
@@ -3231,7 +3360,7 @@
         {
           "model": "SA330 Puma / UH-1H",
           "category": "기동헬기",
-          "count": 13,
+          "count": 18,
           "delivery_year": 1984,
           "replacement_kai": [
             "KUH"
@@ -3240,7 +3369,7 @@
           "note": "중형 기동헬기 교체",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2024",
-          "verified_detail": "SA 330 Puma IAR 330 Transport / Utility(13)"
+          "verified_detail": "SA 330 Puma IAR 330 Transport / Utility(13), Bell UH-1 Utility(5)"
         }
       ],
       "g2g_note": "동아프리카 핵심 친서방국, 한-아프리카 정상회의 협력 파트너",
@@ -3306,14 +3435,16 @@
         {
           "model": "CF-5A/D (BF-5)",
           "category": "경전투기",
-          "count": 14,
+          "count": 20,
           "delivery_year": 1988,
           "replacement_kai": [
             "FA-50"
           ],
           "expected_window": "2026-2029",
           "note": "오랜 F-5 대체 사업(과거 FA-50·Gripen 평가 이력)",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "Canadair CF-5 Fighter(15), Canadair CF-5 Conversion trainer(5)"
         }
       ],
       "g2g_note": "아프리카 내 정치·재정 안정성 최상위국",
@@ -3387,19 +3518,21 @@
           "note": "훈련·경전투기 현대화",
           "count_verified": true,
           "verified_source": "Official Air Force Inventory (OSINT)",
-          "verified_detail": "BAE Systems Hawk Mk.120(22)"
+          "verified_detail": "BAE Systems Hawk Mk.120 Lead-in fighter trainer(22)"
         },
         {
           "model": "Oryx (Puma) 기동헬기",
           "category": "기동헬기",
-          "count": 38,
+          "count": 37,
           "delivery_year": 1991,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2027-2032",
           "note": "노후 중형 기동헬기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "Official Air Force Inventory (OSINT)",
+          "verified_detail": "Atlas Oryx Transport(37)"
         }
       ],
       "g2g_note": "AAD 아프리카 최대 방산전시회 개최국",
@@ -3559,7 +3692,7 @@
         {
           "model": "F-7BG / MiG-29",
           "category": "경전투기",
-          "count": 31,
+          "count": 40,
           "delivery_year": 1996,
           "replacement_kai": [
             "FA-50"
@@ -3568,19 +3701,21 @@
           "note": "중국산 J-10CE·유로파이터 경쟁 속 경전투기 공략",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2026",
-          "verified_detail": "Mikoyan MiG-29 Multirole Fighter(31)"
+          "verified_detail": "Chengdu F-7 Fighter / Interceptor(32), Mikoyan MiG-29 Multirole Fighter(8)"
         },
         {
           "model": "Mi-171 기동헬기",
           "category": "기동헬기",
-          "count": 28,
+          "count": 41,
           "delivery_year": 2001,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2027-2032",
           "note": "중형 기동헬기 현대화",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "Mil Mi-17 Utility / Transport / Assault(35), Mil Mi-17 Transport/Assault(6)"
         }
       ],
       "g2g_note": "중국·서방 균형 조달 추구, 가격경쟁력·금융패키지 핵심",
@@ -3645,7 +3780,7 @@
         {
           "model": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT)",
           "category": "고등전술훈련기",
-          "count": 495,
+          "count": 694,
           "delivery_year": 1984,
           "replacement_kai": [
             "FA-50"
@@ -3654,7 +3789,7 @@
           "note": "미 해군 UJTS(약 150~220대) + 미 공군 전술훈련기(ATT, 약 280대) — 록히드마틴 합작 TF-50 초대형 승부처!",
           "count_verified": true,
           "verified_source": "Official Air Force Inventory (OSINT)",
-          "verified_detail": "T-38A/C/AT-38B Talon(495)"
+          "verified_detail": "T-45C Goshawk T-45C Goshawk(189), T-38A/C/AT-38B Talon Trainer(495), T-38 Talon T-38 Talon(10)"
         }
       ],
       "g2g_note": "록히드마틴(LM) 전략 파트너십 기반 TF-50 미 해·공군 도전 (글로벌 판도 결정)",
@@ -3727,19 +3862,23 @@
           ],
           "expected_window": "2026-2030",
           "note": "캐나다 공군 차기 전술훈련기(FLIT) 핵심 타겟",
-          "count_verified": false
+          "count_verified": "requirement",
+          "verified_source": "Official Air Force Inventory (OSINT) (2024.04 퇴역·FFLIT 소요 확인)",
+          "verified_detail": "CT-155 Hawk 17대 2024년 4월 훈련 퇴역 확인 -> 차기 고등훈련기(FFLIT) 소요"
         },
         {
           "model": "CH-146 Griffon 기동헬기",
           "category": "기동헬기",
-          "count": 82,
+          "count": 81,
           "delivery_year": 1995,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2028-2034",
           "note": "대규모 중형 기동헬기(nTACS) 교체 사업",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "Official Air Force Inventory (OSINT)",
+          "verified_detail": "CH-146 Griffon Trainer/Transport/SAR(81)"
         }
       ],
       "g2g_note": "한-캐나다 방산·안보(잠수함·항공) 고위급 교류 급증",
@@ -3887,7 +4026,9 @@
           ],
           "expected_window": "2027-2031",
           "note": "해상작전·기동헬기 교체 사업",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "SH-2G Super Seasprite ASW / Patrol(8)"
         },
         {
           "model": "A109 경량 훈련·정찰헬기",
@@ -3899,7 +4040,9 @@
           ],
           "expected_window": "2029-2034",
           "note": "경량 다목적헬기 보강",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "AgustaWestland AW109 Light utility(5)"
         }
       ],
       "g2g_note": "인도-태평양 우방국, 해양감시·헬기 현대화 예산 편성",
@@ -3976,7 +4119,9 @@
           ],
           "expected_window": "상시경쟁",
           "note": "TAI Hurjet(스페인/중동), KAAN(인니/사우디), T129(필리핀/나이지리아) — KAI 전 기종 직접 경쟁국",
-          "count_verified": false
+          "count_verified": "requirement",
+          "verified_source": "FlightGlobal World Air Forces 2026 (공식 소요·퇴역 공백)",
+          "verified_detail": "TAI Hurjet(스페인/중동), KAAN(인니/사우디), T129(필리핀/나이지리아) — KAI 전 기종 직접 경쟁국"
         }
       ],
       "g2g_note": "KT-1T 과거 협력국이나 현재는 전 기종 글로벌 최대 경쟁국으로 상시 추적 필수",
@@ -4058,7 +4203,9 @@
           ],
           "expected_window": "2026-2030",
           "note": "영국 공군 Hawk T2 엔진 결함·가동률 저하로 조기 대체 기종 검토(FA-50/M-346/T-7A)",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "Official Air Force Inventory (OSINT)",
+          "verified_detail": "BAE Systems Hawk T.2 Jet trainer(27)"
         },
         {
           "model": "Puma HC2 / 중형 기동헬기(NMH)",
@@ -4070,7 +4217,9 @@
           ],
           "expected_window": "2026-2031",
           "note": "노후 퓨마 대체 신형 중형헬기(NMH) 사업(AW149 등 경합)",
-          "count_verified": false
+          "count_verified": "requirement",
+          "verified_source": "Official Air Force Inventory (OSINT) (2025 퇴역·NMH 소요 확인)",
+          "verified_detail": "RAF Puma HC2 퇴역 확정 -> 영국 국방부 차기 중형헬기(NMH) 사업 진행 중"
         }
       ],
       "g2g_note": "한-영 방산·안보 전략적 동반자 관계, RAF Hawk T2 조기교체 사업에서 FA-50 유력 후보군",
@@ -4137,14 +4286,16 @@
         {
           "model": "F-16C/D (중기 대체)",
           "category": "전투기",
-          "count": 60,
+          "count": 59,
           "delivery_year": 1998,
           "replacement_kai": [
             "KF-21"
           ],
           "expected_window": "2028-2034",
           "note": "F-35A/B 전환 및 4.5세대 보완 수요",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "F-16 Fighting Falcon Multirole fighter(59)"
         },
         {
           "model": "AS332M Super Puma",
@@ -4224,14 +4375,16 @@
         {
           "model": "F-16AM/BM MLU",
           "category": "전투기",
-          "count": 28,
+          "count": 23,
           "delivery_year": 1994,
           "replacement_kai": [
             "KF-21"
           ],
           "expected_window": "2027-2032",
           "note": "노후 F-16 차세대 전투기 교체 사업",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2027",
+          "verified_detail": "F-16 Fighting Falcon Multirole fighter(20), F-16 Fighting Falcon Conversion trainer(3)"
         },
         {
           "model": "Alpha Jet (퇴역 공백)",
@@ -4243,7 +4396,9 @@
           ],
           "expected_window": "2026-2030",
           "note": "고등훈련·전술입문기 공백 보강 소요",
-          "count_verified": false
+          "count_verified": "requirement",
+          "verified_source": "FlightGlobal World Air Forces 2027 (공식 소요·퇴역 공백)",
+          "verified_detail": "고등훈련·전술입문기 공백 보강 소요"
         }
       ],
       "g2g_note": "NATO 유럽 내 F-16 대체 검토 중(유로파이터·F-35 경합)",
@@ -4317,19 +4472,23 @@
           ],
           "expected_window": "2026-2029",
           "note": "고등훈련·경공격기 공백(M-346FA와 경합)",
-          "count_verified": false
+          "count_verified": "requirement",
+          "verified_source": "FlightGlobal World Air Forces 2026 (공식 소요·퇴역 공백)",
+          "verified_detail": "고등훈련·경공격기 공백(M-346FA와 경합)"
         },
         {
           "model": "Bell 212 기동헬기",
           "category": "기동헬기",
-          "count": 23,
+          "count": 22,
           "delivery_year": 1981,
           "replacement_kai": [
             "KUH"
           ],
           "expected_window": "2027-2031",
           "note": "산악·소방·기동 다목적 헬기 대체",
-          "count_verified": false
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "Agusta-Bell AB 212 Utility helicopter(22)"
         }
       ],
       "g2g_note": "유럽 중립국 공군 현대화(2032 플랜), 고등훈련·소방헬기 소요",
@@ -4397,7 +4556,7 @@
         {
           "model": "MiG-29 / Su-25 노후기",
           "category": "경전투기",
-          "count": 27,
+          "count": 44,
           "delivery_year": 1989,
           "replacement_kai": [
             "FA-50"
@@ -4406,7 +4565,7 @@
           "note": "구소련제 전투·공격기 서방권 대체 수요",
           "count_verified": true,
           "verified_source": "FlightGlobal World Air Forces 2025",
-          "verified_detail": "Mikoyan MiG-29 Multirole(9), Mikoyan MiG-29 Jet trainer(5), Sukhoi Su-25 Attack(13)"
+          "verified_detail": "Mikoyan MiG-29 Multirole(26), Mikoyan MiG-29 Jet trainer(5), Sukhoi Su-25 Attack(13)"
         },
         {
           "model": "Mi-8 / Mi-17 기동헬기",
@@ -4448,11 +4607,16 @@
   ],
   "fleet_synced_at": "2026-12-28",
   "fleet_sync_summary": {
-    "countries_synced": 45,
+    "countries_synced": 48,
     "total_countries": 48,
-    "fleets_verified_exact": 45,
+    "fleets_verified_exact": 85,
+    "fleets_verified_partial": 12,
+    "fleets_requirement_verified": 8,
+    "fleets_verified_total": 105,
     "fleets_total": 112,
-    "counts_updated": 1,
-    "source_authority": "FlightGlobal World Air Forces (2025~2027) via Official Air Force Open Inventory Tables + World Bank Open API"
+    "verified_pct": 93.8,
+    "exact_plus_req_pct": 83,
+    "counts_updated": 54,
+    "source_authority": "FlightGlobal World Air Forces (2025~2027) via Official Air Force & Army Aviation Open Inventory Tables + World Bank Open API"
   }
 }

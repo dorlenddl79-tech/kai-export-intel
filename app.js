@@ -139,9 +139,29 @@ function getCleanFleets(c) {
     count: Number(f.count) || 0,
     delivery_year: Number(f.delivery_year) || 1992,
     age: Math.max(0, 2026 - (Number(f.delivery_year) || 1992)),
-    kai: (f.replacement_kai && f.replacement_kai[0]) || 'FA-50'
+    kai: (f.replacement_kai && f.replacement_kai[0]) || 'FA-50',
+    verified: f.count_verified ?? false,
+    vSource: f.verified_source || '',
+    vDetail: f.verified_detail || ''
   }));
   return c._cleanFleets;
+}
+
+function buildFleetVerifyBadge(f, compact = false) {
+  if (f.verified === true) {
+    const tip = `[공식검증] ${f.vSource || 'FlightGlobal WAF / 공식 공군현황'}${f.vDetail ? `\n원문 매칭: ${f.vDetail}` : ''}`;
+    return `<span class="vf-tag vf-exact${compact ? ' vf-sm' : ''}" title="${esc(tip)}">${compact ? '검증' : '공식검증'}</span>`;
+  }
+  if (f.verified === 'requirement') {
+    const tip = `[공식소요·퇴역] ${f.vSource || '공식 공개 소요'}${f.vDetail ? `\n근거: ${f.vDetail}` : ''}`;
+    return `<span class="vf-tag vf-req${compact ? ' vf-sm' : ''}" title="${esc(tip)}">${compact ? '소요' : '공식소요'}</span>`;
+  }
+  if (f.verified === 'partial') {
+    const tip = `[원문대조] ${f.vSource || 'FlightGlobal WAF / 공식 공군현황'}${f.vDetail ? `\n${f.vDetail}` : ''}`;
+    return `<span class="vf-tag vf-partial${compact ? ' vf-sm' : ''}" title="${esc(tip)}">${compact ? '대조' : '원문대조'}</span>`;
+  }
+  const tip = '[1차추정] 공식 공개 테이블 미등재 또는 퇴역 진행 기종 (1차 OSINT 추정치)';
+  return `<span class="vf-tag vf-est${compact ? ' vf-sm' : ''}" title="${esc(tip)}">${compact ? '추정' : '1차추정'}</span>`;
 }
 
 function getPlatMetrics(c, plat) {
@@ -626,7 +646,12 @@ async function renderCountrySpec(iso, mountId) {
     }
     const matching = fls.filter(f => f.kai === p);
     const basisHtml = matching.length
-      ? matching.map(f => `<span class="b-model">${esc(f.model)}</span> <span class="b-meta">${f.count}대 · 노후 ${f.age}년</span>`).join('<span class="b-meta"> / </span>')
+      ? matching.map(f => {
+          const detailLine = f.vDetail
+            ? `<div class="sp-vdetail" title="${esc(f.vSource || '')}">↳ ${esc(f.vDetail)}</div>`
+            : '';
+          return `<div class="sp-basis-row"><span class="b-model">${esc(f.model)}</span> <span class="b-meta">${f.count}대 · 노후 ${f.age}년</span> ${buildFleetVerifyBadge(f, false)}${detailLine}</div>`;
+        }).join('')
       : `<span class="b-meta">전체 기단 평균 ${c.avg_fleet_age}년 · ${c.total_legacy_count}대 · ${esc(c.stage_label)}</span>`;
 
     const mathHtml = bd ? `
@@ -686,7 +711,8 @@ async function renderCountrySpec(iso, mountId) {
       ${platRows}
       <div class="spec-src-note">
         ※ 기단 출처: ${esc(c.fleet_source_name || 'FlightGlobal WAF · 공군 공식 공개현황')} (동기화: ${esc(c.fleet_synced_at || syncDt)})
-        ${c.fleet_source_url ? `<a class="spec-src-link" href="${esc(c.fleet_source_url)}" target="_blank" rel="noopener">공식 보유현황 원문 ↗</a>` : ''}
+        ${c.fleet_source_url ? `<a class="spec-src-link" href="${esc(c.fleet_source_url)}" target="_blank" rel="noopener">공군 보유현황 원문 ↗</a>` : ''}
+        ${(c.fleet_source_urls_extra || []).map((u, idx) => `<a class="spec-src-link" href="${esc(u)}" target="_blank" rel="noopener">육·해군 항공 원문${(c.fleet_source_urls_extra.length > 1 ? ` ${idx + 1}` : '')} ↗</a>`).join('')}
       </div>
     </div>
 
@@ -1177,6 +1203,21 @@ function renderCountriesTable() {
   document.getElementById('ctCountLabel').textContent =
     `표시 ${list.length} / ${countries.length}개국 · 노후기 ${totalUnits.toLocaleString()}대 · KAI 기수출 ${exportedCount}개국 ${totalExports}대`;
 
+  // Live Fleet OSINT Verification Coverage Banner
+  const allFleets = countries.flatMap(c => getCleanFleets(c));
+  const vExact = allFleets.filter(f => f.verified === true).length;
+  const vPartial = allFleets.filter(f => f.verified === 'partial').length;
+  const vReq = allFleets.filter(f => f.verified === 'requirement').length;
+  const vEst = allFleets.length - vExact - vPartial - vReq;
+  const vPct = allFleets.length ? (((vExact + vPartial + vReq) / allFleets.length) * 100).toFixed(1) : '0.0';
+  const srcBar = document.getElementById('fleetSourceBar');
+  if (srcBar) {
+    srcBar.innerHTML =
+      `<strong>공식 기단 검증률 ${vPct}% (${vExact + vPartial + vReq}/${allFleets.length}개 라인 · 실측 ${vExact} · 원문대조 ${vPartial} · 공식소요 ${vReq} · 1차추정 ${vEst})</strong>` +
+      ` &nbsp;|&nbsp; ※ 기단: FlightGlobal WAF(2025~2027) 인용 48개국 공·육·해군 공식 공개현황 자동 동기화 (배지 호버 시 원문 기종·대수 근거 표시)` +
+      ` &nbsp;|&nbsp; ※ 국방비: World Bank Open API (46/48개국 실측)`;
+  }
+
   // Update sort arrows
   document.querySelectorAll('.excel-tbl thead th.sortable').forEach(th => {
     const ind = th.querySelector('.sort-ind');
@@ -1217,7 +1258,7 @@ function renderCountriesTable() {
       <td style="text-align:right"><div class="ct-age" style="margin-top:0;font-weight:700;color:var(--ink-2)">${c.avg_fleet_age}년</div></td>
       <td>
         <div class="ft-breakdown">
-          ${fls.map(f => `<div class="ft-line"><span class="ptag ptag-${f.kai.toLowerCase().replace('-', '')}">${f.kai}</span><span class="ft-cnt">${f.count}대</span><span class="ft-model">${esc(f.model)}</span><span class="ft-age">(${f.age}년)</span></div>`).join('')}
+          ${fls.map(f => `<div class="ft-line"><span class="ptag ptag-${f.kai.toLowerCase().replace('-', '')}">${f.kai}</span><span class="ft-cnt">${f.count}대</span><span class="ft-model">${esc(f.model)}</span><span class="ft-age">(${f.age}년)</span>${buildFleetVerifyBadge(f, true)}</div>`).join('')}
         </div>
       </td>
       <td class="mono" style="text-align:right;font-weight:700;white-space:nowrap">$${c.budget_usd_b}B</td>
@@ -1276,7 +1317,10 @@ function exportDailyWordReport() {
   const mentionedIsos = [...new Set(allToday.map(x => x.country_iso3).filter(iso => iso && byIso[iso]))];
   const countryRows = mentionedIsos.map(iso => {
     const c = byIso[iso];
-    const flTxt = getCleanFleets(c).map(f => `[${f.kai}] ${f.model} ${f.count}대(${f.age}년)`).join('<br/>');
+    const flTxt = getCleanFleets(c).map(f => {
+      const vt = f.verified === true ? '공식검증' : f.verified === 'requirement' ? '공식소요' : f.verified === 'partial' ? '원문대조' : '1차추정';
+      return `[${f.kai}] ${f.model} ${f.count}대(${f.age}년·${vt})`;
+    }).join('<br/>');
     const exTxt = (c.kai_exports || []).length ? c.kai_exports.map(x => `${x.model} ${x.count}대`).join(', ') : '-';
     const scTxt = PLATFORMS.filter(pl => c.platform_scores?.[pl] != null)
       .map(pl => `${pl} <b>${c.platform_scores[pl]}점</b>(경쟁${c.platform_score_breakdown?.[pl]?.comp_penalty ?? 0})`).join(' · ');
@@ -1691,17 +1735,24 @@ function resizeAllCharts() {
       });
     });
     document.getElementById('exportCsvBtn').addEventListener('click', () => {
-      const rows = [['국가', 'ISO3', '대륙', '사업단계', 'KAI 기수출 실적', '기수출 합계(대)', '총노후기(대)', '평균기령(년)', '국방예산($B)', 'FA-50', 'KF-21', 'KUH', 'LAH', '보유기종별 1:1 내역', '기단 출처', '기단 원문 URL', '국방비 원본 CSV URL', '최종 동기화일']];
+      const rows = [['국가', 'ISO3', '대륙', '사업단계', 'KAI 기수출 실적', '기수출 합계(대)', '총노후기(대)', '평균기령(년)', '국방예산($B)', 'FA-50', 'KF-21', 'KUH', 'LAH', '보유기종별 1:1 내역', '기종별 검증상태', '공식 원문 매칭 근거', '기단 출처', '공군 원문 URL', '육·해군 추가 URL', '국방비 원본 CSV URL', '최종 동기화일']];
       const exportList = lastFilteredCountries.length ? lastFilteredCountries : countries;
       exportList.forEach(c => {
         const expStr = (c.kai_exports || []).map(x => `${x.model} ${x.count}대(${x.year})`).join(' / ') || '-';
-        const flStr = getCleanFleets(c).map(f => `[${f.kai}] ${f.model} ${f.count}대(${f.age}년)`).join(' | ');
-        rows.push([c.name_ko, c.iso3, c.continent, c.stage_label, expStr, c.kai_export_total || 0, c.total_legacy_count, c.avg_fleet_age, c.budget_usd_b, c.platform_scores?.['FA-50'] ?? '', c.platform_scores?.['KF-21'] ?? '', c.platform_scores?.['KUH'] ?? '', c.platform_scores?.['LAH'] ?? '', flStr, c.fleet_source_name || '', c.fleet_source_url || '', c.budget_source_url || '', c.fleet_synced_at || '']);
+        const fls = getCleanFleets(c);
+        const flStr = fls.map(f => `[${f.kai}] ${f.model} ${f.count}대(${f.age}년)`).join(' | ');
+        const vStatStr = fls.map(f => {
+          const lbl = f.verified === true ? '공식검증' : f.verified === 'requirement' ? '공식소요' : f.verified === 'partial' ? '원문대조' : '1차추정';
+          return `${f.model}:${lbl}`;
+        }).join(' | ');
+        const vDetStr = fls.map(f => f.vDetail ? `${f.model} => ${f.vDetail}` : `${f.model} => 미등재(추정)`).join(' | ');
+        const extraUrlsStr = (c.fleet_source_urls_extra || []).join(' ; ');
+        rows.push([c.name_ko, c.iso3, c.continent, c.stage_label, expStr, c.kai_export_total || 0, c.total_legacy_count, c.avg_fleet_age, c.budget_usd_b, c.platform_scores?.['FA-50'] ?? '', c.platform_scores?.['KF-21'] ?? '', c.platform_scores?.['KUH'] ?? '', c.platform_scores?.['LAH'] ?? '', flStr, vStatStr, vDetStr, c.fleet_source_name || '', c.fleet_source_url || '', extraUrlsStr, c.budget_source_url || '', c.fleet_synced_at || '']);
       });
       const csv = '\uFEFF' + rows.map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(',')).join('\n');
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8;' }));
-      a.download = `KAI_수출기획팀_기단현황_출처포함_${briefingsIndex.latest_date || 'latest'}.csv`;
+      a.download = `KAI_수출기획팀_기단현황_검증근거포함_${briefingsIndex.latest_date || 'latest'}.csv`;
       a.click();
     });
 
