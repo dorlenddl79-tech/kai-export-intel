@@ -67,6 +67,7 @@ const COMP_CLASS_MAP = {
 };
 
 const SVG_JET = `<svg viewBox="0 0 36 22" fill="currentColor"><path d="M18 1L20.5 8.5L34 13.5V15.8L20.5 13.3L19.8 18.5L24 20.2V21.5L18 20.2L12 21.5V20.2L16.2 18.5L15.5 13.3L2 15.8V13.5L15.5 8.5L18 1Z"/></svg>`;
+const SVG_HELI = `<svg viewBox="0 0 36 22" fill="currentColor"><path d="M5 4H31V5.8H19V8.2H22.5C25.5 8.2 27.5 10.2 27.5 13C27.5 15.3 25.7 16.8 23.2 16.8H14.5C12.3 16.8 10.6 15.4 10.2 13.4L4.2 12.2V14.5H2.4V8.5H4.2V10.4L10.8 11.2C11.4 9.4 13 8.2 15 8.2H17V5.8H5V4ZM12.5 18.5H25.5V20H12.5V18.5Z"/></svg>`;
 const SVG_G2G = `<svg viewBox="0 0 36 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="3.4"/><circle cx="24" cy="8" r="3.4"/><path d="M5 19c1-4 4-6 7-6s6 2 7 6M17 19c1-4 4-6 7-6s6 2 7 6"/></svg>`;
 
 const state = {
@@ -208,14 +209,18 @@ function hideScoreFormulaPopover() {
 
 function buildVisualStamp(it) {
   const p = it.target_platforms?.[0] || 'FA-50';
+  const getIcon = plat => (plat === 'KUH' || plat === 'LAH') ? SVG_HELI : SVG_JET;
+
   if (it.track === 'A') {
-    const sub = p === 'FA-50' ? '경전투' : p === 'KF-21' ? '4.5세대' : p === 'KUH' ? '기동헬기' : '무장헬기';
-    return `<div class="vstamp st-${p.toLowerCase().replace('-', '')}">${SVG_JET}<div class="vstamp-main">${p}</div><div class="vstamp-sub">${sub}</div></div>`;
+    const slug = p.toLowerCase().replace('-', '');
+    return `<div class="vstamp st-kai st-${slug}">${getIcon(p)}<div class="vstamp-main">${p}</div></div>`;
   }
   if (it.track === 'B') {
     const comp = it.competitors?.[0] || '경쟁기';
     const cls = COMP_CLASS_MAP[comp] || p;
-    return `<div class="vstamp st-comp">${SVG_JET}<div class="vstamp-main">${cls}급</div><div class="vstamp-sub">vs ${esc(comp)}</div></div>`;
+    const slug = cls.toLowerCase().replace('-', '');
+    const shortComp = comp.split('/')[0].trim();
+    return `<div class="vstamp st-rival st-r-${slug}"><span class="vs-ico">${getIcon(cls)}</span><div class="vstamp-rival">${esc(shortComp)}</div><div class="vstamp-tier">${cls}급</div></div>`;
   }
   const roleFull = (it.vip_roles || [])[0] || '대통령·정상';
   return `<div class="vstamp ${it.is_defense_agenda ? 'st-vipd' : 'st-vipn'}">${SVG_G2G}<div class="vstamp-main">${it.is_defense_agenda ? 'G2G 방산' : 'G2G 외교'}</div><div class="vstamp-sub">${esc(roleFull)} · ${p}</div></div>`;
