@@ -21,17 +21,18 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Sync World Bank Military Expenditure & Re-aggregate
+      - name: Sync World Bank Budgets, Official OSINT Fleets & Re-aggregate
         run: |
           node scripts/sync_worldbank.mjs
+          node scripts/sync_fleets_osint.mjs
           node scripts/aggregate_dashboard.mjs
 
-      - name: Commit updated budget data
+      - name: Commit updated budget & fleet data
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
           if ! git diff --staged --quiet; then
-            git commit -m "chore(budget): sync World Bank defense expenditure ($(date -u +'%Y-%m-%d'))"
+            git commit -m "chore(sync): update World Bank budgets & official OSINT active fleets ($(date -u +'%Y-%m-%d'))"
             git push origin HEAD:main
           fi

@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=8.6" />
+  <link rel="stylesheet" href="./style.css?v=9.0" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -240,7 +240,9 @@
         <div class="st-grp">
           <button id="openScoreGuideBtn" class="btn-outline" type="button">점수 산출 공식</button>
           <button id="resetExcelFiltersBtn" class="btn-outline" type="button">필터 초기화</button>
-          <button id="exportCsvBtn" class="btn-outline btn-excel" type="button">엑셀(CSV) 다운로드</button>
+          <a class="btn-outline" href="./data/fleet_baseline.json" download="KAI_48개국_기단원본_출처포함.json" title="48개국 기단·출처 원본 JSON 다운로드">기단 원본 (.json)</a>
+          <a class="btn-outline" href="https://api.worldbank.org/v2/en/indicator/MS.MIL.XPND.CD?downloadformat=csv" target="_blank" rel="noopener" title="World Bank 공식 국방예산 전체 CSV(.zip) 직접 다운로드">World Bank 원본 (.zip)</a>
+          <button id="exportCsvBtn" class="btn-outline btn-excel" type="button">기단·출처 CSV 다운로드</button>
         </div>
       </div>
 
@@ -508,28 +510,39 @@
           </div>
         </div>
 
-        <!-- 3. Data Provenance & Transparency Guarantee -->
+        <!-- 3. Data Provenance & Always-Available Official Downloads -->
         <div class="algo-sec">
           <div class="algo-sec-h">
-            <strong>03. 데이터 출처 및 신뢰성 보증</strong>
-            <span>임의 추정 수치를 숨기지 않고 모든 출처와 기준일을 화면에 투명하게 표기합니다</span>
+            <strong>03. 데이터 출처 및 원본 상시 다운로드</strong>
+            <span>모든 수치의 공식 출처 URL을 투명하게 공개하며, 클릭 시 원본 데이터를 즉시 내려받을 수 있습니다</span>
           </div>
           <div class="algo-src-grid">
             <div class="asrc-box">
-              <strong>뉴스 · 외교 동향</strong>
+              <strong>뉴스 · 외교 동향 (매일 2회 자동 + AI 검수)</strong>
               <p>Defense News · Breaking Defense · Airforce Tech · Naval News · Army Recognition · Google News(EN/KR). 모든 카드 클릭 시 원문 기사 링크로 직접 이동.</p>
             </div>
             <div class="asrc-box">
-              <strong>국가별 국방예산</strong>
-              <p>World Bank Open API 공식 통계(<code>MS.MIL.XPND.CD</code>, 2020~2025) 매주 자동 동기화. 43개국 실측 반영(미공시 UAE만 공개 추정치 명시).</p>
+              <strong>국가별 국방예산 (매주 자동 동기화)</strong>
+              <p>World Bank Open API 공식 통계(<code>MS.MIL.XPND.CD</code>, 2020~2025) 46/48개국 실측 반영(미공시 UAE·우즈벡 추정 명시).</p>
+              <div class="asrc-links">
+                <a href="https://api.worldbank.org/v2/en/indicator/MS.MIL.XPND.CD?downloadformat=csv" target="_blank" rel="noopener">World Bank 전체 원본 CSV(.zip) ↗</a>
+              </div>
             </div>
             <div class="asrc-box">
               <strong>KAI 기수출 실적</strong>
               <p>KAI 공식 홈페이지(koreaaero.com) 및 공개 공시 기준 9개국 236대(FA-50·KT-1·KUH) 공식 수출 이력 반영.</p>
+              <div class="asrc-links">
+                <a href="https://www.koreaaero.com" target="_blank" rel="noopener">KAI 공식 홈페이지 ↗</a>
+              </div>
             </div>
             <div class="asrc-box">
-              <strong>보유 노후기단 현황</strong>
-              <p>FlightGlobal WAF · SIPRI 공개 자료 기반 1차 OSINT 베이스라인(2026년 기준 추정치 포함). 유료 DB(Janes 등) 및 대외비 미사용.</p>
+              <strong>48개국 보유 기단 (매주 자동 OSINT 동기화)</strong>
+              <p>FlightGlobal World Air Forces(2025~2027) 인용 각국 공군 공식 보유현황 테이블을 매주 자동 동기화. 유료 DB(Janes) 및 대외비 미사용.</p>
+              <div class="asrc-links">
+                <a href="./data/fleet_baseline.json" download="KAI_48개국_기단원본_출처포함.json">기단·출처 JSON 다운로드 ↓</a>
+                <a href="https://armstransfers.sipri.org/" target="_blank" rel="noopener">SIPRI 공식 DB ↗</a>
+                <a href="https://www.flightglobal.com/reports" target="_blank" rel="noopener">FlightGlobal WAF ↗</a>
+              </div>
             </div>
           </div>
         </div>
@@ -537,6 +550,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=8.6"></script>
+  <script src="./app.js?v=9.0"></script>
 </body>
 </html>

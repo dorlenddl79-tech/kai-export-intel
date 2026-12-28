@@ -684,7 +684,10 @@ async function renderCountrySpec(iso, mountId) {
         <button class="sp-guide-link" type="button" onclick="document.getElementById('scoreGuideModal').style.display='flex'">산출 공식?</button>
       </div>
       ${platRows}
-      <div class="spec-src-note">※ 기단 출처: FlightGlobal WAF · SIPRI 공개 자료 기반 1차 OSINT 베이스라인 (2026년 기준 · 추정치 포함)</div>
+      <div class="spec-src-note">
+        ※ 기단 출처: ${esc(c.fleet_source_name || 'FlightGlobal WAF · 공군 공식 공개현황')} (동기화: ${esc(c.fleet_synced_at || syncDt)})
+        ${c.fleet_source_url ? `<a class="spec-src-link" href="${esc(c.fleet_source_url)}" target="_blank" rel="noopener">공식 보유현황 원문 ↗</a>` : ''}
+      </div>
     </div>
 
     <div class="kpi4">
@@ -696,7 +699,10 @@ async function renderCountrySpec(iso, mountId) {
 
     <div class="sec-h"><span>국방예산 추이 ($B)</span><span style="color:var(--muted);font-weight:500">GDP ${c.budget_gdp_pct}%</span></div>
     ${budgetBlock}
-    <div class="spec-src-note">※ 예산 출처: World Bank Open API · 2020~2025 공식 통계 (동기화: ${esc(syncDt)}${hist.length ? '' : ' · UAE 추정치'})</div>
+    <div class="spec-src-note">
+      ※ 예산 출처: World Bank Open API · 2020~2025 공식 통계 (동기화: ${esc(syncDt)}${hist.length ? '' : ' · 미공시 추정치'})
+      ${c.budget_source_url ? `<a class="spec-src-link" href="${esc(c.budget_source_url)}" target="_blank" rel="noopener">국방비 원본 CSV ↗</a>` : ''}
+    </div>
 
     <div class="vtl-head">
       <span style="font-size:11.5px;font-weight:800">${esc(c.name_ko)} 연혁 (24.01~)</span>
@@ -1685,17 +1691,17 @@ function resizeAllCharts() {
       });
     });
     document.getElementById('exportCsvBtn').addEventListener('click', () => {
-      const rows = [['국가', '대륙', '사업단계', 'KAI 기수출 실적', '기수출 합계(대)', '총노후기(대)', '평균기령(년)', '국방예산($B)', 'FA-50', 'KF-21', 'KUH', 'LAH', '보유기종별 1:1 내역']];
+      const rows = [['국가', 'ISO3', '대륙', '사업단계', 'KAI 기수출 실적', '기수출 합계(대)', '총노후기(대)', '평균기령(년)', '국방예산($B)', 'FA-50', 'KF-21', 'KUH', 'LAH', '보유기종별 1:1 내역', '기단 출처', '기단 원문 URL', '국방비 원본 CSV URL', '최종 동기화일']];
       const exportList = lastFilteredCountries.length ? lastFilteredCountries : countries;
       exportList.forEach(c => {
         const expStr = (c.kai_exports || []).map(x => `${x.model} ${x.count}대(${x.year})`).join(' / ') || '-';
         const flStr = getCleanFleets(c).map(f => `[${f.kai}] ${f.model} ${f.count}대(${f.age}년)`).join(' | ');
-        rows.push([c.name_ko, c.continent, c.stage_label, expStr, c.kai_export_total || 0, c.total_legacy_count, c.avg_fleet_age, c.budget_usd_b, c.platform_scores?.['FA-50'] ?? '', c.platform_scores?.['KF-21'] ?? '', c.platform_scores?.['KUH'] ?? '', c.platform_scores?.['LAH'] ?? '', flStr]);
+        rows.push([c.name_ko, c.iso3, c.continent, c.stage_label, expStr, c.kai_export_total || 0, c.total_legacy_count, c.avg_fleet_age, c.budget_usd_b, c.platform_scores?.['FA-50'] ?? '', c.platform_scores?.['KF-21'] ?? '', c.platform_scores?.['KUH'] ?? '', c.platform_scores?.['LAH'] ?? '', flStr, c.fleet_source_name || '', c.fleet_source_url || '', c.budget_source_url || '', c.fleet_synced_at || '']);
       });
       const csv = '\uFEFF' + rows.map(r => r.map(x => `"${String(x).replace(/"/g, '""')}"`).join(',')).join('\n');
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([csv], { type: 'text/csv;charset=utf-8;' }));
-      a.download = `KAI_수출기획팀_기단현황_${briefingsIndex.latest_date || 'latest'}.csv`;
+      a.download = `KAI_수출기획팀_기단현황_출처포함_${briefingsIndex.latest_date || 'latest'}.csv`;
       a.click();
     });
 

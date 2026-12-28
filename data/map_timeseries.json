@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:28:57.620Z",
+  "updated_at": "2026-12-28T21:41:47.077Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -133,21 +133,6 @@
       "latest_title": "사우디 국방장관 방중, 중국과 안보 및 항행 협력 논의"
     },
     {
-      "iso3": "COL",
-      "name": "콜롬비아",
-      "continent": "Latin America",
-      "coords": [
-        -74.3,
-        4.57
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "latest_title": "마두로 축출 한 달…트럼프, 콜롬비아 대통령과 첫 정상회담"
-    },
-    {
       "iso3": "USA",
       "name": "미국",
       "continent": "North America",
@@ -162,6 +147,21 @@
         "대통령·정상"
       ],
       "latest_title": "국방장관 방미, 미 국방부와 한미 방산 협력 강화 논의"
+    },
+    {
+      "iso3": "COL",
+      "name": "콜롬비아",
+      "continent": "Latin America",
+      "coords": [
+        -74.3,
+        4.57
+      ],
+      "vip_count": 1,
+      "kr_vip": 1,
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "latest_title": "마두로 축출 한 달…트럼프, 콜롬비아 대통령과 첫 정상회담"
     },
     {
       "iso3": "EGY",
@@ -414,20 +414,6 @@
       "latest_title": "사우디-튀르키예, 전투기 및 무인기 공동 생산 협력 논의"
     },
     {
-      "iso3": "COL",
-      "name": "콜롬비아",
-      "continent": "Latin America",
-      "coords": [
-        -74.3,
-        4.57
-      ],
-      "comp_count": 4,
-      "competitors": [
-        "Gripen"
-      ],
-      "latest_title": "콜롬비아, 차세대 전투기 그리펜 E/F 위장 도색 선정"
-    },
-    {
       "iso3": "USA",
       "name": "미국",
       "continent": "North America",
@@ -441,6 +427,20 @@
         "Gripen"
       ],
       "latest_title": "‘트럼프 날개’ 제대로 꺾였다…“1200억짜리 F-35 전투기 포함 군용기 81대 손실” [핫이슈]"
+    },
+    {
+      "iso3": "COL",
+      "name": "콜롬비아",
+      "continent": "Latin America",
+      "coords": [
+        -74.3,
+        4.57
+      ],
+      "comp_count": 4,
+      "competitors": [
+        "Gripen"
+      ],
+      "latest_title": "콜롬비아, 차세대 전투기 그리펜 E/F 위장 도색 선정"
     },
     {
       "iso3": "ESP",
@@ -533,6 +533,20 @@
       "latest_title": "독일과 갈라선 프랑스, 재정난 뚫고 UAE와 라팔 전투기 다시 키운다"
     },
     {
+      "iso3": "ROU",
+      "name": "루마니아",
+      "continent": "Europe",
+      "coords": [
+        24.97,
+        45.94
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "F-35A"
+      ],
+      "latest_title": "“유럽, 미국에 F-35 전투기 루마니아에 배치 요청”"
+    },
+    {
       "iso3": "VNM",
       "name": "베트남",
       "continent": "APAC",
@@ -546,20 +560,6 @@
         "F-35A"
       ],
       "latest_title": "\"베트남에도 도입\" 라팔 수출 확대하는 프랑스, FCAS 등진 독일과 경쟁 심화 전망"
-    },
-    {
-      "iso3": "ROU",
-      "name": "루마니아",
-      "continent": "Europe",
-      "coords": [
-        24.97,
-        45.94
-      ],
-      "comp_count": 1,
-      "competitors": [
-        "F-35A"
-      ],
-      "latest_title": "“유럽, 미국에 F-35 전투기 루마니아에 배치 요청”"
     },
     {
       "iso3": "SGP",
@@ -650,20 +650,6 @@
       "latest_title": "핀란드, 첫 F-35 전투기 인도 및 역사적 도착 기념"
     },
     {
-      "iso3": "BRA",
-      "name": "브라질",
-      "continent": "Latin America",
-      "coords": [
-        -51.93,
-        -14.24
-      ],
-      "comp_count": 2,
-      "competitors": [
-        "Gripen"
-      ],
-      "latest_title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문"
-    },
-    {
       "iso3": "ARG",
       "name": "아르헨티나",
       "continent": "Latin America",
@@ -690,6 +676,20 @@
         "H145M / H225M"
       ],
       "latest_title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
+    },
+    {
+      "iso3": "BRA",
+      "name": "브라질",
+      "continent": "Latin America",
+      "coords": [
+        -51.93,
+        -14.24
+      ],
+      "comp_count": 2,
+      "competitors": [
+        "Gripen"
+      ],
+      "latest_title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문"
     },
     {
       "iso3": "HRV",

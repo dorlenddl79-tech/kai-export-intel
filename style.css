@@ -700,6 +700,15 @@ body {
 .asrc-box strong { display: block; font-size: 12px; font-weight: 800; color: var(--ink); margin-bottom: 3px; }
 .asrc-box p { font-size: 11.5px; color: var(--ink-2); line-height: 1.45; margin: 0; }
 .asrc-box code { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; background: #EAE7E0; padding: 0 4px; border-radius: 3px; }
+.asrc-links { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.asrc-links a {
+  display: inline-flex; align-items: center; gap: 3px;
+  font-size: 11px; font-weight: 700; color: var(--c-fa50); text-decoration: none;
+  background: #EAF0F7; border: 1px solid #C6D5E8; border-radius: 4px; padding: 2px 7px;
+}
+.asrc-links a:hover { background: var(--c-fa50); color: #FFFFFF; border-color: var(--c-fa50); }
+.spec-src-link { color: var(--c-fa50); font-weight: 700; text-decoration: underline; margin-left: 4px; }
+.btn-outline { text-decoration: none; display: inline-flex; align-items: center; }
 
 /* ==================== RESPONSIVE: FOLDABLE / TABLET / MOBILE (<= 1180px) ==================== */
 @media (max-width: 1180px) {
