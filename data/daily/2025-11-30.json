@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "이집트 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "이집트 FA-50 도입 협의 진전 — G2G 금융·절충교역 조건 선제 조율 필요",
         "fleet_bridge": "Alpha Jet 외 145대(38년) → FA-50",
         "title_ko": "[영상] 한국·이집트, FA-50 100대 도입협상 체결 임박…70대 현지 생산 추진"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "[오동룡의 밀리터리 인사이드] 국산 KF-21 보라매 전투기에 줄 선 나라들"
       },
@@ -88,7 +88,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "아랍에미리트(UAE) KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "아랍에미리트(UAE) KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
         "title_ko": "KF-21 보라매, F-35 가격 80% 수준으로 글로벌 시장 공략…UAE와 160억 달러 수출 협상"
       },
@@ -115,36 +115,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "이집트 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "이집트 FA-50 도입 협의 진전 — G2G 금융·절충교역 조건 선제 조율 필요",
         "fleet_bridge": "Alpha Jet 외 145대(38년) → FA-50",
         "title_ko": "“韓-이집트, FA-50 등 방산협력 강화”… 자유무역협정도 추진"
-      },
-      {
-        "id": "2025-11-19_QkFFLCBCb2Vp",
-        "title": "BAE, Boeing, Saab sign LoI to partner on RAF fast-jet trainer programme",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGhpZVV6YUZPYjVlenRQQlM1aC0xVGhiMk9rZFBXVGJHYmpDQW44THcteVdUbnNQazh0T0NVZDBxRF9HczZRRGg2SDZ5elN5RGlfb3Z0dS1QY1VVWUFUb2F3UllyeEVkam5udzQtUWtvSjNRekdJWkg2US1rVFJteXRHRVo?oc=5",
-        "source": "Airforce Technology",
-        "lang": "en",
-        "published_at": "2025-11-19T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "GBR",
-        "country_name_ko": "영국",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "거대 연합군 형성에 따른 경쟁 심화 대응, FA-50의 검증된 신뢰성 및 운용 효율성 강조",
-        "fleet_bridge": "",
-        "title_ko": "BAE·보잉·사브, 영국 훈련기 사업 협력 의향서 체결"
       },
       {
         "id": "2025-11-18_4oCYS0YtMjEg",
@@ -169,7 +142,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "폴란드 KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "‘KF-21 블록2’ 사려고 필리핀·폴란드 ‘오픈런’"
       },
@@ -196,7 +169,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "K방산 '주인공'으로 떠오른 KF-21...뜨거운 관심에도 아직 남은 과제들 [문지방]"
       },
@@ -223,7 +196,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KUH 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "경찰헬기 수리온-무인 소방車… K방산, 민간시장까지 전선 확대"
       },
@@ -250,7 +223,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "아랍에미리트(UAE) FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "아랍에미리트(UAE) FA-50 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
         "title_ko": "공군참모총장, 이집트·UAE 방문…FA-50 등 국산 전투기 수출 지원"
       },
@@ -277,7 +250,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "아랍에미리트(UAE) KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "아랍에미리트(UAE) KF-21 도입 협의 진전 — G2G 금융·절충교역 조건 선제 조율 필요",
         "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
         "title_ko": "UAE, KF-21 전투기 성능 '엄지 척' 도입 가시화…물밑 협상 '속도'"
       }
@@ -309,7 +282,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "[최민석의 생생 밀리터리] F-35 전투기는 과연 완전무결한가? 전력 공백은 없어야 한다"
       },
@@ -339,7 +312,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "미국 F-35A 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
         "title_ko": "트럼프 관세 역풍에 F-35 수출 총체적 위기…150대·1000억 달러 계약 증발"
       },
@@ -369,7 +342,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 미국 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
         "title_ko": "[심층분석] 러시아 SU-75와 미국 F-35 전투기 비교"
       },
@@ -399,9 +372,38 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "사우디아라비아 F-35A 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
         "title_ko": "사우디의 미국산 F-35 전투기 구매, 중동 내 세력균형 '흔들' 신호탄"
+      },
+      {
+        "id": "2025-11-19_QkFFLCBCb2Vp",
+        "title": "BAE, Boeing, Saab sign LoI to partner on RAF fast-jet trainer programme",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGhpZVV6YUZPYjVlenRQQlM1aC0xVGhiMk9rZFBXVGJHYmpDQW44THcteVdUbnNQazh0T0NVZDBxRF9HczZRRGg2SDZ5elN5RGlfb3Z0dS1QY1VVWUFUb2F3UllyeEVkam5udzQtUWtvSjNRekdJWkg2US1rVFJteXRHRVo?oc=5",
+        "source": "Airforce Technology",
+        "lang": "en",
+        "published_at": "2025-11-19T08:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "GBR",
+        "country_name_ko": "영국",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [
+          "T-7A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "거대 연합군 형성에 따른 경쟁 심화 대응, FA-50의 검증된 신뢰성 및 운용 효율성 강조",
+        "fleet_bridge": "",
+        "title_ko": "BAE·보잉·사브, 영국 훈련기 사업 협력 의향서 체결"
       },
       {
         "id": "2025-11-18_7Jqw7YGs6528",
@@ -428,7 +430,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "Rafale 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "우크라, 프랑스 라팔 전투기 100대 산다는데… 비용은 누가?"
       },
@@ -458,7 +460,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "사우디아라비아 F-35A 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
         "title_ko": "기술 유출 우려에도… 트럼프, 사우디에 F-35 전투기 수출 승인"
       },
@@ -488,7 +490,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "콜롬비아 Gripen 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "IAI Kfir C10 외 18대(37년) → KF-21",
         "title_ko": "콜롬비아, 스웨덴제 그리펜 전투기 17대 도입"
       }

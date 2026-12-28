@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "KF-21, 무사고 비행 ‘1000소티’ 달성…2026년 전력화 순항"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "한화에어로스페이스, KF-21 보조엔진 등 4731억원 규모 계약"
       },
@@ -85,7 +85,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "페루 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "페루 KF-21 도입 협의 진전 — G2G 금융·절충교역 조건 선제 조율 필요",
         "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
         "title_ko": "‘K-방산’ 중남미까지…한·페루, 지상장비·잠수함·KF-21 MOU 체결"
       },
@@ -113,7 +113,7 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "페루 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "페루 FA-50 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
         "title_ko": "중남미로 가는 韓방산… 페루와 육·해·공 수출 MOU 체결"
       }
@@ -145,7 +145,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "머스크 F-35 만들면 바보라는데…20대 더 사는 한국은?[박응진의 군필]"
       },
@@ -175,7 +175,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "머스크 “아직 F-35 만드는 멍청이들”…국방예산 삭감 정조준"
       },
@@ -235,7 +235,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 미국 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
         "title_ko": "중국 5세대 스텔스 전투기 출현으로 호적수 만난 미국 공군기 F-35"
       }

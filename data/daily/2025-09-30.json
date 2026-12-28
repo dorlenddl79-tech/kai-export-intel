@@ -9,34 +9,6 @@
   "tracks": {
     "A_kai_direct": [
       {
-        "id": "2025-09-30_6646rWt7J20I",
-        "title": "미국이 칸전투기 엔진 막자, 터키 \"중국 것 쓰겠다\"",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yczFXMjl4dGl2aUxhLUFBQmk0c1BOQ214a1JxTEpUNXowdmVrMnhMcW11TnRoend6Tzh0WFN5cGhEZFNQdHh1aFVHNA?oc=5",
-        "source": "Daum",
-        "lang": "ko",
-        "published_at": "2025-09-30T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "TUR",
-        "country_name_ko": "튀르키예",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "튀르키예 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
-        "title_ko": "미국이 칸전투기 엔진 막자, 터키 \"중국 것 쓰겠다\""
-      },
-      {
         "id": "2025-09-29_7Y0656A65OcI",
         "title": "폴란드 국방부 \"FA-50 전투기 예정대로 인도…한국과 협력 차질없어\"",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE96OEM2TFRpVXFBMzk5aXN0cUJqUnI4TDZPaW45N0FxM2RES3VPbEtKUFRyUGE0bHVnZWc4dm5sZjFTVml5RlJJb0JtTXFZUTdVNUFxR0ROaEk1cjROSk9ERmFn?oc=5",
@@ -59,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "폴란드 FA-50 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "폴란드 국방부 \"FA-50 전투기 예정대로 인도…한국과 협력 차질없어\""
       },
@@ -86,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "KF-21 수출 전망(5)"
       },
@@ -114,7 +86,7 @@
         "polarity": "중립",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "말레이시아 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "말레이시아 FA-50 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "Hawk 108 외 18대(32년) → FA-50",
         "title_ko": "韓·말레이시아 '방산의 날' 열려…주인공은 'LIG넥스원·HD현대·한화에어로·KAI'"
       },
@@ -141,7 +113,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KUH 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "’국민 조종사’ 4명, 한국형 기동헬기 수리온 비행 체험"
       },
@@ -168,7 +140,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "폴란드 FA-50 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "한국 FA-50 전투기, 폴란드서 20mm 탄약 10만발 계약…KAI 수출 잰걸음"
       },
@@ -195,7 +167,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "말레이시아 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "말레이시아 FA-50 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Hawk 108 외 18대(32년) → FA-50",
         "title_ko": "말레이시아 국방장관 \"KAI FA-50 18대 도입만으로는 부족\"…추가수출 청신호"
       },
@@ -225,7 +197,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "폴란드 KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "폴란드, 美 F-35 신형 전투기 도입 보류…한국산 KF-21 기회 찾아오나"
       },
@@ -252,12 +224,41 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "인도네시아 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "[오동룡의 밀리터리 인사이드] [단독] KF-21 시제 5호기, 인도네시아 보낸다"
       }
     ],
     "B_competitors": [
+      {
+        "id": "2025-09-30_6646rWt7J20I",
+        "title": "미국이 칸전투기 엔진 막자, 터키 \"중국 것 쓰겠다\"",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yczFXMjl4dGl2aUxhLUFBQmk0c1BOQ214a1JxTEpUNXowdmVrMnhMcW11TnRoend6Tzh0WFN5cGhEZFNQdHh1aFVHNA?oc=5",
+        "source": "Daum",
+        "lang": "ko",
+        "published_at": "2025-09-30T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "TUR",
+        "country_name_ko": "튀르키예",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [
+          "KAAN"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "KAAN 전력화·개량 동향 주시 — 튀르키예 시장 KF-21 기술·운용유지비 경쟁력 점검",
+        "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
+        "title_ko": "미국이 칸전투기 엔진 막자, 터키 \"중국 것 쓰겠다\""
+      },
       {
         "id": "2025-09-25_TGVvbmFyZG8g",
         "title": "Leonardo signs multi-year in-service support contract extension for the Kuwait air force's EUROFIGHTER fleet programme - EDR Magazine",
@@ -313,7 +314,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "‘악 소리’ 나게 오르는 F-35 전투기 비용, 일본 스위스 멘붕"
       }

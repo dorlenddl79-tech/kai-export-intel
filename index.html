@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=8.5" />
+  <link rel="stylesheet" href="./style.css?v=8.6" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -23,6 +23,7 @@
         <span class="brand-sub">FA-50 · KF-21 · KUH · LAH</span>
       </div>
       <div class="mh-right">
+        <button id="openAlgoGuideBtnMob" class="algo-mob-btn" type="button" title="수집·산출 알고리즘 안내">알고리즘</button>
         <span id="metaSyncBadge" class="sync-badge">기준일 로딩 중</span>
       </div>
     </div>
@@ -146,6 +147,7 @@
           <div class="sb-right">
             <div class="seg seg-dark" id="dailyPeriodGroup" title="상단 요약 도식 전용 기간 선택">
               <button class="active" data-period="ALL" type="button">전체 (24.01~)</button>
+              <button data-period="90D" type="button">최근 90일</button>
               <button data-period="2026" type="button">2026년</button>
               <button data-period="2025" type="button">2025년</button>
               <button data-period="2024" type="button">2024년</button>
@@ -227,7 +229,8 @@
         <div class="st-grp">
           <span class="st-lbl">빠른 필터</span>
           <div class="seg" id="ctPresetGroup">
-            <button class="active" data-preset="ALL" type="button">전체 44개국</button>
+            <button class="active" data-preset="ALL" type="button">전체 48개국</button>
+            <button data-preset="GREENFIELD" type="button">신규 개척 (미수출·30년+)</button>
             <button data-preset="EXPORTED" type="button">KAI 기수출국 (9)</button>
             <button data-preset="BIDDING" type="button">입찰·경쟁 중</button>
             <button data-preset="LARGE" type="button">100대+ 대형시장</button>
@@ -534,6 +537,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=8.5"></script>
+  <script src="./app.js?v=8.6"></script>
 </body>
 </html>

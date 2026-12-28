@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "이라크 KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "이라크 KUH 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
         "title_ko": "한서대, 이라크 헬기 조종사 양성.. 국산 첫 수출 헬기 ‘수리온’ 위탁교육"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "KAI “쉴드AI와 계약, 적법하게 진행… KF-21과도 무관”"
       },
@@ -85,7 +85,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "[단독] \"KF-21 수출 망친다\"‥모두가 반대했던 이상한 방산 계약"
       },
@@ -112,7 +112,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 FA-50 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "[단독] FA-50 수출 적신호?…납기 못 맞추자 계약 수정"
       },
@@ -142,7 +142,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "캐나다 KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "캐나다 KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
         "title_ko": "[초점] 캐나다, 美 F-35 의존 탈피 모색…한국 KF-21 전투기 '대안'으로 부상?"
       },
@@ -170,7 +170,7 @@
         "polarity": "중립",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "이라크 KUH·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "이라크 KUH 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
         "title_ko": "착수 6년 만에 ‘헬기 독립’… 이라크에 1억달러 수출도"
       },
@@ -197,7 +197,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 FA-50 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "한국항공우주, FA-50 수출 본격화로 '우상향'만 남았다"
       },
@@ -224,7 +224,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "이라크 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "이라크 FA-50 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
         "title_ko": "KAI \"이라크 수출형 FA-50, 스나이퍼 타깃팅 포드 탑재 추진\""
       },
@@ -251,7 +251,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KUH 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "[김대영의 방산인사이드] 산불진화 에이스로 떠오른 국산 ‘수리온’"
       }
@@ -283,7 +283,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 해외 수주 확대 대응 — KF-21 단가·신속납기·현지화 패키지 차별화 필요",
         "fleet_bridge": "",
         "title_ko": "덴마크, F-35 4대 추가, 본국에 15대 도입"
       },
@@ -312,7 +312,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "인도 Rafale 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "[뉴스in뉴스] “라팔, 중국 전투기에 박살”…인도·프랑스 ‘긁혔다’?"
       },
@@ -341,7 +341,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "인도네시아 Rafale 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "라팔 격추 후 \"인도네시아, 라팔 괜히 도입했나?\" 의구심 증폭"
       },
@@ -370,7 +370,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "인도 Rafale 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "中매체 \"J-10CE 전투기 첫 실전 성과\"…인도 라팔 격추 자랑?"
       },
@@ -399,7 +399,7 @@
         "polarity": "위협",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "Rafale 해외 수주 확대 대응 — KF-21 단가·신속납기·현지화 패키지 차별화 필요",
         "fleet_bridge": "",
         "title_ko": "中전투기에 무너진 라팔, 남일 아니네...韓전투기도 라팔용 미사일 도입 계약 [★★글로벌]"
       },
@@ -428,7 +428,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "인도 Rafale 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "파키스탄-인도 충돌서 中 전투기 활약… 라팔 격추 후 中 신중한 침묵"
       }

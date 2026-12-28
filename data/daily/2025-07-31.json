@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "K-방산의 저력: 10대 명품무기⑩ 보라매(KF-21)"
       },
@@ -85,7 +85,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KUH 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "[단독] 키르기스스탄 \"KAI 수리온 헬기 2대 도입\" 공식화...'최종 사인'만 남아"
       },
@@ -112,7 +112,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "폴란드 FA-50 도입 협의 진전 — G2G 금융·절충교역 조건 선제 조율 필요",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "\"폴란드가 만든 동유럽 트렌드\"...세르비아, 한국산 FA-50 도입 검토"
       },
@@ -139,7 +139,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "인도네시아 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "KF-21 수출 걸림돌, 인도네시아 분담금 타결에도 미국 수출 허가가 발목 잡아"
       }
@@ -170,7 +170,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Eurofighter 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "튀르키예 Eurofighter 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
         "title_ko": "튀르키예, 영국과 유로파이터 전투기 도입 MOU 체결(종합)"
       },
@@ -200,7 +200,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "“F-35 전투기로 6세대 직전까지 버티겠다” 록히드마틴, ‘과도기 전력’ 전략 공개"
       },
@@ -230,7 +230,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "인도 F-35A 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "美 F-35 72대 한꺼번에 인도…韓 추가 도입엔 영향?"
       },
@@ -260,7 +260,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "20조 썼는데…英 F-35, 부품·인력난에 임무 3분의 1만 수행"
       },
@@ -290,7 +290,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 튀르키예 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
         "title_ko": "튀르키예, 다시 F-35 프로그램에 합류하는가"
       },
@@ -320,7 +320,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "페루 Gripen 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
         "title_ko": "페루, 그리펜-E 전투기 24대 도입 확정"
       },
@@ -351,7 +351,7 @@
         "polarity": "위협",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "페루 Rafale 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
         "title_ko": "페루, F-16·라팔 제치고 스웨덴 '그리펜' 24대 낙점… 35억 달러 계약 임박"
       },
@@ -381,7 +381,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 해외 수주 확대 대응 — KF-21 단가·신속납기·현지화 패키지 차별화 필요",
         "fleet_bridge": "",
         "title_ko": "벨기에 공군, F-35 전투기 11대 추가도입 결정"
       }

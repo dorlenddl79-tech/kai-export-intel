@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "'분담금·기술유출' 잠재운 ‘신뢰의 힘’…KF-21 수출 관문 열까 [K-방산, 50년 런칭 파트너]"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "인도네시아 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "KF-21 첫 수출 임박…인도네시아 찍고 세계로 간다 [K-방산, 50년 런칭 파트너]"
       },
@@ -86,7 +86,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "‘차세대 전투기’ KF-21 수출 기대감 솔솔... KAI, 생산 설비 확대도 검토"
       },
@@ -113,7 +113,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "인도네시아 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "양산 돌입 차세대전투기 KF-21, 인니 발판 수출 향한 고공비행"
       },
@@ -140,7 +140,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "인도네시아 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "[단독] 인니, KF-21 도입 위해 韓 금융 지원 모색..수출입銀 \"적극 지원\""
       }
@@ -171,7 +171,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "Rafale 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "佛 라팔 뺨치는 4.5세대 초음속기…가성비에 亞·유럽 '러브콜'"
       },
@@ -201,7 +201,7 @@
         "polarity": "혼재",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 미국 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
         "title_ko": "미 공군, 이란서 얻어 맞은 F-35 스텔스 전투기 성능 개량 착수"
       },
@@ -231,7 +231,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "\"이란서 비상착륙 미 F-35, 적외선 탐지 미사일에 피격된 듯\""
       },
@@ -260,7 +260,7 @@
         "polarity": "위협",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "인도네시아 Rafale 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "인도네시아, 공군력 현대화 박차… 2026년 중반 ‘라팔’ 전투기 3대 추가 도입"
       },
@@ -370,9 +370,9 @@
         ],
         "has_korean_vip": true,
         "is_defense_agenda": false,
-        "country_iso3": "IDN",
-        "country_name_ko": "인도네시아",
-        "continent": "APAC",
+        "country_iso3": "AUT",
+        "country_name_ko": "오스트리아",
+        "continent": "Europe",
         "target_platforms": [
           "FA-50",
           "KF-21"
@@ -400,8 +400,8 @@
         ],
         "has_korean_vip": true,
         "is_defense_agenda": false,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
+        "country_iso3": "SGP",
+        "country_name_ko": "싱가포르",
         "continent": "APAC",
         "target_platforms": [
           "FA-50",

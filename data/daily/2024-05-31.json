@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KUH 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "'수리온' 최종 210호기 수락시험 비행 완료…전력화 곧 마무리"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "인도네시아 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "[이슈 총정리] KF-21 한국-인도네시아 방산 협력 위기 원인과 대책"
       },
@@ -113,37 +113,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "말레이시아 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "말레이시아 FA-50 도입 협의 진전 — G2G 금융·절충교역 조건 선제 조율 필요",
         "fleet_bridge": "Hawk 108 외 18대(32년) → FA-50",
         "title_ko": "\"말레이시아, FA-50 18기 추가도입 확신...2026년 협상 개시\""
-      },
-      {
-        "id": "2024-05-07_7Zi47KO8IOKA",
-        "title": "호주 “중국 전투기, 대북제재 감시 헬기에 섬광탄 발사 … 용납 못해”",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55dTNQOXFhVWV5Qm85UWJZWUd3bndvWFVXa0JaZUgyaW5wZXVadVNHWnlmVkZWMVJWVm9zd2paYWlSTDBXZ0JhRmJVOVBYUzBG0gFTQVVfeXFMTlItV3hkVUVQYnFjeXNudmlQbHJQQlAyeWNaV3ZzMkZWSUhYSmloMXdZeF85ejljSVhTUUFxdWNhY1hWZHYxSjJYNXlZOVJ5RmppdW8?oc=5",
-        "source": "VOA 한국어 홈페이지",
-        "lang": "ko",
-        "published_at": "2024-05-07T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "AUS",
-        "country_name_ko": "호주",
-        "continent": "Oceania",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "호주 FA-50·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "Hawk Mk.127 LIF 외 33대(25년) → FA-50",
-        "title_ko": "호주 “중국 전투기, 대북제재 감시 헬기에 섬광탄 발사 … 용납 못해”"
       },
       {
         "id": "2024-05-02_WuLqOuPhV0gS",
@@ -168,7 +140,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "[단독] KAI, 美 아셀런트와 KF-21 SHM 시스템 공급 계약 '품질 경쟁력 UP'"
       },
@@ -227,7 +199,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "최첨단 F-35 앞에서 \"비나이다\"…제사에 진심인 일본"
       },
@@ -257,7 +229,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "스위스 산골 호텔 사들인 수상한 중국인… 그 뒤엔 F-35 기지"
       },
@@ -287,7 +259,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "美 F-22 vs 韓 F-35...한반도 상공서 '치열한 공중전' 펼쳤다 [지금이뉴스]"
       },
@@ -317,7 +289,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "한국 최강 F-35, 세계 최강 F-22 ‘랩터’와 도그파이팅"
       },
@@ -347,7 +319,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "인도 F-35A 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "F-35 프로그램, 부분적인 TR-3 버전 조기 인도 가능"
       }
@@ -367,9 +339,9 @@
         ],
         "has_korean_vip": true,
         "is_defense_agenda": true,
-        "country_iso3": "ARE",
-        "country_name_ko": "아랍에미리트(UAE)",
-        "continent": "MENA",
+        "country_iso3": "AUT",
+        "country_name_ko": "오스트리아",
+        "continent": "Europe",
         "target_platforms": [
           "KF-21",
           "FA-50"
@@ -397,9 +369,9 @@
         ],
         "has_korean_vip": true,
         "is_defense_agenda": false,
-        "country_iso3": "ARE",
-        "country_name_ko": "아랍에미리트(UAE)",
-        "continent": "MENA",
+        "country_iso3": "AUT",
+        "country_name_ko": "오스트리아",
+        "continent": "Europe",
         "target_platforms": [
           "KF-21",
           "FA-50"

@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "폴란드 FA-50 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "폴란드, 한국 'KGGB 유도폭탄' 도입하나…FA-50 무장 'SOS'"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KUH 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "국산 다목적 헬기 수리온 2대 취항…산불재난 현장에 투입"
       },
@@ -85,7 +85,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "말레이시아 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "말레이시아 FA-50 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "Hawk 108 외 18대(32년) → FA-50",
         "title_ko": "말레이시아 방산 '큰 장' 선다...KAI FA-50 빠른 진척률도 '눈길'"
       },
@@ -112,7 +112,7 @@
         "polarity": "기회",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "필리핀 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "필리핀 FA-50 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "필리핀, FA-50 전투기 재구매 ‘2025년 상반기 중 1조원 규모 계약’"
       },
@@ -139,7 +139,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "폴란드 FA-50 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "KAI, 폴란드에 FA-50 시뮬레이터 납품...조종사 훈련 활용 지원"
       },
@@ -166,40 +166,13 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 LAH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 LAH 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "[김대영의 방산인사이드] 국산 소형무장헬기 ‘미르온’, 해외서 성공할까"
       }
     ],
     "B_competitors": [],
     "C_vip_diplomacy": [
-      {
-        "id": "2025-01-25_7Zek6re47IS4",
-        "title": "헤그세스 국방장관 지명자 상원 인준 통과",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ZVnhRYmk0U1MzM0NjdG1IZ3drbWk2VzAyUXgxWEJNVjc4enFVWlZJNjVtNWx5cXQ5eXo1dnYwdmVhRDQ0aE1BUWE0WFh2Y2Ix0gFTQVVfeXFMT0c3S2tpTk1sbWVNbERkQWNpRWlQLXV2OGlpZWQ3dmNoeWc4LXNLakRyR2x0cXJ0YkctbUhiZ1dNRjBuVGRBdUpESngxa1ZkZWY3dTQ?oc=5",
-        "source": "VOA 한국어 홈페이지",
-        "lang": "ko",
-        "published_at": "2025-01-25T08:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "한-글로벌 방산·안보 고위급 접촉 — KAI 세일즈 모멘텀",
-        "fleet_bridge": "",
-        "title_ko": "헤그세스 국방장관 지명자 상원 인준 통과"
-      },
       {
         "id": "2025-01-22_REFQQSBjaGll",
         "title": "DAPA chief discusses arms cooperation in Saudi Arabia",

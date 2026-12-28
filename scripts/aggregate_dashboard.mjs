@@ -90,12 +90,13 @@ const COMP_CLASS_GROUP = {
 };
 
 const DOMESTIC_BARRIER = {
-  USA: { 'KF-21': 20, 'KUH': 18, 'LAH': 18, 'FA-50': 8 }, // UJTS trainer open to partners, fighters/helis domestic lock-in
-  IND: { 'KF-21': 18, 'FA-50': 16, 'KUH': 12, 'LAH': 14 }, // HAL Tejas / AMCA / Prachand domestic push
+  USA: { 'KF-21': 20, 'KUH': 18, 'LAH': 18, 'FA-50': 16 }, // Buy American / Boeing-Saab T-7A lock-in & partner-only access
+  IND: { 'KF-21': 20, 'FA-50': 18, 'KUH': 16, 'LAH': 18 }, // HAL Tejas / AMCA / Prachand domestic push
   TUR: { 'FA-50': 20, 'KF-21': 20, 'LAH': 20, 'KUH': 18 }, // TAI Hurjet / KAAN / T129 / Gokbey direct rival
   GBR: { 'KF-21': 18, 'FA-50': 7, 'KUH': 10, 'LAH': 12 },  // Tempest/GCAP domestic, Hawk T2 replacement & NMH competitive
   BRA: { 'KF-21': 14, 'FA-50': 8, 'KUH': 10, 'LAH': 10 },  // Gripen E local assembly lock-in
-  ESP: { 'KF-21': 16, 'FA-50': 9, 'KUH': 12, 'LAH': 12 }   // Airbus/Eurofighter & Hurjet MOU competition
+  ESP: { 'KF-21': 16, 'FA-50': 9, 'KUH': 12, 'LAH': 12 },  // Airbus/Eurofighter & Hurjet MOU competition
+  SGP: { 'KF-21': 12, 'FA-50': 12, 'KUH': 8, 'LAH': 10 }   // F-35A/B + M-346 incumbent fleet
 };
 
 function computePlatformScores(country, fm, cItems, stageInfo) {

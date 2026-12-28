@@ -33,7 +33,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "국산 신형 4.5세대 전투기 KF-21, 佛 라팔 위상 넘본다"
       },
@@ -89,7 +89,7 @@
         "polarity": "중립",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "필리핀 KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "필리핀 KF-21 도입 협의 진전 — G2G 금융·절충교역 조건 선제 조율 필요",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "'중국과 남중국해 충돌' 필리핀, 다목적 전투기 도입 추진"
       },
@@ -116,36 +116,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "KF-21 보라매 전투기 대당 900억원 확정...수출 파란불"
-      },
-      {
-        "id": "2024-07-02_7KSR6rWtIOyC",
-        "title": "중국 사막 한가운데 떡하니 미국 F-22 전투기가... \"주일미군 타격 훈련용\"",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9zTGZlbnFtY3YwX0d1RFVHQnZ5c3NvaGhFT3pXOGdIcnRzamhWVHZ5WkszMlRubG8xcU1QVXFGQ3NMakgxdlhUbjhwTEN4V1U1bmUyRlZUQlU4dUVleDhlOFJ4RVlfaDdqcXk3OERn0gFzQVVfeXFMTjlQbjhEN09jWWozT09hbER4V1NzQkYwX2dVbXdNTXVIRGU5ci1fOThXSjd4RGU3Ulpmd0pmX2ozZ0tNd0J0U0FfNEtMWG5LVVk3eHZzbU9QUmxTOS1ydU1KWWo1Umw4RzY4VkRRdE5XRTE4dw?oc=5",
-        "source": "한국일보",
-        "lang": "ko",
-        "published_at": "2024-07-02T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "USA",
-        "country_name_ko": "미국",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "미국 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
-        "title_ko": "중국 사막 한가운데 떡하니 미국 F-22 전투기가... \"주일미군 타격 훈련용\""
       }
     ],
     "B_competitors": [
@@ -175,7 +148,7 @@
         "polarity": "혼재",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "F-35 전투기, 차기 냉각 시스템 교체 경쟁 돌입"
       },
@@ -205,7 +178,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "Gripen 전력화·개량 동향 주시 — 태국 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "F-5T 외 28대(39년) → FA-50",
         "title_ko": "태국공군, F-16A/B 대체 전투기로 JAS 39E/F 그리펜 선정"
       },
@@ -235,7 +208,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 미국 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
         "title_ko": "한미 공군, 다음달 8일까지 공중훈련…F-35·슈퍼호넷 등 참여"
       },
@@ -265,7 +238,7 @@
         "polarity": "혼재",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "주일미군 전투기 F-16에서 F-35 스텔스 전투기로 교체… 중국·북한 위협 동시 억제용"
       },
@@ -295,7 +268,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "F-35 전투기 TR-3 적체 해소에 1년 소요"
       }

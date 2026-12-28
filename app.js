@@ -974,7 +974,13 @@ function itemMatchesPlatform(it, plat) {
 }
 
 function synthItemMatches(it, plat, period) {
-  if (period !== 'ALL' && it.y !== period) return false;
+  if (period === '90D') {
+    const latest = briefingsIndex.latest_date ? new Date(briefingsIndex.latest_date + 'T00:00:00Z') : new Date();
+    const cut = new Date(latest.getTime() - 90 * 86400000).toISOString().slice(0, 10);
+    if ((it.d || '') < cut) return false;
+  } else if (period !== 'ALL' && it.y !== period) {
+    return false;
+  }
   if (plat === 'ALL') return true;
   if ((it.p || []).includes(plat)) return true;
   if ((it.cp || []).some(cp => COMP_CLASS_MAP[cp] === plat)) return true;
@@ -985,7 +991,11 @@ function renderDailyTab() {
   if (!currentDaily) return;
   const p = state.dailyPlatform;
   const per = state.dailyPeriod;
-  const perLbl = per === 'ALL' ? `2024.01 ~ ${briefingsIndex.latest_date || '현재'} (3개년 누적)` : `${per}년 누적`;
+  const perLbl = per === 'ALL'
+    ? `2024.01 ~ ${briefingsIndex.latest_date || '현재'} (3개년 누적)`
+    : per === '90D'
+      ? `최근 90일 (${briefingsIndex.latest_date || '현재'} 기준 · 단기 급부상 추적)`
+      : `${per}년 누적`;
   const rawCnt = currentDaily.stats?.raw_scanned || currentDaily.total_raw_scanned || 0;
   const sortLbl = state.briefSort === 'score' ? '중요도순' : '최신순';
 
@@ -1386,7 +1396,13 @@ function bindExcelFilters() {
     const b = e.target.closest('button'); if (!b) return;
     resetAll();
     document.querySelectorAll('#ctPresetGroup button').forEach(x => x.classList.toggle('active', x === b));
-    if (b.dataset.preset === 'EXPORTED') {
+    if (b.dataset.preset === 'GREENFIELD') {
+      state.ef.exported = 'NO';
+      state.ef.minAge = 30;
+      const elE = document.getElementById('efExport'); elE.value = 'NO'; elE.classList.add('active-filter');
+      const elA = document.getElementById('efMinAge'); elA.value = '30'; elA.classList.add('active-filter');
+      state.ctSortKey = 'age'; state.ctSortAsc = false;
+    } else if (b.dataset.preset === 'EXPORTED') {
       state.ef.exported = 'YES';
       const el = document.getElementById('efExport'); el.value = 'YES'; el.classList.add('active-filter');
       state.ctSortKey = 'exported'; state.ctSortAsc = false;
@@ -1621,11 +1637,11 @@ function resizeAllCharts() {
       if (e.target.id === 'scoreGuideModal') e.target.style.display = 'none';
     });
 
-    // Bottom-Left Visual Algorithm & Methodology Guide Modal
+    // Bottom-Left (Desktop) & Top-Right (Mobile) Visual Algorithm & Methodology Guide Modal
     const algoModal = document.getElementById('algoGuideModal');
-    document.getElementById('openAlgoGuideBtn')?.addEventListener('click', () => {
-      if (algoModal) algoModal.style.display = 'flex';
-    });
+    const openAlgo = () => { if (algoModal) algoModal.style.display = 'flex'; };
+    document.getElementById('openAlgoGuideBtn')?.addEventListener('click', openAlgo);
+    document.getElementById('openAlgoGuideBtnMob')?.addEventListener('click', openAlgo);
     document.getElementById('closeAlgoGuideBtn')?.addEventListener('click', () => {
       if (algoModal) algoModal.style.display = 'none';
     });

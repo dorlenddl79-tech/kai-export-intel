@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:00:30.791Z",
+  "updated_at": "2026-12-28T21:28:57.620Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -9,8 +9,8 @@
         19.14,
         51.92
       ],
-      "vip_count": 18,
-      "kr_vip": 17,
+      "vip_count": 17,
+      "kr_vip": 16,
       "vip_roles": [
         "대통령·정상",
         "국방장관",
@@ -28,8 +28,8 @@
         113.92,
         -0.79
       ],
-      "vip_count": 7,
-      "kr_vip": 7,
+      "vip_count": 5,
+      "kr_vip": 5,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
@@ -44,8 +44,8 @@
         100.99,
         15.87
       ],
-      "vip_count": 7,
-      "kr_vip": 7,
+      "vip_count": 5,
+      "kr_vip": 5,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
@@ -60,8 +60,8 @@
         121.77,
         12.88
       ],
-      "vip_count": 15,
-      "kr_vip": 13,
+      "vip_count": 11,
+      "kr_vip": 9,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
@@ -116,22 +116,6 @@
       "latest_title": "안규백 국방장관, 이라크 총리·국방장관 만나 \"방산협력 확대\""
     },
     {
-      "iso3": "USA",
-      "name": "미국",
-      "continent": "North America",
-      "coords": [
-        -98.58,
-        39.83
-      ],
-      "vip_count": 5,
-      "kr_vip": 3,
-      "vip_roles": [
-        "국방장관",
-        "대통령·정상"
-      ],
-      "latest_title": "국방장관 방미, 미 국방부와 한미 방산 협력 강화 논의"
-    },
-    {
       "iso3": "SAU",
       "name": "사우디아라비아",
       "continent": "MENA",
@@ -162,6 +146,22 @@
         "대통령·정상"
       ],
       "latest_title": "마두로 축출 한 달…트럼프, 콜롬비아 대통령과 첫 정상회담"
+    },
+    {
+      "iso3": "USA",
+      "name": "미국",
+      "continent": "North America",
+      "coords": [
+        -98.58,
+        39.83
+      ],
+      "vip_count": 4,
+      "kr_vip": 2,
+      "vip_roles": [
+        "국방장관",
+        "대통령·정상"
+      ],
+      "latest_title": "국방장관 방미, 미 국방부와 한미 방산 협력 강화 논의"
     },
     {
       "iso3": "EGY",
@@ -201,8 +201,8 @@
         -106.35,
         56.13
       ],
-      "vip_count": 14,
-      "kr_vip": 14,
+      "vip_count": 13,
+      "kr_vip": 13,
       "vip_roles": [
         "대통령·정상",
         "방사청장",
@@ -219,13 +219,28 @@
         53.85,
         23.42
       ],
-      "vip_count": 7,
-      "kr_vip": 7,
+      "vip_count": 4,
+      "kr_vip": 4,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
       ],
       "latest_title": "이스라엘-UAE 정상 통화, 양국 관계 심화 논의"
+    },
+    {
+      "iso3": "AUT",
+      "name": "오스트리아",
+      "continent": "Europe",
+      "coords": [
+        14.55,
+        47.52
+      ],
+      "vip_count": 3,
+      "kr_vip": 3,
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "latest_title": "코리아넷뉴스 - 인도네시아·프랑스 정상 잇따라 국빈 방한···이 대통령과 정상회담"
     },
     {
       "iso3": "ROU",
@@ -244,19 +259,20 @@
       "latest_title": "악수하는 한-루마니아 국방장관"
     },
     {
-      "iso3": "NZL",
-      "name": "뉴질랜드",
-      "continent": "Oceania",
+      "iso3": "SGP",
+      "name": "싱가포르",
+      "continent": "APAC",
       "coords": [
-        174.89,
-        -40.9
+        103.82,
+        1.35
       ],
-      "vip_count": 1,
-      "kr_vip": 1,
+      "vip_count": 4,
+      "kr_vip": 4,
       "vip_roles": [
+        "국방장관",
         "대통령·정상"
       ],
-      "latest_title": "주요 7개국(G7) 정상회의 이탈리아에서 개막...리창 중국 총리, 뉴질랜드 방문"
+      "latest_title": "안규백 국방장관, 싱가포르서 싱가포르·태국·호주 국방 수장과 연쇄 회담"
     },
     {
       "iso3": "MEX",
@@ -382,21 +398,6 @@
       "latest_title": "페루, 그리펜·라팔 제치고 F-16 24대 도입 결정"
     },
     {
-      "iso3": "USA",
-      "name": "미국",
-      "continent": "North America",
-      "coords": [
-        -98.58,
-        39.83
-      ],
-      "comp_count": 11,
-      "competitors": [
-        "F-35A",
-        "Gripen"
-      ],
-      "latest_title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속"
-    },
-    {
       "iso3": "SAU",
       "name": "사우디아라비아",
       "continent": "MENA",
@@ -425,6 +426,21 @@
         "Gripen"
       ],
       "latest_title": "콜롬비아, 차세대 전투기 그리펜 E/F 위장 도색 선정"
+    },
+    {
+      "iso3": "USA",
+      "name": "미국",
+      "continent": "North America",
+      "coords": [
+        -98.58,
+        39.83
+      ],
+      "comp_count": 10,
+      "competitors": [
+        "F-35A",
+        "Gripen"
+      ],
+      "latest_title": "‘트럼프 날개’ 제대로 꺾였다…“1200억짜리 F-35 전투기 포함 군용기 81대 손실” [핫이슈]"
     },
     {
       "iso3": "ESP",
@@ -464,14 +480,29 @@
         -2.5,
         54
       ],
-      "comp_count": 5,
+      "comp_count": 6,
       "competitors": [
         "Gripen",
         "M-346",
         "AW139 / AW149",
-        "AW149"
+        "AW149",
+        "T-7A"
       ],
       "latest_title": "우크라이나 그리펜 도입 임박... 영국 자금 지원"
+    },
+    {
+      "iso3": "PRT",
+      "name": "포르투갈",
+      "continent": "Europe",
+      "coords": [
+        -8.22,
+        39.4
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "Eurofighter"
+      ],
+      "latest_title": "에어버스, 포르투갈 F-16 대체기로 유로파이터 제안"
     },
     {
       "iso3": "CAN",
@@ -531,6 +562,20 @@
       "latest_title": "“유럽, 미국에 F-35 전투기 루마니아에 배치 요청”"
     },
     {
+      "iso3": "SGP",
+      "name": "싱가포르",
+      "continent": "APAC",
+      "coords": [
+        103.82,
+        1.35
+      ],
+      "comp_count": 2,
+      "competitors": [
+        "F-35A"
+      ],
+      "latest_title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속"
+    },
+    {
       "iso3": "BGR",
       "name": "불가리아",
       "continent": "Europe",
@@ -552,7 +597,7 @@
         8.68,
         9.08
       ],
-      "comp_count": 4,
+      "comp_count": 5,
       "competitors": [
         "T129 / AH-6i",
         "T129 / AH-1Z",
@@ -576,20 +621,6 @@
       "latest_title": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결"
     },
     {
-      "iso3": "ARG",
-      "name": "아르헨티나",
-      "continent": "Latin America",
-      "coords": [
-        -63.62,
-        -38.42
-      ],
-      "comp_count": 1,
-      "competitors": [
-        "F-16V"
-      ],
-      "latest_title": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도"
-    },
-    {
       "iso3": "KWT",
       "name": "쿠웨이트",
       "continent": "MENA",
@@ -597,9 +628,10 @@
         47.48,
         29.31
       ],
-      "comp_count": 3,
+      "comp_count": 4,
       "competitors": [
-        "Eurofighter"
+        "Eurofighter",
+        "H225M"
       ],
       "latest_title": "레오나르도, 쿠웨이트 유로파이터 프로그램 관리 지속"
     },
@@ -632,6 +664,20 @@
       "latest_title": "브라질, 사브 그리펜 E 전투기 16대 추가 주문"
     },
     {
+      "iso3": "ARG",
+      "name": "아르헨티나",
+      "continent": "Latin America",
+      "coords": [
+        -63.62,
+        -38.42
+      ],
+      "comp_count": 3,
+      "competitors": [
+        "F-16V"
+      ],
+      "latest_title": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도"
+    },
+    {
       "iso3": "CHL",
       "name": "칠레",
       "continent": "Latin America",
@@ -644,22 +690,6 @@
         "H145M / H225M"
       ],
       "latest_title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
-    },
-    {
-      "iso3": "ZAF",
-      "name": "남아프리카공화국",
-      "continent": "Africa",
-      "coords": [
-        22.94,
-        -30.56
-      ],
-      "comp_count": 3,
-      "competitors": [
-        "Mi-17",
-        "H225M",
-        "Gripen"
-      ],
-      "latest_title": "러시아, 남아프리카공화국에 Mi-17 헬기 도입 제안"
     },
     {
       "iso3": "HRV",
@@ -688,6 +718,22 @@
         "Gripen"
       ],
       "latest_title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매"
+    },
+    {
+      "iso3": "ZAF",
+      "name": "남아프리카공화국",
+      "continent": "Africa",
+      "coords": [
+        22.94,
+        -30.56
+      ],
+      "comp_count": 3,
+      "competitors": [
+        "Mi-17",
+        "H225M",
+        "Gripen"
+      ],
+      "latest_title": "러시아, 남아프리카공화국에 Mi-17 헬기 도입 제안"
     },
     {
       "iso3": "HUN",
@@ -728,7 +774,7 @@
         35.24,
         38.96
       ],
-      "comp_count": 13,
+      "comp_count": 14,
       "competitors": [
         "KAAN",
         "F-35A",

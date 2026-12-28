@@ -34,34 +34,6 @@
         "kai_implication": "개발 완료에 따른 대외 신뢰도 상승 및 글로벌 수출 마케팅 본격화",
         "fleet_bridge": "",
         "title_ko": "한국형 전투기 KF-21 보라매 체계 개발 완료"
-      },
-      {
-        "id": "2026-07-15_QXJnZW50aW5h",
-        "title": "Argentina's Second F-16 Batch Arrives September Instead of December, Full 24-Aircraft Delivery From Denmark May Complete by 2027 Instead of 2028",
-        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeTZJbm1BMzJud0JRQjVyaUtiakNOcFBuVDlDTDNXS1B1bzY2VlJFcjJJWnNIbzVqUzVGRDItU09rOWRGc1huMVh4Mlk1NFQ5UGI2czYzd1RoMDJYNmNhR0FSN0xPbVlqOEdaX0VhV0VUM3ZvQWtwTUtBVWtJTDZQSkFzN2tJUGF5bzFoOEJFaUZrNjAxMWczZHpuQ2dqOGtiLUNHaEpHamliaWo0RzBWaUQwTWIxS2I3aWh1VlZ6cWtQVWxOLXFVSWZ1c1hmQlZNN3lfeW82ZDlRcW14ZzNpWUs4MmJHZmZZSFpkN1ZQT1l2WUdZZFFnZUs2WllMcTlQT0R1b2FnOXJVbFhyaW0zcHl3?oc=5",
-        "source": "Defense Express",
-        "lang": "en",
-        "published_at": "2026-07-15T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "ARG",
-        "country_name_ko": "아르헨티나",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "중고 F-16 도입 지연에 따른 전력 공백기 FA-50 보완 기종 제안 검토",
-        "fleet_bridge": "A-4AR Fightinghawk 외 18대(29년) → FA-50",
-        "title_ko": "아르헨티나 F-16 도입 일정 변경, 2027년 완료"
       }
     ],
     "B_competitors": [
@@ -92,7 +64,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "인도네시아 Rafale 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "인도네시아, 라팔 도입 4년 만에 伊 레오나르도와 M-346 계약…공군력 재무장 속도"
       },
@@ -127,6 +99,35 @@
         "title_ko": "영국 NMH 사업용 AW149 헬기에 GE 엔진 채택"
       },
       {
+        "id": "2026-07-15_QXJnZW50aW5h",
+        "title": "Argentina's Second F-16 Batch Arrives September Instead of December, Full 24-Aircraft Delivery From Denmark May Complete by 2027 Instead of 2028",
+        "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeTZJbm1BMzJud0JRQjVyaUtiakNOcFBuVDlDTDNXS1B1bzY2VlJFcjJJWnNIbzVqUzVGRDItU09rOWRGc1huMVh4Mlk1NFQ5UGI2czYzd1RoMDJYNmNhR0FSN0xPbVlqOEdaX0VhV0VUM3ZvQWtwTUtBVWtJTDZQSkFzN2tJUGF5bzFoOEJFaUZrNjAxMWczZHpuQ2dqOGtiLUNHaEpHamliaWo0RzBWaUQwTWIxS2I3aWh1VlZ6cWtQVWxOLXFVSWZ1c1hmQlZNN3lfeW82ZDlRcW14ZzNpWUs4MmJHZmZZSFpkN1ZQT1l2WUdZZFFnZUs2WllMcTlQT0R1b2FnOXJVbFhyaW0zcHl3?oc=5",
+        "source": "Defense Express",
+        "lang": "en",
+        "published_at": "2026-07-15T07:00:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "ARG",
+        "country_name_ko": "아르헨티나",
+        "continent": "Latin America",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [
+          "F-16V"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "위협",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "중고 F-16 도입 지연에 따른 전력 공백기 FA-50 보완 기종 제안 검토",
+        "fleet_bridge": "A-4AR Fightinghawk 외 18대(29년) → FA-50",
+        "title_ko": "아르헨티나 F-16 도입 일정 변경, 2027년 완료"
+      },
+      {
         "id": "2026-07-11_Iu2KgOultO2C",
         "title": "\"튀르키예, S-400 걸프 국가에 매각\"…F-35 도입 열리나(종합)",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UbkRxV3N1aDVQdHJyaDVyZjJlUUE3YXJxRkNIVmpVNGtUMVAtNm9Udm1hMmttTW1MckxjMjFHX2J4bEQ2b1N1U01scXhRTlVGV01rZGlnVjVsT1HSAWBBVV95cUxNdllIY2IzTzFZZzZ0akNLcXJvaVlSMTJ1LVpHX0J0cktEQm5MdFZVMlo2SHRVVVEzdDJvOE81b0hIR2xDSTMxRG5hMUxVRFQzM1RWLWxzTzZ5bHJ0MHNDc3U?oc=5",
@@ -152,7 +153,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "튀르키예 F-35A 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
         "title_ko": "\"튀르키예, S-400 걸프 국가에 매각\"…F-35 도입 열리나(종합)"
       },
@@ -182,7 +183,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "튀르키예 Hurjet(0대) 사업 내 F-35A 공세 대응 — KF-21 맞춤형 제안서 보강 필요",
         "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
         "title_ko": "트럼프 \"F-35 전투기 튀르키예에 판매 검토… 제재 해제할 것\""
       }

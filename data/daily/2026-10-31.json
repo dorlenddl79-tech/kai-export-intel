@@ -34,7 +34,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "KF-21, 美와 첫 편대비행…U-2 정찰기·F-35 전투기와 호흡맞춰"
       },
@@ -63,7 +63,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "아랍에미리트(UAE) KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "아랍에미리트(UAE) KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
         "title_ko": "아랍에미리트 라팔 F5 손잡았다…KF-21 대안론 후퇴"
       },
@@ -262,7 +262,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "Rafale 전력화·개량 동향 주시 — 아랍에미리트(UAE) 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
         "title_ko": "독일과 갈라선 프랑스, 재정난 뚫고 UAE와 라팔 전투기 다시 키운다"
       },
@@ -292,7 +292,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "[군사·안보 백브리핑] F-35 스텔스 전투기 10년 공급 ‘메가 딜’ 타결"
       },
@@ -321,7 +321,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "Rafale 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "라팔 안은 印尼 영공에 中 제이-10CE 착륙 채비…동서양 기종 '불편한 동거' 시동"
       },
@@ -351,7 +351,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 미국 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
         "title_ko": "‘트럼프 날개’ 제대로 꺾였다…“1200억짜리 F-35 전투기 포함 군용기 81대 손실” [핫이슈]"
       },
@@ -410,7 +410,7 @@
         "polarity": "위협",
         "impact_score": 5,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "인도 Rafale 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "\"인도, 5개월 내 佛 라팔 114대 구매 계약 체결할 것...최대 48조원 규모\""
       },

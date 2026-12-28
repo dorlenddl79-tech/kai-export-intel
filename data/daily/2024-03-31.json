@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "올해 KF-21 양산 20대만 계약…무장 검증 후 내년에 추가"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "인도네시아 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "KF-21 공동 개발 인도네시아 연구원 기술 유출 내막"
       },
@@ -85,7 +85,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "이라크 KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "이라크 KUH 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
         "title_ko": "'수리온 관심' 이라크 국방장관 \"韓첨단무기 국방력 강화 도움\""
       },
@@ -113,7 +113,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "이라크 FA-50·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "이라크 FA-50 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
         "title_ko": "FA-50 샀던 이라크, 국산헬기 수리온에 관심…첫 수출 성사되나"
       },
@@ -140,7 +140,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "말레이시아 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "말레이시아 FA-50 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "Hawk 108 외 18대(32년) → FA-50",
         "title_ko": "말레이시아 공군, KAI FA-50 도입 위해 T-50으로 조종사 훈련 착수"
       },
@@ -170,7 +170,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "필리핀 KF-21·FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "필리핀 KF-21 도입 협의 진전 — G2G 금융·절충교역 조건 선제 조율 필요",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "[영상] 필리핀, 'JAS 39 그리펜' 도입 추진…F-16·KF-21 탈락"
       },
@@ -197,7 +197,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "태국 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "태국 F-16A(20대) 노후 교체·개량 수요 가시화 — KF-21 패키지 선제 제안",
         "fleet_bridge": "F-5T 외 28대(39년) → FA-50",
         "title_ko": "KAI, 태국공군에 구형 F-16 대체전투기로 KF-21 보라매 전투기 제안"
       }
@@ -264,36 +264,6 @@
         "kai_implication": "한-이라크 방산·안보 고위급 접촉 — KUH·FA-50 세일즈 모멘텀",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
         "title_ko": "한-이라크 국방장관회담…\"국방방산 협력 강화\""
-      },
-      {
-        "id": "2024-03-05_7ZWE66as7ZWA",
-        "title": "필리핀 대통령 “남중국해 관련 주권 무시될 경우 중국과의 협력 철회”",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1vc01nOXAySV9qT3NkUE9Lci10ZGFTR2tWcVlUVDFsT25rdXdUNEt2cURTVDRwQVY4emxHR2xfZFdLRWtLWTkwdXdVdjRVQUhR0gFTQVVfeXFMUFVoaEprWU1wR282ZTlmbFAtUkZLR09yQVEtUksyLUdibk9FOUV1SUxOZFRyRjBGR01mZUZhMEZfYThtWm85T0JMTFpKYjdtekZNeEk?oc=5",
-        "source": "VOA 한국어 홈페이지",
-        "lang": "ko",
-        "published_at": "2024-03-05T08:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 2,
-        "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "필리핀 대통령 “남중국해 관련 주권 무시될 경우 중국과의 협력 철회”"
       }
     ]
   }

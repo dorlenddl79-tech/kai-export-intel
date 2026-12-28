@@ -51,17 +51,28 @@ async function enrichWithGemini(items, baselineByIso) {
     };
   });
 
-  const prompt = `당신은 KAI(한국항공우주산업) 수출기획팀 수석 애널리스트입니다. 대상 기종은 FA-50, KF-21, KUH, LAH입니다.
-아래 오늘 기사 목록을 임원 대시보드에 바로 올릴 수 있도록 **극도로 간결한 1줄 핵심형** 한국어 JSON 배열로 변환하세요. (장황한 문장 금지!)
+  const prompt = `당신은 KAI(한국항공우주산업) 수출기획팀 마케팅·시장개척 수석 애널리스트입니다. 자사 4기종은 FA-50, KF-21, KUH(기동·소방·관용헬기), LAH입니다.
+아래 오늘 후보 기사 목록을 **엄격하게 검수·분류·요약**해 JSON 배열로 반환하세요.
 
-엄수 규칙:
-1. title_ko: 34자 이내 직관적 한국어 헤드라인 (영문 기사는 핵심만 자연스럽게 번역).
-2. kai_implication: **52자 이내 단 1줄** KAI 수출기획 핵심 포인트 (Track B는 위협/파생기회 명시, Track C 비방산은 '비방산 회담·G2G 의제화 포인트' 명시).
-3. fleet_bridge: 제공된 fleet_context가 있을 때만 **32자 이내 짧은 태그형** (예: "F-5 등 10대(44년) → FA-50 연계"). 없으면 빈 문자열 "".
-4. 없는 수치를 절대 창작하지 말 것.
+[1] 관련성 검수 (keep: true/false — 뻔한 오탐 원천 차단!):
+- keep: false로 즉시 제외할 기사:
+  * 소비재/스포츠/관광/단순 추락사고/범죄/국내 인사·정치 가십/군함·전차·잠수함 전용 기사
+  * 항공기 도입·수출과 무관한 일반 공습·전투·정치 칼럼·제3국 내정·역사 회고
+  * VIP(Track C) 중 한국 외교/방산협력이나 타겟국 항공 도입과 무관한 국내 인사/가십
+- keep: true 조건: KAI 4기종 수출·사업, 타겟국 군용항공기/소방헬기 교체·입찰, 경쟁기종 수주/제안/개발, 또는 한-타겟국 고위급(VIP) 외교·방산 접점.
+
+[2] 트랙·기종 교차 검수:
+- track: "A"(자사기종·수출·항공도입수요) | "B"(경쟁기종 동향 — F-35·Rafale·Gripen·Eurofighter·M-346·Hurjet·KAAN·J-10CE·F-16·AW149·H225M·Firehawk·Mi-17 등) | "C"(VIP·G2G 외교)
+- platform: "FA-50" | "KF-21" | "KUH" | "LAH" 중 가장 적합한 1개 필수 지정.
+
+[3] 출력 문구 규칙:
+- title_ko: 34자 이내 직관적 한국어 헤드라인.
+- kai_implication: **52자 이내 단 1줄** 구체적 수출기획 시사점 (기계식 복붙 문구 금지, 기사 팩트 반영).
+- fleet_bridge: 제공된 fleet_context가 있을 때만 **32자 이내 짧은 태그형**. 없으면 "".
+- 없는 수치를 절대 창작하지 말 것.
 
 반환 형식 (순수 JSON 배열):
-[{"idx":0,"title_ko":"34자 이내 헤드라인","kai_implication":"52자 이내 1줄 핵심 시사점","fleet_bridge":"32자 이내 기단 태그","impact_score":4}]
+[{"idx":0,"keep":true,"track":"A","platform":"KF-21","title_ko":"34자 이내 헤드라인","kai_implication":"52자 이내 1줄 핵심 시사점","fleet_bridge":"32자 이내 기단 태그"}]
 
 입력 데이터:
 ${JSON.stringify(compactInput)}`;
@@ -78,7 +89,7 @@ ${JSON.stringify(compactInput)}`;
         body: JSON.stringify({
           contents: [{ parts: [{ text: prompt }] }],
           generationConfig: {
-            temperature: 0.2,
+            temperature: 0.15,
             responseMimeType: 'application/json'
           }
         })
@@ -94,31 +105,46 @@ ${JSON.stringify(compactInput)}`;
       if (!Array.isArray(parsed)) continue;
 
       const byIdx = new Map(parsed.map((p) => [p.idx, p]));
-      const merged = items.map((it, idx) => {
+      const validPlats = new Set(['FA-50', 'KF-21', 'KUH', 'LAH']);
+      const validTracks = new Set(['A', 'B', 'C']);
+      let droppedByAi = 0;
+
+      const merged = [];
+      for (let idx = 0; idx < items.length; idx++) {
+        const it = items[idx];
         const ai = byIdx.get(idx);
-        if (!ai) return it;
+        if (!ai) { merged.push(it); continue; }
+        if (ai.keep === false) { droppedByAi++; continue; }
+
         const nextTitleKo = ai.title_ko || it.title;
-        // Re-evaluate deterministic 1:1 rubric on both EN title + Gemini KO headline (never let LLM emit arbitrary scores!)
+        const nextTrack = validTracks.has(ai.track) ? ai.track : it.track;
+        const nextPlatforms = validPlats.has(ai.platform)
+          ? [ai.platform, ...(it.target_platforms || []).filter((x) => x !== ai.platform)].slice(0, 3)
+          : it.target_platforms;
+
+        // Re-evaluate deterministic 1:1 rubric on both EN title + Gemini KO headline
         const det = computeArticleScore({
           title: it.title,
           title_ko: nextTitleKo,
-          track: it.track,
-          target_platforms: it.target_platforms,
+          track: nextTrack,
+          target_platforms: nextPlatforms,
           competitors: it.competitors,
           has_korean_vip: it.has_korean_vip,
           is_defense_agenda: it.is_defense_agenda
         });
-        return {
+        merged.push({
           ...it,
+          track: nextTrack,
+          target_platforms: nextPlatforms,
           title_ko: nextTitleKo,
           summary_ko: ai.summary_ko || it.summary_ko,
           kai_implication: ai.kai_implication || it.kai_implication,
           fleet_bridge: ai.fleet_bridge !== undefined ? ai.fleet_bridge : it.fleet_bridge,
           signal_type: det.signal_type,
           impact_score: det.impact_score
-        };
-      });
-      console.log(`[Gemini] Enriched ${merged.length} items using ${model}.`);
+        });
+      }
+      console.log(`[Gemini] Gatekeeper kept ${merged.length}/${items.length} items (AI dropped ${droppedByAi} off-topic) using ${model}.`);
       return { mode: `gemini:${model}`, reason: 'ok', items: merged };
     } catch (err) {
       console.log(`[Gemini] Model ${model} failed: ${err.message}`);

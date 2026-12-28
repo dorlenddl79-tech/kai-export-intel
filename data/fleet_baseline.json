@@ -8,7 +8,7 @@
       "World Bank Military Expenditure Open API (MS.MIL.XPND.CD / MS.MIL.XPND.GD.ZS)"
     ],
     "disclaimer": "100% 공개 출처(OSINT) 기반 1차 시장 스크리닝 베이스라인이며, 도입연도 기준 평균 기령과 기종별 표준수명(고정익 32년, 회전익 28년)으로 교체 도래 구간을 추정합니다.",
-    "budget_synced_at": "2026-12-27T13:50:59.373Z",
+    "budget_synced_at": "2026-12-28T21:27:37.471Z",
     "kai_export_source": "한국항공우주산업(KAI) 공식 발표 · koreaaero.com 완제기 누적 수출 실적 (9개국 236대)"
   },
   "countries": [
@@ -3756,6 +3756,312 @@
           "usd_b": 88.98
         }
       ]
+    },
+    {
+      "iso3": "SGP",
+      "name_ko": "싱가포르",
+      "name_en": "Singapore",
+      "continent": "APAC",
+      "coords": [
+        103.82,
+        1.35
+      ],
+      "kai_status": "잠재시장",
+      "target_platforms": [
+        "KF-21",
+        "KUH"
+      ],
+      "competitors": [
+        "F-35B",
+        "F-35A",
+        "M-346",
+        "H225M"
+      ],
+      "budget_usd_b": 17.44,
+      "budget_gdp_pct": 3,
+      "budget_5y_cagr": 12.2,
+      "expected_window": "2027-2033",
+      "procurement_stage": "현대화·중장기검토",
+      "fleets": [
+        {
+          "model": "F-16C/D (중기 대체)",
+          "category": "전투기",
+          "count": 60,
+          "delivery_year": 1998,
+          "replacement_kai": [
+            "KF-21"
+          ],
+          "expected_window": "2028-2034",
+          "note": "F-35A/B 전환 및 4.5세대 보완 수요"
+        },
+        {
+          "model": "AS332M Super Puma",
+          "category": "기동헬기",
+          "count": 18,
+          "delivery_year": 1991,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2026-2030",
+          "note": "노후 기동·해상구조 헬기 대체"
+        }
+      ],
+      "g2g_note": "아태 방산 허브(싱가포르 에어쇼 개최국), M-346·F-35B 운용 중",
+      "kai_exports": [],
+      "kai_export_total": 0,
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 9.8
+        },
+        {
+          "year": 2021,
+          "usd_b": 11.01
+        },
+        {
+          "year": 2022,
+          "usd_b": 12
+        },
+        {
+          "year": 2023,
+          "usd_b": 13.97
+        },
+        {
+          "year": 2024,
+          "usd_b": 15.33
+        },
+        {
+          "year": 2025,
+          "usd_b": 17.44
+        }
+      ]
+    },
+    {
+      "iso3": "PRT",
+      "name_ko": "포르투갈",
+      "name_en": "Portugal",
+      "continent": "Europe",
+      "coords": [
+        -8.22,
+        39.4
+      ],
+      "kai_status": "유력잠재국",
+      "target_platforms": [
+        "KF-21",
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [
+        "F-35A",
+        "Eurofighter",
+        "Gripen",
+        "AW101"
+      ],
+      "budget_usd_b": 5.86,
+      "budget_gdp_pct": 1.7,
+      "budget_5y_cagr": 12.2,
+      "expected_window": "2026-2032",
+      "procurement_stage": "경쟁평가·소요제기",
+      "fleets": [
+        {
+          "model": "F-16AM/BM MLU",
+          "category": "전투기",
+          "count": 28,
+          "delivery_year": 1994,
+          "replacement_kai": [
+            "KF-21"
+          ],
+          "expected_window": "2027-2032",
+          "note": "노후 F-16 차세대 전투기 교체 사업"
+        },
+        {
+          "model": "Alpha Jet (퇴역 공백)",
+          "category": "경전투·훈련기",
+          "count": 12,
+          "delivery_year": 1982,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2030",
+          "note": "고등훈련·전술입문기 공백 보강 소요"
+        }
+      ],
+      "g2g_note": "NATO 유럽 내 F-16 대체 검토 중(유로파이터·F-35 경합)",
+      "kai_exports": [],
+      "kai_export_total": 0,
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 3.29
+        },
+        {
+          "year": 2021,
+          "usd_b": 3.88
+        },
+        {
+          "year": 2022,
+          "usd_b": 3.48
+        },
+        {
+          "year": 2023,
+          "usd_b": 3.53
+        },
+        {
+          "year": 2024,
+          "usd_b": 4.52
+        },
+        {
+          "year": 2025,
+          "usd_b": 5.86
+        }
+      ]
+    },
+    {
+      "iso3": "AUT",
+      "name_ko": "오스트리아",
+      "name_en": "Austria",
+      "continent": "Europe",
+      "coords": [
+        14.55,
+        47.52
+      ],
+      "kai_status": "유력잠재국",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [
+        "M-346",
+        "L-39NG",
+        "AW169M",
+        "UH-60"
+      ],
+      "budget_usd_b": 6.35,
+      "budget_gdp_pct": 1.1,
+      "budget_5y_cagr": 10.6,
+      "expected_window": "2026-2030",
+      "procurement_stage": "소요제기·도입검토",
+      "fleets": [
+        {
+          "model": "Saab 105OE (퇴역 공백)",
+          "category": "경전투·훈련기",
+          "count": 12,
+          "delivery_year": 1972,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2029",
+          "note": "고등훈련·경공격기 공백(M-346FA와 경합)"
+        },
+        {
+          "model": "Bell 212 기동헬기",
+          "category": "기동헬기",
+          "count": 23,
+          "delivery_year": 1981,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2027-2031",
+          "note": "산악·소방·기동 다목적 헬기 대체"
+        }
+      ],
+      "g2g_note": "유럽 중립국 공군 현대화(2032 플랜), 고등훈련·소방헬기 소요",
+      "kai_exports": [],
+      "kai_export_total": 0,
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 3.84
+        },
+        {
+          "year": 2021,
+          "usd_b": 4.2
+        },
+        {
+          "year": 2022,
+          "usd_b": 3.61
+        },
+        {
+          "year": 2023,
+          "usd_b": 4.45
+        },
+        {
+          "year": 2024,
+          "usd_b": 5.29
+        },
+        {
+          "year": 2025,
+          "usd_b": 6.35
+        }
+      ]
+    },
+    {
+      "iso3": "UZB",
+      "name_ko": "우즈베키스탄",
+      "name_en": "Uzbekistan",
+      "continent": "APAC",
+      "coords": [
+        64.59,
+        41.38
+      ],
+      "kai_status": "잠재시장",
+      "target_platforms": [
+        "FA-50",
+        "KUH",
+        "LAH"
+      ],
+      "competitors": [
+        "Rafale",
+        "JF-17",
+        "H225M",
+        "Mi-17"
+      ],
+      "budget_usd_b": 2.8,
+      "budget_gdp_pct": 2.6,
+      "budget_5y_cagr": 5.5,
+      "expected_window": "2026-2032",
+      "procurement_stage": "소요제기·현대화",
+      "fleets": [
+        {
+          "model": "MiG-29 / Su-25 노후기",
+          "category": "경전투기",
+          "count": 40,
+          "delivery_year": 1989,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2032",
+          "note": "구소련제 전투·공격기 서방권 대체 수요"
+        },
+        {
+          "model": "Mi-8 / Mi-17 기동헬기",
+          "category": "기동헬기",
+          "count": 32,
+          "delivery_year": 1987,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2026-2031",
+          "note": "구소련제 기동·관용헬기 교체"
+        },
+        {
+          "model": "Mi-24 공격헬기",
+          "category": "무장헬기",
+          "count": 16,
+          "delivery_year": 1986,
+          "replacement_kai": [
+            "LAH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "노후 공격헬기 경량 현대화"
+        }
+      ],
+      "g2g_note": "한-우즈벡 특별 전략적 동반자, 중앙아시아 탈러시아 항공 현대화 핵심국",
+      "kai_exports": [],
+      "kai_export_total": 0
     }
   ]
 }

@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "",
         "title_ko": "[기획] 한국항공우주산업, KF-21 양산 거쳐 첫 수출 정조준"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "필리핀 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "필리핀 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "韓 전투기, 필리핀 바다 지킨다…KF-21 20대 수출 ‘금융·현지 MRO’ 패키지 협상"
       },
@@ -85,7 +85,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "인도네시아 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "한국·인도네시아, KF-21 시제기 인도 최종 협상 사실상 '합의'"
       },
@@ -112,7 +112,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "한국, KF-21 전투기 사업으로 방산 협력 강화 - Indo-Pacific Defense FORUM"
       },
@@ -140,7 +140,7 @@
         "polarity": "중립",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "멕시코 FA-50·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "멕시코 FA-50 도입 협의 진전 — G2G 금융·절충교역 조건 선제 조율 필요",
         "fleet_bridge": "F-5E 외 10대(44년) → FA-50",
         "title_ko": "멕시코, 신형 전투기 12대 확보 추진…KAI 이어 사브도 가세"
       },
@@ -167,7 +167,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "인도네시아 KF-21 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "KAI \"인니와 협업으로 완성한 KF-21, 복수 국가서 구매 문의 쇄도\""
       },
@@ -226,7 +226,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "인도 F-35A 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "레이더 없는 F-35 인도 시작…美 해병대 '깜깜이 전투기' 수령 파장"
       },
@@ -286,7 +286,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "Gripen 전력화·개량 동향 주시 — 미국 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
         "title_ko": "‘독립 전투기’의 배신…미국, 그리펜 엔진 ‘수출 거부권’ 첫 행사 파문"
       },
@@ -317,7 +317,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "인도 Rafale 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "‘수출 대박’ 스웨덴 그리펜, 인도선 퇴출…결정적 패인은 ‘단발엔진’과 ‘라팔’"
       },
@@ -347,7 +347,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 폴란드 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "[영상] '나토 동부 최전선' 폴란드, 美 F-35 전투기 3대 첫 실전배치"
       },
@@ -377,7 +377,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "브라질 내 Gripen 리스크 부각 — KF-21 신뢰성·가동률 우위 집중 마케팅 기회",
         "fleet_bridge": "F-5EM 외 58대(38년) → FA-50",
         "title_ko": "“훈련 안되니 레이더 꺼라”...브라질 하늘 지배한 ‘F-39 그리펜’의 비명"
       },
@@ -407,7 +407,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "글로벌 내 F-35A 리스크 부각 — KF-21 신뢰성·가동률 우위 집중 마케팅 기회",
         "fleet_bridge": "",
         "title_ko": "美 F-35 전투기 치명적 결함…4대 중 1대만 정상 임무 수행 가능"
       },
@@ -437,7 +437,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 스페인 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "SF-5M Freedom Fighter 외 19대(54년) → FA-50",
         "title_ko": "美 F-35 전투기 능가 꿈꿨는데… 프랑스∙독일∙스페인 공동개발 무산"
       },
@@ -467,7 +467,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "“F-35 벗어나겠다더니”…프랑스·독일 175조 전투기 좌초 [밀리터리+]"
       },
@@ -496,7 +496,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "인도 Rafale 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "\"佛 라팔 전투기 곧 우크라에 인도\"…서방 기종이 공군 주력으로"
       }
@@ -606,8 +606,8 @@
         ],
         "has_korean_vip": true,
         "is_defense_agenda": true,
-        "country_iso3": "THA",
-        "country_name_ko": "태국",
+        "country_iso3": "SGP",
+        "country_name_ko": "싱가포르",
         "continent": "APAC",
         "target_platforms": [
           "FA-50",

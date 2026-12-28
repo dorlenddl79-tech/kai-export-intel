@@ -31,7 +31,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "인도 LAH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "인도 LAH 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "소형무장헬기 '미르온' 1호기 인도…2031년까지 160여대 전력화"
       },
@@ -58,7 +58,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "글로벌 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "글로벌 KF-21 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "",
         "title_ko": "“천번의 시험비행, 80겹 탄소섬유 날개”…한국형 전투기 KF-21 생산현장 첫 공개"
       },
@@ -139,7 +139,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "폴란드 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "폴란드 FA-50 운용·마케팅 동향 파악 — 현지 공군 소요 연계 영업 강화",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "국산 경공격기 'FA-50' 교육받은 폴란드 파일럿 \"민첩함에 놀라\""
       }
@@ -170,7 +170,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Eurofighter 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "Eurofighter 해외 수주 확대 대응 — KF-21 단가·신속납기·현지화 패키지 차별화 필요",
         "fleet_bridge": "",
         "title_ko": "레오나르도, 이탈리아 공군용 트렌치 3 유로파이터 전투기 24대 수주"
       },
@@ -200,7 +200,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "F-35 조롱한 머스크...상공서 포착된 중국 신형 전투기 보더니 [지금이뉴스]"
       },
@@ -229,7 +229,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Eurofighter 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "Eurofighter 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "BAE 시스템즈, 유로파이터 타이푼 영국 최종 조립 라인 유지 노력"
       },
@@ -259,39 +259,12 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "F-35A 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "F-35 조롱한 머스크 \"멍청이들이 제작, 공중전 미래는 드론\""
       }
     ],
     "C_vip_diplomacy": [
-      {
-        "id": "2024-12-13_6rWt67Cp7J6l",
-        "title": "국방장관직 고사한 최병혁 전 대사, 외교부 본부에 대기 상태",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14NHcyMWlzQTlxbWd4eEhaRU5qeHRTZU0xVzcyOEdyUHdBSHFqeUtjTmRnUERlaFprbU9SZHhCLXRELTBWQ0gzMDByNTZ1cnBlM25TXzlmMkk4Z9IBX0FVX3lxTE42ZU1Db29pcThmVnVnVFozRnJ0bDM1ZHA2c0VpWUFDWnBWTkg5ZXB1cTg0UExxOThGcjFGdW9WdWlxUHlOSm9QSTZuYjZfU3ZlOTFoUVZ1eFM2SFo3ZVFn?oc=5",
-        "source": "경향신문",
-        "lang": "ko",
-        "published_at": "2024-12-13T08:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "한-글로벌 방산·안보 고위급 접촉 — KAI 세일즈 모멘텀",
-        "fleet_bridge": "",
-        "title_ko": "국방장관직 고사한 최병혁 전 대사, 외교부 본부에 대기 상태"
-      },
       {
         "id": "2024-12-05_5bC5LCDquYDs",
         "title": "尹, 김용현 국방장관 면직...후임에 최병혁 주사우디 대사 지명",
@@ -321,60 +294,6 @@
         "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
         "title_ko": "尹, 김용현 국방장관 면직...후임에 최병혁 주사우디 대사 지명"
-      },
-      {
-        "id": "2024-12-05_Wq3uOuemO2Uv",
-        "title": "[그래픽] 국방장관 후보자 프로필",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB3YWllMU92QVhoaUl1Zl9VN2ZGVWljU3d2NHBaem1iT3duSlhmN2VFRDJ2bVpPOE9BWVEyNEhuLXQ4X1NWMlBMNjNsTktubGVFc2tsRnBfeS1MZDDSAWBBVV95cUxNYjgxd3R5TGZRR0NMMk5abkIyemZEUVpyTjB0SE5LOFV2WHVXbFJFd2lEMkE5M0JKRFdINUd6TWZ2ak9TMXg2ZmxUajBTYXQ3TjZXMDB1V2FVcUVmcnd5aFM?oc=5",
-        "source": "연합뉴스",
-        "lang": "ko",
-        "published_at": "2024-12-05T08:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "한-글로벌 방산·안보 고위급 접촉 — KAI 세일즈 모멘텀",
-        "fleet_bridge": "",
-        "title_ko": "[그래픽] 국방장관 후보자 프로필"
-      },
-      {
-        "id": "2024-12-05_7IOIIOq1reuw",
-        "title": "새 국방장관에 최병혁 지명…윤 대선 캠프 출신",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5nLU9hN2dLSDdSdV9ZOGRBMUQ2Z2JQc2tsd1lkQ1dvamhyX3BXZ2NhXzZ6YkE4OHNRcjZINi12RUhQak1qMlhFWGNoZ2NpV0dyQmN3UDVNdG84TnNkbXpwMkhTR1lKSXlJTDZfc3ZncHBCMzhL?oc=5",
-        "source": "한겨레",
-        "lang": "ko",
-        "published_at": "2024-12-05T08:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
-        "target_platforms": [],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "한-글로벌 방산·안보 고위급 접촉 — KAI 세일즈 모멘텀",
-        "fleet_bridge": "",
-        "title_ko": "새 국방장관에 최병혁 지명…윤 대선 캠프 출신"
       }
     ]
   }

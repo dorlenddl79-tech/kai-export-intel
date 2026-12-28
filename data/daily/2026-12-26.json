@@ -166,7 +166,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "필리핀 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "kai_implication": "필리핀 FA-50 사업 이행·납기 신뢰도 확보로 인접국 후속 수주 레퍼런스 강화",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "KAI, 필리핀 FA-50 '2차 계약' 초도물량 2대 내년 제작 완료"
       }
@@ -198,7 +198,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "튀르키예 F-35A 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
         "title_ko": "튀르키예, 美 F-35 도입 속도 … 러 방공망 7년만에 처분 임박"
       },
@@ -258,7 +258,7 @@
         "polarity": "혼재",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
+        "kai_implication": "인도 F-35A 도입 진전에 따른 KF-21 잔여 물량·후속 전환훈련 틈새 공략 필요",
         "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
         "title_ko": "인도 전투기 도입, 라팔 중심으로 재편…F-35·Su-57E는 비용·기술이전 장벽 - Meta-Defense"
       },
@@ -287,7 +287,7 @@
         "polarity": "위협",
         "impact_score": 3,
         "summary_ko": "",
-        "kai_implication": "Eurofighter 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
+        "kai_implication": "Eurofighter 전력화·개량 동향 주시 — 글로벌 시장 KF-21 기술·운용유지비 경쟁력 점검",
         "fleet_bridge": "",
         "title_ko": "‘유로파이터 전투기 12대’ 우크라 지원?…伊 국방부, 부인 넘어 기소 거론하며 발끈 [핫이슈]"
       },
@@ -302,9 +302,9 @@
         "vip_subtype": null,
         "has_korean_vip": false,
         "is_defense_agenda": true,
-        "country_iso3": "USA",
-        "country_name_ko": "미국",
-        "continent": "North America",
+        "country_iso3": "SGP",
+        "country_name_ko": "싱가포르",
+        "continent": "APAC",
         "target_platforms": [
           "KF-21",
           "FA-50"

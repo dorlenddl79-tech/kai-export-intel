@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:00:30.805Z",
+  "updated_at": "2026-12-28T21:28:57.631Z",
   "continents": [
     {
       "continent": "MENA",
@@ -12,20 +12,20 @@
     },
     {
       "continent": "APAC",
-      "countries": 7,
-      "total": 875,
-      "FA-50": 190,
-      "KF-21": 304,
-      "KUH": 345,
-      "LAH": 36
+      "countries": 9,
+      "total": 1041,
+      "FA-50": 230,
+      "KF-21": 364,
+      "KUH": 395,
+      "LAH": 52
     },
     {
       "continent": "Europe",
-      "countries": 12,
-      "total": 562,
-      "FA-50": 181,
-      "KF-21": 32,
-      "KUH": 255,
+      "countries": 14,
+      "total": 637,
+      "FA-50": 205,
+      "KF-21": 60,
+      "KUH": 278,
       "LAH": 94
     },
     {
@@ -79,48 +79,48 @@
   ],
   "platform_wave": {
     "FA-50": {
-      "2026": 193,
-      "2027": 228,
-      "2028": 252.2,
-      "2029": 250.1,
-      "2030": 232.8,
-      "2031": 158.5,
-      "2032": 43.7,
+      "2026": 204.1,
+      "2027": 239.1,
+      "2028": 263.3,
+      "2029": 261.2,
+      "2030": 240.9,
+      "2031": 164.2,
+      "2032": 49.4,
       "2033": 14.2,
       "2034": 8.2,
       "2035": 3
     },
     "KF-21": {
       "2026": 63.9,
-      "2027": 94.6,
-      "2028": 97.9,
-      "2029": 97.9,
-      "2030": 94.2,
-      "2031": 85.8,
-      "2032": 85.8,
-      "2033": 54.5,
-      "2034": 4.3,
+      "2027": 99.3,
+      "2028": 111.2,
+      "2029": 111.2,
+      "2030": 107.5,
+      "2031": 99.1,
+      "2032": 99.1,
+      "2033": 63.1,
+      "2034": 12.9,
       "2035": 4.3
     },
     "KUH": {
-      "2026": 74,
-      "2027": 160.2,
-      "2028": 207.9,
-      "2029": 207.9,
-      "2030": 207.9,
-      "2031": 190.1,
+      "2026": 82.9,
+      "2027": 173.7,
+      "2028": 221.4,
+      "2029": 221.4,
+      "2030": 221.4,
+      "2031": 200,
       "2032": 137.7,
       "2033": 50.6,
       "2034": 26
     },
     "LAH": {
       "2026": 11,
-      "2027": 72.8,
-      "2028": 76.1,
-      "2029": 76.9,
-      "2030": 76.9,
-      "2031": 74.5,
-      "2032": 64.7,
+      "2027": 75.5,
+      "2028": 78.8,
+      "2029": 79.6,
+      "2030": 79.6,
+      "2031": 77.2,
+      "2032": 67.4,
       "2033": 4.1,
       "2034": 0.8
     }
@@ -132,8 +132,9 @@
       "countries": [
         "튀르키예",
         "인도",
-        "미국",
+        "싱가포르",
         "사우디아라비아",
+        "미국",
         "핀란드",
         "폴란드",
         "스페인",
@@ -162,7 +163,7 @@
         {
           "title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속",
           "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
-          "country": "미국",
+          "country": "싱가포르",
           "date": "2026-12-22"
         },
         {
@@ -273,6 +274,7 @@
       "name": "Eurofighter",
       "mentions": 13,
       "countries": [
+        "포르투갈",
         "사우디아라비아",
         "쿠웨이트",
         "튀르키예"
@@ -284,7 +286,7 @@
         {
           "title": "에어버스, 포르투갈 F-16 대체기로 유로파이터 제안",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNS1hCTEZGTXRhVGxTVnc4QUtac1RQcGpIaEZKRXBJenJwb3dieXd4Ykt1ZU5uWkJRTFEtSy01V2trY2JqVnRYUHRYT04xYWxOSVU2akx3MkRHdHdpenNNQ2xYWjFDd1dJdERPbzRWQktEOVJxQkMwc0NZZEVOYXRxbHMwMlBaMFZ1NnRnRFc5d2x1X21hNnFfR0JvZGFkQloyTHQzWW1Lc1Q0QjJiYk1V?oc=5",
-          "country": "글로벌",
+          "country": "포르투갈",
           "date": "2026-12-25"
         },
         {
@@ -309,7 +311,7 @@
     },
     {
       "name": "KAAN",
-      "mentions": 10,
+      "mentions": 11,
       "countries": [
         "튀르키예",
         "사우디아라비아",
@@ -349,7 +351,7 @@
     },
     {
       "name": "M-346",
-      "mentions": 4,
+      "mentions": 5,
       "countries": [
         "영국",
         "인도네시아",
@@ -379,10 +381,48 @@
           "date": "2025-12-16"
         },
         {
-          "title": "나이지리아, 연내 레오나르도 M-346 초도 물량 인수",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOX0hVNFdwYVRMenR3eXNmTWhmSVdoNHFGUlFXbDQ4V0lzMm9kOHpyV21lWkYzenVKbFlEWXNtNlpZcW90TVZWLWJBX2dZZmIxTk9JU0NnUXhDaURvWDZRTFhBOUdjb0c3a1hsT2VIRW5jdW5MbS1KMHl1Vncyb1RhR0tZWEthVVprSkpIdWh4VDAxV1RLbmlKSmFJYkgzLVV1ejlBRl9ZX0tRclFhWGtuVmhjLW1SY3REWUVVTmpmUQ?oc=5",
+          "title": "나이지리아, 이탈리아 레오나르도 전투기 24대 도입",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUlCdEJYZ1ZVdGtLRDlKbTJHdEROWlBZLXZvVU9SSG1LU1M1eUhWczB2ak5OWDAwUlVBLXNMQUhCa2pmQjFXLWRGZFBDb3pCSmxtY2ZJNnlPb3BLVUlITS1oc01INU05Z0NwYjE1YU11eTUxSlhtaVlFYXluUTdNR0ZlYjdRY2hsYjJfWEtQeWpkV2tDWjlv?oc=5",
           "country": "나이지리아",
-          "date": "2024-04-19"
+          "date": "2024-04-20"
+        }
+      ]
+    },
+    {
+      "name": "F-16V",
+      "mentions": 4,
+      "countries": [
+        "아르헨티나",
+        "불가리아"
+      ],
+      "kai_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "items": [
+        {
+          "title": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRU53SlNtR2NBbzl0eHl2NERjRzgwN3ZmRGxCcHIxVDhPRHRsdEJab1V1Qmd2bTJLYzE3R0hoeXpMalJDdUV6OTV3MmtoUTVrU1o1ZVRMSHBMYXQ3eE80TkNVOHV1eHpKRW1OMHRNbEJFMGM?oc=5",
+          "country": "아르헨티나",
+          "date": "2026-10-05"
+        },
+        {
+          "title": "아르헨티나, F-16 전투기 6대 추가 도입 및 인도 가속",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjg1UnMwaUxXRWlvYTd1eVBrOGNSTU01WjBhbEo1RjZ6VDQ2Q3pHNHJTQS1BZkJ0UTBNWTNWb0VBUlpFRUo2cWZLbmNqSl8wNGVhS1lKRVB4eHNHb2lWXzBsVEIwY29McW9lVUE4NlV3QllXUF9reFpCX2d1bkxFRGRMUHhWbC0zMjQ0T3FfNzc4TlB0VEt0LXVRR3JYTklDUlc3RGxsLXI5TXdmbFhB?oc=5",
+          "country": "아르헨티나",
+          "date": "2026-09-30"
+        },
+        {
+          "title": "아르헨티나 F-16 도입 일정 변경, 2027년 완료",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeTZJbm1BMzJud0JRQjVyaUtiakNOcFBuVDlDTDNXS1B1bzY2VlJFcjJJWnNIbzVqUzVGRDItU09rOWRGc1huMVh4Mlk1NFQ5UGI2czYzd1RoMDJYNmNhR0FSN0xPbVlqOEdaX0VhV0VUM3ZvQWtwTUtBVWtJTDZQSkFzN2tJUGF5bzFoOEJFaUZrNjAxMWczZHpuQ2dqOGtiLUNHaEpHamliaWo0RzBWaUQwTWIxS2I3aWh1VlZ6cWtQVWxOLXFVSWZ1c1hmQlZNN3lfeW82ZDlRcW14ZzNpWUs4MmJHZmZZSFpkN1ZQT1l2WUdZZFFnZUs2WllMcTlQT0R1b2FnOXJVbFhyaW0zcHl3?oc=5",
+          "country": "아르헨티나",
+          "date": "2026-07-15"
+        },
+        {
+          "title": "록히드마틴, 불가리아에 F-16 블록 70 초도기 인도",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yWl9OdEtqU2ttOXp1Q1NEaGNuQXZ1QXlYX0tNazJHeU5VSHRCaWpkYXZYTHdwSXZOV1RMY0lNRFk4MkZtazJYdEsyQjd2c0xKcDU1TThzdzNxQy1pamNIZ19JOHZEam1aelRPNVFCUnpMalI5QWpz?oc=5",
+          "country": "불가리아",
+          "date": "2025-02-05"
         }
       ]
     },
@@ -412,28 +452,27 @@
       ]
     },
     {
-      "name": "F-16V",
+      "name": "H225M",
       "mentions": 2,
       "countries": [
-        "아르헨티나",
-        "불가리아"
+        "남아프리카공화국",
+        "쿠웨이트"
       ],
       "kai_platforms": [
-        "FA-50",
-        "KF-21"
+        "KUH"
       ],
       "items": [
         {
-          "title": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRU53SlNtR2NBbzl0eHl2NERjRzgwN3ZmRGxCcHIxVDhPRHRsdEJab1V1Qmd2bTJLYzE3R0hoeXpMalJDdUV6OTV3MmtoUTVrU1o1ZVRMSHBMYXQ3eE80TkNVOHV1eHpKRW1OMHRNbEJFMGM?oc=5",
-          "country": "아르헨티나",
-          "date": "2026-10-05"
+          "title": "에어버스-데넬, 남아공 공군 헬기 가동률 제고 협력",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0ZGWURyTDctMHVGUmlTVDA4c0R3YThMTUd2SHhHTjVPS25KbmUxOWxfWF9BeGJ6b0Z3QVh4YVM5Tm52VkpLby1uRHBYamwtaWVWSHdPUmNIZzRTYjZiUWJVWEdtN2ZoZU03b0MyVUF0ZEN0a25kUmItb05sbktuV1lZR0tsS250cHFiQ1UzbmowUWxMQXRFNFdwa0E4QXdiUlE?oc=5",
+          "country": "남아프리카공화국",
+          "date": "2026-10-26"
         },
         {
-          "title": "록히드마틴, 불가리아에 F-16 블록 70 초도기 인도",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yWl9OdEtqU2ttOXp1Q1NEaGNuQXZ1QXlYX0tNazJHeU5VSHRCaWpkYXZYTHdwSXZOV1RMY0lNRFk4MkZtazJYdEsyQjd2c0xKcDU1TThzdzNxQy1pamNIZ19JOHZEam1aelRPNVFCUnpMalI5QWpz?oc=5",
-          "country": "불가리아",
-          "date": "2025-02-05"
+          "title": "에어버스, 쿠웨이트 헬기 도입 관련 뇌물 조사 중 접촉 논란",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPNTFVSEUyS2VSR0FyeWRkcnU2UlloMV9PTWdjbnZiMWh1SVZLTTNMcjRDTjdtUXg0TlI5ZnQwRVZmdW5NdThsQXdPMjdEcmZNVkZsa0JTYWdMT2ZzYXRDRzZTU0NkeVdzdG9SaTBvR3FLX29tSGw3dnVseXhubTNCbmktY3pEQXB2dXpjdkNuUTlEQlYxMDNhVC1NN1d4YW53NWRKOXVQNTg1b3dFeGtXZ29YNXNxZHZpaUcwaXg2NDBwVEZlV20wMi03SGxmZS1KY3VjWVNoNm4?oc=5",
+          "country": "쿠웨이트",
+          "date": "2024-10-21"
         }
       ]
     },
@@ -543,24 +582,6 @@
       ]
     },
     {
-      "name": "H225M",
-      "mentions": 1,
-      "countries": [
-        "남아프리카공화국"
-      ],
-      "kai_platforms": [
-        "KUH"
-      ],
-      "items": [
-        {
-          "title": "에어버스-데넬, 남아공 공군 헬기 가동률 제고 협력",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN0ZGWURyTDctMHVGUmlTVDA4c0R3YThMTUd2SHhHTjVPS25KbmUxOWxfWF9BeGJ6b0Z3QVh4YVM5Tm52VkpLby1uRHBYamwtaWVWSHdPUmNIZzRTYjZiUWJVWEdtN2ZoZU03b0MyVUF0ZEN0a25kUmItb05sbktuV1lZR0tsS250cHFiQ1UzbmowUWxMQXRFNFdwa0E4QXdiUlE?oc=5",
-          "country": "남아프리카공화국",
-          "date": "2026-10-26"
-        }
-      ]
-    },
-    {
       "name": "AW149",
       "mentions": 1,
       "countries": [
@@ -575,6 +596,24 @@
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNUlEzNTZiajhyc0NlQV8xM05GemlFMjYzT2xDZXZrbTBSeVdoS185UnpBS0J2X3pwUU50a3lUVG1GVXdHNkoxMFdqS0syOUt3bjkxdHE3YkRZVEVvbkc4cGpIcW1acGJKQ05ERzJyUHBDbXF4VHpETFdqMHFIU0h1bUFhTjBCOEU?oc=5",
           "country": "영국",
           "date": "2026-03-02"
+        }
+      ]
+    },
+    {
+      "name": "T-7A",
+      "mentions": 1,
+      "countries": [
+        "영국"
+      ],
+      "kai_platforms": [
+        "FA-50"
+      ],
+      "items": [
+        {
+          "title": "BAE·보잉·사브, 영국 훈련기 사업 협력 의향서 체결",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbGhpZVV6YUZPYjVlenRQQlM1aC0xVGhiMk9rZFBXVGJHYmpDQW44THcteVdUbnNQazh0T0NVZDBxRF9HczZRRGg2SDZ5elN5RGlfb3Z0dS1QY1VVWUFUb2F3UllyeEVkam5udzQtUWtvSjNRekdJWkg2US1rVFJteXRHRVo?oc=5",
+          "country": "영국",
+          "date": "2025-11-19"
         }
       ]
     },

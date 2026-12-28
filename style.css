@@ -641,6 +641,14 @@ body {
 }
 .algo-fab svg { color: #2FA4CE; flex-shrink: 0; }
 .algo-fab:hover { background: #11151B; transform: translateY(-1px); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.32); }
+.algo-mob-btn {
+  display: none; align-items: center; gap: 4px;
+  background: rgba(47, 164, 206, 0.16); color: #8DD4EE;
+  border: 1px solid rgba(47, 164, 206, 0.42); border-radius: 5px;
+  padding: 3px 8px; font-family: inherit; font-size: 11px; font-weight: 700;
+  cursor: pointer; white-space: nowrap;
+}
+.algo-mob-btn:hover { background: rgba(47, 164, 206, 0.28); color: #FFFFFF; }
 
 .modal-algo { width: 920px; max-width: 96vw; max-height: 90vh; display: flex; flex-direction: column; }
 .algo-head-sub { font-size: 11.5px; color: #A6B2C5; margin-top: 3px; font-weight: 500; }
@@ -712,7 +720,9 @@ body {
   }
   .brand { order: 0; }
   .brand-sub { display: none; }
-  .mh-right { order: 0; position: static; }
+  .mh-right { order: 0; position: static; display: flex; align-items: center; gap: 6px; }
+  .algo-mob-btn { display: inline-flex; }
+  .algo-fab { display: none !important; }
   .sync-badge { font-size: 11px; padding: 3px 8px; }
   .main-nav {
     order: 0;

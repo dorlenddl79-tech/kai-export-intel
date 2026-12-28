@@ -88,9 +88,9 @@
         "vip_subtype": null,
         "has_korean_vip": false,
         "is_defense_agenda": true,
-        "country_iso3": null,
-        "country_name_ko": "글로벌",
-        "continent": "Global",
+        "country_iso3": "PRT",
+        "country_name_ko": "포르투갈",
+        "continent": "Europe",
         "target_platforms": [
           "KF-21"
         ],
