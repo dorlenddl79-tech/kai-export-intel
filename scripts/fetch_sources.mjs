@@ -30,12 +30,19 @@ const FEEDS = [
     hint: 'competitor',
     url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("F-35A" OR "Rafale" OR "Gripen" OR "M-346" OR "Hurjet" OR "KAAN" OR "Tejas" OR "JF-17") (deal OR contract OR LOA OR order OR fighter OR tender) when:14d') + '&hl=en-US&gl=US&ceid=US:en'
   },
-  // 4. Google News EN RSS — Military Helicopter & Aging Fighter Replacement Procurement
+  // 4. Google News EN RSS — Military & Firefighting/Parapublic Helicopter + Aging Fighter Replacement Procurement
   {
     source: 'Google News EN (Procurement)',
     lang: 'en',
     hint: 'procurement',
-    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("fighter jet" OR "attack helicopter" OR "utility helicopter" OR "jet trainer") (replace OR replacement OR RFI OR RFP OR procurement OR tender) -"Air Force 1" -Nike -tour -crash -rescue when:14d') + '&hl=en-US&gl=US&ceid=US:en'
+    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("fighter jet" OR "attack helicopter" OR "utility helicopter" OR "firefighting helicopter" OR "jet trainer") (replace OR replacement OR RFI OR RFP OR procurement OR tender OR contract) -"Air Force 1" -Nike -tour -crash -rescue when:14d') + '&hl=en-US&gl=US&ceid=US:en'
+  },
+  // 4b. Google News EN RSS — Firefighting / Parapublic / Police / SAR Helicopter Bids (KUH Surion Market!)
+  {
+    source: 'Google News EN (KUH Firefighting·Parapublic)',
+    lang: 'en',
+    hint: 'procurement',
+    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("firefighting helicopter" OR "Firehawk" OR "AW139" OR "H225" OR "Ka-32 replacement" OR "Surion") (order OR contract OR tender OR delivery OR procure OR fleet) -tour -crash -rescue when:21d') + '&hl=en-US&gl=US&ceid=US:en'
   },
   // 5. Google News EN RSS — Target Country VIP & Defense Minister Visits
   {
@@ -44,12 +51,12 @@ const FEEDS = [
     hint: 'vip_global',
     url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("defense minister" OR "air force chief" OR "president") ("Saudi Arabia" OR "Poland" OR "Philippines" OR "Malaysia" OR "Peru" OR "Colombia" OR "Egypt" OR "UAE" OR "Iraq" OR "Morocco") (fighter OR helicopter OR defense OR aviation) -"Air Force 1" -Nike -soccer -crash when:14d') + '&hl=en-US&gl=US&ceid=US:en'
   },
-  // 6. Google News KR RSS — KAI & K-Defense Export News
+  // 6. Google News KR RSS — KAI & K-Defense Export News (Including KUH Firefighting/Parapublic Helicopters!)
   {
     source: 'Google News KR (KAI·방산)',
     lang: 'ko',
     hint: 'kai_direct',
-    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(KAI OR "한국항공우주" OR "FA-50" OR "KF-21" OR "수리온" OR "미르온" OR "LAH") (수출 OR 계약 OR 방산 OR 비행 OR 도입) when:14d') + '&hl=ko&gl=KR&ceid=KR:ko'
+    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(KAI OR "한국항공우주" OR "FA-50" OR "KF-21" OR "수리온" OR "미르온" OR "LAH" OR "소방헬기" OR "산림헬기") (수출 OR 계약 OR 방산 OR 도입 OR 입찰 OR 비행) when:14d') + '&hl=ko&gl=KR&ceid=KR:ko'
   },
   // 7. Google News KR RSS — Korean VIP ↔ Export Target Country VIP (Split by Region for High Diversity!)
   {

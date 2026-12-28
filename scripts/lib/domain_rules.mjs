@@ -67,7 +67,7 @@ function matchAny(lowerText, terms) {
 export const KAI_DIRECT_TERMS = {
   'FA-50': ['fa-50', 't-50', 'tf-50', 'ta-50', 'fa50', 't50', '골든이글', '경공격기 fa'],
   'KF-21': ['kf-21', 'kf21', 'boramae', '보라매', '한국형 전투기'],
-  'KUH': ['kuh-1', 'kuh', 'surion', '수리온', '마린온', '한국형 기동헬기'],
+  'KUH': ['kuh-1', 'kuh-1em', 'kuh-1p', 'kuh-1cg', 'kuh-1fs', 'kuh', 'surion', '수리온', '마린온', '한국형 기동헬기', '소방헬기 수리온', '경찰헬기 수리온', '산림헬기 수리온'],
   'LAH': ['lah', 'lah-1', 'miron', '미르온', '소형무장헬기', 'light armed helicopter']
 };
 
@@ -77,7 +77,7 @@ export const KAI_ORG_TERMS = ['korea aerospace industries', '한국항공우주�
 export const LEGACY_TRIGGERS = [
   { terms: ['mig-21', 'f-5', 'alpha jet', 'l-39', 'hawk', 'a-37', 'mb-339', 'su-22', 'su-25', 't-45', 't-38', 'ujts', 'lead-in fighter', 'jet trainer', '고등훈련기', '경공격기', '노후 전투기'], platforms: ['FA-50'] },
   { terms: ['kfir', 'mirage 2000', 'tornado', 'f-15c', 'f-16a', 'f-16b', 'mig-29', 'su-27', 'su-30', 'mrf', 'mrca', 'next-generation fighter', '차세대 전투기', '다목적 전투기'], platforms: ['KF-21', 'FA-50'] },
-  { terms: ['uh-1h', 'uh-1n', 'huey', 'mi-8', 'mi-17', 'mi-171', 'bell 212', 'bell 412', 'puma', 'super puma', 'utility helicopter', 'transport helicopter', '기동헬기', '소방헬기', '해상작전헬기'], platforms: ['KUH'] },
+  { terms: ['uh-1h', 'uh-1n', 'huey', 'mi-8', 'mi-17', 'mi-171', 'ka-32', '카모프', 'bell 212', 'bell 412', 'puma', 'super puma', 'utility helicopter', 'transport helicopter', 'firefighting helicopter', 'fire-fighting helicopter', 'wildfire helicopter', 'aerial firefighting', 'police helicopter', 'coast guard helicopter', 'sar helicopter', 'search and rescue helicopter', 'parapublic helicopter', 'civil defense helicopter', '기동헬기', '소방헬기', '산불진화헬기', '산불 헬기', '경찰헬기', '해경헬기', '해양경찰 헬기', '산림헬기', '관용헬기', '구조헬기', '해상작전헬기'], platforms: ['KUH'] },
   { terms: ['md500', 'md-500', 'bo-105', 'gazelle', 'sa342', 'ah-1f', 'ah-1s', 'ah-1w', 'cobra', 'oh-58', 'armed helicopter', 'scout helicopter', 'attack helicopter', '무장헬기', '공격헬기'], platforms: ['LAH'] }
 ];
 
@@ -97,9 +97,9 @@ export const COMPETITOR_PLATFORMS = [
   { name: 'Tejas', terms: ['tejas', '테자스'], kai_impact: ['FA-50'], verdict: '직접위협', note: '인도 HAL 경전투기 — 동남아·중남미·아프리카 저가 경전투기 시장 경쟁' },
   { name: 'JF-17', terms: ['jf-17', 'jf17', 'thunder fighter'], kai_impact: ['FA-50'], verdict: '직접위협', note: '중국·파키스탄 합작 저가 전투기 — 이라크·아프리카·개도국 저가 입찰 경쟁' },
   { name: 'L-15 / L-39NG', terms: ['l-15', 'l-39ng', 'yak-130'], kai_impact: ['FA-50'], verdict: '직접위협', note: 'UAE·동유럽·베트남 훈련기 시장 경쟁 기종' },
-  { name: 'H145M / H225M', terms: ['h145m', 'h225m', 'nh90', 'caracal', 'airbus helicopter'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '에어버스 군용 헬기 — 중동·동남아·유럽 기동/경공격 헬기 시장에서 KUH·LAH 핵심 경쟁사' },
-  { name: 'AW139 / AW149', terms: ['aw139', 'aw149', 'aw109', 'aw159', 'aw249'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '레오나르도 헬기 — 폴란드·이집트·중동·동남아 시장에서 KUH·LAH와 직접 경합' },
-  { name: 'UH-60 / S-70i', terms: ['uh-60', 'black hawk', 's-70i', 's-70m', '블랙호크'], kai_impact: ['KUH'], verdict: '직접위협', note: '필리핀·폴란드·중동·호주 기동헬기 시장 절대 강자 — KUH의 가격·신속납기·맞춤형 개조 차별화 필요' },
+  { name: 'H145M / H225M', terms: ['h145m', 'h225m', 'h225', 'h175', 'nh90', 'caracal', 'airbus helicopter'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '에어버스 군용·소방·관용 헬기 — 중동·동남아·유럽 기동/소방/경공격 헬기 시장에서 KUH·LAH 핵심 경쟁사' },
+  { name: 'AW139 / AW149', terms: ['aw139', 'aw149', 'aw109', 'aw159', 'aw249'], kai_impact: ['KUH', 'LAH'], verdict: '직접위협', note: '레오나르도 군용·소방·해경 헬기 — 폴란드·이집트·중동·동남아 시장에서 KUH·LAH와 직접 경합' },
+  { name: 'UH-60 / Firehawk', terms: ['uh-60', 'black hawk', 's-70i', 's-70m', 'firehawk', 's-70 firehawk', '블랙호크', '파이어호크'], kai_impact: ['KUH'], verdict: '직접위협', note: '군용 기동헬기(UH-60/S-70i) 및 소방헬기(Firehawk) 시장 절대 강자 — KUH의 가격·신속납기·맞춤형 개조 차별화 필요' },
   { name: 'T129 / AH-1Z', terms: ['t129', 'atak', 'ah-6i', 'ah-1z', 'ah-64e', 'ah-64', 'md530f'], kai_impact: ['LAH'], verdict: '직접위협', note: '필리핀·나이지리아·중동 경공격·공격헬기 시장에서 LAH 직접 경쟁' }
 ];
 
@@ -134,9 +134,9 @@ export const FOREIGN_VIP_TERMS = [
 ];
 
 export const DEFENSE_AGENDA_TERMS = [
-  '방산', '무기', '전투기', '항공기', '헬기', '군사', '국방', '안보', '방위', '훈련기', '공군', '육군', '해군', '수출',
-  'defense', 'defence', 'fighter', 'aircraft', 'jet', 'helicopter', 'air force', 'military', 'arms', 'procurement',
-  'loa', 'rfi', 'rfp', 'contract', 'deal', 'squadron', 'trainer', 'airshow', 'dapa', 'lockheed', 'boeing', 'airbus', 'leonardo', 'dassault', 'saab'
+  '방산', '무기', '전투기', '항공기', '헬기', '소방헬기', '산불진화헬기', '경찰헬기', '해경헬기', '산림헬기', '관용헬기', '군사', '국방', '안보', '방위', '훈련기', '공군', '육군', '해군', '수출',
+  'defense', 'defence', 'fighter', 'aircraft', 'jet', 'helicopter', 'firefighting helicopter', 'firehawk', 'parapublic', 'air force', 'military', 'arms', 'procurement',
+  'loa', 'rfi', 'rfp', 'contract', 'deal', 'squadron', 'trainer', 'airshow', 'dapa', 'lockheed', 'boeing', 'airbus', 'leonardo', 'dassault', 'saab', 'sikorsky'
 ];
 
 // Combat / battlefield airstrike / casualty-only noise terms (must NOT leak into aircraft export/procurement feeds)
@@ -216,7 +216,8 @@ export function isHardNonDefenseNoise(article = {}) {
 export const AVIATION_CORE_TERMS = [
   'fighter', 'aircraft', 'jet', 'helicopter', 'rotorcraft', 'trainer', 'air force', 'airpower',
   'airframe', 'squadron', 'aviation', 'aerospace', 'airshow', 'air show', 'avionic', 'stealth',
-  '전투기', '항공기', '헬기', '훈련기', '공군', '경공격기', '기동헬기', '공격헬기', '무장헬기', '방산항공', '에어쇼', '항전'
+  'firefighting helicopter', 'wildfire helicopter', 'police helicopter', 'coast guard helicopter', 'parapublic',
+  '전투기', '항공기', '헬기', '훈련기', '공군', '경공격기', '기동헬기', '소방헬기', '산불진화헬기', '경찰헬기', '해경헬기', '산림헬기', '관용헬기', '공격헬기', '무장헬기', '방산항공', '에어쇼', '항전'
 ];
 
 // Export / procurement / program / lifecycle context terms

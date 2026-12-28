@@ -59,11 +59,11 @@ const VIP_PIECES = {
 
 const COMP_CLASS_MAP = {
   'F-35A': 'KF-21', 'F-35': 'KF-21', 'F-35B': 'KF-21', 'Gripen': 'KF-21', 'Gripen E': 'KF-21', 'Gripen C/D': 'KF-21',
-  'Rafale': 'KF-21', 'Eurofighter': 'KF-21', 'F-16V': 'KF-21', 'F-15EX': 'KF-21', 'KAAN': 'KF-21', 'J-10CE': 'KF-21',
-  'J-10CE': 'FA-50', 'J-35 / Su-75': 'KF-21', 'T-7A': 'FA-50', 'T129 / AH-1Z': 'LAH', 'AH-1Z': 'LAH',
-  'M-346': 'FA-50', 'Hurjet': 'FA-50', 'Tejas': 'FA-50', 'JF-17': 'FA-50', 'L-39NG': 'FA-50', 'M-345': 'FA-50',
-  'S-70i': 'KUH', 'Black Hawk': 'KUH', 'AW149': 'KUH', 'AW139': 'KUH', 'H225M': 'KUH', 'NH90': 'KUH',
-  'T129': 'LAH', 'AH-64E': 'LAH', 'H145M': 'LAH', 'AH-1Z': 'LAH', 'AW249': 'LAH'
+  'Rafale': 'KF-21', 'Eurofighter': 'KF-21', 'F-16V': 'KF-21', 'F-15EX': 'KF-21', 'KAAN': 'KF-21', 'J-10CE': 'KF-21', 'J-35 / Su-75': 'KF-21',
+  'M-346': 'FA-50', 'Hurjet': 'FA-50', 'Tejas': 'FA-50', 'T-7A': 'FA-50', 'JF-17': 'FA-50', 'L-39NG': 'FA-50', 'M-345': 'FA-50',
+  'S-70i': 'KUH', 'UH-60': 'KUH', 'UH-60 / S-70i': 'KUH', 'UH-60 / Firehawk': 'KUH', 'Firehawk': 'KUH', 'Black Hawk': 'KUH',
+  'AW149': 'KUH', 'AW139': 'KUH', 'AW139 / AW149': 'KUH', 'H225M': 'KUH', 'H225': 'KUH', 'H175': 'KUH', 'H145M / H225M': 'KUH', 'NH90': 'KUH', 'Ka-32': 'KUH',
+  'T129': 'LAH', 'T129 / AH-1Z': 'LAH', 'AH-1Z': 'LAH', 'AH-64E': 'LAH', 'H145M': 'LAH', 'AW249': 'LAH'
 };
 
 const SVG_JET = `<svg viewBox="0 0 36 22" fill="currentColor"><path d="M18 1L20.5 8.5L34 13.5V15.8L20.5 13.3L19.8 18.5L24 20.2V21.5L18 20.2L12 21.5V20.2L16.2 18.5L15.5 13.3L2 15.8V13.5L15.5 8.5L18 1Z"/></svg>`;

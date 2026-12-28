@@ -85,7 +85,7 @@ function computeFleetMetrics(country) {
 const COMP_CLASS_GROUP = {
   'FA-50': ['M-346', 'Hurjet', 'Tejas', 'T-7A', 'JF-17', 'L-39NG', 'L-15', 'M-345', 'Gripen'],
   'KF-21': ['F-35A', 'F-35', 'Rafale', 'Gripen', 'Eurofighter', 'F-16V', 'F-15EX', 'KAAN', 'J-10CE'],
-  'KUH':   ['S-70i', 'UH-60', 'Black Hawk', 'AW149', 'AW139', 'H225M', 'NH90', 'Caracal'],
+  'KUH':   ['S-70i', 'UH-60', 'Black Hawk', 'Firehawk', 'UH-60 / Firehawk', 'AW149', 'AW139', 'H225M', 'H225', 'H175', 'NH90', 'Caracal', 'Ka-32'],
   'LAH':   ['T129', 'H145M', 'AH-64E', 'AH-1Z', 'AW249', 'AW109', 'AH-6i', 'MD530F']
 };
 
