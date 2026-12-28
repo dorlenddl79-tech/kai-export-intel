@@ -63,34 +63,6 @@
         "title_ko": "KAI, 초음속 전투기 KF-21 전자전기 개발 계획 공개…글로벌 방산 시장 이목 집중"
       },
       {
-        "id": "2026-11-25_QnVsZ2FyaWEg",
-        "title": "Bulgaria Launches Large-Scale Naval and Air Force Exercises Amid Threats to Black Sea Shipping",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTnJWY1o4OG1xOXlyb0U0MEtZVEx3b3lOUnZjRkxZSGFoN2RQMlhaQnQxZm1lNjZISlVwWW5BVjdac2d6MllxNDliNWs1aTdvUi1PSEgzTWlmQ3JiTkJsSTdzeEc2VElWcUFqeEg2YnBTWGZfNm5ydGtvbmw5bVpyRDdpa01xaExMQTYzdVdWVlVnY2VMTUwzdUZ2ZC16dXBhVFBISWZNVGRMWVpRa01LbzYtOGl4TjZGTGg4dUllVzJaYzVV?oc=5",
-        "source": "Мілітарний",
-        "lang": "en",
-        "published_at": "2026-11-25T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "BGR",
-        "country_name_ko": "불가리아",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "동유럽 긴장 고조에 따른 불가리아 공군 현대화 및 FA-50 수요 포착",
-        "fleet_bridge": "Su-25 외 24대(38년) → FA-50",
-        "title_ko": "불가리아, 흑해 위협 대응 대규모 해공군 훈련 실시"
-      },
-      {
         "id": "2026-11-24_S0FJLCBLRi0y",
         "title": "KAI, KF-21 잠재 수출 ‘200대+α’ 전망…6세대 개발 경쟁 속 4.5세대 시장 노린다",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBrU3k4TjZXSXFhcHJkb2J1cW1DelhpWXlvd01HdVI2bWpyMTlxcjZrTExzTmFlbFNPREU5b1QxV0ZObzZpaVluc1hzTlJOWTBZS2FhcDFXRmQtdHVMSGFZ?oc=5",
@@ -170,34 +142,6 @@
         "kai_implication": "인도네시아 KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
         "title_ko": "인니 방산 컨설턴트, KF-21 계약 지연과 풍산 탄약 미납이 양국 신뢰 흔든다고 진단"
-      },
-      {
-        "id": "2026-11-16_VS5TLiBBZnJp",
-        "title": "U.S. Africa Command leadership reinforces 60-year U.S.-Senegal defense partnership [Image 11 of 15]",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRjNVRkk5UUpNYlYzNFBrdFdDbm9GSm1MWkNueUtuREs5ZnBobXl5blJSMGQ2TVN3clg3eUJnS3dUR0xzLXJBWXZlc3R5cWtGeHpWN2pJMXphR1IxM091NkRnZXRGTlVXMlZxVlVkUks2Z3kyZFRVeU5pTUtsYVVGRllCbUplR0ttRVZLZUdyRENyXzlPTFRoUF8ycHVmc29kdGEzMWNzbzBaY2hydnQ5Z3luVmhtUkpNN3c?oc=5",
-        "source": "DVIDS",
-        "lang": "en",
-        "published_at": "2026-11-16T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "SEN",
-        "country_name_ko": "세네갈",
-        "continent": "Africa",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "서아프리카 전략 거점 세네갈 대상 FA-50·KUH 수출 기반 조성",
-        "fleet_bridge": "KA-1S (기존) 후속 경전투 외 4대(6년) → FA-50",
-        "title_ko": "미 아프리카사령부, 세네갈과 국방 파트너십 강화"
       },
       {
         "id": "2026-11-16_Iuu5oOuluCDr",

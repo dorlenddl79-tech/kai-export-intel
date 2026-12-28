@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:56:07.228Z",
+  "updated_at": "2026-12-28T20:01:29.470Z",
   "latest_date": "2026-12-28",
   "total_days": 38,
   "months": [
@@ -42,40 +42,40 @@
   ],
   "month_counts": {
     "2026-12": 33,
-    "2026-11": 22,
-    "2026-10": 25,
-    "2026-09": 20,
-    "2026-08": 20,
+    "2026-11": 20,
+    "2026-10": 21,
+    "2026-09": 18,
+    "2026-08": 19,
     "2026-07": 12,
-    "2026-06": 23,
-    "2026-05": 16,
-    "2026-04": 14,
+    "2026-06": 21,
+    "2026-05": 15,
+    "2026-04": 13,
     "2026-03": 14,
-    "2026-02": 23,
+    "2026-02": 22,
     "2026-01": 18,
-    "2025-12": 12,
+    "2025-12": 11,
     "2025-11": 20,
-    "2025-10": 16,
+    "2025-10": 14,
     "2025-09": 18,
-    "2025-08": 22,
-    "2025-07": 22,
+    "2025-08": 21,
+    "2025-07": 18,
     "2025-06": 16,
     "2025-05": 18,
     "2025-04": 17,
-    "2025-03": 14,
-    "2025-02": 15,
+    "2025-03": 12,
+    "2025-02": 14,
     "2025-01": 9,
-    "2024-12": 14,
-    "2024-11": 15,
+    "2024-12": 13,
+    "2024-11": 14,
     "2024-10": 18,
-    "2024-09": 12,
+    "2024-09": 11,
     "2024-08": 8,
-    "2024-07": 12,
-    "2024-06": 12,
+    "2024-07": 11,
+    "2024-06": 11,
     "2024-05": 16,
-    "2024-04": 22,
+    "2024-04": 18,
     "2024-03": 10,
-    "2024-02": 13,
+    "2024-02": 12,
     "2024-01": 6
   },
   "dates": [
@@ -104,9 +104,9 @@
       "month": "2026-12",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 10,
-      "track_b": 11,
-      "track_c": 8,
+      "track_a": 9,
+      "track_b": 10,
+      "track_c": 7,
       "headline": "한국, 필리핀 공군 대상 KF-21 전투기 수출 추진 가속"
     },
     {
@@ -114,7 +114,7 @@
       "month": "2026-11",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 13,
+      "track_a": 11,
       "track_b": 7,
       "track_c": 2,
       "headline": "세계 경공격기 평가 2위 오른 KAI 'FA-50'… 이집트 수출 가능성은"
@@ -124,17 +124,17 @@
       "month": "2026-10",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 13,
+      "track_a": 9,
       "track_b": 10,
       "track_c": 3,
-      "headline": "한국, 미국 주도 제1열도선 방어 논의서 제외"
+      "headline": "KF-21, 美와 첫 편대비행…U-2 정찰기·F-35 전투기와 호흡맞춰"
     },
     {
       "date": "2026-09-30",
       "month": "2026-09",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 10,
+      "track_a": 8,
       "track_b": 6,
       "track_c": 4,
       "headline": "아르헨티나, F-16 전투기 6대 추가 도입 및 인도 가속"
@@ -144,10 +144,10 @@
       "month": "2026-08",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 12,
+      "track_a": 11,
       "track_b": 8,
       "track_c": 0,
-      "headline": "보츠와나-미국, '서던 어코드 2026' 연합 훈련 실시"
+      "headline": "공정위 문턱 넘은 한화-KAI···KF-21은 동맹, 위성은 경쟁"
     },
     {
       "date": "2026-07-31",
@@ -164,7 +164,7 @@
       "month": "2026-06",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 9,
+      "track_a": 7,
       "track_b": 10,
       "track_c": 4,
       "headline": "[기획] 한국항공우주산업, KF-21 양산 거쳐 첫 수출 정조준"
@@ -174,17 +174,17 @@
       "month": "2026-05",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 5,
+      "track_a": 4,
       "track_b": 8,
       "track_c": 3,
-      "headline": "한-필리핀 국방장관 회담, 군 현대화 협력 강화"
+      "headline": "美 부품사 ‘갑질’에 발목 잡힌 KF-21…‘K-방산’ 공급망 리스크 촉발"
     },
     {
       "date": "2026-04-30",
       "month": "2026-04",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 6,
+      "track_a": 5,
       "track_b": 5,
       "track_c": 3,
       "headline": "'국산화 성공' 수리온 기어박스, 공격헬기에 적용할 수 있을까"
@@ -204,10 +204,10 @@
       "month": "2026-02",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 10,
+      "track_a": 9,
       "track_b": 8,
       "track_c": 5,
-      "headline": "韓 외교·국방 장관, 캐나다 60조 잠수함 사업 수주 ‘총력전’"
+      "headline": "한국 국방 대표단 오만 방문…KAI FA-50 도입 논의 급물살"
     },
     {
       "date": "2026-01-31",
@@ -224,10 +224,10 @@
       "month": "2025-12",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 5,
+      "track_a": 4,
       "track_b": 6,
       "track_c": 1,
-      "headline": "폴란드 잠수함 수주 실패, 한국 방산에 주는 교훈"
+      "headline": "LIG넥스원, 전자전기로 KF-21 작전 체계 잇는다"
     },
     {
       "date": "2025-11-30",
@@ -244,10 +244,10 @@
       "month": "2025-10",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 5,
+      "track_a": 3,
       "track_b": 7,
       "track_c": 4,
-      "headline": "60조 잠수함 수주전 앞…한-캐나다 ‘국방·안보 전략적 동반자’로"
+      "headline": "필리핀, FA-50 이어 한국산 KF-21 추가 도입 추진"
     },
     {
       "date": "2025-09-30",
@@ -264,7 +264,7 @@
       "month": "2025-08",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 9,
+      "track_a": 8,
       "track_b": 10,
       "track_c": 3,
       "headline": "말레이시아, 한국산 FA-50 경전투기 18대 도입 확정…2026년 인도"
@@ -274,8 +274,8 @@
       "month": "2025-07",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 8,
-      "track_b": 9,
+      "track_a": 5,
+      "track_b": 8,
       "track_c": 5,
       "headline": "영국 차세대 고등훈련기 사업에 글로벌 후보군 부상"
     },
@@ -314,7 +314,7 @@
       "month": "2025-03",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 8,
+      "track_a": 6,
       "track_b": 0,
       "track_c": 6,
       "headline": "폴란드에 이어 \"슬로바키아도 K2 전차와 FA-50에 눈독\""
@@ -324,7 +324,7 @@
       "month": "2025-02",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 9,
+      "track_a": 8,
       "track_b": 1,
       "track_c": 5,
       "headline": "류제승 대사 \"UAE, 韓 최우선 동반자 존중…국방·에너지·AI 전방위 협력\""
@@ -334,9 +334,9 @@
       "month": "2025-01",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 7,
+      "track_a": 6,
       "track_b": 0,
-      "track_c": 2,
+      "track_c": 3,
       "headline": "폴란드, 한국 'KGGB 유도폭탄' 도입하나…FA-50 무장 'SOS'"
     },
     {
@@ -344,17 +344,17 @@
       "month": "2024-12",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 6,
+      "track_a": 5,
       "track_b": 4,
       "track_c": 4,
-      "headline": "한화에어로-LIG넥스원, 사우디에 천궁-II 장비 수출...이라크에도 추진"
+      "headline": "소형무장헬기 '미르온' 1호기 인도…2031년까지 160여대 전력화"
     },
     {
       "date": "2024-11-30",
       "month": "2024-11",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 7,
+      "track_a": 6,
       "track_b": 4,
       "track_c": 4,
       "headline": "KF-21, 무사고 비행 ‘1000소티’ 달성…2026년 전력화 순항"
@@ -364,9 +364,9 @@
       "month": "2024-10",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 8,
+      "track_a": 7,
       "track_b": 5,
-      "track_c": 5,
+      "track_c": 6,
       "headline": "국산 KF-21전투기 탑재 전자전 장비 개발 시동"
     },
     {
@@ -376,7 +376,7 @@
       "ai_mode": "historical-osint",
       "track_a": 3,
       "track_b": 3,
-      "track_c": 6,
+      "track_c": 5,
       "headline": "사브, 필리핀 전투기 도입 사업에 KF-21과 경쟁"
     },
     {
@@ -394,7 +394,7 @@
       "month": "2024-07",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 6,
+      "track_a": 5,
       "track_b": 5,
       "track_c": 1,
       "headline": "국산 신형 4.5세대 전투기 KF-21, 佛 라팔 위상 넘본다"
@@ -404,7 +404,7 @@
       "month": "2024-06",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 5,
+      "track_a": 4,
       "track_b": 3,
       "track_c": 4,
       "headline": "첫 양산돌입 KF-21 대당 1100여억원 가격경쟁력 있을까"
@@ -424,9 +424,9 @@
       "month": "2024-04",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 9,
+      "track_a": 4,
       "track_b": 7,
-      "track_c": 6,
+      "track_c": 7,
       "headline": "한·루마니아 “전략적 동반자 관계 강화 방산·원전 등 협력 확대” - K-공감"
     },
     {
@@ -444,7 +444,7 @@
       "month": "2024-02",
       "is_historical_archive": true,
       "ai_mode": "historical-osint",
-      "track_a": 8,
+      "track_a": 7,
       "track_b": 0,
       "track_c": 5,
       "headline": "한-콜롬비아 항공기 감항 인증…FA-50 수출 ‘기대’"

@@ -167,37 +167,46 @@ export const NON_DEFENSE_NOISE_TERMS = [
   'suspects targeted', 'fireball crash', 'crash kills', 'helicopter crash', 'plane crash',
   'airlifts inec', 'sensitive materials', 'wings of blue', 'parachute excellence',
   '유조선 선원', '긴급 구조', '추락 사고', '대선 물자', '낙하산팀', '간첩 혐의', '징역형',
-  // Static encyclopedia / Reference pages / Unrelated domestic columns
-  'rank insignia', 'air force bases -', '계급 체계', '참전 기념비 헌화', '조선칼럼', '부차관보'
+  // Static encyclopedia / Reference pages / Unrelated domestic columns / Minor non-procurement incidents
+  'rank insignia', 'air force bases -', '계급 체계', '참전 기념비 헌화', '조선칼럼', '부차관보',
+  '무단 촬영', '여객기 비상 호위', '기념 에어쇼', '마슈자 데이', 'mashujaa day', 'bomb threat',
+  '이란 방공망', '제1열도선', '과거사 앙금', '상호방위조약 적용', '어떻게 세 번째로'
 ];
 
 export const BLOCKED_NOISE_DOMAINS = [
   'sneakernews.com', 'hypebeast.com', 'kicksonfire.com', 'solecollector.com', 'houseofheat.co',
   'transfermarkt.', 'uponarriving.com', 'tripadvisor.', 'mansionglobal.com', 'robbreport.com',
-  'wikipedia.org', 'uniforminsignia.', 'flightradar24.com'
+  'wikipedia.org', 'uniforminsignia.', 'flightradar24.com', 'facebook.com'
 ];
+
+// Ground / Naval / Non-Aviation weapon-only exclusion terms (blocked unless KAI or military aircraft is also in headline)
+export const NON_AVIATION_WEAPON_PAT = /(\b(k2|k9|chunmoo|cheongung|submarine|submarines|tank|tanks|howitzer|howitzers|armored|ifv|frigate|destroyer|corvette|palantir)\b|전차|자주포|천무|천궁|잠수함|장갑차|구축함|군함 이전|군함 격침|현대로템|한화오션|팔란티어|lig넥스원.*입찰 금지|한화에어로.*루마니아|한화에어로.*천궁|구미산 유도무기)/i;
 
 export function isHardNonDefenseNoise(article = {}) {
   const txt = ` ${article.title || ''} ${article.title_ko || ''} ${article.snippet || ''} ${article.kai_implication || ''} `.toLowerCase();
+  const headlineTxt = ` ${article.title || ''} ${article.title_ko || ''} `.toLowerCase();
   const url = String(article.url || '').toLowerCase();
   const src = String(article.source || '').toLowerCase();
 
-  // Never block if headline explicitly mentions KAI or KAI's 4 aircraft (except Nike Air Force 1 / consumer goods!)
+  // Never allow sneaker/sports/tour/real-estate/civilian-rescue noise
   const isSneakerOrSports = /(nike|air force 1|air force one|sneaker|defence force xi|transfermarkt|helicopter tour|million villa|oil tanker|나이키|에어포스\s*1|축구팀|헬기 투어|대저택|유조선 선원|k-소비재|지식재산 교육)/i.test(txt);
   if (isSneakerOrSports) return true;
 
-  if (BLOCKED_NOISE_DOMAINS.some((d) => url.includes(d) || src.includes(d))) return true;
-  if (NON_DEFENSE_NOISE_TERMS.some((t) => txt.includes(t))) return true;
+  if (BLOCKED_NOISE_DOMAINS.some((d) => url.includes(d) || src === 'facebook')) return true;
+  if (NON_DEFENSE_NOISE_TERMS.some((t) => headlineTxt.includes(t) || txt.includes(t))) return true;
 
   // Block static 2-4 word encyclopedia page titles like "Botswana Defence Force (BDF)" or "Air Force Bases - South Africa"
   const rawTitle = String(article.title || '').trim();
   if (/^(botswana defence force|chilean air force|air force bases)\b/i.test(rawTitle) && rawTitle.length < 48) return true;
 
-  // Block pure maritime warship-only / domestic politics noise when NO aircraft/aviation/KAI terms appear in headline
-  const headlineTxt = ` ${article.title || ''} ${article.title_ko || ''} `.toLowerCase();
-  const hasHeadlineAviation = /(\b(fa-50|t-50|kf-21|boramae|kuh|surion|lah|miron|fighter|aircraft|jet|helicopter|trainer|f-35|f-16|f-15|rafale|gripen|eurofighter|kaan|hurjet|m-346|j-10|kai)\b|전투기|항공기|헬기|훈련기|수리온|미르온|보라매)/i.test(headlineTxt);
-  if (!hasHeadlineAviation && /(군함 이전|군함 격침|구축함으로|러시안룰렛|한국만 ‘패싱’|한국만 '패싱'|트럼프 내각, 외교안보는|테러단체 지정한 이란|신임 국방부 장관 후보자 지명)/i.test(headlineTxt)) {
-    return true;
+  // Block pure ground/naval weapon-only or general non-aviation geopolitics from Track A/B (keep Korean VIP bilateral visits in Track C!)
+  const isKoreanTargetVip = article.track === 'C' && Boolean(article.country_iso3) && (article.has_korean_vip || /(이 대통령|이재명|윤 대통령|尹|국방장관|방사청장|방위사업청장)/.test(headlineTxt));
+  const hasHeadlineAviation = /(\b(fa-50|t-50|kf-21|boramae|kuh|surion|lah|miron|fighter|aircraft|jet|helicopter|trainer|f-35|f-16|f-15|rafale|gripen|eurofighter|kaan|hurjet|m-346|j-10|kai)\b|전투기|항공기|헬기|훈련기|수리온|미르온|보라매|한국항공우주)/i.test(headlineTxt);
+  if (!hasHeadlineAviation && !isKoreanTargetVip) {
+    if (NON_AVIATION_WEAPON_PAT.test(headlineTxt)) return true;
+    if (/(러시안룰렛|한국만 ‘패싱’|한국만 '패싱'|트럼프 내각, 외교안보는|테러단체 지정한 이란|신임 국방부 장관 후보자 지명|서던 어코드|해공군 훈련 실시|국방 파트너십 강화|국방 실무그룹 회의|방위 의존도 줄이기|방위지원 중단될|동맹조약, 태평양)/i.test(headlineTxt)) {
+      return true;
+    }
   }
 
   return false;
@@ -347,10 +356,16 @@ export function classifyArticleHeuristic(article, baselineByIso) {
     return null;
   }
 
-  // 5. Determine Track (A: KAI Direct & Target Demand | B: Competitor & Market Shift | C: VIP & G2G Diplomacy)
+  // 5. Determine Track (A: KAI Direct & Aviation Demand | B: Competitor Aircraft | C: VIP & G2G Diplomacy)
+  const hasHeadlineDirectKai = Object.values(KAI_DIRECT_TERMS).some((terms) => matchAny(titleLower, terms));
+  const hasHeadlineVip = /(정상회담|대통령|총리|국방장관|국방부 장관|외교장관|방사청장|방위사업청장|참모총장|summit|defense minister|defence minister|air force chief)/i.test(titleLower);
+
   let track = 'A';
   let vipSubtype = null;
-  if (isVipEvent && (!isDefenseAgenda || article.feed_hint === 'vip_kr' || (hasKoreanVip && !matchedCompetitors.length && !directPlatforms.length))) {
+  if (hasHeadlineVip && !hasHeadlineDirectKai && !titleCompetitors.length && (hasKoreanVip || primaryIso)) {
+    track = 'C';
+    vipSubtype = isDefenseAgenda ? '방산·안보 의제' : '비방산(경제·정상외교)';
+  } else if (isVipEvent && (!isDefenseAgenda || article.feed_hint === 'vip_kr' || (hasKoreanVip && !matchedCompetitors.length && !directPlatforms.length))) {
     track = 'C';
     vipSubtype = isDefenseAgenda ? '방산·안보 의제' : '비방산(경제·정상외교)';
   } else if (matchedCompetitors.length > 0 && directPlatforms.length === 0 && !hasKaiOrg) {

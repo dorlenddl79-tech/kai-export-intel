@@ -63,34 +63,6 @@
         "title_ko": "국산 다목적 헬기 수리온 2대 취항…산불재난 현장에 투입"
       },
       {
-        "id": "2025-01-22_REFQQSBjaGll",
-        "title": "DAPA chief discusses arms cooperation in Saudi Arabia",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3hNaW5xaFZJZFNSWTBtcHExSzNzTkZWVnQwek5DU0JHTVZuNHFVeDE4RzdHX0ptVVhmLURLelFSOEhzblIzdEJ0OWxsV09vX3JPZVZEX05oTUdrdHY4OUhTVWw5bno3d0RkX3dhU0tHaFBCNUhFY1BlbklsbEpCWjVHT3NETkN2Vk9FS2hsQnI5bDRZNXlnWmFxSi13Wk95T3d4R9IBqgFBVV95cUxQVktBMmlsNzZOc3NJOXdpWE9VVmJZX01LempWbzhSLUpKOFJkb1BxOWxKN2laazBXNHJkOC1mb28wWXUtYlhHQmJEcnpFa0hiQTlhNmtFeENFWUxRZnZzc1ZwaWhhX2dmWmxERHNrdnJ5LVBJTFctT19xMWd1OGFlWmxWcEZKMEZCaHdWMHpxc1RKY2pWancyZmJWTjh4LXMybHUwZksxU3RGUQ?oc=5",
-        "source": "The Korea Times",
-        "lang": "en",
-        "published_at": "2025-01-22T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "SAU",
-        "country_name_ko": "사우디아라비아",
-        "continent": "MENA",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "중동 핵심 시장인 사우디 내 KF-21 및 FA-50 수출 기반 구축 가속화",
-        "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "방사청장, 사우디아라비아와 방산 협력 방안 논의"
-      },
-      {
         "id": "2025-01-22_66eQ66CI7J20",
         "title": "말레이시아 방산 '큰 장' 선다...KAI FA-50 빠른 진척률도 '눈길'",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1Mb1FHbEdEU0hEYUxwLS0tWGtsM1N4V0xkaFhJVkZURXczYVVTUi1rZHd3OFNqR3VaXy03ejVWNUMtODJCbWowVVFmWDlRLWV3aTdBVkFYd2dpNlpMb0FPV1dB?oc=5",
@@ -227,6 +199,36 @@
         "kai_implication": "한-글로벌 방산·안보 고위급 접촉 — KAI 세일즈 모멘텀",
         "fleet_bridge": "",
         "title_ko": "헤그세스 국방장관 지명자 상원 인준 통과"
+      },
+      {
+        "id": "2025-01-22_REFQQSBjaGll",
+        "title": "DAPA chief discusses arms cooperation in Saudi Arabia",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOb3hNaW5xaFZJZFNSWTBtcHExSzNzTkZWVnQwek5DU0JHTVZuNHFVeDE4RzdHX0ptVVhmLURLelFSOEhzblIzdEJ0OWxsV09vX3JPZVZEX05oTUdrdHY4OUhTVWw5bno3d0RkX3dhU0tHaFBCNUhFY1BlbklsbEpCWjVHT3NETkN2Vk9FS2hsQnI5bDRZNXlnWmFxSi13Wk95T3d4R9IBqgFBVV95cUxQVktBMmlsNzZOc3NJOXdpWE9VVmJZX01LempWbzhSLUpKOFJkb1BxOWxKN2laazBXNHJkOC1mb28wWXUtYlhHQmJEcnpFa0hiQTlhNmtFeENFWUxRZnZzc1ZwaWhhX2dmWmxERHNrdnJ5LVBJTFctT19xMWd1OGFlWmxWcEZKMEZCaHdWMHpxc1RKY2pWancyZmJWTjh4LXMybHUwZksxU3RGUQ?oc=5",
+        "source": "The Korea Times",
+        "lang": "en",
+        "published_at": "2025-01-22T08:00:00.000Z",
+        "track": "C",
+        "vip_subtype": "방산·안보 의제",
+        "vip_roles": [
+          "방사청장"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "SAU",
+        "country_name_ko": "사우디아라비아",
+        "continent": "MENA",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "중립",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "중동 핵심 시장인 사우디 내 KF-21 및 FA-50 수출 기반 구축 가속화",
+        "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
+        "title_ko": "방사청장, 사우디아라비아와 방산 협력 방안 논의"
       },
       {
         "id": "2025-01-14_7J2464E64Sk7",

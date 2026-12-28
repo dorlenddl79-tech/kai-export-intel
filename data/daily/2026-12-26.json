@@ -174,34 +174,6 @@
         "title_ko": "케냐 공군, 미래 전력 강화를 위한 AI 기술 도입 추진"
       },
       {
-        "id": "2026-12-18_6ZTwrftjpjro",
-        "title": "韓·페루 정상회담 \"방산·조선·자원 협력\"",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTFuVGRpc3lwRzVTQ2ZzN3ZFMDQ1cjJ0RXE1ZFZEbmk3a2JqNU5iY0VVNHgyajgyVy1uY2FNUmxwMVk5bGNUM1hNQ2JFNnUzY3NVaDdwbG05U0hUZkJndXNLVVRicHowUWw4YWVoZnMtR1BpR3FhUDQ3QXphRkJ5djlLTUZiN2pRTUpoWEJtWi0?oc=5",
-        "source": "조선일보",
-        "lang": "ko",
-        "published_at": "2026-12-18T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PER",
-        "country_name_ko": "페루",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "페루 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
-        "title_ko": "韓·페루 정상회담 \"방산·조선·자원 협력\""
-      },
-      {
         "id": "2026-12-17_6ZTwrftjpjro",
         "title": "韓·페루, FTA 현대화 추진…\"FA-50 전투기 수출 발판\"",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13bjhiZTcxSUZad1Y2SFh6aWt3UWc0V3F5TG96dHV0bF91NlhueFlKcjl1OWlZRURwNXZkdlZEMlRQZTk4TWx4cUMwZjhKTGpveENuZ1kzb3NYdw?oc=5",
@@ -430,36 +402,6 @@
         "kai_implication": "경쟁 기종 그리펜의 시장 점유율 확대에 따른 FA-50/KF-21 입지 위축 우려",
         "fleet_bridge": "F-5EM 등 58대(88년) → KF-21/FA-50",
         "title_ko": "브라질, 사브 그리펜 E 전투기 16대 추가 주문"
-      },
-      {
-        "id": "2026-12-18_67iM65287KeI",
-        "title": "브라질, 스웨덴 그리펜 전투기 16대 구매…총 52대 주문",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdWdFcUtvVE9nZlZHVDRfVmxrYWRwelBHcklhRXFPdi1wMDhHTW1FZnJZTWhJTlRfUzNGeUdxUlczbVRqUjhNVXpORlBwYTBEdjk5dTJ3MldjNnfSAWBBVV95cUxNVWtZSzlxVmlkRkhrSGFjbXF5NUpFTU1ubE1PN1pIelFBcnktNHVTbTBvM3pFY01QYzN2SjZOaExDVzdfYkl1emJDMTlyMTNWZ2lBendGSmRfUTBnVEpVV0Y?oc=5",
-        "source": "연합뉴스",
-        "lang": "ko",
-        "published_at": "2026-12-18T20:34:24.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "BRA",
-        "country_name_ko": "브라질",
-        "continent": "Latin America",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [
-          "Gripen"
-        ],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "위협",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "Gripen 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
-        "fleet_bridge": "F-5EM 외 58대(38년) → FA-50",
-        "title_ko": "브라질, 스웨덴 그리펜 전투기 16대 구매…총 52대 주문"
       },
       {
         "id": "2026-12-18_U2F1ZGkgQXJh",
@@ -704,19 +646,19 @@
         ]
       },
       {
-        "id": "2026-12-21_7J207J6s66qF",
-        "title": "이재명 대통령, G20·페루·한미 정상회담 마치고 귀국",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UaEVidnd2OVlza3ZiWE8zOFFQcXMzOVpWUTUtNVlaVUFwVmprS1NLWXJTVzYydVFQOGhHX1c2eWlHVTBjQ3hRWTRPbzM4eU5KbFl3amlMMGpwVmRZMHAwTGNBNWV6QWRqZ0E?oc=5",
-        "source": "뉴스포스트",
+        "id": "2026-12-18_6ZTwrftjpjro",
+        "title": "韓·페루 정상회담 \"방산·조선·자원 협력\"",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMTFuVGRpc3lwRzVTQ2ZzN3ZFMDQ1cjJ0RXE1ZFZEbmk3a2JqNU5iY0VVNHgyajgyVy1uY2FNUmxwMVk5bGNUM1hNQ2JFNnUzY3NVaDdwbG05U0hUZkJndXNLVVRicHowUWw4YWVoZnMtR1BpR3FhUDQ3QXphRkJ5djlLTUZiN2pRTUpoWEJtWi0?oc=5",
+        "source": "조선일보",
         "lang": "ko",
-        "published_at": "2026-12-21T00:43:19.000Z",
+        "published_at": "2026-12-18T08:00:00.000Z",
         "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
+        "vip_subtype": "방산·안보 의제",
         "vip_roles": [
           "대통령·정상"
         ],
         "has_korean_vip": true,
-        "is_defense_agenda": false,
+        "is_defense_agenda": true,
         "country_iso3": "PER",
         "country_name_ko": "페루",
         "continent": "Latin America",
@@ -726,42 +668,12 @@
         ],
         "competitors": [],
         "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 2,
+        "polarity": "중립",
+        "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
+        "kai_implication": "페루 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
-        "title_ko": "이재명 대통령, G20·페루·한미 정상회담 마치고 귀국"
-      },
-      {
-        "id": "2026-12-20_5p2O64yA7Ya1",
-        "title": "李대통령, 서울공항 도착… G20·페루·한미 정상회담 마치고 귀국",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDbzh2SXZFQnl3RUNQSkhlM1dpS29wbi1QczhtTGVhbGo5bVdCeVJiVGFuNmhobzhzRnpYUVk1NGs2bWJRdWVEa1hrZnFFcWV3QXBFZEFvT2EyMUkxVXpBdA?oc=5",
-        "source": "KBC광주방송",
-        "lang": "ko",
-        "published_at": "2026-12-20T22:29:52.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "PER",
-        "country_name_ko": "페루",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 2,
-        "summary_ko": "",
-        "kai_implication": "중남미 거점 국가인 페루와의 G2G 협력 기반 FA-50 수출 가시화 주력",
-        "fleet_bridge": "Mirage 등 56대(88년) → FA-50/KF-21",
-        "title_ko": "尹 대통령 귀국, 페루·G20 정상외교 일정 마무리",
-        "vip_roles": [
-          "대통령·정상"
-        ]
+        "title_ko": "韓·페루 정상회담 \"방산·조선·자원 협력\""
       },
       {
         "id": "2026-12-16_7J20IOuMgO2G",

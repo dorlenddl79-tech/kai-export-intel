@@ -197,34 +197,6 @@
         "kai_implication": "폴란드 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "KAI, FA-50 폴란드 수출 난맥상 방사청 국감서 질타 이어져"
-      },
-      {
-        "id": "2024-10-13_7ZWcLe2VhOum",
-        "title": "한-필리핀 정상회담, 경제·국방 협력 및 전략적 동반자 관계 격상",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mWTE1cHJlTkRxZXpQRFljWWNpMFY3VUdxQ2ZkalRETldIbGFoTTdyVC1ua1h5NE1RV1FCcTlzb3VrWVZLZXIwemh5c3g4WS1hX2t3eGMwVkxEV1RXLVQ4b2d2S1puNnEwYXphdGY5M3rSAXRBVV95cUxPSDJmRk9EYWc0Zm5XX1VpeGgtME5SRFJ2UE9nN2d6cVN3SEhmcXduMmhWeGhGbFVwOXlsMHIxdFdIXzNqZUVkaW8zRmJjcWVMUmlsOTc5SUcxTXJmeFNlMUNvQTl5MFkxU1FWTG1NSWJtZmMwdQ?oc=5",
-        "source": "산경투데이",
-        "lang": "ko",
-        "published_at": "2024-10-13T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "한-필리핀 정상회담, 경제·국방 협력 및 전략적 동반자 관계 격상"
       }
     ],
     "B_competitors": [
@@ -438,6 +410,36 @@
         "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
         "fleet_bridge": "F-5T 외 28대(39년) → FA-50",
         "title_ko": "[태] 윤석열 대통령, 태국 총리와 첫 정상회담 개최"
+      },
+      {
+        "id": "2024-10-13_7ZWcLe2VhOum",
+        "title": "한-필리핀 정상회담, 경제·국방 협력 및 전략적 동반자 관계 격상",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mWTE1cHJlTkRxZXpQRFljWWNpMFY3VUdxQ2ZkalRETldIbGFoTTdyVC1ua1h5NE1RV1FCcTlzb3VrWVZLZXIwemh5c3g4WS1hX2t3eGMwVkxEV1RXLVQ4b2d2S1puNnEwYXphdGY5M3rSAXRBVV95cUxPSDJmRk9EYWc0Zm5XX1VpeGgtME5SRFJ2UE9nN2d6cVN3SEhmcXduMmhWeGhGbFVwOXlsMHIxdFdIXzNqZUVkaW8zRmJjcWVMUmlsOTc5SUcxTXJmeFNlMUNvQTl5MFkxU1FWTG1NSWJtZmMwdQ?oc=5",
+        "source": "산경투데이",
+        "lang": "ko",
+        "published_at": "2024-10-13T07:00:00.000Z",
+        "track": "C",
+        "vip_subtype": "방산·안보 의제",
+        "vip_roles": [
+          "대통령·정상"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "PHL",
+        "country_name_ko": "필리핀",
+        "continent": "APAC",
+        "target_platforms": [
+          "FA-50",
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "중립",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
+        "title_ko": "한-필리핀 정상회담, 경제·국방 협력 및 전략적 동반자 관계 격상"
       },
       {
         "id": "2024-10-10_7JykIOuMgO2G",

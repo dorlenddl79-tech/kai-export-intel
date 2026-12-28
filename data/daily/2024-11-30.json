@@ -169,34 +169,6 @@
         "kai_implication": "브라질 FA-50·LAH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "F-5EM 외 58대(38년) → FA-50",
         "title_ko": "스웨덴,브라질에서 국방상호 협력으로 C390 도입 예정"
-      },
-      {
-        "id": "2024-11-05_UmVhZG91dCBv",
-        "title": "Readout of the Second U.S.-Ecuador Defense Bilateral Working Group",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbzNtVlhsdXl0Z01CcFRfWmVQdVdkOW4wNmpVQUNjeWprWkRYSXVRZ2dQTUkwekhBU2VjbGtNMFlBM3FpcEgyUkZfdTJMcmc3VE5iZnJfZHo4VHZiUDI3Yk90SWpQTVVLbENrWEgyT0FYLWpXQ285c25EQUlyOGJUV1QwUUtycTI3UUFXMVNGWU1wN0lhbWluT0JEX0kxb3lodjVsWXF5ZzRoNEVLeEdMd1lmWnRDYmNxeWpoNjJxbUk?oc=5",
-        "source": "U.S. Department of War (.gov)",
-        "lang": "en",
-        "published_at": "2024-11-05T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "ECU",
-        "country_name_ko": "에콰도르",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "미-에콰도르 안보 협력 강화 기조 속 FA-50의 미국 연계 마케팅 활용 검토",
-        "fleet_bridge": "Atlas Cheetah 외 16대(34년) → FA-50",
-        "title_ko": "미-에콰도르 제2차 국방 실무그룹 회의 개최"
       }
     ],
     "B_competitors": [

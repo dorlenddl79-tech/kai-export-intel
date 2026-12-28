@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:56:07.270Z",
+  "updated_at": "2026-12-28T20:01:29.512Z",
   "continents": [
     {
       "continent": "MENA",
@@ -176,7 +176,7 @@
     },
     {
       "name": "Rafale",
-      "mentions": 56,
+      "mentions": 55,
       "countries": [
         "인도",
         "페루",
@@ -188,7 +188,6 @@
         "인도네시아",
         "스페인",
         "베트남",
-        "그리스",
         "미국",
         "크로아티아"
       ],
@@ -225,7 +224,7 @@
     },
     {
       "name": "Gripen",
-      "mentions": 34,
+      "mentions": 33,
       "countries": [
         "영국",
         "브라질",
@@ -259,16 +258,16 @@
           "date": "2026-12-21"
         },
         {
-          "title": "브라질, 스웨덴 그리펜 전투기 16대 구매…총 52대 주문",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EdWdFcUtvVE9nZlZHVDRfVmxrYWRwelBHcklhRXFPdi1wMDhHTW1FZnJZTWhJTlRfUzNGeUdxUlczbVRqUjhNVXpORlBwYTBEdjk5dTJ3MldjNnfSAWBBVV95cUxNVWtZSzlxVmlkRkhrSGFjbXF5NUpFTU1ubE1PN1pIelFBcnktNHVTbTBvM3pFY01QYzN2SjZOaExDVzdfYkl1emJDMTlyMTNWZ2lBendGSmRfUTBnVEpVV0Y?oc=5",
-          "country": "브라질",
-          "date": "2026-12-18"
-        },
-        {
           "title": "체코, 그리펜용 IRIS-T 미사일 6,100만 달러 규모 구매",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9GLU9uUzVWZHpvN0hBc2lEZ0lNVUNORDlILTZ4V3pVNzJFb0Q4S0hNZmlOY2lLVDUxd3MtYlBGVVp2SzJ2U3MwbnA4b2JLQWladGFZQmVrMzhtVnBSalMzV3dCVlpNc1ZjSlNCc2EtUGk2UGRQWElj?oc=5",
           "country": "체코",
           "date": "2026-12-15"
+        },
+        {
+          "title": "페루, 그리펜·라팔 제치고 F-16 24대 도입 결정",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOcGFtcUtfaURWS3BFdXlJTFV6bzVoM2dkeFB1UDN6aVlkUE9iX29tUGpLTVNPeEJ1dzJ1YTFTM3haQXFJZjlHcjJhcEhScGRBVHI1MUtCMEgxcThsLW0zcWwtSzRiS3p5eTdqVEVXQWdNMGJVODFVczkzdEZJZGEtdTRHd2NvTVNKOUxMSE9DOVVwTGRyLXlzdUM5dmlFUGloR3BFajhsNEU1SGctc3g3RDcyOHcxUVJkZzRjd0I0YnA1NEIxNUxR0gHHAUFVX3lxTE5wYW1xS19pRFZLcEV1eUlMVXpvNWgzZ2R4UHVQM3ppWWRQT2Jfb21QaktNU094QnV3MnVhMVMzeFpBcUlmOUdyMmFwSFJwZEFUcjUxS0IwSDFxOGwtbTNxbC1LNGJLenl5N2pURVdBZ00wYlU4MVVzOTN0RklkYS11NEd3Y29NU0o5TExIT0M5VXBMZHIteXN1Qzl2aUVQaWhHcEVqOGw0RTVIZy1zeDdENzI4dzFRUmRnNGN3QjRicDU0QjE1TFE?oc=5",
+          "country": "페루",
+          "date": "2026-12-09"
         }
       ]
     },

@@ -9,34 +9,6 @@
   "tracks": {
     "A_kai_direct": [
       {
-        "id": "2026-02-26_6ZTIOyZuOq1k",
-        "title": "韓 외교·국방 장관, 캐나다 60조 잠수함 사업 수주 ‘총력전’",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB1akk3S1otMXRDUm5BMGtLdzZTTEtobmNrd1d1Wnk0TC1ROEtSdUJXdTdDVkUxcWZCUGh3T2RvZ2J0c1VzYlRBZDAtalpDaE5NQmhiZE50aHg3eGtEYVBpT2VyM18tT3dVN3FuVzNiZ2xzMl9oYVA5Xw?oc=5",
-        "source": "서울신문",
-        "lang": "ko",
-        "published_at": "2026-02-26T08:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "캐나다 FA-50·KUH 입찰·계약 진전 — 수주 조건 및 후속 납품·지원 패키지 점검",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "韓 외교·국방 장관, 캐나다 60조 잠수함 사업 수주 ‘총력전’"
-      },
-      {
         "id": "2026-02-23_7ZWc6rWtIOq1",
         "title": "한국 국방 대표단 오만 방문…KAI FA-50 도입 논의 급물살",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBlUjZER0MycTlqSlhJdVNrUWhlNVl3TkptcmQ5MXhkZlRKcERQR1FZZU94aXRQYjA3SHVXWlNqaVdUNUlvWWxCUXJkTlJ3SEdyVGdLWFh3ajJVTlZncmlFVW1R?oc=5",

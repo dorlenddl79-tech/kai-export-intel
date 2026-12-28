@@ -9,34 +9,6 @@
   "tracks": {
     "A_kai_direct": [
       {
-        "id": "2025-10-30_NjDsobAg7J6g",
-        "title": "60조 잠수함 수주전 앞…한-캐나다 ‘국방·안보 전략적 동반자’로",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82ck5DbzR0b2d1c0dKbXRRX3dLSzlLeUtHOEZFbTRZZkJsN1FvQzdmZTk1ZmJsdzNCWTM0clF0eUtEU0lRdUM0Mkh6RzJLbENqbEZLWFZxa0VFZDJFVTA2aEIySVJ2VHQ3UVhJ?oc=5",
-        "source": "한겨레",
-        "lang": "ko",
-        "published_at": "2025-10-30T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "CAN",
-        "country_name_ko": "캐나다",
-        "continent": "North America",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "기회",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "캐나다 FA-50·KUH 입찰·계약 진전 — 수주 조건 및 후속 납품·지원 패키지 점검",
-        "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-        "title_ko": "60조 잠수함 수주전 앞…한-캐나다 ‘국방·안보 전략적 동반자’로"
-      },
-      {
         "id": "2025-10-28_7ZWE66as7ZWA",
         "title": "필리핀, FA-50 이어 한국산 KF-21 추가 도입 추진",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5XREFfOVc5TWFGRTFDekVwZzlhbFNsVzktazYwZlJCSlFDak51cDhzQ1RuYkdhMXNOa09oT2U5WjlOR1JEZVY0bTVLTldRQVJYcEI0QWlTRnk3cXpZejJ1RjJB?oc=5",
@@ -63,34 +35,6 @@
         "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "필리핀, FA-50 이어 한국산 KF-21 추가 도입 추진"
-      },
-      {
-        "id": "2025-10-28_7YyU656A7Yuw",
-        "title": "팔란티어, 폴란드 국방부와 軍 통합 정보 시스템 구축 LOI 체결",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wSWlTOTJCWWtkZTJ3UmJ2T0JHRGc0WDhiaHljeDZ4b3lfZUhrOWp6NDFjb0lFaU9sbFZ6eGtVbWEzdzRqODd2OHRNQUJtaHluUHJwSERHN09xdGpT?oc=5",
-        "source": "더구루",
-        "lang": "ko",
-        "published_at": "2025-10-28T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "POL",
-        "country_name_ko": "폴란드",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "폴란드 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-        "title_ko": "팔란티어, 폴란드 국방부와 軍 통합 정보 시스템 구축 LOI 체결"
       },
       {
         "id": "2025-10-22_S0FJLCBLRi0y",

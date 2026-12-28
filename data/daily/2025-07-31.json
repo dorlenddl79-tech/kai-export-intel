@@ -63,34 +63,6 @@
         "title_ko": "K-방산의 저력: 10대 명품무기⑩ 보라매(KF-21)"
       },
       {
-        "id": "2025-07-30_Iu2OmOujqCDs",
-        "title": "\"페루 육군 장비는 현대로템만 공급\", 페루 육군 독점 조달권 획득",
-        "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE0zbDQ3QkpEbHh5am9FNDJIYzFJUkNlN0w4YWpVb0lnT1pUd3NINk1YSHJ3d0JCNkt0V1hJbnJJYk85dWhscnc?oc=5",
-        "source": "Daum",
-        "lang": "ko",
-        "published_at": "2025-07-30T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PER",
-        "country_name_ko": "페루",
-        "continent": "Latin America",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "페루 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
-        "title_ko": "\"페루 육군 장비는 현대로템만 공급\", 페루 육군 독점 조달권 획득"
-      },
-      {
         "id": "2025-07-29_WuLqOuPhV0g7",
         "title": "[단독] 키르기스스탄 \"KAI 수리온 헬기 2대 도입\" 공식화...'최종 사인'만 남아",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aVEhMNVVJVVNjY2RwbjdkUjh6XzFWbWtNU2gzMjd3U2VxQVl1eVZvNmwtOGhTUVR2UWxsSHVNN0RWVFdMSEdtNmZ3NTc1RGpEcHQzWlNVYWhIVnVf?oc=5",
@@ -143,62 +115,6 @@
         "kai_implication": "폴란드 FA-50 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "\"폴란드가 만든 동유럽 트렌드\"...세르비아, 한국산 FA-50 도입 검토"
-      },
-      {
-        "id": "2025-07-22_576O6rWt67Cp",
-        "title": "美국방 \"미국-필리핀 동맹조약, 태평양 어디서든 적용\"",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82Z1NGbXVZN3ZYaS1LZXRUMHM4cW5fT0p1SFF0X0RZYzNybld5NU94WVU2T3FEcUh1Zlppa0Q2cTVBRl9HRHhEdUI3eXdlaVZlZXZ3QUFNZ2gxRFXSAWBBVV95cUxQMFRmSkplNVp5MUhsVVctUUx3RDZHQ01yazFOQXlUNEl2alhvYW9NV3FGcEs2UUdxRTFkeUdHRE1WYkYxMVhub0swTUhFTExscFN5M2NOcDk2T2xrMW9sOGw?oc=5",
-        "source": "연합뉴스",
-        "lang": "ko",
-        "published_at": "2025-07-22T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "PHL",
-        "country_name_ko": "필리핀",
-        "continent": "APAC",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "시장동향",
-        "polarity": "중립",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
-        "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-        "title_ko": "美국방 \"미국-필리핀 동맹조약, 태평양 어디서든 적용\""
-      },
-      {
-        "id": "2025-07-03_RXhwb3J0IGRl",
-        "title": "Export deal for K2 tank concluded with Poland for KRW 9T",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4yZDNzNklXbVA0blBrdWsxbllybDNBYWFsVThvOVJESHh6eFB4NFJxU1FaNmhpWE55ZWY3XzluZ0F2QUtTcTMyOWJtam5JVndFVE9iZWxmMk5UdDI5X1AyTEpKQlRjN1lpWFBmb0FfVQ?oc=5",
-        "source": "Korea.net",
-        "lang": "en",
-        "published_at": "2025-07-03T07:00:00.000Z",
-        "track": "A",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "POL",
-        "country_name_ko": "폴란드",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "RFI/RFP·LOA",
-        "polarity": "중립",
-        "impact_score": 5,
-        "summary_ko": "",
-        "kai_implication": "지상 장비 대규모 수출 성과를 발판 삼아 KF-21 등 항공 플랫폼 추가 수출 동력 확보",
-        "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-        "title_ko": "폴란드와 9조 원 규모 K2 전차 수출 계약 체결"
       },
       {
         "id": "2025-07-02_S0YtMjEg7IiY",
@@ -377,35 +293,6 @@
         "kai_implication": "F-35A 동향(위협·파생기회 혼재) — 하이엔드 경쟁 속 전환훈련·보완수요 점검",
         "fleet_bridge": "Hurjet 외 0대(2년) → FA-50·KF-21",
         "title_ko": "튀르키예, 다시 F-35 프로그램에 합류하는가"
-      },
-      {
-        "id": "2025-07-10_6re466as7Iqk",
-        "title": "그리스서 라팔 전투기 무단 촬영 적발…중국인 4명 체포",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ydXAwdThWSktoZ3kweHlGYWIwZ290VFEwd3RBcGhCU2xHTFpIZWVHY3cwWkdjbXZYOFZCSGg0TjdId3BSSHFxVHVnbVZyRTE5VC1HSGlseHFWdDFVeUtid1kwUW9iWlRQOUNIY3NRZkI?oc=5",
-        "source": "나우뉴스",
-        "lang": "ko",
-        "published_at": "2025-07-10T07:00:00.000Z",
-        "track": "B",
-        "vip_subtype": null,
-        "vip_roles": [],
-        "has_korean_vip": false,
-        "is_defense_agenda": true,
-        "country_iso3": "GRC",
-        "country_name_ko": "그리스",
-        "continent": "Europe",
-        "target_platforms": [
-          "KF-21"
-        ],
-        "competitors": [
-          "Rafale"
-        ],
-        "signal_type": "경쟁사동향",
-        "polarity": "위협",
-        "impact_score": 3,
-        "summary_ko": "",
-        "kai_implication": "Rafale 직접 경쟁 위협 — 납기·단가·현지화 차별화 대응 필요",
-        "fleet_bridge": "UH-1H 외 75대(43년) → KUH",
-        "title_ko": "그리스서 라팔 전투기 무단 촬영 적발…중국인 4명 체포"
       },
       {
         "id": "2025-07-07_7Y6Y66OoLCDq",

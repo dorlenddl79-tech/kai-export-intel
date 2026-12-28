@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:56:07.254Z",
+  "updated_at": "2026-12-28T20:01:29.499Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -60,8 +60,8 @@
         121.77,
         12.88
       ],
-      "vip_count": 14,
-      "kr_vip": 12,
+      "vip_count": 15,
+      "kr_vip": 13,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
@@ -76,8 +76,8 @@
         -75.02,
         -9.19
       ],
-      "vip_count": 6,
-      "kr_vip": 6,
+      "vip_count": 5,
+      "kr_vip": 5,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
@@ -116,23 +116,6 @@
       "latest_title": "안규백 국방장관, 이라크 총리·국방장관 만나 \"방산협력 확대\""
     },
     {
-      "iso3": "SAU",
-      "name": "사우디아라비아",
-      "continent": "MENA",
-      "coords": [
-        45.08,
-        23.89
-      ],
-      "vip_count": 13,
-      "kr_vip": 12,
-      "vip_roles": [
-        "대통령·정상",
-        "국방장관",
-        "방사청장"
-      ],
-      "latest_title": "사우디 국방장관 방중, 중국과 안보 및 항행 협력 논의"
-    },
-    {
       "iso3": "USA",
       "name": "미국",
       "continent": "North America",
@@ -147,6 +130,23 @@
         "대통령·정상"
       ],
       "latest_title": "국방장관 방미, 미 국방부와 한미 방산 협력 강화 논의"
+    },
+    {
+      "iso3": "SAU",
+      "name": "사우디아라비아",
+      "continent": "MENA",
+      "coords": [
+        45.08,
+        23.89
+      ],
+      "vip_count": 14,
+      "kr_vip": 13,
+      "vip_roles": [
+        "대통령·정상",
+        "국방장관",
+        "방사청장"
+      ],
+      "latest_title": "사우디 국방장관 방중, 중국과 안보 및 항행 협력 논의"
     },
     {
       "iso3": "COL",
@@ -212,22 +212,6 @@
       "latest_title": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대"
     },
     {
-      "iso3": "ROU",
-      "name": "루마니아",
-      "continent": "Europe",
-      "coords": [
-        24.97,
-        45.94
-      ],
-      "vip_count": 3,
-      "kr_vip": 3,
-      "vip_roles": [
-        "국방장관",
-        "대통령·정상"
-      ],
-      "latest_title": "악수하는 한-루마니아 국방장관"
-    },
-    {
       "iso3": "ARE",
       "name": "아랍에미리트(UAE)",
       "continent": "MENA",
@@ -242,6 +226,22 @@
         "국방장관"
       ],
       "latest_title": "이스라엘-UAE 정상 통화, 양국 관계 심화 논의"
+    },
+    {
+      "iso3": "ROU",
+      "name": "루마니아",
+      "continent": "Europe",
+      "coords": [
+        24.97,
+        45.94
+      ],
+      "vip_count": 3,
+      "kr_vip": 3,
+      "vip_roles": [
+        "국방장관",
+        "대통령·정상"
+      ],
+      "latest_title": "악수하는 한-루마니아 국방장관"
     },
     {
       "iso3": "NZL",
@@ -272,6 +272,21 @@
         "대통령·정상"
       ],
       "latest_title": "이 대통령, 멕시코와 정상회담서 한국산 전투기 수출 발판 마련"
+    },
+    {
+      "iso3": "KWT",
+      "name": "쿠웨이트",
+      "continent": "MENA",
+      "coords": [
+        47.48,
+        29.31
+      ],
+      "vip_count": 1,
+      "kr_vip": 0,
+      "vip_roles": [
+        "국방장관"
+      ],
+      "latest_title": "쿠웨이트 국방장관, 공군 현대화 추진 의지 표명"
     },
     {
       "iso3": "HRV",
@@ -367,22 +382,6 @@
       "latest_title": "페루, 그리펜·라팔 제치고 F-16 24대 도입 결정"
     },
     {
-      "iso3": "SAU",
-      "name": "사우디아라비아",
-      "continent": "MENA",
-      "coords": [
-        45.08,
-        23.89
-      ],
-      "comp_count": 9,
-      "competitors": [
-        "F-35A",
-        "Eurofighter",
-        "KAAN"
-      ],
-      "latest_title": "사우디, 243억 달러 규모 F-35A 48대 도입 협상 진행"
-    },
-    {
       "iso3": "USA",
       "name": "미국",
       "continent": "North America",
@@ -397,6 +396,22 @@
         "Rafale"
       ],
       "latest_title": "싱가포르 첫 F-35B 출고, 록히드마틴 생산 가속"
+    },
+    {
+      "iso3": "SAU",
+      "name": "사우디아라비아",
+      "continent": "MENA",
+      "coords": [
+        45.08,
+        23.89
+      ],
+      "comp_count": 9,
+      "competitors": [
+        "F-35A",
+        "Eurofighter",
+        "KAAN"
+      ],
+      "latest_title": "사우디, 243억 달러 규모 F-35A 48대 도입 협상 진행"
     },
     {
       "iso3": "COL",
@@ -473,20 +488,6 @@
       "latest_title": "[우주칼럼] 무기시장에서 '애물단지' 된 F-35, 스위스·캐나다·유럽 줄줄이 구매 재검토…관세·가격인상에 흔들리는 '美 전투기'"
     },
     {
-      "iso3": "ROU",
-      "name": "루마니아",
-      "continent": "Europe",
-      "coords": [
-        24.97,
-        45.94
-      ],
-      "comp_count": 1,
-      "competitors": [
-        "F-35A"
-      ],
-      "latest_title": "“유럽, 미국에 F-35 전투기 루마니아에 배치 요청”"
-    },
-    {
       "iso3": "ARE",
       "name": "아랍에미리트(UAE)",
       "continent": "MENA",
@@ -499,6 +500,20 @@
         "Rafale"
       ],
       "latest_title": "독일과 갈라선 프랑스, 재정난 뚫고 UAE와 라팔 전투기 다시 키운다"
+    },
+    {
+      "iso3": "ROU",
+      "name": "루마니아",
+      "continent": "Europe",
+      "coords": [
+        24.97,
+        45.94
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "F-35A"
+      ],
+      "latest_title": "“유럽, 미국에 F-35 전투기 루마니아에 배치 요청”"
     },
     {
       "iso3": "VNM",
@@ -561,18 +576,18 @@
       "latest_title": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결"
     },
     {
-      "iso3": "GRC",
-      "name": "그리스",
-      "continent": "Europe",
+      "iso3": "KWT",
+      "name": "쿠웨이트",
+      "continent": "MENA",
       "coords": [
-        21.82,
-        39.07
+        47.48,
+        29.31
       ],
-      "comp_count": 1,
+      "comp_count": 3,
       "competitors": [
-        "Rafale"
+        "Eurofighter"
       ],
-      "latest_title": "그리스서 라팔 전투기 무단 촬영 적발…중국인 4명 체포"
+      "latest_title": "레오나르도, 쿠웨이트 유로파이터 프로그램 관리 지속"
     },
     {
       "iso3": "FIN",
@@ -589,20 +604,6 @@
       "latest_title": "핀란드, 첫 F-35 전투기 인도 및 역사적 도착 기념"
     },
     {
-      "iso3": "KWT",
-      "name": "쿠웨이트",
-      "continent": "MENA",
-      "coords": [
-        47.48,
-        29.31
-      ],
-      "comp_count": 3,
-      "competitors": [
-        "Eurofighter"
-      ],
-      "latest_title": "레오나르도, 쿠웨이트 유로파이터 프로그램 관리 지속"
-    },
-    {
       "iso3": "BRA",
       "name": "브라질",
       "continent": "Latin America",
@@ -610,7 +611,7 @@
         -51.93,
         -14.24
       ],
-      "comp_count": 3,
+      "comp_count": 2,
       "competitors": [
         "Gripen"
       ],
@@ -631,20 +632,6 @@
       "latest_title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
     },
     {
-      "iso3": "JOR",
-      "name": "요르단",
-      "continent": "MENA",
-      "coords": [
-        36.24,
-        30.59
-      ],
-      "comp_count": 1,
-      "competitors": [
-        "F-35A"
-      ],
-      "latest_title": "이란 \"요르단 미군기지 공격해 F-35 전투기 3대 파괴\""
-    },
-    {
       "iso3": "ZAF",
       "name": "남아프리카공화국",
       "continent": "Africa",
@@ -657,6 +644,20 @@
         "Gripen"
       ],
       "latest_title": "사브 그리펜, 남미 최대 군사훈련서 실전 능력 과시"
+    },
+    {
+      "iso3": "JOR",
+      "name": "요르단",
+      "continent": "MENA",
+      "coords": [
+        36.24,
+        30.59
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "F-35A"
+      ],
+      "latest_title": "이란 \"요르단 미군기지 공격해 F-35 전투기 3대 파괴\""
     },
     {
       "iso3": "HRV",
