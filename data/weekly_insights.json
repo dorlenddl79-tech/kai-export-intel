@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:23:46.465Z",
+  "updated_at": "2026-12-29T21:49:47.260Z",
   "continents": [
     {
       "continent": "MENA",
@@ -350,6 +350,45 @@
       ]
     },
     {
+      "name": "F-16V",
+      "mentions": 5,
+      "countries": [
+        "폴란드",
+        "아르헨티나",
+        "불가리아"
+      ],
+      "kai_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "items": [
+        {
+          "title": "폴란드 공군 현대화, FA-50PL과 미제 기종 혼합 운용",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CcHBEZ0JsZzJtSUg0S1RUYmZqTENMbHNKNnRVUjE2Tk1CWTVHRDVncWEtY3RxdXJ5V0QxV2NubkUxOENBTGg0OEN1cFdMUEt0SjNaUHJPamdMeGU3YW5pNllqTWpybkRsUVZZVmpONkc3SDNIQjBZbXJwSlo1TUU?oc=5",
+          "country": "폴란드",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRU53SlNtR2NBbzl0eHl2NERjRzgwN3ZmRGxCcHIxVDhPRHRsdEJab1V1Qmd2bTJLYzE3R0hoeXpMalJDdUV6OTV3MmtoUTVrU1o1ZVRMSHBMYXQ3eE80TkNVOHV1eHpKRW1OMHRNbEJFMGM?oc=5",
+          "country": "아르헨티나",
+          "date": "2026-10-05"
+        },
+        {
+          "title": "아르헨티나, F-16 전투기 6대 추가 도입 및 인도 가속",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjg1UnMwaUxXRWlvYTd1eVBrOGNSTU01WjBhbEo1RjZ6VDQ2Q3pHNHJTQS1BZkJ0UTBNWTNWb0VBUlpFRUo2cWZLbmNqSl8wNGVhS1lKRVB4eHNHb2lWXzBsVEIwY29McW9lVUE4NlV3QllXUF9reFpCX2d1bkxFRGRMUHhWbC0zMjQ0T3FfNzc4TlB0VEt0LXVRR3JYTklDUlc3RGxsLXI5TXdmbFhB?oc=5",
+          "country": "아르헨티나",
+          "date": "2026-09-30"
+        },
+        {
+          "title": "아르헨티나 F-16 도입 일정 변경, 2027년 완료",
+          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeTZJbm1BMzJud0JRQjVyaUtiakNOcFBuVDlDTDNXS1B1bzY2VlJFcjJJWnNIbzVqUzVGRDItU09rOWRGc1huMVh4Mlk1NFQ5UGI2czYzd1RoMDJYNmNhR0FSN0xPbVlqOEdaX0VhV0VUM3ZvQWtwTUtBVWtJTDZQSkFzN2tJUGF5bzFoOEJFaUZrNjAxMWczZHpuQ2dqOGtiLUNHaEpHamliaWo0RzBWaUQwTWIxS2I3aWh1VlZ6cWtQVWxOLXFVSWZ1c1hmQlZNN3lfeW82ZDlRcW14ZzNpWUs4MmJHZmZZSFpkN1ZQT1l2WUdZZFFnZUs2WllMcTlQT0R1b2FnOXJVbFhyaW0zcHl3?oc=5",
+          "country": "아르헨티나",
+          "date": "2026-07-15"
+        }
+      ]
+    },
+    {
       "name": "M-346",
       "mentions": 5,
       "countries": [
@@ -385,44 +424,6 @@
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNUlCdEJYZ1ZVdGtLRDlKbTJHdEROWlBZLXZvVU9SSG1LU1M1eUhWczB2ak5OWDAwUlVBLXNMQUhCa2pmQjFXLWRGZFBDb3pCSmxtY2ZJNnlPb3BLVUlITS1oc01INU05Z0NwYjE1YU11eTUxSlhtaVlFYXluUTdNR0ZlYjdRY2hsYjJfWEtQeWpkV2tDWjlv?oc=5",
           "country": "나이지리아",
           "date": "2024-04-20"
-        }
-      ]
-    },
-    {
-      "name": "F-16V",
-      "mentions": 4,
-      "countries": [
-        "아르헨티나",
-        "불가리아"
-      ],
-      "kai_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "items": [
-        {
-          "title": "덴마크, 아르헨티나에 F-16 전투기 6대 추가 인도",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1kRU53SlNtR2NBbzl0eHl2NERjRzgwN3ZmRGxCcHIxVDhPRHRsdEJab1V1Qmd2bTJLYzE3R0hoeXpMalJDdUV6OTV3MmtoUTVrU1o1ZVRMSHBMYXQ3eE80TkNVOHV1eHpKRW1OMHRNbEJFMGM?oc=5",
-          "country": "아르헨티나",
-          "date": "2026-10-05"
-        },
-        {
-          "title": "아르헨티나, F-16 전투기 6대 추가 도입 및 인도 가속",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUjg1UnMwaUxXRWlvYTd1eVBrOGNSTU01WjBhbEo1RjZ6VDQ2Q3pHNHJTQS1BZkJ0UTBNWTNWb0VBUlpFRUo2cWZLbmNqSl8wNGVhS1lKRVB4eHNHb2lWXzBsVEIwY29McW9lVUE4NlV3QllXUF9reFpCX2d1bkxFRGRMUHhWbC0zMjQ0T3FfNzc4TlB0VEt0LXVRR3JYTklDUlc3RGxsLXI5TXdmbFhB?oc=5",
-          "country": "아르헨티나",
-          "date": "2026-09-30"
-        },
-        {
-          "title": "아르헨티나 F-16 도입 일정 변경, 2027년 완료",
-          "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxOeTZJbm1BMzJud0JRQjVyaUtiakNOcFBuVDlDTDNXS1B1bzY2VlJFcjJJWnNIbzVqUzVGRDItU09rOWRGc1huMVh4Mlk1NFQ5UGI2czYzd1RoMDJYNmNhR0FSN0xPbVlqOEdaX0VhV0VUM3ZvQWtwTUtBVWtJTDZQSkFzN2tJUGF5bzFoOEJFaUZrNjAxMWczZHpuQ2dqOGtiLUNHaEpHamliaWo0RzBWaUQwTWIxS2I3aWh1VlZ6cWtQVWxOLXFVSWZ1c1hmQlZNN3lfeW82ZDlRcW14ZzNpWUs4MmJHZmZZSFpkN1ZQT1l2WUdZZFFnZUs2WllMcTlQT0R1b2FnOXJVbFhyaW0zcHl3?oc=5",
-          "country": "아르헨티나",
-          "date": "2026-07-15"
-        },
-        {
-          "title": "록히드마틴, 불가리아에 F-16 블록 70 초도기 인도",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8yWl9OdEtqU2ttOXp1Q1NEaGNuQXZ1QXlYX0tNazJHeU5VSHRCaWpkYXZYTHdwSXZOV1RMY0lNRFk4MkZtazJYdEsyQjd2c0xKcDU1TThzdzNxQy1pamNIZ19JOHZEam1aelRPNVFCUnpMalI5QWpz?oc=5",
-          "country": "불가리아",
-          "date": "2025-02-05"
         }
       ]
     },

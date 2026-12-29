@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T23:23:46.462Z",
+  "updated_at": "2026-12-29T21:49:47.255Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -345,12 +345,13 @@
         19.14,
         51.92
       ],
-      "comp_count": 5,
+      "comp_count": 6,
       "competitors": [
+        "F-16V",
         "Gripen",
         "F-35A"
       ],
-      "latest_title": "스웨덴 그리펜, 폴란드 내 작전 수행 능력 입증"
+      "latest_title": "폴란드 공군 현대화, FA-50PL과 미제 기종 혼합 운용"
     },
     {
       "iso3": "THA",

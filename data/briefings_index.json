@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28T23:23:46.449Z",
-  "latest_date": "2026-12-29",
-  "total_days": 39,
+  "updated_at": "2026-12-29T21:49:47.238Z",
+  "latest_date": "2026-12-30",
+  "total_days": 40,
   "months": [
     "2026-12",
     "2026-11",
@@ -41,7 +41,7 @@
     "2024-01"
   ],
   "month_counts": {
-    "2026-12": 31,
+    "2026-12": 35,
     "2026-11": 17,
     "2026-10": 19,
     "2026-09": 17,
@@ -79,6 +79,16 @@
     "2024-01": 5
   },
   "dates": [
+    {
+      "date": "2026-12-30",
+      "month": "2026-12",
+      "is_historical_archive": false,
+      "ai_mode": "gemini:gemini-3-flash-preview",
+      "track_a": 4,
+      "track_b": 1,
+      "track_c": 0,
+      "headline": "경전투기 시장 위축, KF-21의 미들급 시장 공략 기회"
+    },
     {
       "date": "2026-12-29",
       "month": "2026-12",

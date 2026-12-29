@@ -1,0 +1,169 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-29T21:49:47.228Z",
+  "ai_mode": "gemini:gemini-3-flash-preview",
+  "ai_note": "ok",
+  "stats": {
+    "raw_scanned": 184,
+    "blocked_duplicate": 15,
+    "blocked_stale": 145,
+    "blocked_noise": 17,
+    "classified_total": 7,
+    "track_a": 4,
+    "track_b": 1,
+    "track_c": 0,
+    "top_countries": [
+      "EGY",
+      "MYS",
+      "PHL",
+      "POL"
+    ]
+  },
+  "executive_summary": "오늘 공개 방산·외교 원문 184건을 스캔해 중복·과거·비관련 기사(177건)를 제외하고 신규 자사기종·수출 4건, 경쟁사 1건, VIP·G2G 외교 0건(총 5건)을 선별했습니다.",
+  "tracks": {
+    "A_kai_direct": [
+      {
+        "id": "2026-12-29_7KSE7Ja065Oc",
+        "title": "줄어드는 경전투기 시장… FA-50 수출에 켜진 경고등, KF-21엔 기회 될까",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaVRneFA3azdXZjlkeDF1MWxYb1B4M1I3ajBNdGJCYllxTW9fZzhnaTc3Q1Ayck1vM2l5ZTJfVk5jN01MRWNqcHM3c3E0R2U4QVlEbUhUZGU5am1zTWg0SnBQZ1IxRXFvVHZTbjhtZHlmMHBxckhfQkxHdDNvdWN4VnJCVmZwUQ?oc=5",
+        "source": "글로벌이코노믹",
+        "lang": "ko",
+        "published_at": "2026-12-29T18:25:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "경전투기 수요 감소에 대응해 KF-21을 미들-하이급 시장의 핵심 대안으로 포지셔닝해야 함.",
+        "fleet_bridge": "",
+        "title_ko": "경전투기 시장 위축, KF-21의 미들급 시장 공략 기회"
+      },
+      {
+        "id": "2026-12-29_RWd5cHQgaW4g",
+        "title": "Egypt in talks with South Korea to acquire up to 100 FA-50 jets",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3lxOTRwX25EbnIxdF80V2FxUElGQ29YeUg4TFVUaTZnWDVDcXhYU1ZuT1J4ZC1XdUVwc1p6dXZjZ3dTMDc4LWtoTF9XcDJDc0tJcG5jRUtJQ2d3WFBXWjI3MmwwX0ZfZEVIOW9sTVBIMjV2Wll3R0lIenFZMko5My1xX0swbkU?oc=5",
+        "source": "Middle East Online",
+        "lang": "en",
+        "published_at": "2026-12-29T07:15:24.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "EGY",
+        "country_name_ko": "이집트",
+        "continent": "MENA",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "이집트 현지 생산 및 기술 협력을 통한 아프리카·중동 시장 진출 교두보 확보 기회.",
+        "fleet_bridge": "Alpha Jet/K-8E/L-39(94대, 88년)",
+        "title_ko": "이집트, FA-50 최대 100대 도입 위한 한국과 협상 가속"
+      },
+      {
+        "id": "2026-12-29_WyYgeyDgV0gR",
+        "title": "[영상] FA-50 이어 천궁-II까지…K-방산, 말레이시아 정조준",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9PcGo5a3Y3MXd5bmZpYkJRUlppNG5xQUZyNkpjZVZBcTFzZnlpQ19WbVVPdlAzMFhEak5kYlRhc3NqQ2FmSXNSWEQ2XzBmMnRpd3ZqYW9MWVA3dEczalFSQmpZVQ?oc=5",
+        "source": "더구루",
+        "lang": "ko",
+        "published_at": "2026-12-29T07:00:00.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "MYS",
+        "country_name_ko": "말레이시아",
+        "continent": "APAC",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "말레이시아 내 K-방산 신뢰도 상승을 활용해 FA-50 후속 물량 및 MRO 사업 연계 추진.",
+        "fleet_bridge": "Hawk 108/208 & MB-339(16대, 94년)",
+        "title_ko": "말레이시아, FA-50 이어 천궁-II 도입 등 방산 협력 강화"
+      },
+      {
+        "id": "2026-12-29_S0FJLCAnS0Yt",
+        "title": "KAI, 'KF-21 보라매' 필리핀 세일즈 총력전 예고",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE14ZVI4WHdLZmdBRjJtelVtYkF6V0t2elA3UFdlNmppVGVoNDJXOFlURmdrU085MVpvOTB2MUVJdzBhVGIzZk5EcGRBbGpMN0dOMmRSbWpTMDZEbE1QSWZRWEl2bw?oc=5",
+        "source": "더구루",
+        "lang": "ko",
+        "published_at": "2026-12-29T01:19:56.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "PHL",
+        "country_name_ko": "필리핀",
+        "continent": "APAC",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "기존 FA-50 운용국인 필리핀의 기종 전환 수요를 KF-21로 흡수하기 위한 맞춤형 제안 필요.",
+        "fleet_bridge": "FA-50PH 추가 도입(12대, 16년)",
+        "title_ko": "KAI, 필리핀 차세대 전투기 사업에 KF-21 수출 총력전"
+      }
+    ],
+    "B_competitors": [
+      {
+        "id": "2026-12-29_UG9saXNoIEFp",
+        "title": "Polish Air Force Modernization: F-35A, FA-50PL, F-16V and Air Defence",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9CcHBEZ0JsZzJtSUg0S1RUYmZqTENMbHNKNnRVUjE2Tk1CWTVHRDVncWEtY3RxdXJ5V0QxV2NubkUxOENBTGg0OEN1cFdMUEt0SjNaUHJPamdMeGU3YW5pNllqTWpybkRsUVZZVmpONkc3SDNIQjBZbXJwSlo1TUU?oc=5",
+        "source": "Envanter Medya",
+        "lang": "en",
+        "published_at": "2026-12-29T14:10:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "POL",
+        "country_name_ko": "폴란드",
+        "continent": "Europe",
+        "target_platforms": [
+          "FA-50",
+          "KF-21"
+        ],
+        "competitors": [
+          "F-16V"
+        ],
+        "signal_type": "노후기교체·현대화",
+        "polarity": "혼재",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "F-16V 등 서방 주력기와의 공조 능력을 입증하여 유럽 내 FA-50의 추가 수출 경쟁력 확보.",
+        "fleet_bridge": "MiG-29/Su-22 노후기(14대, 89년)",
+        "title_ko": "폴란드 공군 현대화, FA-50PL과 미제 기종 혼합 운용"
+      }
+    ],
+    "C_vip_diplomacy": []
+  }
+}
