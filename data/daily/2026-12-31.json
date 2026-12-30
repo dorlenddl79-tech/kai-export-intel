@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-30T21:48:23.824Z",
+  "ai_mode": "gemini:gemini-3-flash-preview",
+  "ai_note": "ok",
+  "stats": {
+    "raw_scanned": 182,
+    "blocked_duplicate": 20,
+    "blocked_stale": 124,
+    "blocked_noise": 20,
+    "classified_total": 18,
+    "track_a": 2,
+    "track_b": 3,
+    "track_c": 1,
+    "top_countries": [
+      "IND",
+      "BGD",
+      "TUR",
+      "PHL"
+    ]
+  },
+  "executive_summary": "오늘 공개 방산·외교 원문 182건을 스캔해 중복·과거·비관련 기사(164건)를 제외하고 신규 자사기종·수출 2건, 경쟁사 3건, VIP·G2G 외교 1건(총 6건)을 선별했습니다.",
+  "tracks": {
+    "A_kai_direct": [
+      {
+        "id": "2026-12-30_S0YtMjHigJlz",
+        "title": "KF-21’s ‘Korean Version of Meteor’ Development Gathers Pace; LIG Defense & Aerospace Signs Main Contract Worth 116.3 Billion Won",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB3VDUzeU5NamZxSi1FYnlSZVYxMHZGUE45YnhLUDhtTTNRTl9SdllxY2Z6ZHM3RWVCQlk5dDNXY0xOclY0WFBTeGhXdVg1UHRXY2U0?oc=5",
+        "source": "매일경제",
+        "lang": "en",
+        "published_at": "2026-12-30T07:09:13.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "국산 장거리 공대공 미사일 확보로 KF-21 수출 경쟁력 및 무장 독립성 강화 기대.",
+        "fleet_bridge": "",
+        "title_ko": "KF-21용 한국형 미티어 개발 가속화, LIG넥스원 계약"
+      },
+      {
+        "id": "2026-12-30_S0FJIHRlc3Rz",
+        "title": "KAI tests data networking between FA-50, AAP uncrewed jet",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQlhBV21WT0hwYjFzRGhZWFJHNUpmV1NxUkUzakFxeW9TbGE4WmxkbmpqeWtDUzFkd295NDJUbHROYXp1bHkxOGVlMEVaOFRwZ0VXanlndFBSZWNjT2VRUTNGbmdyTmhBSFJLN3p5OFREZWFMTVZ2WUFzaWxPM2R2Q3VHX1RzNzF0aHBLLU9BcVgyV1kzM2lrcjlvY05fS3BZbFoxNQ?oc=5",
+        "source": "FlightGlobal",
+        "lang": "en",
+        "published_at": "2026-12-30T02:01:44.000Z",
+        "track": "A",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
+        "target_platforms": [
+          "FA-50"
+        ],
+        "competitors": [],
+        "signal_type": "시장동향",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "유무인 복합체계(MUM-T) 기술 확보로 FA-50의 미래 전장 대응력 및 상품성 입증.",
+        "fleet_bridge": "",
+        "title_ko": "KAI, FA-50과 무인기 간 데이터 네트워킹 시험 성공"
+      }
+    ],
+    "B_competitors": [
+      {
+        "id": "2026-12-30_QWZ0ZXIgZmln",
+        "title": "After fighter jet deal with China, Bangladesh signs contract with Turkiye to buy six attack helicopters",
+        "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZEUzMDMzRm52WE9JRVRMd29XdWh6VVl5dFByQ2gwQlYzcTEteks5eS05SS1fOVVzRHAyNlNyS3lzS3dYOG53NGhIZFNkZE5YeFJ3b2syNmtqWjRmR0FTU01sdEtRMHpSTmJzTUlXbUhJTWVFc3N0eDhETXEyZ0hCZV9MSWxaV1R6cENNMkVRWHNxcWR2ckNLbTNTU3k4WkdvYlVIZEN3c2RUZzNiTk82UjhzNEpkQ3lWa0k5ZDlWWGlORndyaW51c1pWc1ZLQVR1bFdNSU9GQ1BmMUR3SXJCTlRpZ0pjdF9aemNhak1kUGdfMEx6ckJja21vUHo4c0hhTkNOejVRU3p0TWI1SXfSAZMCQVVfeXFMUHl4bElMNU5PT2JRQUpHY1B5eUFVM09KcVoxTWxEN2RjbzFKWDFsUlpnSW1FNGtyUW9hdDREZDV6d0QxRmhlWlJ3WjFtM3ZJTGl1dEtOU19td3k3dW83eDlyLUJKQlVCM2Z1YWFhV2xBdDhfd3FJYzZHNkpXRjdRSzdlZzBLbmlwSVFfcW1ZODBKb2FWQVZudHo1WGthbjFpQXlQd01KQWw1eWc3OWxWa1RqX1IydEQ5aWlvUEZtQlFpOExFTy1rQTVsd3lDamxVMzdTUE4yX0d5Tkt3bS1TZ1RxZHMzMjRtQXFaN3YwUGpmaWdUWnZEX0hwZ3lBc3lrQTE0ZkRqQTdnQ0pXMmZWTlQ4bmM?oc=5",
+        "source": "The Times of India",
+        "lang": "en",
+        "published_at": "2026-12-30T13:49:00.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "IND",
+        "country_name_ko": "인도",
+        "continent": "APAC",
+        "target_platforms": [
+          "LAH"
+        ],
+        "competitors": [],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "중립",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "경쟁 기종 T129의 시장 선점 대응 및 LAH 후속 물량 공략을 위한 전략 수립 필요.",
+        "fleet_bridge": "MiG-21/Jaguar 등 46대",
+        "title_ko": "방글라데시, 튀르키예와 공격헬기 6대 도입 계약 체결"
+      },
+      {
+        "id": "2026-12-30_QmFuZ2xhZGVz",
+        "title": "Bangladesh signs deal with Türkiye to buy six T129 ATAK helicopters",
+        "url": "https://www.airforce-technology.com/news/bangladesh-t129-helicopters-acquire/",
+        "source": "Airforce Technology",
+        "lang": "en",
+        "published_at": "2026-12-30T09:40:18.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "BGD",
+        "country_name_ko": "방글라데시",
+        "continent": "APAC",
+        "target_platforms": [
+          "LAH"
+        ],
+        "competitors": [
+          "T129 / AH-1Z"
+        ],
+        "signal_type": "RFI/RFP·LOA",
+        "polarity": "위협",
+        "impact_score": 5,
+        "summary_ko": "",
+        "kai_implication": "동남아·서남아 시장 내 튀르키예산 헬기 확산 경계 및 LAH만의 차별화 요소 부각 필수.",
+        "fleet_bridge": "F-7BG/MiG-29 40대",
+        "title_ko": "방글라데시, 튀르키예 T129 공격헬기 6대 도입 확정"
+      },
+      {
+        "id": "2026-12-30_VHVya2V5IHNh",
+        "title": "Turkey says Russian S-400s have left the country, paving the way for F-35?",
+        "url": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+        "source": "Breaking Defense",
+        "lang": "en",
+        "published_at": "2026-12-30T15:19:01.000Z",
+        "track": "B",
+        "vip_subtype": null,
+        "vip_roles": [],
+        "has_korean_vip": false,
+        "is_defense_agenda": true,
+        "country_iso3": "TUR",
+        "country_name_ko": "튀르키예",
+        "continent": "Europe",
+        "target_platforms": [
+          "KF-21",
+          "FA-50"
+        ],
+        "competitors": [
+          "F-35A"
+        ],
+        "signal_type": "경쟁사동향",
+        "polarity": "혼재",
+        "impact_score": 3,
+        "summary_ko": "",
+        "kai_implication": "F-35 복귀 시 경쟁 기종 KAAN의 개발 향방 및 KF-21 잠재 시장 영향성 정밀 분석.",
+        "fleet_bridge": "Hurjet/KAAN 등 0대",
+        "title_ko": "튀르키예 S-400 철수 시사, F-35 복귀 가능성 제기"
+      }
+    ],
+    "C_vip_diplomacy": [
+      {
+        "id": "2026-12-29_QURNTS1QbHVz",
+        "title": "ADMM-Plus 계기 한-필리핀 국방장관회담 개최",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SVmN1N0EtZTYtRkpGTkxoTU5ucTNBZUE4WTZJNWF4UU9kQzZZUVRUTzhpb0FXUHpxdTZITUxickVUXy1aeE1DMFg5OVN2RFhHM1NCcXptTVV4Z1ZUQlZRZ1J6UFg0TjVRMzBMNzIzVXg1dXN0QnNka3kySQ?oc=5",
+        "source": "서울Pn",
+        "lang": "ko",
+        "published_at": "2026-12-29T10:52:11.000Z",
+        "track": "C",
+        "vip_subtype": "방산·안보 의제",
+        "vip_roles": [
+          "국방장관"
+        ],
+        "has_korean_vip": true,
+        "is_defense_agenda": true,
+        "country_iso3": "PHL",
+        "country_name_ko": "필리핀",
+        "continent": "APAC",
+        "target_platforms": [
+          "FA-50",
+          "KF-21"
+        ],
+        "competitors": [],
+        "signal_type": "G2G·외교협력",
+        "polarity": "기회",
+        "impact_score": 4,
+        "summary_ko": "",
+        "kai_implication": "FA-50 추가 도입 및 KF-21 잠재 수요 확보를 위한 G2G 협력 기반 강화 기회.",
+        "fleet_bridge": "FA-50PH 12대 운용 중",
+        "title_ko": "한-필리핀 국방장관회담, 방산 협력 및 안보 현안 논의"
+      }
+    ]
+  }
+}

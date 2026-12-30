@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:14:30.319Z",
+  "updated_at": "2026-12-30T21:48:23.889Z",
   "countries": [
     {
       "iso3": "POL",
@@ -1026,7 +1026,7 @@
           ],
           "comp_news": 0,
           "direct_news": 9,
-          "vip_news": 11,
+          "vip_news": 12,
           "avg_age": 10,
           "count": 12
         },
@@ -1044,7 +1044,7 @@
           ],
           "comp_news": 0,
           "direct_news": 12,
-          "vip_news": 11,
+          "vip_news": 12,
           "avg_age": 31,
           "count": 24
         },
@@ -1061,7 +1061,7 @@
           ],
           "comp_news": 0,
           "direct_news": 0,
-          "vip_news": 11,
+          "vip_news": 12,
           "avg_age": 40,
           "count": 26
         },
@@ -1078,7 +1078,7 @@
           ],
           "comp_news": 0,
           "direct_news": 0,
-          "vip_news": 11,
+          "vip_news": 12,
           "avg_age": 36,
           "count": 24
         }
@@ -1091,13 +1091,29 @@
       },
       "opportunity_score": 65,
       "signal_counts": {
-        "total": 28,
+        "total": 29,
         "direct": 17,
         "competitor": 0,
-        "vip": 11,
-        "kr_vip": 9
+        "vip": 12,
+        "kr_vip": 10
       },
       "recent_signals": [
+        {
+          "id": "2026-12-29_QURNTS1QbHVz",
+          "track": "C",
+          "title_ko": "한-필리핀 국방장관회담, 방산 협력 및 안보 현안 논의",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SVmN1N0EtZTYtRkpGTkxoTU5ucTNBZUE4WTZJNWF4UU9kQzZZUVRUTzhpb0FXUHpxdTZITUxickVUXy1aeE1DMFg5OVN2RFhHM1NCcXptTVV4Z1ZUQlZRZ1J6UFg0TjVRMzBMNzIzVXg1dXN0QnNka3kySQ?oc=5",
+          "published_at": "2026-12-29T10:52:11.000Z",
+          "briefing_date": "2026-12-31",
+          "target_platforms": [
+            "FA-50",
+            "KF-21"
+          ],
+          "competitors": [],
+          "vip_roles": [
+            "국방장관"
+          ]
+        },
         {
           "id": "2026-12-29_S0FJLCAnS0Yt",
           "track": "A",
@@ -1133,19 +1149,6 @@
           "briefing_date": "2026-12-27",
           "target_platforms": [
             "KF-21"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-12-08_S0FJLCDtlYTr",
-          "track": "A",
-          "title_ko": "KAI, 필리핀 FA-50 '2차 계약' 초도물량 2대 내년 제작 완료",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE52aEJDM0NIZTJ4WnQ3dUFqelR1SHNnOWdtR2gySFlmSm52RXl0bHhhLUZtdEREOGNndndDSTBWWjhSSjZ3OE51akI5OG5DbDMySWNFUWwxS1hRYjZBREc2TFk2RQ?oc=5",
-          "published_at": "2026-12-08T08:00:00.000Z",
-          "briefing_date": "2026-12-26",
-          "target_platforms": [
-            "FA-50"
           ],
           "competitors": [],
           "vip_roles": []
@@ -6342,13 +6345,28 @@
       },
       "opportunity_score": 41,
       "signal_counts": {
-        "total": 4,
+        "total": 5,
         "direct": 2,
-        "competitor": 2,
+        "competitor": 3,
         "vip": 0,
         "kr_vip": 0
       },
       "recent_signals": [
+        {
+          "id": "2026-12-30_QmFuZ2xhZGVz",
+          "track": "B",
+          "title_ko": "방글라데시, 튀르키예 T129 공격헬기 6대 도입 확정",
+          "url": "https://www.airforce-technology.com/news/bangladesh-t129-helicopters-acquire/",
+          "published_at": "2026-12-30T09:40:18.000Z",
+          "briefing_date": "2026-12-31",
+          "target_platforms": [
+            "LAH"
+          ],
+          "competitors": [
+            "T129 / AH-1Z"
+          ],
+          "vip_roles": []
+        },
         {
           "id": "2026-12-24_QmFuZ2xhZGVz",
           "track": "B",
@@ -6388,20 +6406,6 @@
           "published_at": "2026-02-06T08:00:00.000Z",
           "briefing_date": "2026-02-28",
           "target_platforms": [
-            "LAH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-02-06_S0FJIOustOye",
-          "track": "A",
-          "title_ko": "KAI 무장헬기 미르온, 방글라데시 공군 도입 급부상…수리온도 6대 구매 검토",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvUkVtNGRnZjZhdkdfRTlFcy1XX05wV0RLNzBoVWhITmVNVFNkb2RIX0dvWVU5eWNzejR0UG9OY0ozd1JxRlUxNkYycTNNb1lLbmhPV1B4LXQ0QlZGTXAyRGdR?oc=5",
-          "published_at": "2026-02-06T08:00:00.000Z",
-          "briefing_date": "2026-02-28",
-          "target_platforms": [
-            "KUH",
             "LAH"
           ],
           "competitors": [],
@@ -9945,13 +9949,26 @@
       },
       "opportunity_score": 46,
       "signal_counts": {
-        "total": 28,
+        "total": 29,
         "direct": 5,
-        "competitor": 22,
+        "competitor": 23,
         "vip": 1,
         "kr_vip": 1
       },
       "recent_signals": [
+        {
+          "id": "2026-12-30_QWZ0ZXIgZmln",
+          "track": "B",
+          "title_ko": "방글라데시, 튀르키예와 공격헬기 6대 도입 계약 체결",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZEUzMDMzRm52WE9JRVRMd29XdWh6VVl5dFByQ2gwQlYzcTEteks5eS05SS1fOVVzRHAyNlNyS3lzS3dYOG53NGhIZFNkZE5YeFJ3b2syNmtqWjRmR0FTU01sdEtRMHpSTmJzTUlXbUhJTWVFc3N0eDhETXEyZ0hCZV9MSWxaV1R6cENNMkVRWHNxcWR2ckNLbTNTU3k4WkdvYlVIZEN3c2RUZzNiTk82UjhzNEpkQ3lWa0k5ZDlWWGlORndyaW51c1pWc1ZLQVR1bFdNSU9GQ1BmMUR3SXJCTlRpZ0pjdF9aemNhak1kUGdfMEx6ckJja21vUHo4c0hhTkNOejVRU3p0TWI1SXfSAZMCQVVfeXFMUHl4bElMNU5PT2JRQUpHY1B5eUFVM09KcVoxTWxEN2RjbzFKWDFsUlpnSW1FNGtyUW9hdDREZDV6d0QxRmhlWlJ3WjFtM3ZJTGl1dEtOU19td3k3dW83eDlyLUJKQlVCM2Z1YWFhV2xBdDhfd3FJYzZHNkpXRjdRSzdlZzBLbmlwSVFfcW1ZODBKb2FWQVZudHo1WGthbjFpQXlQd01KQWw1eWc3OWxWa1RqX1IydEQ5aWlvUEZtQlFpOExFTy1rQTVsd3lDamxVMzdTUE4yX0d5Tkt3bS1TZ1RxZHMzMjRtQXFaN3YwUGpmaWdUWnZEX0hwZ3lBc3lrQTE0ZkRqQTdnQ0pXMmZWTlQ4bmM?oc=5",
+          "published_at": "2026-12-30T13:49:00.000Z",
+          "briefing_date": "2026-12-31",
+          "target_platforms": [
+            "LAH"
+          ],
+          "competitors": [],
+          "vip_roles": []
+        },
         {
           "id": "2026-12-23_7J2464EIOygh",
           "track": "B",
@@ -9995,19 +10012,6 @@
           "competitors": [
             "Rafale"
           ],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-09-28_S0FJLCAnS0Yt",
-          "track": "A",
-          "title_ko": "KAI, 'KF-21 첫 양산기' 공군 인도…수출 협상 힘 받나",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43S3l5bFAxaTdDdkR0dGlfa0UydURiXy1IdWJQeEd5U2JoSFpoMzN4TC04amhxejNVcjM0dnFZZklpYTdaNHdMUXlZNHdhNGYzMnZVcTR3Ykdvc09HRHhxUUttTk5EUmYx?oc=5",
-          "published_at": "2026-09-28T07:00:00.000Z",
-          "briefing_date": "2026-09-30",
-          "target_platforms": [
-            "KF-21"
-          ],
-          "competitors": [],
           "vip_roles": []
         }
       ]
@@ -10138,7 +10142,7 @@
           "rivals": [
             "KAAN"
           ],
-          "comp_news": 14,
+          "comp_news": 15,
           "direct_news": 0,
           "vip_news": 0,
           "avg_age": 0,
@@ -10171,13 +10175,29 @@
       },
       "opportunity_score": 15,
       "signal_counts": {
-        "total": 14,
+        "total": 15,
         "direct": 0,
-        "competitor": 14,
+        "competitor": 15,
         "vip": 0,
         "kr_vip": 0
       },
       "recent_signals": [
+        {
+          "id": "2026-12-30_VHVya2V5IHNh",
+          "track": "B",
+          "title_ko": "튀르키예 S-400 철수 시사, F-35 복귀 가능성 제기",
+          "url": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+          "published_at": "2026-12-30T15:19:01.000Z",
+          "briefing_date": "2026-12-31",
+          "target_platforms": [
+            "KF-21",
+            "FA-50"
+          ],
+          "competitors": [
+            "F-35A"
+          ],
+          "vip_roles": []
+        },
         {
           "id": "2026-12-26_UHJlc2lkZW50",
           "track": "B",
@@ -10221,22 +10241,6 @@
           ],
           "competitors": [
             "KAAN"
-          ],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-07-11_Iu2KgOultO2C",
-          "track": "B",
-          "title_ko": "\"튀르키예, S-400 걸프 국가에 매각\"…F-35 도입 열리나(종합)",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9UbkRxV3N1aDVQdHJyaDVyZjJlUUE3YXJxRkNIVmpVNGtUMVAtNm9Udm1hMmttTW1MckxjMjFHX2J4bEQ2b1N1U01scXhRTlVGV01rZGlnVjVsT1HSAWBBVV95cUxNdllIY2IzTzFZZzZ0akNLcXJvaVlSMTJ1LVpHX0J0cktEQm5MdFZVMlo2SHRVVVEzdDJvOE81b0hIR2xDSTMxRG5hMUxVRFQzM1RWLWxzTzZ5bHJ0MHNDc3U?oc=5",
-          "published_at": "2026-07-11T07:00:00.000Z",
-          "briefing_date": "2026-07-31",
-          "target_platforms": [
-            "KF-21",
-            "FA-50"
-          ],
-          "competitors": [
-            "F-35A"
           ],
           "vip_roles": []
         }

@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-29T23:14:30.270Z",
-  "latest_date": "2026-12-30",
-  "total_days": 40,
+  "updated_at": "2026-12-30T21:48:23.834Z",
+  "latest_date": "2026-12-31",
+  "total_days": 41,
   "months": [
     "2026-12",
     "2026-11",
@@ -41,7 +41,7 @@
     "2024-01"
   ],
   "month_counts": {
-    "2026-12": 35,
+    "2026-12": 39,
     "2026-11": 17,
     "2026-10": 19,
     "2026-09": 17,
@@ -79,6 +79,16 @@
     "2024-01": 5
   },
   "dates": [
+    {
+      "date": "2026-12-31",
+      "month": "2026-12",
+      "is_historical_archive": false,
+      "ai_mode": "gemini:gemini-3-flash-preview",
+      "track_a": 2,
+      "track_b": 3,
+      "track_c": 1,
+      "headline": "KF-21용 한국형 미티어 개발 가속화, LIG넥스원 계약"
+    },
     {
       "date": "2026-12-30",
       "month": "2026-12",

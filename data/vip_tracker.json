@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-29T23:14:30.288Z",
-  "total_events": 102,
+  "updated_at": "2026-12-30T21:48:23.858Z",
+  "total_events": 103,
   "months": [
     "2026-12",
     "2026-11",
@@ -36,6 +36,37 @@
     "2024-02"
   ],
   "events": [
+    {
+      "id": "2026-12-29_QURNTS1QbHVz",
+      "title": "ADMM-Plus 계기 한-필리핀 국방장관회담 개최",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SVmN1N0EtZTYtRkpGTkxoTU5ucTNBZUE4WTZJNWF4UU9kQzZZUVRUTzhpb0FXUHpxdTZITUxickVUXy1aeE1DMFg5OVN2RFhHM1NCcXptTVV4Z1ZUQlZRZ1J6UFg0TjVRMzBMNzIzVXg1dXN0QnNka3kySQ?oc=5",
+      "source": "서울Pn",
+      "lang": "ko",
+      "published_at": "2026-12-29T10:52:11.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "국방장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "PHL",
+      "country_name_ko": "필리핀",
+      "continent": "APAC",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "FA-50 추가 도입 및 KF-21 잠재 수요 확보를 위한 G2G 협력 기반 강화 기회.",
+      "fleet_bridge": "FA-50PH 12대 운용 중",
+      "title_ko": "한-필리핀 국방장관회담, 방산 협력 및 안보 현안 논의",
+      "briefing_date": "2026-12-31"
+    },
     {
       "id": "2026-12-25_7IKs7Jqw65SU",
       "title": "사우디 국방장관, 중국서 국왕 친서 전달·항행의 자유 협력 확인",
@@ -2485,37 +2516,6 @@
       "kai_implication": "한-필리핀 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
       "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
       "title_ko": "미한일·호주·필리핀 첫 국방장관 회담…인도태평양 협력 강화 의지 재확인",
-      "briefing_date": "2024-11-30"
-    },
-    {
-      "id": "2024-11-18_7JykIOuMgO2G",
-      "title": "윤 대통령, 페루 APEC 마치고 G20 정상회의 참석차 브라질 향발",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBQV2o1LVhHWC05dm1lOG9WSnI0NlE4WG1SN0xOeS1NYVA0SExxV0V6MHVOdFBKTmg2TGlVUHFxX3A4bkdnUmZkeE1xcDdhTXU2eUVudUh5TWc1UElkcTRieGFuaFZvbFhqeGc?oc=5",
-      "source": "SBS 뉴스",
-      "lang": "ko",
-      "published_at": "2024-11-18T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "PER",
-      "country_name_ko": "페루",
-      "continent": "Latin America",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
-      "title_ko": "윤 대통령, 페루 APEC 마치고 G20 정상회의 참석차 브라질 향발",
       "briefing_date": "2024-11-30"
     }
   ]

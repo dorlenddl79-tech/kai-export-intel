@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:14:30.285Z",
+  "updated_at": "2026-12-30T21:48:23.854Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -60,13 +60,13 @@
         121.77,
         12.88
       ],
-      "vip_count": 11,
-      "kr_vip": 9,
+      "vip_count": 12,
+      "kr_vip": 10,
       "vip_roles": [
-        "대통령·정상",
-        "국방장관"
+        "국방장관",
+        "대통령·정상"
       ],
-      "latest_title": "이 대통령, 필리핀 일정 마치고 중국 선전으로 출발…APEC 정상회의 참석"
+      "latest_title": "한-필리핀 국방장관회담, 방산 협력 및 안보 현안 논의"
     },
     {
       "iso3": "PER",
@@ -614,12 +614,13 @@
         90.36,
         23.68
       ],
-      "comp_count": 2,
+      "comp_count": 3,
       "competitors": [
+        "T129 / AH-1Z",
         "J-10CE",
         "Rafale"
       ],
-      "latest_title": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결"
+      "latest_title": "방글라데시, 튀르키예 T129 공격헬기 6대 도입 확정"
     },
     {
       "iso3": "KWT",
@@ -759,13 +760,13 @@
         78.96,
         20.59
       ],
-      "comp_count": 22,
+      "comp_count": 23,
       "competitors": [
         "F-35A",
         "Rafale",
         "Gripen"
       ],
-      "latest_title": "인도 전투기 도입, 라팔 중심으로 재편…F-35·Su-57E는 비용·기술이전 장벽 - Meta-Defense"
+      "latest_title": "방글라데시, 튀르키예와 공격헬기 6대 도입 계약 체결"
     },
     {
       "iso3": "TUR",
@@ -775,13 +776,13 @@
         35.24,
         38.96
       ],
-      "comp_count": 14,
+      "comp_count": 15,
       "competitors": [
-        "KAAN",
         "F-35A",
+        "KAAN",
         "Eurofighter"
       ],
-      "latest_title": "에르도안, 튀르키예 국산 전투기 KAAN 비행 성공 치하"
+      "latest_title": "튀르키예 S-400 철수 시사, F-35 복귀 가능성 제기"
     }
   ]
 }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:14:30.289Z",
+  "updated_at": "2026-12-30T21:48:23.859Z",
   "continents": [
     {
       "continent": "MENA",
@@ -128,7 +128,7 @@
   "competitor_board": [
     {
       "name": "F-35A",
-      "mentions": 101,
+      "mentions": 102,
       "countries": [
         "튀르키예",
         "인도",
@@ -149,6 +149,12 @@
       ],
       "items": [
         {
+          "title": "튀르키예 S-400 철수 시사, F-35 복귀 가능성 제기",
+          "url": "https://breakingdefense.com/2026/12/turkey-says-russian-s-400s-have-left-the-country-paving-the-way-for-f-35/",
+          "country": "튀르키예",
+          "date": "2026-12-30"
+        },
+        {
           "title": "튀르키예, 美 F-35 도입 속도 … 러 방공망 7년만에 처분 임박",
           "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15Rzhtb0s2ZFhxaG5sdGNFcVhxT0NZZUI5VzNGLW1QbW1yNURtVEZ2NDRYbzNEQmVFYm5WQnFzUEdZdFNQN3FNRjFPSXBsckZ4Z2c?oc=5",
           "country": "튀르키예",
@@ -165,12 +171,6 @@
           "url": "https://www.airforce-technology.com/news/singapore-f35b-roll-out/",
           "country": "싱가포르",
           "date": "2026-12-22"
-        },
-        {
-          "title": "사우디, 243억 달러 규모 F-35A 48대 도입 협상 진행",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSDVnSl9MX0pKbG5VSEo5d05ZZ1pTNWQ0eU82ZTZ4VmNuQ0dlOWVEbkJGNFNvdll5cXEyNzdIc2NjYjZBZm1La3NmS3FaR1hRRDdVRkpkTk9NYlNtWG1iamJtcU1WTnl2RTlQMTJXTHQ1ZUZiN2lNNWwxcUxQMF9KSUFsanp6QzJLRXFpSlNfalM0S2FabG5EYzJxQi0xTWlwcTlrQm1HN1h1dm5oZnI2TmxGeTBFQW5rT1MxQzV5dFJOUQ?oc=5",
-          "country": "사우디아라비아",
-          "date": "2026-12-18"
         }
       ]
     },
@@ -428,6 +428,31 @@
       ]
     },
     {
+      "name": "T129 / AH-1Z",
+      "mentions": 2,
+      "countries": [
+        "방글라데시",
+        "나이지리아"
+      ],
+      "kai_platforms": [
+        "LAH"
+      ],
+      "items": [
+        {
+          "title": "방글라데시, 튀르키예 T129 공격헬기 6대 도입 확정",
+          "url": "https://www.airforce-technology.com/news/bangladesh-t129-helicopters-acquire/",
+          "country": "방글라데시",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "나이지리아 공군, 드론 및 AH-1Z 헬기 도입 계획",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVMxUUQxTnpWREJCd3FDR0xDU0J0TlNMdVpCOWdNV3dJOUhyc1JVVzNmS0JQdDk1eUFaSTA5RFV1MmVUM2xsYU1kRk8zSTkwQzA0NTNVU0ZkTGZVbzVKd2ZHQW5oYVBOTXRJdGNuaGhKbEhWcWc2d1JKc0puZFNNNVRnQkNtWWVBZ1dOSW9PZUpJWURKcE1RNjI5ZkxSYVhtOGJOanQ2NA?oc=5",
+          "country": "나이지리아",
+          "date": "2026-10-26"
+        }
+      ]
+    },
+    {
       "name": "J-10CE",
       "mentions": 2,
       "countries": [
@@ -559,24 +584,6 @@
         {
           "title": "나이지리아 공군, T129 공격헬기 6대 추가 도입 확인",
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTkxadDZmSXp4UkpvMEJZVmhTVV9lYm9hcFJZVWExYUFBY1hVMWZVemNSMGJ2cTFKaHdkbnVmbXhiNGhYdDFEZHBjY0E1dTJVdWJjWVl3b0hYX2JYSUFocXExS3JNd1JScmI2R0o2U2c3a2JKNnRPeFVFUGVicW9XY2JNWjd4TzRHeDFzYTFQWXRpWlJfTmhPdG1wek9DMHJrbXc?oc=5",
-          "country": "나이지리아",
-          "date": "2026-10-26"
-        }
-      ]
-    },
-    {
-      "name": "T129 / AH-1Z",
-      "mentions": 1,
-      "countries": [
-        "나이지리아"
-      ],
-      "kai_platforms": [
-        "LAH"
-      ],
-      "items": [
-        {
-          "title": "나이지리아 공군, 드론 및 AH-1Z 헬기 도입 계획",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeVMxUUQxTnpWREJCd3FDR0xDU0J0TlNMdVpCOWdNV3dJOUhyc1JVVzNmS0JQdDk1eUFaSTA5RFV1MmVUM2xsYU1kRk8zSTkwQzA0NTNVU0ZkTGZVbzVKd2ZHQW5oYVBOTXRJdGNuaGhKbEhWcWc2d1JKc0puZFNNNVRnQkNtWWVBZ1dOSW9PZUpJWURKcE1RNjI5ZkxSYVhtOGJOanQ2NA?oc=5",
           "country": "나이지리아",
           "date": "2026-10-26"
         }
