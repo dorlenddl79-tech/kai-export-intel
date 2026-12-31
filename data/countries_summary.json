@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:12:12.186Z",
+  "updated_at": "2026-12-31T21:45:09.382Z",
   "countries": [
     {
       "iso3": "POL",
@@ -3173,19 +3173,19 @@
       "avg_fleet_age": 38.3,
       "oldest_fleet_age": 40,
       "platform_scores": {
-        "FA-50": 57,
+        "FA-50": 59,
         "KF-21": null,
-        "KUH": 51,
-        "LAH": 57
+        "KUH": 53,
+        "LAH": 59
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 57,
+          "net": 59,
           "age": 20,
           "vol": 17,
           "budget": 5,
           "stage": 14,
-          "momentum": 11,
+          "momentum": 13,
           "comp_penalty": -10,
           "rivals": [
             "M-346",
@@ -3195,35 +3195,35 @@
           ],
           "comp_news": 0,
           "direct_news": 8,
-          "vip_news": 1,
+          "vip_news": 3,
           "avg_age": 38,
           "count": 94
         },
         "KF-21": null,
         "KUH": {
-          "net": 51,
+          "net": 53,
           "age": 19,
           "vol": 14,
           "budget": 5,
           "stage": 14,
-          "momentum": 2,
+          "momentum": 4,
           "comp_penalty": -3,
           "rivals": [
             "AW149"
           ],
           "comp_news": 0,
           "direct_news": 0,
-          "vip_news": 1,
+          "vip_news": 3,
           "avg_age": 37,
           "count": 43
         },
         "LAH": {
-          "net": 57,
+          "net": 59,
           "age": 22,
           "vol": 14,
           "budget": 5,
           "stage": 14,
-          "momentum": 2,
+          "momentum": 4,
           "comp_penalty": 0,
           "rivals": [
             "M-346",
@@ -3231,7 +3231,7 @@
           ],
           "comp_news": 0,
           "direct_news": 0,
-          "vip_news": 1,
+          "vip_news": 3,
           "avg_age": 40,
           "count": 48
         }
@@ -3242,15 +3242,48 @@
         "KUH": 43,
         "LAH": 48
       },
-      "opportunity_score": 57,
+      "opportunity_score": 59,
       "signal_counts": {
-        "total": 10,
+        "total": 12,
         "direct": 8,
         "competitor": 1,
-        "vip": 1,
-        "kr_vip": 1
+        "vip": 3,
+        "kr_vip": 3
       },
       "recent_signals": [
+        {
+          "id": "2026-12-31_WydtOyKiC8g7",
+          "track": "C",
+          "title_ko": "한-이집트 외교장관 통화, 전략적 동반자 관계 강화",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Tb3NnWFZNaG8zamJRempZb0hxVEFxSzJjdDNGR0lGLUpwVEJBZFVWRW81d3VJNkIyZTUydURDSUVCNm1CQ25KYi1WMnBRbkFuSU04SGkxM2JUMXl3emhCb210dkV1aXFKTUtveWlB?oc=5",
+          "published_at": "2026-12-31T01:14:06.000Z",
+          "briefing_date": "2027-01-01",
+          "target_platforms": [
+            "FA-50",
+            "LAH"
+          ],
+          "competitors": [],
+          "vip_roles": [
+            "외교장관"
+          ]
+        },
+        {
+          "id": "2026-12-31_7ZWcwrfsnbTs",
+          "track": "C",
+          "title_ko": "한-이집트 외교장관, 정상회담 후속조치 논의",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56dHBzU1RLbVlKZXozX01OSUtpNk9LRXpGRVJQcTZfYUViVXN4Ny0zMGZmaFZMRThjczZQYnZ2ckhCa2dDQnpERVZiSC1QUkMyOTFPaTVteUxwQjgzV0FHQUJZZ0l0WmlIVkE?oc=5",
+          "published_at": "2026-12-31T00:44:21.000Z",
+          "briefing_date": "2027-01-01",
+          "target_platforms": [
+            "FA-50",
+            "LAH"
+          ],
+          "competitors": [],
+          "vip_roles": [
+            "대통령·정상",
+            "외교장관"
+          ]
+        },
         {
           "id": "2026-12-29_RWd5cHQgaW4g",
           "track": "A",
@@ -3275,34 +3308,6 @@
             "FA-50"
           ],
           "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-11-19_7KSR64ZIOyco",
-          "track": "A",
-          "title_ko": "중동 유력 방산매체 \"이집트, 韓 FA-50 전투기 계약 체결 임박…36대 우선 도입\"",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1SLVBzX2JjZWVJdXlQMmFhNjJyTHcxcHBHejZONFdEdmZFRjdoaUh1aWk5OTdKVTkwRjBNRHpJeUlCYS1yMlhVUEtQWml1SjhKampWMEJHZGU0dnZKa3NlcFJRdThDdw?oc=5",
-          "published_at": "2026-11-19T08:00:00.000Z",
-          "briefing_date": "2026-11-30",
-          "target_platforms": [
-            "FA-50"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-09-03_7J207KeR7Yq4",
-          "track": "B",
-          "title_ko": "이집트, 프랑스 '라팔' 24대 추가 도입 협상…총 78대 중동 최대 편대",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMC1BUC1VRkhqT1VYSnROMXVWWHJobkFHX09kRlRlTkQxanowNmlMZ0VmVGpfam1JZVJmb1B1MkFld3lzRzVGcVVnamhVOHU5NjVPZnFfVE9oRFUxUVVNZGQxWmkzV01YS0oxSnlyNFIyMW9SN2NjSTlyRlFONUY2TmN2aUJmV3hh?oc=5",
-          "published_at": "2026-09-03T07:00:00.000Z",
-          "briefing_date": "2026-09-30",
-          "target_platforms": [
-            "KF-21"
-          ],
-          "competitors": [
-            "Rafale"
-          ],
           "vip_roles": []
         }
       ]
@@ -4200,19 +4205,19 @@
       "avg_fleet_age": 25.2,
       "oldest_fleet_age": 34,
       "platform_scores": {
-        "FA-50": 45,
-        "KF-21": 60,
-        "KUH": 57,
-        "LAH": 56
+        "FA-50": 46,
+        "KF-21": 61,
+        "KUH": 58,
+        "LAH": 57
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 45,
+          "net": 46,
           "age": 11,
           "vol": 4,
           "budget": 14,
           "stage": 10,
-          "momentum": 12,
+          "momentum": 13,
           "comp_penalty": -6,
           "rivals": [
             "L-15",
@@ -4220,51 +4225,51 @@
           ],
           "comp_news": 0,
           "direct_news": 4,
-          "vip_news": 4,
+          "vip_news": 5,
           "avg_age": 25.2,
           "count": 0
         },
         "KF-21": {
-          "net": 60,
+          "net": 61,
           "age": 9,
           "vol": 18,
           "budget": 14,
           "stage": 10,
-          "momentum": 14,
+          "momentum": 15,
           "comp_penalty": -5,
           "rivals": [
             "Rafale F4"
           ],
           "comp_news": 1,
           "direct_news": 10,
-          "vip_news": 4,
+          "vip_news": 5,
           "avg_age": 23,
           "count": 135
         },
         "KUH": {
-          "net": 57,
+          "net": 58,
           "age": 17,
           "vol": 11,
           "budget": 14,
           "stage": 10,
-          "momentum": 8,
+          "momentum": 9,
           "comp_penalty": -3,
           "rivals": [
             "H225M"
           ],
           "comp_news": 0,
           "direct_news": 1,
-          "vip_news": 4,
+          "vip_news": 5,
           "avg_age": 34,
           "count": 20
         },
         "LAH": {
-          "net": 56,
+          "net": 57,
           "age": 13,
           "vol": 14,
           "budget": 14,
           "stage": 10,
-          "momentum": 5,
+          "momentum": 6,
           "comp_penalty": 0,
           "rivals": [
             "Rafale F4",
@@ -4272,7 +4277,7 @@
           ],
           "comp_news": 0,
           "direct_news": 0,
-          "vip_news": 4,
+          "vip_news": 5,
           "avg_age": 28,
           "count": 45
         }
@@ -4283,15 +4288,31 @@
         "KUH": 20,
         "LAH": 45
       },
-      "opportunity_score": 60,
+      "opportunity_score": 61,
       "signal_counts": {
-        "total": 17,
+        "total": 18,
         "direct": 12,
         "competitor": 1,
-        "vip": 4,
-        "kr_vip": 4
+        "vip": 5,
+        "kr_vip": 5
       },
       "recent_signals": [
+        {
+          "id": "2026-12-31_7J6E7JuF7Iic",
+          "track": "C",
+          "title_ko": "한-UAE 외교장관 통화, 특별 전략적 동반자 협력 강화",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9wMG13ZkNzM3lKcG8xdTk3QlIzaldnWnJJdFFWOExVVFlCdmVMUVZYQndQTF82TE9LX3l6RFl6U0VwZFlHY1BsZjdJbEdNUGI3QXBVSDFOQmhaTHdKYXBFS1RUU3ZVREZhUVdWUEQwMnRBZw?oc=5",
+          "published_at": "2026-12-31T08:38:25.000Z",
+          "briefing_date": "2027-01-01",
+          "target_platforms": [
+            "KF-21",
+            "FA-50"
+          ],
+          "competitors": [],
+          "vip_roles": [
+            "외교장관"
+          ]
+        },
         {
           "id": "2026-12-25_KOuJtOyKpCDr",
           "track": "C",
@@ -4335,22 +4356,6 @@
           ],
           "competitors": [
             "Rafale"
-          ],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-04-13_S0YtMjEsIFVB",
-          "track": "A",
-          "title_ko": "KF-21, UAE에 22조 원 '풀패키지' 수출 초읽기… F-35 거절당한 UAE의 선택",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1kbHRFSjNHbmhUaGlxMVhVQlkybEJFOEFIOEE2Nzl2OEtmb1dfbndiZG9hcHo5M19qcUYxQWUwMDA1bGFNLVE?oc=5",
-          "published_at": "2026-04-13T07:00:00.000Z",
-          "briefing_date": "2026-04-30",
-          "target_platforms": [
-            "KF-21",
-            "FA-50"
-          ],
-          "competitors": [
-            "F-35A"
           ],
           "vip_roles": []
         }

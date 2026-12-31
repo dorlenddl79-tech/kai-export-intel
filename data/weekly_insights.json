@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:12:12.156Z",
+  "updated_at": "2026-12-31T21:45:09.355Z",
   "continents": [
     {
       "continent": "MENA",
@@ -311,7 +311,7 @@
     },
     {
       "name": "KAAN",
-      "mentions": 11,
+      "mentions": 12,
       "countries": [
         "튀르키예",
         "사우디아라비아",
@@ -323,6 +323,12 @@
         "FA-50"
       ],
       "items": [
+        {
+          "title": "튀르키예 5세대 전투기 칸(KAAN) 시제기 첫 비행 성공",
+          "url": "https://www.airforce-technology.com/news/turkish-aerospace-kaan-1-prototype/",
+          "country": "글로벌",
+          "date": "2026-12-31"
+        },
         {
           "title": "에르도안, 튀르키예 국산 전투기 KAAN 비행 성공 치하",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5",
@@ -340,12 +346,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2VfV1lkREFnUlN6dTJLYUF5VXg0clBtY3lsbUV2MHEza05CV0VtS2VBeldUMUJuNDJ5SlRFV2k1LW41OTU4eWhTeFE2cnlDSGpmalJtc1VicDVXQXQ1RDZMbkdkSDQycTVYd1I4ckdmdFMyN3lVQ21kejJDLUZoOUF4LUN5Z3hI?oc=5",
           "country": "튀르키예",
           "date": "2026-11-16"
-        },
-        {
-          "title": "사우디, 터키 5세대 전투기 칸(KAAN) 프로그램 참여 검토",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbHl4aXJHdk1pRlNraVI3V0pNSExlQzlWNXFUVnJxcHU0alJXbGVLT3pXNXBEZjFUQ0R2dFMtUUk5WWcyUGZ0NlZnYS1RNVBQSkRhaWRLalVyV3ZxNFNfakE4ZkhqS3JfQ0pHTVk4Q2hfM0ZhNzlaaWVpWE5MLUloN0tmazdHNDFRZkxzOTdXZEpRb0tyUUNrdTZGUnVscDA3dWdLb1VraWR2c1REY2NWaGFmZ0IxdzJobS1aeklUZTNEZ0NWNGJHUTk3NE92MlNUOTF1bDh3?oc=5",
-          "country": "사우디아라비아",
-          "date": "2026-09-08"
         }
       ]
     },
