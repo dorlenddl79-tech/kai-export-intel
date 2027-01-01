@@ -1629,16 +1629,17 @@ async function renderCatalogTab() {
   const stripEl = document.getElementById('catPhotoStrip');
   stripEl.innerHTML = classAircraft.map(a => {
     const isSel = a.is_kai || selIds.includes(a.id);
-    const selOrder = a.is_kai ? 'KAI 기준' : (selIds.indexOf(a.id) >= 0 ? `비교 ${selIds.indexOf(a.id) + 1}` : '+ 비교');
+    const selOrder = a.is_kai ? '기준' : (selIds.indexOf(a.id) >= 0 ? `비교${selIds.indexOf(a.id) + 1}` : '+비교');
     return `
       <button type="button" class="cat-pick-card ${a.is_kai ? 'is-kai' : ''} ${isSel ? 'selected' : ''}" data-aid="${esc(a.id)}" ${a.is_kai ? 'disabled' : ''}>
         <div class="cp-photo-wrap">
           <img src="${esc(a.photo_url)}" alt="${esc(a.name)}" loading="lazy" referrerpolicy="no-referrer" />
-          <span class="cp-badge ${a.is_kai ? 'b-kai' : isSel ? 'b-sel' : 'b-add'}">${selOrder}</span>
-          <span class="cp-mat ${matCls(a.maturity_tier)}">${matTxt(a.maturity_tier)}</span>
         </div>
         <div class="cp-info">
-          <div class="cp-name">${esc(a.short_name)}</div>
+          <div class="cp-top-row">
+            <span class="cp-name">${esc(a.short_name)}</span>
+            <span class="cp-badge ${a.is_kai ? 'b-kai' : isSel ? 'b-sel' : 'b-add'}">${selOrder}</span>
+          </div>
           <div class="cp-sub">${esc(a.country)} · ${esc(a.cost.unit_usd_m.split('(')[0].trim())}</div>
         </div>
       </button>`;
@@ -1664,14 +1665,16 @@ async function renderCatalogTab() {
   heroEl.dataset.count = String(compareUnits.length);
   heroEl.style.gridTemplateColumns = `repeat(${compareUnits.length}, minmax(0, 1fr))`;
   heroEl.innerHTML = compareUnits.map((a, idx) => {
-    const tagLbl = a.is_kai ? '자사 기준 기종' : `경쟁 기종 ${idx}`;
-    const tagCls = a.is_kai ? `ptag-${a.class_id.toLowerCase().replace('-', '')}` : 'tag-rival';
+    const tagLbl = a.is_kai ? 'KAI 기준' : `경쟁 ${idx}`;
+    const tagCls = a.is_kai ? `ch-tag-kai ch-k-${a.class_id.toLowerCase().replace('-', '')}` : 'ch-tag-rival';
     return `
       <div class="cat-hero-card ${a.is_kai ? 'hero-kai' : ''}">
+        <div class="ch-bar">
+          <span class="ch-tag ${tagCls}">${tagLbl}</span>
+          <span class="ch-mat-inline ${matCls(a.maturity_tier)}">${esc(a.maturity)}</span>
+        </div>
         <div class="ch-photo">
           <img src="${esc(a.photo_url)}" alt="${esc(a.name)}" referrerpolicy="no-referrer" />
-          <span class="ch-pill ${tagCls}">${tagLbl}</span>
-          <span class="ch-mat ${matCls(a.maturity_tier)}">${esc(a.maturity)}</span>
         </div>
         <div class="ch-body">
           <div class="ch-title-row">
@@ -1679,7 +1682,7 @@ async function renderCatalogTab() {
             <span class="ch-country">${esc(a.country)}</span>
           </div>
           <div class="ch-maker">${esc(a.manufacturer)} · ${esc(a.role)}</div>
-          <div class="ch-sum">${esc(a.battlecard.summary)}</div>
+          <div class="ch-sum"><span class="ch-sum-txt">${esc(a.battlecard.summary)}</span></div>
           <div class="ch-kpi-row">
             <div class="ch-kpi"><span>도입가 (추정)</span><b>${esc(a.cost.unit_usd_m.split('(')[0].trim())}</b></div>
             <div class="ch-kpi"><span>운용비 (CPFH)</span><b>${esc(a.cost.cpfh_usd.split('(')[0].trim())}</b></div>

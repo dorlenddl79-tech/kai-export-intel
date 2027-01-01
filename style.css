@@ -838,8 +838,9 @@ body {
   .main-nav::-webkit-scrollbar { display: none; }
   .nav-tab {
     flex: 1 0 auto;
-    font-size: 11.5px;
-    padding: 0 7px;
+    font-size: 11px;
+    padding: 0 5px;
+    letter-spacing: -0.03em;
     white-space: nowrap;
   }
 
@@ -1052,6 +1053,20 @@ body {
   color: #FFFFFF;
   border-color: var(--ink);
 }
+.btn-primary {
+  background: var(--ink);
+  color: #FFFFFF;
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.14s, opacity 0.14s;
+}
+.btn-primary:hover { background: #2D3440; }
 
 .cat-wrap {
   padding: 12px 16px 32px;
@@ -1156,46 +1171,42 @@ body {
 }
 .cp-photo-wrap {
   position: relative;
-  height: 62px;
-  background: #E7E5DF;
+  height: 76px;
+  background: #1C2026;
   overflow: hidden;
 }
 .cp-photo-wrap img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   display: block;
 }
+.cp-top-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+}
 .cp-badge {
-  position: absolute;
-  top: 4px;
-  left: 4px;
   font-size: 9px;
   font-weight: 800;
-  padding: 1.5px 5px;
+  padding: 1px 5px;
   border-radius: 3px;
   letter-spacing: -0.02em;
+  flex-shrink: 0;
 }
 .cp-badge.b-kai { background: #1C2026; color: #FFFFFF; }
 .cp-badge.b-sel { background: #8C3B48; color: #FFFFFF; }
-.cp-badge.b-add { background: rgba(255, 255, 255, 0.92); color: #3F4650; border: 1px solid rgba(0, 0, 0, 0.12); }
-.cp-mat {
-  position: absolute;
-  bottom: 4px;
-  right: 4px;
-  font-size: 8.5px;
-  font-weight: 700;
-  padding: 1px 4px;
-  border-radius: 3px;
-}
-.mat-proven { background: rgba(31, 99, 81, 0.9); color: #FFFFFF; }
-.mat-dev { background: rgba(154, 98, 22, 0.92); color: #FFFFFF; }
-.mat-lim { background: rgba(58, 90, 140, 0.9); color: #FFFFFF; }
+.cp-badge.b-add { background: #EFEFE9; color: #4B5563; border: 1px solid #D9D7CE; }
+.mat-proven { background: #E5F2EE; color: #1F6351; border: 1px solid #BBDCD2; }
+.mat-dev { background: #F6EFE2; color: #825617; border: 1px solid #E3CFA8; }
+.mat-lim { background: #E7EEF7; color: #2B4C7E; border: 1px solid #C2D2E8; }
 .cp-info { padding: 5px 7px; }
-.cp-name { font-size: 12px; font-weight: 800; color: var(--ink); line-height: 1.2; }
-.cp-sub { font-size: 10px; color: var(--muted); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cp-name { font-size: 12px; font-weight: 800; color: var(--ink); line-height: 1.2; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cp-sub { font-size: 10px; color: var(--muted); margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 
-/* Row 1: Hero Cards + Radar Chart (Compact Photo Cap for Above-the-Fold Scanning!) */
+/* Row 1: Hero Cards + Radar Chart (100% Unobstructed Aircraft Photos!) */
 .cat-top-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.9fr) minmax(290px, 1fr);
@@ -1218,9 +1229,45 @@ body {
   border-color: #3A5A8C;
   box-shadow: 0 2px 10px rgba(58, 90, 140, 0.08);
 }
+.ch-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  padding: 6px 9px;
+  background: #F6F5F0;
+  border-bottom: 1px solid #E8E6DF;
+}
+.hero-kai .ch-bar { background: #EFF4FA; border-bottom-color: #D4DFEE; }
+.ch-tag {
+  font-size: 10px;
+  font-weight: 800;
+  padding: 2px 7px;
+  border-radius: 3px;
+  color: #FFFFFF;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.ch-k-fa50 { background: #3A5A8C; }
+.ch-k-kf21 { background: #B85D3B; }
+.ch-k-kuh { background: #3B7A68; }
+.ch-k-lah { background: #6C5B8B; }
+.ch-tag-rival { background: #8C3B48; }
+.ch-mat-inline {
+  font-size: 9.5px;
+  font-weight: 700;
+  padding: 1.5px 6px;
+  border-radius: 3px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  min-width: 0;
+}
 .ch-photo {
   position: relative;
-  height: 128px;
+  aspect-ratio: 16 / 10;
+  max-height: 195px;
+  width: 100%;
   background: #1C2026;
   overflow: hidden;
 }
@@ -1228,31 +1275,8 @@ body {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  object-position: center;
   display: block;
-}
-.ch-pill {
-  position: absolute;
-  top: 6px;
-  left: 6px;
-  font-size: 10px;
-  font-weight: 800;
-  padding: 2px 6px;
-  border-radius: 4px;
-  color: #FFFFFF;
-}
-.ch-pill.tag-rival { background: #8C3B48; }
-.ch-mat {
-  position: absolute;
-  bottom: 6px;
-  left: 6px;
-  font-size: 9.5px;
-  font-weight: 700;
-  padding: 1.5px 6px;
-  border-radius: 4px;
-  max-width: calc(100% - 12px);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
 }
 .ch-body {
   padding: 9px 11px;
@@ -1513,14 +1537,13 @@ body {
     padding-bottom: 2px;
   }
   .cat-strip::-webkit-scrollbar { display: none; }
-  .cat-pick-card { min-width: 104px; width: 104px; flex-shrink: 0; }
-  .cp-photo-wrap { height: 50px; }
+  .cat-pick-card { min-width: 112px; width: 112px; flex-shrink: 0; }
+  .cp-photo-wrap { height: 64px; }
   .cp-info { padding: 4px 6px; }
   .cp-name { font-size: 11px; }
   .cp-sub { font-size: 9.5px; }
-  .cp-mat { display: none; }
 
-  /* True Side-by-Side Comparison on Phone (NO Giant Vertical Photo Stack!) */
+  /* True Side-by-Side Comparison on Phone — Clean Unobstructed Photos! */
   .cat-hero-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
     gap: 7px;
@@ -1534,17 +1557,17 @@ body {
     -webkit-overflow-scrolling: touch;
     padding-bottom: 4px;
   }
-  .ch-photo { height: 76px; }
-  .ch-pill { top: 4px; left: 4px; font-size: 9px; padding: 1.5px 5px; }
-  .ch-mat { bottom: 4px; left: 4px; font-size: 8.5px; padding: 1px 4px; }
+  .ch-bar { padding: 4px 6px; gap: 4px; }
+  .ch-tag { font-size: 9px; padding: 1.5px 5px; }
+  .ch-mat-inline { font-size: 8.5px; padding: 1px 4px; }
+  .ch-photo { aspect-ratio: 16 / 10; height: auto; max-height: 150px; }
   .ch-body { padding: 7px 8px; gap: 4px; }
   .ch-title-row { flex-direction: column; gap: 1px; }
   .ch-title-row strong { font-size: 12px; line-height: 1.2; }
   .ch-country { font-size: 9.5px; }
   .ch-maker { display: none; }
-  .ch-sum {
-    font-size: 10.5px;
-    padding: 4px 6px;
+  .ch-sum { font-size: 10.5px; padding: 4px 6px; line-height: 1.38; }
+  .ch-sum-txt {
     display: -webkit-box;
     -webkit-line-clamp: 2;
     -webkit-box-orient: vertical;
