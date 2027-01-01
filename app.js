@@ -90,7 +90,7 @@ const state = {
   ctSortAsc: false,
   ctSelectedIso: 'SAU',
   catClass: 'FA-50',
-  catSelectedRivals: ['m346', 'hurjet'],
+  catSelectedRivals: window.innerWidth <= 768 ? ['m346'] : ['m346', 'hurjet'],
   globeRot: [-62, -20],
   ef: {
     country: '',
@@ -1540,7 +1540,13 @@ async function ensureAircraftCatalog() {
 }
 
 function getDefaultRivalsForClass(classId) {
-  const defaults = { 'FA-50': ['m346', 'hurjet'], 'KF-21': ['gripen', 'f16v'], 'KUH': ['uh60m', 'aw149'], 'LAH': ['h145m', 't129'] };
+  const isMob = window.innerWidth <= 768;
+  const defaults = {
+    'FA-50': isMob ? ['m346'] : ['m346', 'hurjet'],
+    'KF-21': isMob ? ['gripen'] : ['gripen', 'f16v'],
+    'KUH': isMob ? ['uh60m'] : ['uh60m', 'aw149'],
+    'LAH': isMob ? ['h145m'] : ['h145m', 't129']
+  };
   return defaults[classId] || [];
 }
 
@@ -1655,6 +1661,7 @@ async function renderCatalogTab() {
   });
 
   const heroEl = document.getElementById('catHeroCards');
+  heroEl.dataset.count = String(compareUnits.length);
   heroEl.style.gridTemplateColumns = `repeat(${compareUnits.length}, minmax(0, 1fr))`;
   heroEl.innerHTML = compareUnits.map((a, idx) => {
     const tagLbl = a.is_kai ? '자사 기준 기종' : `경쟁 기종 ${idx}`;
