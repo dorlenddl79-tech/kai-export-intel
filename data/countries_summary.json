@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:15:10.540Z",
+  "updated_at": "2027-01-01T06:47:39.225Z",
   "countries": [
     {
       "iso3": "POL",
@@ -9954,26 +9954,13 @@
       },
       "opportunity_score": 46,
       "signal_counts": {
-        "total": 29,
+        "total": 28,
         "direct": 5,
-        "competitor": 23,
+        "competitor": 22,
         "vip": 1,
         "kr_vip": 1
       },
       "recent_signals": [
-        {
-          "id": "2026-12-30_QWZ0ZXIgZmln",
-          "track": "B",
-          "title_ko": "방글라데시, 튀르키예와 공격헬기 6대 도입 계약 체결",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOZEUzMDMzRm52WE9JRVRMd29XdWh6VVl5dFByQ2gwQlYzcTEteks5eS05SS1fOVVzRHAyNlNyS3lzS3dYOG53NGhIZFNkZE5YeFJ3b2syNmtqWjRmR0FTU01sdEtRMHpSTmJzTUlXbUhJTWVFc3N0eDhETXEyZ0hCZV9MSWxaV1R6cENNMkVRWHNxcWR2ckNLbTNTU3k4WkdvYlVIZEN3c2RUZzNiTk82UjhzNEpkQ3lWa0k5ZDlWWGlORndyaW51c1pWc1ZLQVR1bFdNSU9GQ1BmMUR3SXJCTlRpZ0pjdF9aemNhak1kUGdfMEx6ckJja21vUHo4c0hhTkNOejVRU3p0TWI1SXfSAZMCQVVfeXFMUHl4bElMNU5PT2JRQUpHY1B5eUFVM09KcVoxTWxEN2RjbzFKWDFsUlpnSW1FNGtyUW9hdDREZDV6d0QxRmhlWlJ3WjFtM3ZJTGl1dEtOU19td3k3dW83eDlyLUJKQlVCM2Z1YWFhV2xBdDhfd3FJYzZHNkpXRjdRSzdlZzBLbmlwSVFfcW1ZODBKb2FWQVZudHo1WGthbjFpQXlQd01KQWw1eWc3OWxWa1RqX1IydEQ5aWlvUEZtQlFpOExFTy1rQTVsd3lDamxVMzdTUE4yX0d5Tkt3bS1TZ1RxZHMzMjRtQXFaN3YwUGpmaWdUWnZEX0hwZ3lBc3lrQTE0ZkRqQTdnQ0pXMmZWTlQ4bmM?oc=5",
-          "published_at": "2026-12-30T13:49:00.000Z",
-          "briefing_date": "2026-12-31",
-          "target_platforms": [
-            "LAH"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
         {
           "id": "2026-12-23_7J2464EIOygh",
           "track": "B",
@@ -10017,6 +10004,19 @@
           "competitors": [
             "Rafale"
           ],
+          "vip_roles": []
+        },
+        {
+          "id": "2026-09-28_S0FJLCAnS0Yt",
+          "track": "A",
+          "title_ko": "KAI, 'KF-21 첫 양산기' 공군 인도…수출 협상 힘 받나",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43S3l5bFAxaTdDdkR0dGlfa0UydURiXy1IdWJQeEd5U2JoSFpoMzN4TC04amhxejNVcjM0dnFZZklpYTdaNHdMUXlZNHdhNGYzMnZVcTR3Ykdvc09HRHhxUUttTk5EUmYx?oc=5",
+          "published_at": "2026-09-28T07:00:00.000Z",
+          "briefing_date": "2026-09-30",
+          "target_platforms": [
+            "KF-21"
+          ],
+          "competitors": [],
           "vip_roles": []
         }
       ]

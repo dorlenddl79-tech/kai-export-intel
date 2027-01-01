@@ -5,7 +5,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { classifyArticleHeuristic, computeArticleScore } from './lib/domain_rules.mjs';
+import { classifyArticleHeuristic, computeArticleScore, extractCompetitorsFromText } from './lib/domain_rules.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const DATA_DIR = path.resolve(__dirname, '../data');
@@ -117,10 +117,15 @@ ${JSON.stringify(compactInput)}`;
         if (ai.keep === false) { droppedByAi++; continue; }
 
         const nextTitleKo = ai.title_ko || it.title;
+        const nextImp = ai.kai_implication || it.kai_implication;
         const nextTrack = validTracks.has(ai.track) ? ai.track : it.track;
         const nextPlatforms = validPlats.has(ai.platform)
           ? [ai.platform, ...(it.target_platforms || []).filter((x) => x !== ai.platform)].slice(0, 3)
           : it.target_platforms;
+
+        // Code Gate #2: Backfill competitors[] from EN title + Gemini KO headline + implication (prevents empty "경쟁기" fallback on Track B!)
+        const backfilledComps = extractCompetitorsFromText(`${it.title || ''} ${nextTitleKo} ${nextImp}`);
+        const nextCompetitors = [...new Set([...(it.competitors || []), ...backfilledComps])];
 
         // Re-evaluate deterministic 1:1 rubric on both EN title + Gemini KO headline
         const det = computeArticleScore({
@@ -128,7 +133,7 @@ ${JSON.stringify(compactInput)}`;
           title_ko: nextTitleKo,
           track: nextTrack,
           target_platforms: nextPlatforms,
-          competitors: it.competitors,
+          competitors: nextCompetitors,
           has_korean_vip: it.has_korean_vip,
           is_defense_agenda: it.is_defense_agenda
         });
@@ -136,9 +141,10 @@ ${JSON.stringify(compactInput)}`;
           ...it,
           track: nextTrack,
           target_platforms: nextPlatforms,
+          competitors: nextCompetitors,
           title_ko: nextTitleKo,
           summary_ko: ai.summary_ko || it.summary_ko,
-          kai_implication: ai.kai_implication || it.kai_implication,
+          kai_implication: nextImp,
           fleet_bridge: ai.fleet_bridge !== undefined ? ai.fleet_bridge : it.fleet_bridge,
           signal_type: det.signal_type,
           impact_score: det.impact_score
@@ -364,9 +370,27 @@ export async function analyzeDailyIntel({ dateStr = getKstDateString(), force = 
     ? await enrichWithGemini(combined, baselineByIso)
     : { mode: 'no-new-items', reason: 'no fresh non-duplicate items', items: [] };
 
-  const finalA = enriched.items.filter((x) => x.track === 'A');
-  const finalB = enriched.items.filter((x) => x.track === 'B');
-  const finalC = enriched.items.filter((x) => x.track === 'C');
+  // Code Gate #3: Post-Gemini Same-Day Deduplication (catches duplicate events after Gemini track/competitor backfill)
+  const dedupePostEnrich = (list) => {
+    const out = [];
+    for (const item of list) {
+      const nKo = normalizeTitleText(item.title_ko);
+      const nRaw = normalizeTitleText(item.title);
+      const comp0 = item.competitors?.[0] || '';
+      const isDup = out.some((k) => {
+        if (nKo.length >= 6 && bigramDice(nKo, normalizeTitleText(k.title_ko)) >= 0.45) return true;
+        if (nRaw.length >= 6 && bigramDice(nRaw, normalizeTitleText(k.title)) >= 0.45) return true;
+        if (item.track === 'B' && comp0 && k.competitors?.[0] === comp0) return true;
+        return false;
+      });
+      if (!isDup) out.push(item);
+    }
+    return out;
+  };
+
+  const finalA = dedupePostEnrich(enriched.items.filter((x) => x.track === 'A'));
+  const finalB = dedupePostEnrich(enriched.items.filter((x) => x.track === 'B'));
+  const finalC = dedupePostEnrich(enriched.items.filter((x) => x.track === 'C'));
 
   const dailyPayload = {
     date: dateStr,

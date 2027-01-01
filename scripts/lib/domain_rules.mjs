@@ -329,17 +329,30 @@ export function detectCountries(text) {
   return [...new Set(found)];
 }
 
+export function extractCompetitorsFromText(text = '') {
+  const lower = ` ${String(text || '').toLowerCase()} `;
+  return COMPETITOR_PLATFORMS
+    .filter((c) => matchAny(lower, c.terms))
+    .map((c) => c.name);
+}
+
 export function classifyArticleHeuristic(article, baselineByIso) {
   // 0. Hard Consumer / Lifestyle / Sports / Tourism / Civilian Crash & Rescue Exclusion Gate!
   if (isHardNonDefenseNoise(article)) return null;
 
   // Strip trailing publisher suffix (e.g. " - RFI", " - Reuters") so outlet acronyms never trigger rules
   const cleanTitle = (article.title || '').replace(/\s+[-|]\s+[^-|]{2,32}$/, '').trim();
-  const fullText = `${cleanTitle} ${article.snippet || ''}`;
+  const srcEsc = String(article.source || '').trim().replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  const cleanSnippet = srcEsc
+    ? String(article.snippet || '').replace(new RegExp(srcEsc, 'gi'), ' ')
+    : String(article.snippet || '');
+  const fullText = `${cleanTitle} ${cleanSnippet}`;
   const lower = ` ${fullText.toLowerCase()} `;
 
-  const countries = detectCountries(fullText);
-  const primaryIso = countries.find((c) => c !== 'USA' && baselineByIso[c]) || countries.find((c) => baselineByIso[c]) || null;
+  // Code Gate #1: Headline countries ALWAYS take precedence over snippet/publisher names (prevents "The Times of India" -> IND overriding "Bangladesh"!)
+  const titleCountries = detectCountries(cleanTitle);
+  const allCountries = titleCountries.length ? titleCountries : detectCountries(fullText);
+  const primaryIso = allCountries.find((c) => c !== 'USA' && baselineByIso[c]) || allCountries.find((c) => baselineByIso[c]) || null;
   const baseline = primaryIso ? baselineByIso[primaryIso] : null;
 
   // 1. Detect KAI direct platforms (word-boundary safe: prevents "Hezbollah" -> "LAH"!)
