@@ -91,6 +91,7 @@ const state = {
   ctSelectedIso: 'SAU',
   catClass: 'FA-50',
   catSelectedRivals: window.innerWidth <= 768 ? ['m346'] : ['m346', 'hurjet'],
+  catShowSources: false,
   globeRot: [-62, -20],
   ef: {
     country: '',
@@ -1569,14 +1570,16 @@ async function openCatalogForRival(rivalQuery) {
 }
 
 function decorateGlossaryTerms(text, glossary) {
-  let out = esc(text);
+  const safe = esc(text);
   const terms = Object.keys(glossary || {});
-  for (const term of terms) {
-    const def = glossary[term];
-    const re = new RegExp(`\\b(${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})\\b`, 'g');
-    out = out.replace(re, `<span class="gloss-tip" title="${esc(`${term}: ${def}`)}">$1</span>`);
-  }
-  return out;
+  if (!terms.length) return safe;
+  // Single-pass combined regex prevents nested <span> injection inside title="..." attributes!
+  const sorted = [...terms].sort((a, b) => b.length - a.length);
+  const re = new RegExp(`\\b(${sorted.map(t => t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|')})\\b`, 'g');
+  return safe.replace(re, (m) => {
+    const def = glossary[m];
+    return def ? `<span class="gloss-tip" title="${esc(`${m}: ${def}`)}">${m}</span>` : m;
+  });
 }
 
 function matchAircraftKeys(targetStrings, keys) {
@@ -1725,9 +1728,16 @@ async function renderCatalogTab() {
   chRadar.resize();
 
   const gloss = cat.glossary || {};
+  const showSrc = Boolean(state.catShowSources);
+  const srcBtn = document.getElementById('toggleCatSourcesBtn');
+  if (srcBtn) {
+    srcBtn.textContent = showSrc ? '출처·근거 숨기기' : '출처·근거 보기';
+    srcBtn.classList.toggle('active', showSrc);
+  }
+
   const specRows = [
-    { label: '도입 단가 (Flyaway)', badge: 'est', get: a => `${esc(a.cost.unit_usd_m)}<div class="cs-sub">근거: ${esc(a.cost.basis)}</div>`, raw: true },
-    { label: '시간당 비행운용비 (CPFH)', badge: 'est', get: a => a.cost.cpfh_usd },
+    { label: '도입 단가 (Flyaway)', badge: 'est', get: a => `${esc(a.cost.unit_usd_m)}${showSrc ? `<div class="cs-sub">근거: ${esc(a.cost.basis)}</div>` : ''}`, raw: true },
+    { label: '시간당 운용비 (CPFH)', badge: 'est', get: a => a.cost.cpfh_usd },
     { label: '최대 속도', badge: 'spec', get: a => a.specs.max_speed },
     { label: '작전반경 · 항속거리', badge: 'spec', get: a => a.specs.combat_radius },
     { label: '무장 · 탑재량', badge: 'spec', get: a => a.specs.payload },
@@ -1735,25 +1745,30 @@ async function renderCatalogTab() {
     { label: '레이더 · 항전', badge: 'spec', get: a => a.specs.radar_avionics },
     { label: '주요 무장', badge: 'spec', get: a => a.specs.weapons },
     { label: '운용국 · 수출 실적', badge: 'spec', get: a => a.specs.operators },
-    { label: '수출통제 · 정치 리스크', badge: 'risk', get: a => a.specs.export_control },
-    { label: '공식 출처', badge: '', get: a => `<a class="spec-src-link" href="${esc(a.official_url)}" target="_blank" rel="noopener">${esc(a.spec_source)} ↗</a>`, raw: true }
+    { label: '수출통제 · 정치 리스크', badge: 'risk', get: a => a.specs.export_control }
   ];
+  if (showSrc) {
+    specRows.push({ label: '공식 출처', badge: '', get: a => `<a class="spec-src-link" href="${esc(a.official_url)}" target="_blank" rel="noopener">${esc(a.spec_source)} ↗</a>`, raw: true });
+  }
 
-  const badgeHtml = b => b === 'spec' ? '<span class="vf-tag vf-exact vf-sm">공식제원</span>'
-    : b === 'est' ? '<span class="vf-tag vf-partial vf-sm">공개추정</span>'
-    : b === 'risk' ? '<span class="vf-tag vf-req vf-sm">수출리스크</span>' : '';
+  const badgeHtml = b => {
+    if (!showSrc) return '';
+    return b === 'spec' ? ' <span class="vf-tag vf-exact vf-sm">공식제원</span>'
+      : b === 'est' ? ' <span class="vf-tag vf-partial vf-sm">공개추정</span>'
+      : b === 'risk' ? ' <span class="vf-tag vf-req vf-sm">수출리스크</span>' : '';
+  };
 
   document.getElementById('catSpecTable').innerHTML = `
     <thead>
       <tr>
-        <th style="width:185px">비교 항목</th>
+        <th style="width:165px">비교 항목</th>
         ${compareUnits.map(a => `<th class="${a.is_kai ? 'th-kai' : ''}">${esc(a.name)} <span class="th-sub">${esc(a.country)}</span></th>`).join('')}
       </tr>
     </thead>
     <tbody>
       ${specRows.map(r => `
         <tr>
-          <td class="cs-lbl">${decorateGlossaryTerms(r.label, gloss)} ${badgeHtml(r.badge)}</td>
+          <td class="cs-lbl">${decorateGlossaryTerms(r.label, gloss)}${badgeHtml(r.badge)}</td>
           ${compareUnits.map(a => `<td class="${a.is_kai ? 'td-kai' : ''}">${r.raw ? r.get(a) : decorateGlossaryTerms(r.get(a), gloss)}</td>`).join('')}
         </tr>`).join('')}
     </tbody>`;
@@ -2094,6 +2109,10 @@ function resizeAllCharts() {
       const open = el.style.display === 'none';
       el.style.display = open ? 'block' : 'none';
       document.getElementById('toggleGlossaryBtn').classList.toggle('active-btn', open);
+    });
+    document.getElementById('toggleCatSourcesBtn')?.addEventListener('click', () => {
+      state.catShowSources = !state.catShowSources;
+      renderCatalogTab();
     });
     document.getElementById('exportCatWordBtn')?.addEventListener('click', exportCatalogWordBattlecard);
     document.getElementById('trackBList')?.addEventListener('click', e => {

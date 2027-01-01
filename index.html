@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=10.4" />
+  <link rel="stylesheet" href="./style.css?v=10.5" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -445,7 +445,7 @@
         <div class="card-box">
           <div class="cb-head">
             <h4>제원 · 단가 · 수출통제 정밀 비교표</h4>
-            <span><span class="vf-tag vf-exact">공식제원</span> 제조사·공군 공개 제원 &nbsp;·&nbsp; <span class="vf-tag vf-partial">공개추정</span> 보도·계약 기준 추정 범위 분리 표기</span>
+            <button id="toggleCatSourcesBtn" class="btn-mini-toggle" type="button">출처·근거 보기</button>
           </div>
           <div class="cat-tbl-scroll">
             <table class="cat-spec-tbl" id="catSpecTable"></table>
@@ -658,6 +658,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=10.4"></script>
+  <script src="./app.js?v=10.5"></script>
 </body>
 </html>
