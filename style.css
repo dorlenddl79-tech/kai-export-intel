@@ -736,16 +736,16 @@ body {
   .main-nav {
     order: 0;
     margin: 0;
-    height: 40px;
+    height: 38px;
     width: 100%;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(4, minmax(0, 1fr));
     gap: 2px;
     border-top: 1px solid #2A303A;
   }
   .nav-tab {
-    font-size: 13px;
-    padding: 0 6px;
+    font-size: 12.5px;
+    padding: 0 4px;
     text-align: center;
     overflow: hidden;
     text-overflow: ellipsis;
@@ -825,7 +825,23 @@ body {
   .kai-ci-img { height: 18px; }
   .brand-title { font-size: 12.5px; padding-left: 7px; }
   .sync-badge { font-size: 10px; padding: 2px 6px; }
-  .nav-tab { font-size: 12px; padding: 0 3px; }
+  .main-nav {
+    display: flex;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    justify-content: space-between;
+    gap: 2px;
+    height: 38px;
+  }
+  .main-nav::-webkit-scrollbar { display: none; }
+  .nav-tab {
+    flex: 1 0 auto;
+    font-size: 11.5px;
+    padding: 0 7px;
+    white-space: nowrap;
+  }
 
   /* Compact 2-Row Swipeable Map Dock on Phone Screens (320px~768px) */
   .map-dock {
@@ -1408,7 +1424,56 @@ body {
 .cat-news-row:hover { background: #F6F5F0; }
 .cn-dt { font-size: 11px; color: var(--muted); }
 .cn-ctry { font-size: 11px; font-weight: 700; color: #3A5A8C; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.cn-title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.cn-main { display: flex; align-items: center; gap: 5px; min-width: 0; }
+.cn-title { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+
+/* News Source Origin Badges: [해외] vs [국내] + Outlet Name (v10.1) */
+.dmeta-left {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-width: 0;
+  flex-wrap: nowrap;
+  overflow: hidden;
+}
+.dmeta-left strong { flex-shrink: 0; }
+.vtl-src-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-bottom: 2px;
+  min-width: 0;
+}
+.src-orig {
+  display: inline-flex;
+  align-items: center;
+  font-size: 9.5px;
+  font-weight: 800;
+  padding: 0.5px 5px;
+  border-radius: 3px;
+  letter-spacing: -0.02em;
+  line-height: 1.45;
+  flex-shrink: 0;
+}
+.src-orig.orig-intl {
+  background: #E5EFF8;
+  color: #1D4B7A;
+  border: 1px solid #BCD4EB;
+}
+.src-orig.orig-kr {
+  background: #EFEFE9;
+  color: #5C636E;
+  border: 1px solid #DADAD0;
+}
+.src-outlet {
+  font-size: 10.5px;
+  font-weight: 500;
+  color: #6C737E;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 140px;
+}
 .link-btn {
   background: none;
   border: none;

@@ -442,7 +442,14 @@ export function aggregateAll() {
       .sort((a, b) => b.mentions - a.mentions)
   };
 
-  // 6. Ultra-compact multi-year synthesis archive (2024-01-01 ~ present) for 1-request Tab 02 analytics!
+  // 6. Ultra-compact multi-year synthesis archive (2024-01-01 ~ present) for 1-request Tab 02 analytics & Tab 04 live links!
+  const detectNewsOrigin = (src = '', origTitle = '') => {
+    const s = String(src || '').trim();
+    const t = String(origTitle || '').trim();
+    if (/[가-힣]/.test(s) || /[가-힣]/.test(t)) return 'kr';
+    if (/\b(yonhap|korea\s*herald|korea\s*times|korea\s*joongang|koreabizwire|kbs\s*world|arirang|businesskorea|chosun|donga|daum|naver|ked\s*global|maeil|pulse\s*by\s*maeil|hankyung)\b/i.test(s)) return 'kr';
+    return 'intl';
+  };
   const synthesisArchive = {
     updated_at: new Date().toISOString(),
     since: '2024-01-01',
@@ -456,7 +463,11 @@ export function aggregateAll() {
       c: it.country_name_ko || '글로벌',
       p: it.target_platforms || [],
       cp: it.competitors || [],
-      vr: it.vip_roles || []
+      vr: it.vip_roles || [],
+      ti: it.title_ko || it.title || '',
+      u: it.url || '',
+      s: it.source || '',
+      o: detectNewsOrigin(it.source, it.title)
     }))
   };
 

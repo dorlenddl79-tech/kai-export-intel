@@ -83,6 +83,7 @@ const state = {
   dailyChartMode: 'compare',
   briefMode: 'daily',    // 'daily' | 'monthly'
   briefSort: 'latest',   // 'latest' | 'score'
+  briefOrigin: 'ALL',    // 'ALL' | 'intl' | 'kr'
   briefMonth: null,
   dailyDate: null,
   ctSortKey: 'count',
@@ -119,6 +120,33 @@ let charts = {};
 
 function esc(s) {
   return String(s ?? '').replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+}
+
+function detectNewsOrigin(source = '', origTitle = '') {
+  const s = String(source || '').trim();
+  const t = String(origTitle || '').trim();
+  if (/[가-힣]/.test(s) || /[가-힣]/.test(t)) return 'kr';
+  if (/\b(yonhap|korea\s*herald|korea\s*times|korea\s*joongang|koreabizwire|kbs\s*world|arirang|businesskorea|chosun|donga|daum|naver|ked\s*global|maeil|pulse\s*by\s*maeil|hankyung)\b/i.test(s)) return 'kr';
+  return 'intl';
+}
+
+function cleanSourceLabel(source = '') {
+  return String(source || '')
+    .replace(/\s*-\s*Google News$/i, '')
+    .replace(/^(Google News\s*\([^)]*\)\s*[-·:]?\s*)/i, '')
+    .replace(/\s+홈페이지$/, '')
+    .trim();
+}
+
+function buildSourceOriginBadge(source = '', origTitle = '', forcedOrigin = null) {
+  const orig = forcedOrigin || detectNewsOrigin(source, origTitle);
+  const outlet = cleanSourceLabel(source);
+  const isIntl = orig === 'intl';
+  const lbl = isIntl ? '해외' : '국내';
+  const tip = isIntl
+    ? `해외 외신 보도${outlet ? ` · ${outlet}` : ''}`
+    : `국내 언론 보도${outlet ? ` · ${outlet}` : ''}`;
+  return `<span class="src-orig ${isIntl ? 'orig-intl' : 'orig-kr'}" title="${esc(tip)}">${lbl}</span>${outlet ? `<span class="src-outlet" title="${esc(outlet)}">${esc(outlet)}</span>` : ''}`;
 }
 
 // Reusable ECharts instance helper (Zero dispose()/init() thrashing on filter clicks!)
@@ -804,6 +832,7 @@ async function drawCountryChronicle(iso, mountId, trackFilter, yearFilter = 'ALL
           <a class="vtl-card" href="${esc(it.url)}" target="_blank" rel="noopener">
             ${buildVisualStamp(it)}
             <div style="min-width:0">
+              <div class="vtl-src-row">${buildSourceOriginBadge(it.source, it.title)}</div>
               <div class="vtl-title">${esc(it.title_ko || it.title)}</div>
               <div class="vtl-sub">${esc(it.kai_implication)}</div>
             </div>
@@ -851,6 +880,9 @@ function syncBriefModeButtons() {
   });
   document.querySelectorAll('#briefSortGroup button').forEach(b => {
     b.classList.toggle('active', b.dataset.bsort === state.briefSort);
+  });
+  document.querySelectorAll('#briefOriginGroup button').forEach(b => {
+    b.classList.toggle('active', b.dataset.borigin === state.briefOrigin);
   });
   const dSel = document.getElementById('dailyDateSelect');
   if (dSel) dSel.classList.toggle('hidden', state.briefMode !== 'daily');
@@ -919,6 +951,14 @@ function initDailySelectors() {
   document.getElementById('briefSortGroup').addEventListener('click', e => {
     const b = e.target.closest('button'); if (!b) return;
     state.briefSort = b.dataset.bsort;
+    syncBriefModeButtons();
+    renderDailyTab();
+  });
+
+  // Source origin toggle: [전체출처] vs [해외만] vs [국내만]
+  document.getElementById('briefOriginGroup')?.addEventListener('click', e => {
+    const b = e.target.closest('button'); if (!b) return;
+    state.briefOrigin = b.dataset.borigin;
     syncBriefModeButtons();
     renderDailyTab();
   });
@@ -1002,6 +1042,10 @@ function buildImportanceBasisBadge(it) {
 }
 
 function itemMatchesPlatform(it, plat) {
+  if (state.briefOrigin !== 'ALL') {
+    const orig = detectNewsOrigin(it.source, it.title);
+    if (orig !== state.briefOrigin) return false;
+  }
   if (plat === 'ALL') return true;
   if ((it.target_platforms || []).includes(plat)) return true;
   if ((it.competitors || []).some(cp => COMP_CLASS_MAP[cp] === plat)) return true;
@@ -1140,7 +1184,10 @@ function renderDailyTab() {
             ${buildVisualStamp(it)}
             <div style="min-width:0">
               <div class="dmeta">
-                <strong style="color:var(--ink)">${esc(it.country_name_ko)}</strong>
+                <span class="dmeta-left">
+                  <strong style="color:var(--ink)">${esc(it.country_name_ko)}</strong>
+                  ${buildSourceOriginBadge(it.source, it.title)}
+                </span>
                 <span class="dmeta-right">
                   ${rivalJump}
                   ${state.briefSort === 'score' ? buildImportanceBasisBadge(it) : ''}
@@ -1307,7 +1354,7 @@ function exportDailyWordReport() {
         <td>
           <div style="font-weight:bold;color:#111827;margin-bottom:3pt">${esc(it.title_ko || it.title)}</div>
           <div style="color:#374151;font-size:9.5pt">▶ ${esc(it.kai_implication)}</div>
-          <div style="font-size:8pt;color:#6B7280;margin-top:2pt">출처: ${esc(it.source || 'OSINT')} · <a href="${esc(it.url)}">원문 보기</a></div>
+          <div style="font-size:8pt;color:#6B7280;margin-top:2pt">출처: [${detectNewsOrigin(it.source, it.title) === 'intl' ? '해외' : '국내'}] ${esc(cleanSourceLabel(it.source) || 'OSINT')} · <a href="${esc(it.url)}">원문 보기</a></div>
         </td>
       </tr>`).join('')
       : `<tr><td colspan="4" style="text-align:center;color:#6B7280;padding:12pt">해당 기종 필터 조건의 금일 동향이 없습니다.</td></tr>`;
@@ -1768,7 +1815,7 @@ async function renderCatalogTab() {
         <a class="cat-news-row" href="${esc(it.u || '#')}" target="_blank" rel="noopener">
           <span class="cn-dt mono">${esc((it.d || '').slice(2, 10).replace(/-/g, '.'))}</span>
           <span class="cn-ctry">${esc(it.c || '글로벌')}</span>
-          <span class="cn-title">${esc(it.ti || '')}</span>
+          <span class="cn-main">${buildSourceOriginBadge(it.s || '', it.ti || '', it.o || null)}<span class="cn-title">${esc(it.ti || '')}</span></span>
         </a>`).join('')
     : `<div class="empty-state" style="padding:14px 0">최근 3개년 아카이브 내 해당 기종 관련 보도가 없습니다.</div>`;
 
@@ -2133,7 +2180,7 @@ function resizeAllCharts() {
         .forEach(([h, arr]) => {
           lines.push(`## ${h}`);
           sortBriefItems((arr || []).filter(it => itemMatchesPlatform(it, state.dailyPlatform)))
-            .forEach(it => lines.push(`- [${(it.published_at || '').slice(2, 10)} · ${it.country_name_ko}] ${it.title_ko || it.title} — ${it.kai_implication}`));
+            .forEach(it => lines.push(`- [${(it.published_at || '').slice(2, 10)} · ${it.country_name_ko} · ${detectNewsOrigin(it.source, it.title) === 'intl' ? '해외' : '국내'}:${cleanSourceLabel(it.source) || 'OSINT'}] ${it.title_ko || it.title} — ${it.kai_implication}`));
           lines.push('');
         });
       await navigator.clipboard.writeText(lines.join('\n')).catch(() => {});

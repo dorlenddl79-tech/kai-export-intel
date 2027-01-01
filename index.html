@@ -5,11 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="color-scheme" content="light" />
   <meta name="theme-color" content="#1C2026" />
-  <title>KAI 수출기획팀 — 글로벌 시장 동향</title>
+  <meta name="application-name" content="MarketRadar24" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="MarketRadar24" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/favicon-32.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./assets/icon-192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./assets/apple-touch-icon.png" />
+  <title>KAI 수출기획팀 — MarketRadar24</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=10.0" />
+  <link rel="stylesheet" href="./style.css?v=10.1" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -189,6 +197,11 @@
             <div class="seg" id="briefSortGroup" title="기사 정렬 기준 (중요도순 선택 시 산정 근거 표시)">
               <button class="active" data-bsort="latest" type="button">최신순</button>
               <button data-bsort="score" type="button">중요도순</button>
+            </div>
+            <div class="seg" id="briefOriginGroup" title="보도 출처 필터 (해외 외신 / 국내 언론)">
+              <button class="active" data-borigin="ALL" type="button">전체출처</button>
+              <button data-borigin="intl" type="button">해외만</button>
+              <button data-borigin="kr" type="button">국내만</button>
             </div>
             <span id="dailyScanStat" class="st-muted"></span>
           </div>
@@ -645,6 +658,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=10.0"></script>
+  <script src="./app.js?v=10.1"></script>
 </body>
 </html>
