@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01T06:47:39.134Z",
-  "latest_date": "2027-01-01",
-  "total_days": 42,
+  "updated_at": "2027-01-01T21:43:26.467Z",
+  "latest_date": "2027-01-02",
+  "total_days": 43,
   "months": [
     "2027-01",
     "2026-12",
@@ -42,7 +42,7 @@
     "2024-01"
   ],
   "month_counts": {
-    "2027-01": 0,
+    "2027-01": 1,
     "2026-12": 44,
     "2026-11": 17,
     "2026-10": 19,
@@ -81,6 +81,16 @@
     "2024-01": 5
   },
   "dates": [
+    {
+      "date": "2027-01-02",
+      "month": "2027-01",
+      "is_historical_archive": false,
+      "ai_mode": "gemini:gemini-3-flash-preview",
+      "track_a": 1,
+      "track_b": 1,
+      "track_c": 0,
+      "headline": "KAI, KF-21 8호기 인도 완료…2026년 전력화 목표 순항"
+    },
     {
       "date": "2027-01-01",
       "month": "2027-01",

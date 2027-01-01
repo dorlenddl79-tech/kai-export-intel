@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T23:15:10.521Z",
+  "updated_at": "2027-01-01T21:43:26.482Z",
   "continents": [
     {
       "continent": "MENA",
@@ -271,6 +271,46 @@
       ]
     },
     {
+      "name": "KAAN",
+      "mentions": 13,
+      "countries": [
+        "튀르키예",
+        "사우디아라비아",
+        "스페인",
+        "인도네시아"
+      ],
+      "kai_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "items": [
+        {
+          "title": "터키 KAAN, 비행 시험 중 랜딩기어 수납 및 고도 도달 성공",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQaGJCc243MmM5Ylg5NnVaR2RGOGYwb3ltV0lNLXFLSGpwc0JKakIzTG5wNHR1VE1oeFFLalRjb2hGSjg1a1g1d2tUR0RCSldja3pqOHlZdWZaRHRaZzhxNXFlQ1luV3Q0MzVPaXFhaUdlTWdmd1BJWkthVFJCTEhUd0hHRk1QcEIwM2t5d1B2Qmx2cWxmRDBZSnE4TGV4aHpqUm9HbEk1bEhXc2UwMXpNN0NOQzJKN0FxM2l3?oc=5",
+          "country": "글로벌",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "튀르키예 5세대 전투기 칸(KAAN) 시제기 첫 비행 성공",
+          "url": "https://www.airforce-technology.com/news/turkish-aerospace-kaan-1-prototype/",
+          "country": "글로벌",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "에르도안, 튀르키예 국산 전투기 KAAN 비행 성공 치하",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5",
+          "country": "튀르키예",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "사우디-튀르키예, 전투기 및 무인기 공동 생산 협력 논의",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT2tnWDBpOFdXdEZYUnpIbjdUSFoyXzZuUEhFM240WG55azhIdVlaRGpmOUVKS2s4VGJsUWlpZWZZMmVCT0tRQmZ5QnZTOUttSl9NTUhaRjVCaF92eEpPMUt0bWhfbzlITU05dk9DV2hjX2tiQmJGNl9GM0Z4ZDg4WUcyVkQtS1pJcTRGa3lBaWNOUWp2eHZUTWhTelNjTzZjVkM0QVpLa2E3UUh2RXk0?oc=5",
+          "country": "사우디아라비아",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
       "name": "Eurofighter",
       "mentions": 13,
       "countries": [
@@ -306,46 +346,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaUlUX2pqVEgzVWhmUFpOWENNTF92cmVOT2VlZzItMWJwdEVjTkJjZzVPM3BocWJfR0RvQU5LeUdFSGkwNmdBbmhrV2ZEUjczcFBaajM1RUgtWEJWYVJwbEVaZWRzTE1yYllnNTc2ekE2UU5zRFM4cWlVeE15b1cxdHVTSEltZ3JY?oc=5",
           "country": "글로벌",
           "date": "2026-05-25"
-        }
-      ]
-    },
-    {
-      "name": "KAAN",
-      "mentions": 12,
-      "countries": [
-        "튀르키예",
-        "사우디아라비아",
-        "스페인",
-        "인도네시아"
-      ],
-      "kai_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "items": [
-        {
-          "title": "튀르키예 5세대 전투기 칸(KAAN) 시제기 첫 비행 성공",
-          "url": "https://www.airforce-technology.com/news/turkish-aerospace-kaan-1-prototype/",
-          "country": "글로벌",
-          "date": "2026-12-31"
-        },
-        {
-          "title": "에르도안, 튀르키예 국산 전투기 KAAN 비행 성공 치하",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE96NmI3U0tOYUlKRjFURy0tSDJMOHp6UXFQN1ZCTG9hbW44Uno1dWpjQm5mN0M2WTRuMFBNTW5ySHVCNzJaaXdwUmVmNDRGZkhXZXRhNDAwVDk?oc=5",
-          "country": "튀르키예",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "사우디-튀르키예, 전투기 및 무인기 공동 생산 협력 논의",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQT2tnWDBpOFdXdEZYUnpIbjdUSFoyXzZuUEhFM240WG55azhIdVlaRGpmOUVKS2s4VGJsUWlpZWZZMmVCT0tRQmZ5QnZTOUttSl9NTUhaRjVCaF92eEpPMUt0bWhfbzlITU05dk9DV2hjX2tiQmJGNl9GM0Z4ZDg4WUcyVkQtS1pJcTRGa3lBaWNOUWp2eHZUTWhTelNjTzZjVkM0QVpLa2E3UUh2RXk0?oc=5",
-          "country": "사우디아라비아",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "튀르키예 방산 기고자 \"칸 전투기 과장 홍보 대신 주권형 파트너십 내세워야\"",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX2VfV1lkREFnUlN6dTJLYUF5VXg0clBtY3lsbUV2MHEza05CV0VtS2VBeldUMUJuNDJ5SlRFV2k1LW41OTU4eWhTeFE2cnlDSGpmalJtc1VicDVXQXQ1RDZMbkdkSDQycTVYd1I4ckdmdFMyN3lVQ21kejJDLUZoOUF4LUN5Z3hI?oc=5",
-          "country": "튀르키예",
-          "date": "2026-11-16"
         }
       ]
     },
