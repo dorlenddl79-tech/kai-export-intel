@@ -1,7 +1,48 @@
 {
   "updated_at": "2027-01-02",
-  "version": "2.0-objective",
-  "scoring_methodology": "26개 전 기종(KAI 4 + 경쟁 22) 동일 물리·팩트 산출식 적용: ①속도(Mach/km/h) ②무장·탑재(탑재중량+실통합 무장다양성) ③항전(AESA·EW·MUM-T) ④가성비(동일 Flyaway 단가+CPFH 역비례) ⑤성숙도(양산단계+해외수출국수+누적대수+납기여유) ⑥수출유연성(수출통제+서방무장호환+민항인증)",
+  "version": "2.1-objective-autosync",
+  "scoring_methodology": "26개 전 기종(KAI 4 + 경쟁 22) 동일 물리·팩트 산출식 적용 + 공식 수주 확정 자동 동기화: ①속도(Mach/km/h) ②무장·탑재(탑재중량+실통합 무장다양성) ③항전(AESA·EW·MUM-T) ④가성비(동일 Flyaway 단가+CPFH 역비례) ⑤성숙도(양산단계+해외수출국수+누적대수+납기여유) ⑥수출유연성(수출통제+서방무장호환+민항인증)",
+  "contract_sync": {
+    "updated_at": "2027-01-02T11:10:50.999Z",
+    "verified_count": 6,
+    "pending_count": 3,
+    "gate_policy": "3중 검증 게이트: ①추측·협상·미래형·부품계약 원천 차단 ②공식 계약체결 확정 문구 또는 Gemini 구조화 추출 ③1등급 공식/통신/글로벌방산매체(+대수·금액) 또는 2개 이상 독립출처 교차확인 시에만 자동 반영, 단독 일반보도는 확인대기 격리",
+    "pending_items": [
+      {
+        "key": "MYS__fa50__2025",
+        "date": "2025-08-28",
+        "country": "말레이시아",
+        "aircraft": "FA-50",
+        "units": 18,
+        "reason": "single_source_pending",
+        "source": "글로벌이코노믹",
+        "title": "말레이시아, 한국산 FA-50 경전투기 18대 도입 확정…2026년 인도",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13UnU2Z2JYVmppeEktZW12VVlLYlhpaDczeURtc19EQlo1R0Z2U3ZnT2MzcHozUy1RREdPazE0ZFNNbGZVM0dXbFJ3eUM4TTVOc1NqaWJYOU9VdTdsQWpJVVdRZ2xZa0dhVmRaU205cVBldw?oc=5"
+      },
+      {
+        "key": "PER__gripen__2025",
+        "date": "2025-07-07",
+        "country": "페루",
+        "aircraft": "Gripen E/F",
+        "units": 24,
+        "reason": "contradicted_by_verified_award",
+        "source": "디펜스투데이",
+        "title": "페루, 그리펜-E 전투기 24대 도입 확정",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXX3pNUGlKTlU1M0JxdXY4Z3lUcXJuT3ZrOE1ZclY2dVdlczBYU3pnb1QzUXJfSnFwb0loc1pwbmNGNG1XTWFKN3RwYUlNaE5jMG9EdURhUlJTV0dsVWF1RWR2bEY4TEtUSy1WWQ?oc=5"
+      },
+      {
+        "key": "IND__rafale__2025",
+        "date": "2025-04-28",
+        "country": "인도",
+        "aircraft": "Rafale",
+        "units": 26,
+        "reason": "single_source_pending",
+        "source": "뉴스1",
+        "title": "인도, 프랑스 라팔 전투기 26대 구매 계약 체결",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6ZzQxT000aVJpQjlNNU9RUTk2dnVoVkl2MURmNGtiQk1NaVVxYl9fdFN1T0ZvYWhGNVlwdm9td0pFdUJ5c1ljSXo4R3g4Q053Nk55UFhlXzRVSmtMdnc?oc=5"
+      }
+    ]
+  },
   "counts": {
     "total": 26,
     "kai": 4,
@@ -91,7 +132,62 @@
         "LAH"
       ],
       "result": "rival",
-      "note": "튀르키예 방산 패키지 공세 확산 — 서남아·동남아 LAH 조기 마케팅 시급"
+      "note": "튀르키예 방산 패키지 공세 확산 — 서남아·동남아 LAH 조기 마케팅 시급",
+      "auto_synced": true,
+      "contract_date": "2026-12-29",
+      "source_name": "Airforce Technology",
+      "source_url": "https://www.airforce-technology.com/news/bangladesh-t129-helicopters-acquire/"
+    },
+    {
+      "year": "2026",
+      "country": "방글라데시",
+      "iso3": "BGD",
+      "class_id": "KF-21",
+      "program": "F-7 대체 4.5세대 전투기 도입 (20대)",
+      "winner": "J-10CE (AVIC Chengdu)",
+      "rivals": [
+        "KF-21"
+      ],
+      "result": "rival",
+      "note": "중국산 초저가 G2G 패키지(J-10CE) 남아시아 확산 — 서방 표준·금융 패키지 차별화 필요",
+      "auto_synced": true,
+      "contract_date": "2026-12-24",
+      "source_name": "Janes / Defense News",
+      "source_url": "https://www.defensenews.com/"
+    },
+    {
+      "year": "2026",
+      "country": "페루",
+      "iso3": "PER",
+      "class_id": "KF-21",
+      "program": "Mirage 2000·MiG-29 대체 차기 전투기 (24대)",
+      "winner": "F-16V (Lockheed Martin)",
+      "rivals": [
+        "KF-21"
+      ],
+      "result": "rival",
+      "note": "미국 FMS·드론 현지화 패키지로 Gripen·Rafale 제치고 수주 — 중남미 KF-21/FA-50 절충교역 강화 시사",
+      "auto_synced": true,
+      "contract_date": "2026-12-07",
+      "source_name": "The Aviationist / EurAsian Times",
+      "source_url": "https://theaviationist.com/"
+    },
+    {
+      "year": "2026",
+      "country": "영국",
+      "iso3": "GBR",
+      "class_id": "KUH",
+      "program": "차기 중형기동헬기 NMH (23대)",
+      "winner": "AW149 (Leonardo)",
+      "rivals": [
+        "KUH"
+      ],
+      "result": "rival",
+      "note": "영국 Yeovil 현지생산 조건으로 AW149 단독 수주 — 유럽 중형헬기 시장 현지화 장벽 확인",
+      "auto_synced": true,
+      "contract_date": "2026-03-23",
+      "source_name": "Breaking Defense",
+      "source_url": "https://breakingdefense.com/"
     },
     {
       "year": "2026",
@@ -105,7 +201,11 @@
         "Tejas"
       ],
       "result": "win",
-      "note": "기존 12대 운용 신뢰 기반 추가 계약·개량 연계"
+      "note": "기존 12대 운용 신뢰 기반 추가 계약·개량 연계",
+      "auto_synced": true,
+      "contract_date": "2025-06-04",
+      "source_name": "연합뉴스",
+      "source_url": "https://www.koreaaero.com/"
     },
     {
       "year": "2025",
@@ -162,7 +262,11 @@
         "S-70i"
       ],
       "result": "win",
-      "note": "수리온 사상 첫 해외 초도 수출 돌파구 (중동 고온·관용 레퍼런스 확보)"
+      "note": "수리온 사상 첫 해외 초도 수출 돌파구 (중동 고온·관용 레퍼런스 확보)",
+      "auto_synced": true,
+      "contract_date": "2024-12-23",
+      "source_name": "연합뉴스",
+      "source_url": "https://www.koreaaero.com/"
     },
     {
       "year": "2023",
@@ -295,6 +399,17 @@
       },
       "official_url": "https://www.koreaaero.com/KO/Business/FA50.aspx",
       "spec_source": "KAI 공식 제원 · 폴란드/말레이시아 공개 계약",
+      "auto_synced_contracts": [
+        {
+          "key": "PHL__fa50__2025",
+          "country": "필리핀",
+          "units": 12,
+          "value_text": "약 1조원 ($700M)",
+          "date": "2025-06-04",
+          "source": "연합뉴스",
+          "url": "https://www.koreaaero.com/"
+        }
+      ],
       "radar": {
         "speed": 72,
         "payload": 85,
@@ -994,8 +1109,8 @@
         "flyaway_mid_m": 82,
         "cpfh_mid": 13000,
         "stage": "global_std",
-        "export_countries": 25,
-        "fleet_built": 4600,
+        "export_countries": 26,
+        "fleet_built": 4624,
         "delivery_mod": -6,
         "export_ctrl": "us_fms",
         "weapon_compat": "nato_full"
@@ -1007,7 +1122,7 @@
         "engine": "단발 GE F110-GE-129 또는 PW F100 (29,000 lbf)",
         "radar_avionics": "AN/APG-83 SABR AESA · 자동지면충돌방지(Auto GCAS)",
         "weapons": "AIM-120D · AIM-9X · JASSM · Harpoon · JDAM 전 서방 무장",
-        "operators": "대만·바레인·슬로바키아·불가리아·요르단·모로코·필리핀(제안) 등 25개국+",
+        "operators": "대만·바레인·슬로바키아·불가리아·요르단·모로코·필리핀(제안) 등 25개국+ · 페루(24대·26.12 확정)",
         "export_control": "미국 FMS 완전 통제 (의회 승인·사용제한 조건 엄격)"
       },
       "cost": {
@@ -1035,6 +1150,17 @@
       },
       "official_url": "https://www.lockheedmartin.com/en-us/products/f-16.html",
       "spec_source": "Lockheed Martin 공식 제원 · 미 DSCA FMS 공시",
+      "auto_synced_contracts": [
+        {
+          "key": "PER__f16v__2026",
+          "country": "페루",
+          "units": 24,
+          "value_text": "$3.5B",
+          "date": "2026-12-07",
+          "source": "The Aviationist / EurAsian Times",
+          "url": "https://theaviationist.com/"
+        }
+      ],
       "radar": {
         "speed": 92,
         "payload": 90,
@@ -1408,8 +1534,8 @@
         "flyaway_mid_m": 52,
         "cpfh_mid": 9500,
         "stage": "proven",
-        "export_countries": 2,
-        "fleet_built": 350,
+        "export_countries": 3,
+        "fleet_built": 370,
         "delivery_mod": 4,
         "export_ctrl": "free",
         "weapon_compat": "non_nato"
@@ -1421,7 +1547,7 @@
         "engine": "단발 중국 WS-10B (29,000 lbf)",
         "radar_avionics": "중국산 AESA 레이더 · IRST",
         "weapons": "PL-15E(145km+ BVR) · PL-10E · 중국산 정밀유도무기",
-        "operators": "중국(300대+)·파키스탄(20대+)·방글라데시(계약 보도)·이집트(타진)",
+        "operators": "중국(300대+)·파키스탄(20대+)·방글라데시(20대·26.12 확정)·이집트(타진)",
         "export_control": "서방 ITAR 완전 무관 (단, 서방·NATO 체계 완전 단절)"
       },
       "cost": {
@@ -1449,12 +1575,23 @@
       },
       "official_url": "https://en.wikipedia.org/wiki/Chengdu_J-10",
       "spec_source": "공개 방산 매체 · FlightGlobal WAF 2026",
+      "auto_synced_contracts": [
+        {
+          "key": "BGD__j10ce__2026",
+          "country": "방글라데시",
+          "units": 20,
+          "value_text": "$2.3B",
+          "date": "2026-12-24",
+          "source": "Janes / Defense News",
+          "url": "https://www.defensenews.com/"
+        }
+      ],
       "radar": {
         "speed": 84,
         "payload": 81,
         "avionics": 90,
         "value": 92,
-        "maturity": 79,
+        "maturity": 83,
         "export_flex": 80
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/J-10B_with_PL-10_and_PL-12.jpg/960px-J-10B_with_PL-10_and_PL-12.jpg",
@@ -1613,6 +1750,17 @@
       },
       "official_url": "https://www.koreaaero.com/KO/Business/KUH.aspx",
       "spec_source": "KAI 공식 제원 · 이라크 내무부 2대 수출 공시(2024.12)",
+      "auto_synced_contracts": [
+        {
+          "key": "IRQ__kuh1__2024",
+          "country": "이라크",
+          "units": 2,
+          "value_text": "1,358억원",
+          "date": "2024-12-23",
+          "source": "연합뉴스",
+          "url": "https://www.koreaaero.com/"
+        }
+      ],
       "radar": {
         "speed": 80,
         "payload": 80,
@@ -1738,8 +1886,8 @@
         "flyaway_mid_m": 28,
         "cpfh_mid": 5000,
         "stage": "proven",
-        "export_countries": 4,
-        "fleet_built": 70,
+        "export_countries": 5,
+        "fleet_built": 93,
         "delivery_mod": 0,
         "export_ctrl": "eu_flex",
         "weapon_compat": "nato_full",
@@ -1752,7 +1900,7 @@
         "engine": "쌍발 GE CT7-2E1 또는 Safran Aneto-1K (4,000 shp+)",
         "radar_avionics": "오픈 아키텍처 글래스 콕핏 · 높은 고속성",
         "weapons": "기관총 · 로켓 · 대전차미사일 통합 가능",
-        "operators": "폴란드(32대)·이집트(24대)·태국(5대)·북마케도니아·영국 NMH 단독후보",
+        "operators": "폴란드(32대)·이집트(24대)·태국(5대)·북마케도니아·영국(23대·26.03 확정)",
         "export_control": "이탈리아/EU 주도 (Safran 엔진 선택 시 ITAR-Free 가능)"
       },
       "cost": {
@@ -1780,12 +1928,23 @@
       },
       "official_url": "https://helicopters.leonardo.com/en/products/aw149",
       "spec_source": "Leonardo 공식 제원 · 폴란드 국방부 공개 계약",
+      "auto_synced_contracts": [
+        {
+          "key": "GBR__aw149__2026",
+          "country": "영국",
+          "units": 23,
+          "value_text": "$1.3B (£1B)",
+          "date": "2026-03-23",
+          "source": "Breaking Defense",
+          "url": "https://breakingdefense.com/"
+        }
+      ],
       "radar": {
         "speed": 90,
         "payload": 88,
         "avionics": 82,
         "value": 77,
-        "maturity": 76,
+        "maturity": 81,
         "export_flex": 87
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/AW-149_%2852229093839%29.jpg/960px-AW-149_%2852229093839%29.jpg",
@@ -2276,6 +2435,17 @@
       },
       "official_url": "https://www.tusas.com/en/products/helicopter/original-development/t129-atak",
       "spec_source": "TAI 공식 제원 · 필리핀/방글라데시 공개 계약",
+      "auto_synced_contracts": [
+        {
+          "key": "BGD__t129__2026",
+          "country": "방글라데시",
+          "units": 6,
+          "value_text": "G2G 계약",
+          "date": "2026-12-29",
+          "source": "Airforce Technology",
+          "url": "https://www.airforce-technology.com/news/bangladesh-t129-helicopters-acquire/"
+        }
+      ],
       "radar": {
         "speed": 80,
         "payload": 93,

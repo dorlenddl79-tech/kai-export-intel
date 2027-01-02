@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=10.10" />
+  <link rel="stylesheet" href="./style.css?v=10.11" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -480,12 +480,13 @@
           </div>
         </div>
 
-        <!-- Row 5: Recent 5-Year Verified Tender Win/Loss Fact Log -->
+        <!-- Row 5: Recent Verified Tender Win/Loss Fact Log + Auto-Synced Official Contracts -->
         <div class="card-box">
           <div class="cb-head">
             <h4>체급별 최근 5년 주요 입찰 승패 기록 (Fact Log)</h4>
-            <span>실제 수주·탈락 사례 기반 시장개척 시사점</span>
+            <button id="toggleCatPendingBtn" class="btn-mini-toggle" type="button">수주 자동반영 현황</button>
           </div>
+          <div id="catPendingDrawer" class="cat-pending-box" style="display:none"></div>
           <div class="cat-tbl-scroll">
             <table class="cat-tender-tbl" id="catTenderLog"></table>
           </div>
@@ -579,9 +580,9 @@
               <div class="af-desc">통과 기사만 Gemini AI로 34자 헤드라인 + 52자 KAI 시사점 요약 (장애 시 로컬 엔진 폴백)</div>
             </div>
             <div class="af-step">
-              <div class="af-top"><span class="af-num">STEP 6</span><span class="af-tag ok">자동 배포</span></div>
-              <div class="af-title">다년 샤드 집계 · 무인 게시</div>
-              <div class="af-desc">48개국 연혁·36개월 통합 샤드·기종별 적합도 점수 자동 갱신 후 GitHub Pages 즉시 반영</div>
+              <div class="af-top"><span class="af-num">STEP 6</span><span class="af-tag ok">자동 동기화</span></div>
+              <div class="af-title">공식 수주 반영 · 무인 게시</div>
+              <div class="af-desc">3중 검증 게이트(협상·추측 차단 + 1등급/2개출처 교차확인) 통과 공식 수주만 기수출국·4P 기종 도감·성숙도 점수에 자동 반영 후 게시</div>
             </div>
           </div>
         </div>
@@ -665,6 +666,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=10.10"></script>
+  <script src="./app.js?v=10.11"></script>
 </body>
 </html>

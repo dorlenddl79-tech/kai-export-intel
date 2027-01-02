@@ -1737,6 +1737,18 @@
       "budget_source_url": "https://api.worldbank.org/v2/en/country/PER/indicator/MS.MIL.XPND.CD?downloadformat=csv",
       "fleet_source_urls_extra": [
         "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Peruvian_Army"
+      ],
+      "confirmed_awards": [
+        {
+          "key": "PER__f16v__2026",
+          "date": "2026-12-07",
+          "aircraft": "F-16V Block 70",
+          "class_id": "KF-21",
+          "units": 24,
+          "value_text": "$3.5B",
+          "source": "The Aviationist / EurAsian Times",
+          "url": "https://theaviationist.com/"
+        }
       ]
     },
     {
@@ -3681,7 +3693,9 @@
         "J-10CE",
         "JF-17",
         "Eurofighter",
-        "AW139"
+        "AW139",
+        "T129",
+        "Chengdu"
       ],
       "budget_usd_b": 3.83,
       "budget_gdp_pct": 0.8,
@@ -3751,7 +3765,29 @@
       "fleet_source_name": "FlightGlobal World Air Forces 2026",
       "fleet_source_url": "https://en.wikipedia.org/wiki/List_of_active_Bangladesh_military_aircraft",
       "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/BGD/indicator/MS.MIL.XPND.CD?downloadformat=csv"
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/BGD/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "confirmed_awards": [
+        {
+          "key": "BGD__t129__2026",
+          "date": "2026-12-29",
+          "aircraft": "T129 ATAK",
+          "class_id": "LAH",
+          "units": 6,
+          "value_text": "G2G 계약",
+          "source": "Airforce Technology",
+          "url": "https://www.airforce-technology.com/news/bangladesh-t129-helicopters-acquire/"
+        },
+        {
+          "key": "BGD__j10ce__2026",
+          "date": "2026-12-24",
+          "aircraft": "Chengdu J-10CE",
+          "class_id": "KF-21",
+          "units": 20,
+          "value_text": "$2.3B",
+          "source": "Janes / Defense News",
+          "url": "https://www.defensenews.com/"
+        }
+      ]
     },
     {
       "iso3": "USA",
@@ -4255,7 +4291,19 @@
       "fleet_source_name": "Official Air Force Inventory (OSINT)",
       "fleet_source_url": "https://en.wikipedia.org/wiki/List_of_active_United_Kingdom_military_aircraft",
       "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/GBR/indicator/MS.MIL.XPND.CD?downloadformat=csv"
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/GBR/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "confirmed_awards": [
+        {
+          "key": "GBR__aw149__2026",
+          "date": "2026-03-23",
+          "aircraft": "AW149",
+          "class_id": "KUH",
+          "units": 23,
+          "value_text": "$1.3B (£1B)",
+          "source": "Breaking Defense",
+          "url": "https://breakingdefense.com/"
+        }
+      ]
     },
     {
       "iso3": "SGP",

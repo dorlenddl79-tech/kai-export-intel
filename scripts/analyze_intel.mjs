@@ -71,8 +71,13 @@ async function enrichWithGemini(items, baselineByIso) {
 - fleet_bridge: 제공된 fleet_context가 있을 때만 **32자 이내 짧은 태그형**. 없으면 "".
 - 없는 수치를 절대 창작하지 말 것.
 
+[4] 공식 수주 확정 추출 (confirmed_contract — 극도로 엄격하게!):
+- 기사가 **완제 항공기의 법적 최종 계약 체결 / 공식 도입 확정**을 보도한 경우에만 객체 반환, 그 외 99% 기사(협상·검토·추진·MOU·LOI·DSCA 승인만·엔진/미사일/부품/PBL/시험계약·"~할 것/예정/전망")는 반드시 null.
+- aircraft_id 허용값: "fa50"|"kf21"|"kuh1"|"lah"|"m346"|"t7a"|"hurjet"|"jf17"|"tejas"|"l15"|"l39ng"|"f16v"|"gripen"|"rafale"|"eurofighter"|"kaan"|"j10ce"|"f35a"|"uh60m"|"aw149"|"aw139"|"h225m"|"mi171"|"h145m"|"t129"|"md530f"
+- 형식: {"is_final_signed":true,"buyer_iso3":"EGY","aircraft_id":"fa50","units":36,"value_text":"$1.5B"} 또는 null
+
 반환 형식 (순수 JSON 배열):
-[{"idx":0,"keep":true,"track":"A","platform":"KF-21","title_ko":"34자 이내 헤드라인","kai_implication":"52자 이내 1줄 핵심 시사점","fleet_bridge":"32자 이내 기단 태그"}]
+[{"idx":0,"keep":true,"track":"A","platform":"KF-21","title_ko":"34자 이내 헤드라인","kai_implication":"52자 이내 1줄 핵심 시사점","fleet_bridge":"32자 이내 기단 태그","confirmed_contract":null}]
 
 입력 데이터:
 ${JSON.stringify(compactInput)}`;
@@ -146,6 +151,7 @@ ${JSON.stringify(compactInput)}`;
           summary_ko: ai.summary_ko || it.summary_ko,
           kai_implication: nextImp,
           fleet_bridge: ai.fleet_bridge !== undefined ? ai.fleet_bridge : it.fleet_bridge,
+          confirmed_contract: (ai.confirmed_contract && ai.confirmed_contract.is_final_signed === true) ? ai.confirmed_contract : null,
           signal_type: det.signal_type,
           impact_score: det.impact_score
         });

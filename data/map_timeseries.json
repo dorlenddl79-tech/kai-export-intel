@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:13:02.360Z",
+  "updated_at": "2027-01-02T11:10:51.151Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -149,21 +149,6 @@
       "latest_title": "국방장관 방미, 미 국방부와 한미 방산 협력 강화 논의"
     },
     {
-      "iso3": "COL",
-      "name": "콜롬비아",
-      "continent": "Latin America",
-      "coords": [
-        -74.3,
-        4.57
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "latest_title": "마두로 축출 한 달…트럼프, 콜롬비아 대통령과 첫 정상회담"
-    },
-    {
       "iso3": "EGY",
       "name": "이집트",
       "continent": "MENA",
@@ -178,6 +163,21 @@
         "대통령·정상"
       ],
       "latest_title": "한-이집트 외교장관 통화, 전략적 동반자 관계 강화"
+    },
+    {
+      "iso3": "COL",
+      "name": "콜롬비아",
+      "continent": "Latin America",
+      "coords": [
+        -74.3,
+        4.57
+      ],
+      "vip_count": 1,
+      "kr_vip": 1,
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "latest_title": "마두로 축출 한 달…트럼프, 콜롬비아 대통령과 첫 정상회담"
     },
     {
       "iso3": "SVK",
@@ -230,21 +230,6 @@
       "latest_title": "한-UAE 외교장관 통화, 특별 전략적 동반자 협력 강화"
     },
     {
-      "iso3": "AUT",
-      "name": "오스트리아",
-      "continent": "Europe",
-      "coords": [
-        14.55,
-        47.52
-      ],
-      "vip_count": 3,
-      "kr_vip": 3,
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "latest_title": "코리아넷뉴스 - 인도네시아·프랑스 정상 잇따라 국빈 방한···이 대통령과 정상회담"
-    },
-    {
       "iso3": "ROU",
       "name": "루마니아",
       "continent": "Europe",
@@ -259,6 +244,21 @@
         "대통령·정상"
       ],
       "latest_title": "악수하는 한-루마니아 국방장관"
+    },
+    {
+      "iso3": "AUT",
+      "name": "오스트리아",
+      "continent": "Europe",
+      "coords": [
+        14.55,
+        47.52
+      ],
+      "vip_count": 3,
+      "kr_vip": 3,
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "latest_title": "코리아넷뉴스 - 인도네시아·프랑스 정상 잇따라 국빈 방한···이 대통령과 정상회담"
     },
     {
       "iso3": "SGP",
@@ -432,6 +432,20 @@
       "latest_title": "‘트럼프 날개’ 제대로 꺾였다…“1200억짜리 F-35 전투기 포함 군용기 81대 손실” [핫이슈]"
     },
     {
+      "iso3": "EGY",
+      "name": "이집트",
+      "continent": "MENA",
+      "coords": [
+        30.8,
+        26.82
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "Rafale"
+      ],
+      "latest_title": "이집트, 프랑스 '라팔' 24대 추가 도입 협상…총 78대 중동 최대 편대"
+    },
+    {
       "iso3": "COL",
       "name": "콜롬비아",
       "continent": "Latin America",
@@ -460,20 +474,6 @@
         "Rafale"
       ],
       "latest_title": "美 F-35 전투기 능가 꿈꿨는데… 프랑스∙독일∙스페인 공동개발 무산"
-    },
-    {
-      "iso3": "EGY",
-      "name": "이집트",
-      "continent": "MENA",
-      "coords": [
-        30.8,
-        26.82
-      ],
-      "comp_count": 1,
-      "competitors": [
-        "Rafale"
-      ],
-      "latest_title": "이집트, 프랑스 '라팔' 24대 추가 도입 협상…총 78대 중동 최대 편대"
     },
     {
       "iso3": "GBR",
@@ -696,20 +696,6 @@
       "latest_title": "칠레 공군, 헬기 현대화 위해 에어버스 H145M 등 검토"
     },
     {
-      "iso3": "HRV",
-      "name": "크로아티아",
-      "continent": "Europe",
-      "coords": [
-        15.2,
-        45.1
-      ],
-      "comp_count": 1,
-      "competitors": [
-        "Rafale"
-      ],
-      "latest_title": "크로아티아 6대의 Rafale F3-R 인수"
-    },
-    {
       "iso3": "CZE",
       "name": "체코",
       "continent": "Europe",
@@ -738,6 +724,20 @@
         "Gripen"
       ],
       "latest_title": "러시아, 남아프리카공화국에 Mi-17 헬기 도입 제안"
+    },
+    {
+      "iso3": "HRV",
+      "name": "크로아티아",
+      "continent": "Europe",
+      "coords": [
+        15.2,
+        45.1
+      ],
+      "comp_count": 1,
+      "competitors": [
+        "Rafale"
+      ],
+      "latest_title": "크로아티아 6대의 Rafale F3-R 인수"
     },
     {
       "iso3": "HUN",

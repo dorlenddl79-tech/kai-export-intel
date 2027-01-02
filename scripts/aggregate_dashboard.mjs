@@ -34,7 +34,7 @@ function diceSim(a, b) {
   return (2 * hit) / (a.length - 1 + b.length - 1);
 }
 
-const CURRENT_YEAR = 2026;
+const CURRENT_YEAR = new Date().getFullYear();
 const PLATFORMS = ['FA-50', 'KF-21', 'KUH', 'LAH'];
 
 function normalizeStageTier(country) {

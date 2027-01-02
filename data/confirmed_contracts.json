@@ -1,0 +1,277 @@
+{
+  "version": "1.0",
+  "updated_at": "2027-01-02T11:10:50.999Z",
+  "gate_policy": "3중 검증 게이트: ①추측·협상·미래형·부품계약 원천 차단 ②공식 계약체결 확정 문구 또는 Gemini 구조화 추출 ③1등급 공식/통신/글로벌방산매체(+대수·금액) 또는 2개 이상 독립출처 교차확인 시에만 자동 반영, 단독 일반보도는 확인대기 격리",
+  "contracts": [
+    {
+      "key": "BGD__t129__2026",
+      "status": "verified",
+      "verification_basis": "cross_confirmed_tier1",
+      "baseline_included_catalog": true,
+      "baseline_included_fleet": true,
+      "buyer_iso3": "BGD",
+      "buyer_name_ko": "방글라데시",
+      "aircraft_id": "t129",
+      "aircraft_name": "T129 ATAK",
+      "class_id": "LAH",
+      "is_kai": false,
+      "units": 6,
+      "value_text": "G2G 계약",
+      "contract_date": "2026-12-29",
+      "contract_year": "2026",
+      "program": "공격헬기 신규 도입 (6대)",
+      "note": "튀르키예 방산 패키지 공세 확산 — 서남아·동남아 LAH 조기 마케팅 시급",
+      "evidence": [
+        {
+          "date": "2026-12-30",
+          "source": "Airforce Technology",
+          "tier": "tier1",
+          "title": "방글라데시, 튀르키예 T129 공격헬기 6대 도입 확정",
+          "url": "https://www.airforce-technology.com/news/bangladesh-t129-helicopters-acquire/"
+        }
+      ],
+      "applied_to_baseline": true
+    },
+    {
+      "key": "BGD__j10ce__2026",
+      "status": "verified",
+      "verification_basis": "cross_confirmed_tier1",
+      "baseline_included_catalog": false,
+      "baseline_included_fleet": false,
+      "buyer_iso3": "BGD",
+      "buyer_name_ko": "방글라데시",
+      "aircraft_id": "j10ce",
+      "aircraft_name": "Chengdu J-10CE",
+      "class_id": "KF-21",
+      "is_kai": false,
+      "units": 20,
+      "value_text": "$2.3B",
+      "contract_date": "2026-12-24",
+      "contract_year": "2026",
+      "program": "F-7 대체 4.5세대 전투기 도입 (20대)",
+      "note": "중국산 초저가 G2G 패키지(J-10CE) 남아시아 확산 — 서방 표준·금융 패키지 차별화 필요",
+      "evidence": [
+        {
+          "date": "2026-12-24",
+          "source": "Janes / Defense News",
+          "tier": "tier1",
+          "title": "방글라데시, 중국 J-10CE 전투기 20대 G2G 도입 계약 체결",
+          "url": "https://www.defensenews.com/"
+        },
+        {
+          "date": "2026-12-24",
+          "source": "Dhaka Tribune",
+          "tier": "tier2",
+          "title": "방글라데시, 중국 J-10CE 전투기 도입 계약 체결",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOWFFyWXBDTmRmcnNxaV9RbkdJcHNmNlN1Tkl6cjNLSXhSRmNwSlZmcDZocl9WWVJVa3dfSWZsejFZNi1Ganpfb3JxSmw0VnBxdmN4WUZjWXpYc0N5U1FvRXF5eWZOVGI5dHZpWmdkQ3ItTWRzNzU4XzZzaGNqVGZaZDNoaWdzSWFtbG1LOVBuc1M5ZTFFMkF1TVhXYTnSAaIBQVVfeXFMT2x4N0JicG1QU1A0Z2s4Vm1EVUk4aXBxNlQteXhiSU13UngxYnoyY0lBMWVJeUhyYWpYeERmRjJnbHdRX1BBeGUtTGx4NkY0S0gtT2Vjd1JkRGR4R2MwbjF0bV8wWk9GZVFsTUNBR3NTNmRSZlMwbGVYNkNHSHlVaXNOV3pDWExhMnVwSjc5NGEzODlGRktTUzczYU1GRGpuWFpR?oc=5"
+        }
+      ],
+      "applied_to_baseline": true
+    },
+    {
+      "key": "PER__f16v__2026",
+      "status": "verified",
+      "verification_basis": "cross_confirmed_tier1",
+      "baseline_included_catalog": false,
+      "baseline_included_fleet": false,
+      "buyer_iso3": "PER",
+      "buyer_name_ko": "페루",
+      "aircraft_id": "f16v",
+      "aircraft_name": "F-16V Block 70",
+      "class_id": "KF-21",
+      "is_kai": false,
+      "units": 24,
+      "value_text": "$3.5B",
+      "contract_date": "2026-12-07",
+      "contract_year": "2026",
+      "program": "Mirage 2000·MiG-29 대체 차기 전투기 (24대)",
+      "note": "미국 FMS·드론 현지화 패키지로 Gripen·Rafale 제치고 수주 — 중남미 KF-21/FA-50 절충교역 강화 시사",
+      "evidence": [
+        {
+          "date": "2026-12-09",
+          "source": "The Aviationist / EurAsian Times",
+          "tier": "tier1",
+          "title": "페루, 그리펜·라팔 제치고 F-16 Block 70 24대 최종 계약 체결",
+          "url": "https://theaviationist.com/"
+        }
+      ],
+      "applied_to_baseline": true
+    },
+    {
+      "key": "GBR__aw149__2026",
+      "status": "verified",
+      "verification_basis": "cross_confirmed_tier1",
+      "baseline_included_catalog": false,
+      "baseline_included_fleet": false,
+      "buyer_iso3": "GBR",
+      "buyer_name_ko": "영국",
+      "aircraft_id": "aw149",
+      "aircraft_name": "AW149",
+      "class_id": "KUH",
+      "is_kai": false,
+      "units": 23,
+      "value_text": "$1.3B (£1B)",
+      "contract_date": "2026-03-23",
+      "contract_year": "2026",
+      "program": "차기 중형기동헬기 NMH (23대)",
+      "note": "영국 Yeovil 현지생산 조건으로 AW149 단독 수주 — 유럽 중형헬기 시장 현지화 장벽 확인",
+      "evidence": [
+        {
+          "date": "2026-03-02",
+          "source": "Breaking Defense",
+          "tier": "tier1",
+          "title": "영국, 레오나르도와 13억 달러 규모 AW149 23대 계약 체결",
+          "url": "https://breakingdefense.com/"
+        }
+      ],
+      "applied_to_baseline": true
+    },
+    {
+      "key": "MYS__fa50__2025",
+      "status": "pending_review",
+      "verification_basis": "single_source_pending",
+      "baseline_included_catalog": false,
+      "baseline_included_fleet": false,
+      "buyer_iso3": "MYS",
+      "buyer_name_ko": "말레이시아",
+      "aircraft_id": "fa50",
+      "aircraft_name": "FA-50",
+      "class_id": "FA-50",
+      "is_kai": true,
+      "units": 18,
+      "value_text": "",
+      "contract_date": "2025-08-28",
+      "contract_year": "2025",
+      "program": "FA-50 도입 계약 (18대)",
+      "note": "공식 수출 계약 확인 — 기수출국·기종 도감 자동 반영",
+      "evidence": [
+        {
+          "date": "2025-08-28",
+          "source": "글로벌이코노믹",
+          "tier": "tier2",
+          "title": "말레이시아, 한국산 FA-50 경전투기 18대 도입 확정…2026년 인도",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE13UnU2Z2JYVmppeEktZW12VVlLYlhpaDczeURtc19EQlo1R0Z2U3ZnT2MzcHozUy1RREdPazE0ZFNNbGZVM0dXbFJ3eUM4TTVOc1NqaWJYOU9VdTdsQWpJVVdRZ2xZa0dhVmRaU205cVBldw?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "PER__gripen__2025",
+      "status": "pending_review",
+      "verification_basis": "contradicted_by_verified_award",
+      "baseline_included_catalog": false,
+      "baseline_included_fleet": false,
+      "buyer_iso3": "PER",
+      "buyer_name_ko": "페루",
+      "aircraft_id": "gripen",
+      "aircraft_name": "Gripen E/F",
+      "class_id": "KF-21",
+      "is_kai": false,
+      "units": 24,
+      "value_text": "",
+      "contract_date": "2025-07-07",
+      "contract_year": "2025",
+      "program": "Gripen E/F 도입 계약 (24대)",
+      "note": "페루 Gripen E/F 수주 보도 — 경쟁 구도 및 후속 소요 점검",
+      "evidence": [
+        {
+          "date": "2025-07-07",
+          "source": "디펜스투데이",
+          "tier": "tier2",
+          "title": "페루, 그리펜-E 전투기 24대 도입 확정",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBXX3pNUGlKTlU1M0JxdXY4Z3lUcXJuT3ZrOE1ZclY2dVdlczBYU3pnb1QzUXJfSnFwb0loc1pwbmNGNG1XTWFKN3RwYUlNaE5jMG9EdURhUlJTV0dsVWF1RWR2bEY4TEtUSy1WWQ?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "PHL__fa50__2025",
+      "status": "verified",
+      "verification_basis": "cross_confirmed_tier1",
+      "baseline_included_catalog": true,
+      "baseline_included_fleet": true,
+      "buyer_iso3": "PHL",
+      "buyer_name_ko": "필리핀",
+      "aircraft_id": "fa50",
+      "aircraft_name": "FA-50",
+      "class_id": "FA-50",
+      "is_kai": true,
+      "units": 12,
+      "value_text": "약 1조원 ($700M)",
+      "contract_date": "2025-06-04",
+      "contract_year": "2025",
+      "program": "FA-50PH 2차 추가 도입 (12대)",
+      "note": "기존 12대 운용 신뢰 기반 추가 계약·개량 연계",
+      "evidence": [
+        {
+          "date": "2025-06-04",
+          "source": "연합뉴스",
+          "tier": "tier1",
+          "title": "필리핀에 FA-50 12대 추가 수출 계약 체결…1조원 규모",
+          "url": "https://www.koreaaero.com/"
+        }
+      ]
+    },
+    {
+      "key": "IND__rafale__2025",
+      "status": "pending_review",
+      "verification_basis": "single_source_pending",
+      "baseline_included_catalog": false,
+      "baseline_included_fleet": false,
+      "buyer_iso3": "IND",
+      "buyer_name_ko": "인도",
+      "aircraft_id": "rafale",
+      "aircraft_name": "Rafale",
+      "class_id": "KF-21",
+      "is_kai": false,
+      "units": 26,
+      "value_text": "",
+      "contract_date": "2025-04-28",
+      "contract_year": "2025",
+      "program": "Rafale 도입 계약 (26대)",
+      "note": "인도 Rafale 수주 보도 — 경쟁 구도 및 후속 소요 점검",
+      "evidence": [
+        {
+          "date": "2025-04-28",
+          "source": "뉴스1",
+          "tier": "tier2",
+          "title": "인도, 프랑스 라팔 전투기 26대 구매 계약 체결",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6ZzQxT000aVJpQjlNNU9RUTk2dnVoVkl2MURmNGtiQk1NaVVxYl9fdFN1T0ZvYWhGNVlwdm9td0pFdUJ5c1ljSXo4R3g4Q053Nk55UFhlXzRVSmtMdnc?oc=5"
+        }
+      ]
+    },
+    {
+      "key": "IRQ__kuh1__2024",
+      "status": "verified",
+      "verification_basis": "cross_confirmed_tier1",
+      "baseline_included_catalog": true,
+      "baseline_included_fleet": true,
+      "buyer_iso3": "IRQ",
+      "buyer_name_ko": "이라크",
+      "aircraft_id": "kuh1",
+      "aircraft_name": "KUH-1 수리온",
+      "class_id": "KUH",
+      "is_kai": true,
+      "units": 2,
+      "value_text": "1,358억원",
+      "contract_date": "2024-12-23",
+      "contract_year": "2024",
+      "program": "내무부 소방·다목적 헬기 (2대)",
+      "note": "수리온 사상 첫 해외 초도 수출 돌파구 (중동 고온·관용 레퍼런스 확보)",
+      "evidence": [
+        {
+          "date": "2024-12-23",
+          "source": "연합뉴스",
+          "tier": "tier1",
+          "title": "국산 헬기 수리온 첫 수출…이라크와 1천358억원 계약 체결",
+          "url": "https://www.koreaaero.com/"
+        }
+      ]
+    }
+  ],
+  "stats": {
+    "total": 9,
+    "verified": 6,
+    "pending_review": 3,
+    "kai_verified": 2,
+    "rival_verified": 4
+  }
+}

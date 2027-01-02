@@ -1330,42 +1330,164 @@ const TENDER_HISTORY = [
   { year: '2021', country: '필리핀', iso3: 'PHL', class_id: 'LAH', program: '경공격헬기 도입 (6대)', winner: 'T129 ATAK (TAI)', rivals: ['AH-1Z', 'Bell 407'], result: 'rival', note: '당시 LAH 양산 전 시점 — 향후 후속·MG-520 대체 시 LAH 진입 기회' }
 ];
 
-const computedAircraft = AIRCRAFT.map((a) => ({
-  ...a,
-  radar: computeObjectiveRadar(a),
-  ...(photoMap[a.id] || {})
-}));
+export function buildAircraftCatalog({ confirmedContractsLedger = null, silent = false } = {}) {
+  const ledgerPath = path.resolve(__dirname, '../data/confirmed_contracts.json');
+  const ledger = confirmedContractsLedger || (fs.existsSync(ledgerPath)
+    ? JSON.parse(fs.readFileSync(ledgerPath, 'utf8'))
+    : { contracts: [], stats: { verified: 0, pending_review: 0 } });
 
-const catalog = {
-  updated_at: new Date().toISOString().slice(0, 10),
-  version: '2.0-objective',
-  scoring_methodology: '26개 전 기종(KAI 4 + 경쟁 22) 동일 물리·팩트 산출식 적용: ①속도(Mach/km/h) ②무장·탑재(탑재중량+실통합 무장다양성) ③항전(AESA·EW·MUM-T) ④가성비(동일 Flyaway 단가+CPFH 역비례) ⑤성숙도(양산단계+해외수출국수+누적대수+납기여유) ⑥수출유연성(수출통제+서방무장호환+민항인증)',
-  counts: {
-    total: computedAircraft.length,
-    kai: computedAircraft.filter((a) => a.is_kai).length,
-    rivals: computedAircraft.filter((a) => !a.is_kai).length,
-    classes: CLASSES.length
-  },
-  radar_axes: [
-    { key: 'speed', label: '속도·기동' },
-    { key: 'payload', label: '무장·탑재' },
-    { key: 'avionics', label: '항전·확장' },
-    { key: 'value', label: '가성비(도입·운용)' },
-    { key: 'maturity', label: '납기·성숙도' },
-    { key: 'export_flex', label: '수출유연성' }
-  ],
-  glossary: GLOSSARY,
-  classes: CLASSES,
-  tender_history: TENDER_HISTORY,
-  aircraft: computedAircraft
-};
+  const verifiedContracts = (ledger.contracts || []).filter((c) => c.status === 'verified');
+  const pendingContracts = (ledger.contracts || []).filter((c) => c.status === 'pending_review');
 
-fs.writeFileSync(OUT_PATH, JSON.stringify(catalog, null, 2), 'utf8');
-console.log(`[Catalog v2.0 Objective] Built ${OUT_PATH}: ${catalog.counts.total} aircraft, ${TENDER_HISTORY.length} tender records.`);
-for (const cls of CLASSES) {
-  console.log(`\n=== ${cls.id} CLASS (Unified Objective Formula) ===`);
-  computedAircraft.filter((x) => x.class_id === cls.id).forEach((x) => {
-    const r = x.radar;
-    console.log(`  ${(x.is_kai ? '[KAI] ' : '      ')}${x.short_name.padEnd(12)} | spd=${r.speed} pay=${r.payload} avi=${r.avionics} val=${r.value} mat=${r.maturity} exp=${r.export_flex} | photo=${x.photo_url ? 'OK' : 'MISS'}`);
-  });
+  // Deep-clone base aircraft & tender history so repeated runs remain 100% pure & idempotent
+  const workingAircraft = JSON.parse(JSON.stringify(AIRCRAFT));
+  const byAirId = Object.fromEntries(workingAircraft.map((a) => [a.id, a]));
+  const workingTenders = JSON.parse(JSON.stringify(TENDER_HISTORY));
+
+  for (const ct of verifiedContracts) {
+    const unit = byAirId[ct.aircraft_id];
+    if (unit) {
+      unit.auto_synced_contracts = unit.auto_synced_contracts || [];
+      unit.auto_synced_contracts.push({
+        key: ct.key,
+        country: ct.buyer_name_ko,
+        units: ct.units,
+        value_text: ct.value_text,
+        date: ct.contract_date,
+        source: ct.evidence?.[0]?.source || '',
+        url: ct.evidence?.[0]?.url || ''
+      });
+
+      if (!ct.baseline_included_catalog) {
+        const buyer = ct.buyer_name_ko;
+        const yrShort = String(ct.contract_date || ct.contract_year || '').slice(2, 7).replace('-', '.');
+        const label = `${buyer}(${ct.units ? `${ct.units}대` : '계약'}·${yrShort || ct.contract_year} 확정)`;
+        const ops = String(unit.specs?.operators || '');
+
+        // Replace provisional wording (e.g. "영국 NMH 단독후보", "방글라데시(계약 보도)") or append new export nation
+        const provisionalRe = new RegExp(`${buyer}(?:\\s*NMH\\s*단독후보|\\(계약\\s*보도\\)|\\(타진\\)|\\(협의\\))`);
+        const alreadyConfirmed = ops.includes(buyer) && !provisionalRe.test(ops);
+
+        if (provisionalRe.test(ops)) {
+          unit.specs.operators = ops.replace(provisionalRe, label);
+          unit.metrics.export_countries = (unit.metrics.export_countries || 0) + 1;
+        } else if (!alreadyConfirmed) {
+          unit.specs.operators = ops.replace(/·\s*해외\s*수출\s*0건/, '').trim();
+          unit.specs.operators = unit.specs.operators ? `${unit.specs.operators} · ${label}` : label;
+          unit.metrics.export_countries = (unit.metrics.export_countries || 0) + 1;
+        }
+
+        if (ct.units && Number(ct.units) > 0) {
+          unit.metrics.fleet_built = (unit.metrics.fleet_built || 0) + Number(ct.units);
+        }
+
+        // Auto-promote maturity stage & summary badge when a 0-export LRIP platform achieves confirmed exports
+        if (unit.metrics.stage === 'lrip' && unit.metrics.export_countries >= 2) {
+          unit.metrics.stage = 'proven';
+          unit.maturity_tier = 'proven';
+        }
+        if (unit.metrics.export_countries >= 1 && /수출\s*0건|미수출/.test(unit.maturity || '')) {
+          unit.maturity = `실전 양산 · ${unit.metrics.export_countries}개국 수출 확정`;
+          unit.maturity_tier = 'proven';
+        }
+      }
+    }
+
+    // Upsert into tender_history with verified source link & auto_synced marker
+    const existingRow = workingTenders.find((t) =>
+      t.iso3 === ct.buyer_iso3 &&
+      t.class_id === ct.class_id &&
+      Math.abs(Number(t.year) - Number(ct.contract_year)) <= 1 &&
+      (t.winner.toLowerCase().includes(ct.aircraft_name.split(' ')[0].toLowerCase()) || (unit && t.winner.toLowerCase().includes(unit.short_name.toLowerCase())))
+    );
+    const ev = ct.evidence?.[0] || {};
+    if (existingRow) {
+      existingRow.auto_synced = true;
+      existingRow.contract_date = ct.contract_date;
+      existingRow.source_name = ev.source || '';
+      existingRow.source_url = ev.url || '';
+    } else {
+      workingTenders.unshift({
+        year: String(ct.contract_year || ''),
+        country: ct.buyer_name_ko,
+        iso3: ct.buyer_iso3,
+        class_id: ct.class_id,
+        program: ct.program || `${ct.aircraft_name} 도입 계약${ct.units ? ` (${ct.units}대)` : ''}`,
+        winner: unit ? `${unit.short_name} (${unit.manufacturer.split('(')[0].trim()})` : ct.aircraft_name,
+        rivals: ct.is_kai ? ['경쟁기종'] : [ct.class_id],
+        result: ct.is_kai ? 'win' : 'rival',
+        note: ct.note || `${ct.buyer_name_ko} 공식 도입 계약 자동반영${ct.value_text ? ` (${ct.value_text})` : ''}`,
+        auto_synced: true,
+        contract_date: ct.contract_date,
+        source_name: ev.source || '',
+        source_url: ev.url || ''
+      });
+    }
+  }
+
+  workingTenders.sort((a, b) => String(b.contract_date || `${b.year}-01-01`).localeCompare(String(a.contract_date || `${a.year}-01-01`)));
+
+  const computedAircraft = workingAircraft.map((a) => ({
+    ...a,
+    radar: computeObjectiveRadar(a),
+    ...(photoMap[a.id] || {})
+  }));
+
+  const catalog = {
+    updated_at: new Date().toISOString().slice(0, 10),
+    version: '2.1-objective-autosync',
+    scoring_methodology: '26개 전 기종(KAI 4 + 경쟁 22) 동일 물리·팩트 산출식 적용 + 공식 수주 확정 자동 동기화: ①속도(Mach/km/h) ②무장·탑재(탑재중량+실통합 무장다양성) ③항전(AESA·EW·MUM-T) ④가성비(동일 Flyaway 단가+CPFH 역비례) ⑤성숙도(양산단계+해외수출국수+누적대수+납기여유) ⑥수출유연성(수출통제+서방무장호환+민항인증)',
+    contract_sync: {
+      updated_at: ledger.updated_at || new Date().toISOString(),
+      verified_count: verifiedContracts.length,
+      pending_count: pendingContracts.length,
+      gate_policy: ledger.gate_policy || '',
+      pending_items: pendingContracts.slice(0, 8).map((p) => ({
+        key: p.key,
+        date: p.contract_date,
+        country: p.buyer_name_ko,
+        aircraft: p.aircraft_name,
+        units: p.units,
+        reason: p.verification_basis,
+        source: p.evidence?.[0]?.source || '',
+        title: p.evidence?.[0]?.title || '',
+        url: p.evidence?.[0]?.url || ''
+      }))
+    },
+    counts: {
+      total: computedAircraft.length,
+      kai: computedAircraft.filter((a) => a.is_kai).length,
+      rivals: computedAircraft.filter((a) => !a.is_kai).length,
+      classes: CLASSES.length
+    },
+    radar_axes: [
+      { key: 'speed', label: '속도·기동' },
+      { key: 'payload', label: '무장·탑재' },
+      { key: 'avionics', label: '항전·확장' },
+      { key: 'value', label: '가성비(도입·운용)' },
+      { key: 'maturity', label: '납기·성숙도' },
+      { key: 'export_flex', label: '수출유연성' }
+    ],
+    glossary: GLOSSARY,
+    classes: CLASSES,
+    tender_history: workingTenders,
+    aircraft: computedAircraft
+  };
+
+  fs.writeFileSync(OUT_PATH, JSON.stringify(catalog, null, 2), 'utf8');
+  if (!silent) {
+    console.log(`[Catalog v2.1 Objective+AutoSync] Built ${OUT_PATH}: ${catalog.counts.total} aircraft, ${workingTenders.length} tender records (verified contracts=${verifiedContracts.length}, pending=${pendingContracts.length}).`);
+    for (const cls of CLASSES) {
+      console.log(`\n=== ${cls.id} CLASS (Unified Objective Formula + AutoSync) ===`);
+      computedAircraft.filter((x) => x.class_id === cls.id).forEach((x) => {
+        const r = x.radar;
+        console.log(`  ${(x.is_kai ? '[KAI] ' : '      ')}${x.short_name.padEnd(12)} | spd=${r.speed} pay=${r.payload} avi=${r.avionics} val=${r.value} mat=${r.maturity} exp=${r.export_flex} | expCtry=${x.metrics.export_countries} | photo=${x.photo_url ? 'OK' : 'MISS'}`);
+      });
+    }
+  }
+  return catalog;
+}
+
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  buildAircraftCatalog();
 }

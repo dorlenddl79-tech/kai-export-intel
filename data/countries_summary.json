@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T23:13:02.396Z",
+  "updated_at": "2027-01-02T11:10:51.210Z",
   "countries": [
     {
       "iso3": "POL",
@@ -132,18 +132,18 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 70,
-      "avg_fleet_age": 32.9,
-      "oldest_fleet_age": 38,
+      "avg_fleet_age": 33.9,
+      "oldest_fleet_age": 39,
       "platform_scores": {
-        "FA-50": 70,
-        "KF-21": 66,
-        "KUH": 68,
-        "LAH": 75
+        "FA-50": 71,
+        "KF-21": 67,
+        "KUH": 69,
+        "LAH": 76
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 70,
-          "age": 8,
+          "net": 71,
+          "age": 9,
           "vol": 10,
           "budget": 20,
           "stage": 20,
@@ -156,12 +156,12 @@
           "comp_news": 2,
           "direct_news": 16,
           "vip_news": 17,
-          "avg_age": 21,
+          "avg_age": 22,
           "count": 16
         },
         "KF-21": {
-          "net": 66,
-          "age": 19,
+          "net": 67,
+          "age": 20,
           "vol": 10,
           "budget": 20,
           "stage": 18,
@@ -175,12 +175,12 @@
           "comp_news": 6,
           "direct_news": 7,
           "vip_news": 17,
-          "avg_age": 37,
+          "avg_age": 38,
           "count": 14
         },
         "KUH": {
-          "net": 68,
-          "age": 18,
+          "net": 69,
+          "age": 19,
           "vol": 12,
           "budget": 20,
           "stage": 18,
@@ -193,12 +193,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 17,
-          "avg_age": 35,
+          "avg_age": 36,
           "count": 23
         },
         "LAH": {
-          "net": 75,
-          "age": 20,
+          "net": 76,
+          "age": 21,
           "vol": 11,
           "budget": 20,
           "stage": 18,
@@ -211,7 +211,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 17,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 17
         }
       },
@@ -221,7 +221,7 @@
         "KUH": 23,
         "LAH": 17
       },
-      "opportunity_score": 75,
+      "opportunity_score": 76,
       "signal_counts": {
         "total": 41,
         "direct": 18,
@@ -416,18 +416,18 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 81,
-      "avg_fleet_age": 40.6,
-      "oldest_fleet_age": 42,
+      "avg_fleet_age": 41.6,
+      "oldest_fleet_age": 43,
       "platform_scores": {
-        "FA-50": 61,
-        "KF-21": 51,
-        "KUH": 69,
-        "LAH": 55
+        "FA-50": 62,
+        "KF-21": 52,
+        "KUH": 70,
+        "LAH": 56
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 61,
-          "age": 21,
+          "net": 62,
+          "age": 22,
           "vol": 12,
           "budget": 8,
           "stage": 20,
@@ -439,12 +439,12 @@
           "comp_news": 6,
           "direct_news": 1,
           "vip_news": 5,
-          "avg_age": 39,
+          "avg_age": 40,
           "count": 25
         },
         "KF-21": {
-          "net": 51,
-          "age": 19,
+          "net": 52,
+          "age": 20,
           "vol": 8,
           "budget": 6,
           "stage": 18,
@@ -457,12 +457,12 @@
           "comp_news": 6,
           "direct_news": 3,
           "vip_news": 5,
-          "avg_age": 37,
+          "avg_age": 38,
           "count": 8
         },
         "KUH": {
-          "net": 69,
-          "age": 23,
+          "net": 70,
+          "age": 24,
           "vol": 14,
           "budget": 8,
           "stage": 18,
@@ -475,12 +475,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 5,
-          "avg_age": 42,
+          "avg_age": 43,
           "count": 48
         },
         "LAH": {
-          "net": 55,
-          "age": 22,
+          "net": 56,
+          "age": 23,
           "vol": 4,
           "budget": 8,
           "stage": 18,
@@ -492,7 +492,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 5,
-          "avg_age": 40.6,
+          "avg_age": 41.6,
           "count": 0
         }
       },
@@ -502,7 +502,7 @@
         "KUH": 48,
         "LAH": 0
       },
-      "opportunity_score": 69,
+      "opportunity_score": 70,
       "signal_counts": {
         "total": 14,
         "direct": 3,
@@ -719,18 +719,18 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 126,
-      "avg_fleet_age": 33.7,
-      "oldest_fleet_age": 38,
+      "avg_fleet_age": 34.7,
+      "oldest_fleet_age": 39,
       "platform_scores": {
-        "FA-50": 67,
+        "FA-50": 68,
         "KF-21": 60,
-        "KUH": 68,
-        "LAH": 68
+        "KUH": 69,
+        "LAH": 69
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 67,
-          "age": 14,
+          "net": 68,
+          "age": 15,
           "vol": 12,
           "budget": 14,
           "stage": 20,
@@ -743,7 +743,7 @@
           "comp_news": 1,
           "direct_news": 1,
           "vip_news": 5,
-          "avg_age": 30,
+          "avg_age": 31,
           "count": 28
         },
         "KF-21": {
@@ -762,12 +762,12 @@
           "comp_news": 9,
           "direct_news": 22,
           "vip_news": 5,
-          "avg_age": 36,
+          "avg_age": 37,
           "count": 14
         },
         "KUH": {
-          "net": 68,
-          "age": 17,
+          "net": 69,
+          "age": 18,
           "vol": 16,
           "budget": 14,
           "stage": 18,
@@ -779,12 +779,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 5,
-          "avg_age": 34,
+          "avg_age": 35,
           "count": 71
         },
         "LAH": {
-          "net": 68,
-          "age": 20,
+          "net": 69,
+          "age": 21,
           "vol": 10,
           "budget": 14,
           "stage": 18,
@@ -797,7 +797,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 5,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 13
         }
       },
@@ -807,7 +807,7 @@
         "KUH": 71,
         "LAH": 13
       },
-      "opportunity_score": 68,
+      "opportunity_score": 69,
       "signal_counts": {
         "total": 36,
         "direct": 22,
@@ -1004,11 +1004,11 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 86,
-      "avg_fleet_age": 32.2,
-      "oldest_fleet_age": 40,
+      "avg_fleet_age": 33.2,
+      "oldest_fleet_age": 41,
       "platform_scores": {
         "FA-50": 55,
-        "KF-21": 60,
+        "KF-21": 61,
         "KUH": 65,
         "LAH": 62
       },
@@ -1027,12 +1027,12 @@
           "comp_news": 0,
           "direct_news": 9,
           "vip_news": 12,
-          "avg_age": 10,
+          "avg_age": 11,
           "count": 12
         },
         "KF-21": {
-          "net": 60,
-          "age": 15,
+          "net": 61,
+          "age": 16,
           "vol": 12,
           "budget": 6,
           "stage": 18,
@@ -1045,7 +1045,7 @@
           "comp_news": 0,
           "direct_news": 12,
           "vip_news": 12,
-          "avg_age": 31,
+          "avg_age": 32,
           "count": 24
         },
         "KUH": {
@@ -1062,7 +1062,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 12,
-          "avg_age": 40,
+          "avg_age": 41,
           "count": 26
         },
         "LAH": {
@@ -1079,7 +1079,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 12,
-          "avg_age": 36,
+          "avg_age": 37,
           "count": 24
         }
       },
@@ -1286,16 +1286,28 @@
       "fleet_source_urls_extra": [
         "https://en.wikipedia.org/wiki/List_of_equipment_of_the_Peruvian_Army"
       ],
+      "confirmed_awards": [
+        {
+          "key": "PER__f16v__2026",
+          "date": "2026-12-07",
+          "aircraft": "F-16V Block 70",
+          "class_id": "KF-21",
+          "units": 24,
+          "value_text": "$3.5B",
+          "source": "The Aviationist / EurAsian Times",
+          "url": "https://theaviationist.com/"
+        }
+      ],
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 111,
-      "avg_fleet_age": 37.1,
-      "oldest_fleet_age": 40,
+      "avg_fleet_age": 38.1,
+      "oldest_fleet_age": 41,
       "platform_scores": {
         "FA-50": 63,
-        "KF-21": 44,
+        "KF-21": 45,
         "KUH": 60,
-        "LAH": 58
+        "LAH": 59
       },
       "platform_score_breakdown": {
         "FA-50": {
@@ -1312,12 +1324,12 @@
           "comp_news": 4,
           "direct_news": 2,
           "vip_news": 5,
-          "avg_age": 40,
+          "avg_age": 41,
           "count": 32
         },
         "KF-21": {
-          "net": 44,
-          "age": 20,
+          "net": 45,
+          "age": 21,
           "vol": 7,
           "budget": 3,
           "stage": 18,
@@ -1331,7 +1343,7 @@
           "comp_news": 4,
           "direct_news": 2,
           "vip_news": 5,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 6
         },
         "KUH": {
@@ -1348,12 +1360,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 5,
-          "avg_age": 36,
+          "avg_age": 37,
           "count": 55
         },
         "LAH": {
-          "net": 58,
-          "age": 18,
+          "net": 59,
+          "age": 19,
           "vol": 11,
           "budget": 5,
           "stage": 18,
@@ -1366,7 +1378,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 5,
-          "avg_age": 35,
+          "avg_age": 36,
           "count": 18
         }
       },
@@ -1551,18 +1563,18 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 41,
-      "avg_fleet_age": 30.2,
-      "oldest_fleet_age": 32,
+      "avg_fleet_age": 31.2,
+      "oldest_fleet_age": 33,
       "platform_scores": {
-        "FA-50": 60,
+        "FA-50": 61,
         "KF-21": 59,
         "KUH": 45,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 60,
-          "age": 16,
+          "net": 61,
+          "age": 17,
           "vol": 10,
           "budget": 9,
           "stage": 20,
@@ -1575,7 +1587,7 @@
           "comp_news": 0,
           "direct_news": 12,
           "vip_news": 1,
-          "avg_age": 32,
+          "avg_age": 33,
           "count": 16
         },
         "KF-21": {
@@ -1593,7 +1605,7 @@
           "comp_news": 0,
           "direct_news": 4,
           "vip_news": 1,
-          "avg_age": 29,
+          "avg_age": 30,
           "count": 25
         },
         "KUH": {
@@ -1611,7 +1623,7 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 1,
-          "avg_age": 30.2,
+          "avg_age": 31.2,
           "count": 0
         },
         "LAH": null
@@ -1622,7 +1634,7 @@
         "KUH": 0,
         "LAH": 0
       },
-      "opportunity_score": 60,
+      "opportunity_score": 61,
       "signal_counts": {
         "total": 16,
         "direct": 15,
@@ -1812,8 +1824,8 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 134,
-      "avg_fleet_age": 14.6,
-      "oldest_fleet_age": 18,
+      "avg_fleet_age": 15.6,
+      "oldest_fleet_age": 19,
       "platform_scores": {
         "FA-50": 54,
         "KF-21": null,
@@ -1835,7 +1847,7 @@
           "comp_news": 0,
           "direct_news": 3,
           "vip_news": 4,
-          "avg_age": 10,
+          "avg_age": 11,
           "count": 38
         },
         "KF-21": null,
@@ -1853,7 +1865,7 @@
           "comp_news": 0,
           "direct_news": 7,
           "vip_news": 4,
-          "avg_age": 18,
+          "avg_age": 19,
           "count": 47
         },
         "LAH": {
@@ -1871,7 +1883,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 4,
-          "avg_age": 15,
+          "avg_age": 16,
           "count": 49
         }
       },
@@ -2052,13 +2064,13 @@
       "stage_tier": 5,
       "stage_label": "기존 운용국",
       "total_legacy_count": 9,
-      "avg_fleet_age": 20.4,
-      "oldest_fleet_age": 32,
+      "avg_fleet_age": 21.4,
+      "oldest_fleet_age": 33,
       "platform_scores": {
         "FA-50": 34,
         "KF-21": null,
-        "KUH": 48,
-        "LAH": 33
+        "KUH": 49,
+        "LAH": 34
       },
       "platform_score_breakdown": {
         "FA-50": {
@@ -2075,13 +2087,13 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 6,
+          "avg_age": 7,
           "count": 4
         },
         "KF-21": null,
         "KUH": {
-          "net": 48,
-          "age": 16,
+          "net": 49,
+          "age": 17,
           "vol": 7,
           "budget": 4,
           "stage": 18,
@@ -2094,12 +2106,12 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 32,
+          "avg_age": 33,
           "count": 5
         },
         "LAH": {
-          "net": 33,
-          "age": 7,
+          "net": 34,
+          "age": 8,
           "vol": 4,
           "budget": 4,
           "stage": 18,
@@ -2112,7 +2124,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 20.4,
+          "avg_age": 21.4,
           "count": 0
         }
       },
@@ -2122,7 +2134,7 @@
         "KUH": 5,
         "LAH": 0
       },
-      "opportunity_score": 48,
+      "opportunity_score": 49,
       "signal_counts": {
         "total": 1,
         "direct": 1,
@@ -2273,13 +2285,13 @@
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 261,
-      "avg_fleet_age": 37.4,
-      "oldest_fleet_age": 40,
+      "avg_fleet_age": 38.4,
+      "oldest_fleet_age": 41,
       "platform_scores": {
         "FA-50": 80,
         "KF-21": 71,
-        "KUH": 62,
-        "LAH": 67
+        "KUH": 63,
+        "LAH": 68
       },
       "platform_score_breakdown": {
         "FA-50": {
@@ -2297,7 +2309,7 @@
           "comp_news": 0,
           "direct_news": 2,
           "vip_news": 14,
-          "avg_age": 36,
+          "avg_age": 37,
           "count": 81
         },
         "KF-21": {
@@ -2317,12 +2329,12 @@
           "comp_news": 9,
           "direct_news": 4,
           "vip_news": 14,
-          "avg_age": 40,
+          "avg_age": 41,
           "count": 140
         },
         "KUH": {
-          "net": 62,
-          "age": 15,
+          "net": 63,
+          "age": 16,
           "vol": 10,
           "budget": 20,
           "stage": 14,
@@ -2334,12 +2346,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 14,
-          "avg_age": 31,
+          "avg_age": 32,
           "count": 14
         },
         "LAH": {
-          "net": 67,
-          "age": 15,
+          "net": 68,
+          "age": 16,
           "vol": 12,
           "budget": 20,
           "stage": 14,
@@ -2352,7 +2364,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 14,
-          "avg_age": 31,
+          "avg_age": 32,
           "count": 26
         }
       },
@@ -2511,18 +2523,18 @@
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 694,
-      "avg_fleet_age": 42,
-      "oldest_fleet_age": 42,
+      "avg_fleet_age": 43,
+      "oldest_fleet_age": 43,
       "platform_scores": {
-        "FA-50": 66,
+        "FA-50": 67,
         "KF-21": null,
         "KUH": null,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 66,
-          "age": 23,
+          "net": 67,
+          "age": 24,
           "vol": 20,
           "budget": 20,
           "stage": 14,
@@ -2535,7 +2547,7 @@
           "comp_news": 1,
           "direct_news": 0,
           "vip_news": 4,
-          "avg_age": 42,
+          "avg_age": 43,
           "count": 694
         },
         "KF-21": null,
@@ -2548,7 +2560,7 @@
         "KUH": 0,
         "LAH": 0
       },
-      "opportunity_score": 66,
+      "opportunity_score": 67,
       "signal_counts": {
         "total": 14,
         "direct": 0,
@@ -2617,6 +2629,256 @@
           "competitors": [
             "F-35A"
           ],
+          "vip_roles": []
+        }
+      ]
+    },
+    {
+      "iso3": "EGY",
+      "name_ko": "이집트",
+      "name_en": "Egypt",
+      "continent": "MENA",
+      "coords": [
+        30.8,
+        26.82
+      ],
+      "kai_status": "유력잠재국",
+      "target_platforms": [
+        "FA-50",
+        "LAH",
+        "KUH"
+      ],
+      "competitors": [
+        "M-346",
+        "L-15",
+        "Tejas",
+        "Hurjet",
+        "AW149"
+      ],
+      "budget_usd_b": 2.5,
+      "budget_gdp_pct": 0.6,
+      "budget_5y_cagr": -11.1,
+      "expected_window": "2026-2029",
+      "procurement_stage": "경쟁평가·현지생산협의",
+      "fleets": [
+        {
+          "model": "Alpha Jet / K-8E / L-39",
+          "category": "경전투·훈련기",
+          "count": 94,
+          "delivery_year": 1988,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2030",
+          "note": "이집트 고등훈련기 현지생산(36~100대) 핵심 타겟",
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "K-8 jet trainer(30), Aero L-39 primary trainer(11), Alpha Jet advanced trainer(53)"
+        },
+        {
+          "model": "SA342 Gazelle 무장헬기",
+          "category": "무장헬기",
+          "count": 48,
+          "delivery_year": 1986,
+          "replacement_kai": [
+            "LAH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "노후 가젤 대전차 무장헬기 대체",
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "Aérospatiale Gazelle scout / anti-armor(45), Aérospatiale Gazelle scout / anti-armor(3)"
+        },
+        {
+          "model": "Mi-8 / Mi-17 기동헬기",
+          "category": "기동헬기",
+          "count": 43,
+          "delivery_year": 1989,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2027-2032",
+          "note": "구형 소련제 기동헬기 현대화",
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2024",
+          "verified_detail": "Mil Mi-8 utility(40), Mil Mi-17 utility(3)"
+        }
+      ],
+      "g2g_note": "K9 자주포 대규모 계약 선례, 이집트 공군 FA-50 현지생산 협상 핵심 타겟",
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 4.51
+        },
+        {
+          "year": 2021,
+          "usd_b": 5.17
+        },
+        {
+          "year": 2022,
+          "usd_b": 4.65
+        },
+        {
+          "year": 2023,
+          "usd_b": 3.17
+        },
+        {
+          "year": 2024,
+          "usd_b": 2.4
+        },
+        {
+          "year": 2025,
+          "usd_b": 2.5
+        }
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0,
+      "fleet_source_name": "FlightGlobal World Air Forces 2024",
+      "fleet_source_url": "https://en.wikipedia.org/wiki/Egyptian_Air_Force",
+      "fleet_synced_at": "2026-12-28",
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/EGY/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "stage_tier": 4,
+      "stage_label": "입찰·경쟁 중",
+      "total_legacy_count": 185,
+      "avg_fleet_age": 39.3,
+      "oldest_fleet_age": 41,
+      "platform_scores": {
+        "FA-50": 60,
+        "KF-21": null,
+        "KUH": 54,
+        "LAH": 59
+      },
+      "platform_score_breakdown": {
+        "FA-50": {
+          "net": 60,
+          "age": 21,
+          "vol": 17,
+          "budget": 5,
+          "stage": 14,
+          "momentum": 13,
+          "comp_penalty": -10,
+          "rivals": [
+            "M-346",
+            "L-15",
+            "Tejas",
+            "Hurjet"
+          ],
+          "comp_news": 0,
+          "direct_news": 8,
+          "vip_news": 3,
+          "avg_age": 39,
+          "count": 94
+        },
+        "KF-21": null,
+        "KUH": {
+          "net": 54,
+          "age": 20,
+          "vol": 14,
+          "budget": 5,
+          "stage": 14,
+          "momentum": 4,
+          "comp_penalty": -3,
+          "rivals": [
+            "AW149"
+          ],
+          "comp_news": 0,
+          "direct_news": 0,
+          "vip_news": 3,
+          "avg_age": 38,
+          "count": 43
+        },
+        "LAH": {
+          "net": 59,
+          "age": 22,
+          "vol": 14,
+          "budget": 5,
+          "stage": 14,
+          "momentum": 4,
+          "comp_penalty": 0,
+          "rivals": [
+            "M-346",
+            "L-15"
+          ],
+          "comp_news": 0,
+          "direct_news": 0,
+          "vip_news": 3,
+          "avg_age": 41,
+          "count": 48
+        }
+      },
+      "platform_fleet_counts": {
+        "FA-50": 94,
+        "KF-21": 0,
+        "KUH": 43,
+        "LAH": 48
+      },
+      "opportunity_score": 60,
+      "signal_counts": {
+        "total": 12,
+        "direct": 8,
+        "competitor": 1,
+        "vip": 3,
+        "kr_vip": 3
+      },
+      "recent_signals": [
+        {
+          "id": "2026-12-31_WydtOyKiC8g7",
+          "track": "C",
+          "title_ko": "한-이집트 외교장관 통화, 전략적 동반자 관계 강화",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Tb3NnWFZNaG8zamJRempZb0hxVEFxSzJjdDNGR0lGLUpwVEJBZFVWRW81d3VJNkIyZTUydURDSUVCNm1CQ25KYi1WMnBRbkFuSU04SGkxM2JUMXl3emhCb210dkV1aXFKTUtveWlB?oc=5",
+          "published_at": "2026-12-31T01:14:06.000Z",
+          "briefing_date": "2027-01-01",
+          "target_platforms": [
+            "FA-50",
+            "LAH"
+          ],
+          "competitors": [],
+          "vip_roles": [
+            "외교장관"
+          ]
+        },
+        {
+          "id": "2026-12-31_7ZWcwrfsnbTs",
+          "track": "C",
+          "title_ko": "한-이집트 외교장관, 정상회담 후속조치 논의",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56dHBzU1RLbVlKZXozX01OSUtpNk9LRXpGRVJQcTZfYUViVXN4Ny0zMGZmaFZMRThjczZQYnZ2ckhCa2dDQnpERVZiSC1QUkMyOTFPaTVteUxwQjgzV0FHQUJZZ0l0WmlIVkE?oc=5",
+          "published_at": "2026-12-31T00:44:21.000Z",
+          "briefing_date": "2027-01-01",
+          "target_platforms": [
+            "FA-50",
+            "LAH"
+          ],
+          "competitors": [],
+          "vip_roles": [
+            "대통령·정상",
+            "외교장관"
+          ]
+        },
+        {
+          "id": "2026-12-29_RWd5cHQgaW4g",
+          "track": "A",
+          "title_ko": "이집트, FA-50 최대 100대 도입 위한 한국과 협상 가속",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3lxOTRwX25EbnIxdF80V2FxUElGQ29YeUg4TFVUaTZnWDVDcXhYU1ZuT1J4ZC1XdUVwc1p6dXZjZ3dTMDc4LWtoTF9XcDJDc0tJcG5jRUtJQ2d3WFBXWjI3MmwwX0ZfZEVIOW9sTVBIMjV2Wll3R0lIenFZMko5My1xX0swbkU?oc=5",
+          "published_at": "2026-12-29T07:15:24.000Z",
+          "briefing_date": "2026-12-30",
+          "target_platforms": [
+            "FA-50"
+          ],
+          "competitors": [],
+          "vip_roles": []
+        },
+        {
+          "id": "2026-11-30_7IS46rOEIOqy",
+          "track": "A",
+          "title_ko": "세계 경공격기 평가 2위 오른 KAI 'FA-50'… 이집트 수출 가능성은",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11QlJJeHZSZ2tyZjZNMWFiclZqSDFIdUljcE5vZUNhVDRFRm5wMG5NbVlKdkt1Z29NdTZXODNRTXIxNXRnMFo0WEF3?oc=5",
+          "published_at": "2026-11-30T08:00:00.000Z",
+          "briefing_date": "2026-11-30",
+          "target_platforms": [
+            "FA-50"
+          ],
+          "competitors": [],
           "vip_roles": []
         }
       ]
@@ -2726,11 +2988,11 @@
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 37,
-      "avg_fleet_age": 39.5,
-      "oldest_fleet_age": 43,
+      "avg_fleet_age": 40.5,
+      "oldest_fleet_age": 44,
       "platform_scores": {
         "FA-50": 54,
-        "KF-21": 43,
+        "KF-21": 44,
         "KUH": 60,
         "LAH": null
       },
@@ -2750,12 +3012,12 @@
           "comp_news": 4,
           "direct_news": 1,
           "vip_news": 1,
-          "avg_age": 43,
+          "avg_age": 44,
           "count": 10
         },
         "KF-21": {
-          "net": 43,
-          "age": 19,
+          "net": 44,
+          "age": 20,
           "vol": 10,
           "budget": 13,
           "stage": 14,
@@ -2769,7 +3031,7 @@
           "comp_news": 4,
           "direct_news": 0,
           "vip_news": 1,
-          "avg_age": 37,
+          "avg_age": 38,
           "count": 16
         },
         "KUH": {
@@ -2787,7 +3049,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 1,
-          "avg_age": 40,
+          "avg_age": 41,
           "count": 11
         },
         "LAH": null
@@ -2949,8 +3211,8 @@
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 19,
-      "avg_fleet_age": 54,
-      "oldest_fleet_age": 54,
+      "avg_fleet_age": 55,
+      "oldest_fleet_age": 55,
       "platform_scores": {
         "FA-50": 60,
         "KF-21": null,
@@ -2974,7 +3236,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 54,
+          "avg_age": 55,
           "count": 19
         },
         "KF-21": null,
@@ -3058,256 +3320,6 @@
           "competitors": [
             "F-35A"
           ],
-          "vip_roles": []
-        }
-      ]
-    },
-    {
-      "iso3": "EGY",
-      "name_ko": "이집트",
-      "name_en": "Egypt",
-      "continent": "MENA",
-      "coords": [
-        30.8,
-        26.82
-      ],
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50",
-        "LAH",
-        "KUH"
-      ],
-      "competitors": [
-        "M-346",
-        "L-15",
-        "Tejas",
-        "Hurjet",
-        "AW149"
-      ],
-      "budget_usd_b": 2.5,
-      "budget_gdp_pct": 0.6,
-      "budget_5y_cagr": -11.1,
-      "expected_window": "2026-2029",
-      "procurement_stage": "경쟁평가·현지생산협의",
-      "fleets": [
-        {
-          "model": "Alpha Jet / K-8E / L-39",
-          "category": "경전투·훈련기",
-          "count": 94,
-          "delivery_year": 1988,
-          "replacement_kai": [
-            "FA-50"
-          ],
-          "expected_window": "2026-2030",
-          "note": "이집트 고등훈련기 현지생산(36~100대) 핵심 타겟",
-          "count_verified": true,
-          "verified_source": "FlightGlobal World Air Forces 2024",
-          "verified_detail": "K-8 jet trainer(30), Aero L-39 primary trainer(11), Alpha Jet advanced trainer(53)"
-        },
-        {
-          "model": "SA342 Gazelle 무장헬기",
-          "category": "무장헬기",
-          "count": 48,
-          "delivery_year": 1986,
-          "replacement_kai": [
-            "LAH"
-          ],
-          "expected_window": "2027-2032",
-          "note": "노후 가젤 대전차 무장헬기 대체",
-          "count_verified": true,
-          "verified_source": "FlightGlobal World Air Forces 2024",
-          "verified_detail": "Aérospatiale Gazelle scout / anti-armor(45), Aérospatiale Gazelle scout / anti-armor(3)"
-        },
-        {
-          "model": "Mi-8 / Mi-17 기동헬기",
-          "category": "기동헬기",
-          "count": 43,
-          "delivery_year": 1989,
-          "replacement_kai": [
-            "KUH"
-          ],
-          "expected_window": "2027-2032",
-          "note": "구형 소련제 기동헬기 현대화",
-          "count_verified": true,
-          "verified_source": "FlightGlobal World Air Forces 2024",
-          "verified_detail": "Mil Mi-8 utility(40), Mil Mi-17 utility(3)"
-        }
-      ],
-      "g2g_note": "K9 자주포 대규모 계약 선례, 이집트 공군 FA-50 현지생산 협상 핵심 타겟",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 4.51
-        },
-        {
-          "year": 2021,
-          "usd_b": 5.17
-        },
-        {
-          "year": 2022,
-          "usd_b": 4.65
-        },
-        {
-          "year": 2023,
-          "usd_b": 3.17
-        },
-        {
-          "year": 2024,
-          "usd_b": 2.4
-        },
-        {
-          "year": 2025,
-          "usd_b": 2.5
-        }
-      ],
-      "kai_exports": [],
-      "kai_export_total": 0,
-      "fleet_source_name": "FlightGlobal World Air Forces 2024",
-      "fleet_source_url": "https://en.wikipedia.org/wiki/Egyptian_Air_Force",
-      "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/EGY/indicator/MS.MIL.XPND.CD?downloadformat=csv",
-      "stage_tier": 4,
-      "stage_label": "입찰·경쟁 중",
-      "total_legacy_count": 185,
-      "avg_fleet_age": 38.3,
-      "oldest_fleet_age": 40,
-      "platform_scores": {
-        "FA-50": 59,
-        "KF-21": null,
-        "KUH": 53,
-        "LAH": 59
-      },
-      "platform_score_breakdown": {
-        "FA-50": {
-          "net": 59,
-          "age": 20,
-          "vol": 17,
-          "budget": 5,
-          "stage": 14,
-          "momentum": 13,
-          "comp_penalty": -10,
-          "rivals": [
-            "M-346",
-            "L-15",
-            "Tejas",
-            "Hurjet"
-          ],
-          "comp_news": 0,
-          "direct_news": 8,
-          "vip_news": 3,
-          "avg_age": 38,
-          "count": 94
-        },
-        "KF-21": null,
-        "KUH": {
-          "net": 53,
-          "age": 19,
-          "vol": 14,
-          "budget": 5,
-          "stage": 14,
-          "momentum": 4,
-          "comp_penalty": -3,
-          "rivals": [
-            "AW149"
-          ],
-          "comp_news": 0,
-          "direct_news": 0,
-          "vip_news": 3,
-          "avg_age": 37,
-          "count": 43
-        },
-        "LAH": {
-          "net": 59,
-          "age": 22,
-          "vol": 14,
-          "budget": 5,
-          "stage": 14,
-          "momentum": 4,
-          "comp_penalty": 0,
-          "rivals": [
-            "M-346",
-            "L-15"
-          ],
-          "comp_news": 0,
-          "direct_news": 0,
-          "vip_news": 3,
-          "avg_age": 40,
-          "count": 48
-        }
-      },
-      "platform_fleet_counts": {
-        "FA-50": 94,
-        "KF-21": 0,
-        "KUH": 43,
-        "LAH": 48
-      },
-      "opportunity_score": 59,
-      "signal_counts": {
-        "total": 12,
-        "direct": 8,
-        "competitor": 1,
-        "vip": 3,
-        "kr_vip": 3
-      },
-      "recent_signals": [
-        {
-          "id": "2026-12-31_WydtOyKiC8g7",
-          "track": "C",
-          "title_ko": "한-이집트 외교장관 통화, 전략적 동반자 관계 강화",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5Tb3NnWFZNaG8zamJRempZb0hxVEFxSzJjdDNGR0lGLUpwVEJBZFVWRW81d3VJNkIyZTUydURDSUVCNm1CQ25KYi1WMnBRbkFuSU04SGkxM2JUMXl3emhCb210dkV1aXFKTUtveWlB?oc=5",
-          "published_at": "2026-12-31T01:14:06.000Z",
-          "briefing_date": "2027-01-01",
-          "target_platforms": [
-            "FA-50",
-            "LAH"
-          ],
-          "competitors": [],
-          "vip_roles": [
-            "외교장관"
-          ]
-        },
-        {
-          "id": "2026-12-31_7ZWcwrfsnbTs",
-          "track": "C",
-          "title_ko": "한-이집트 외교장관, 정상회담 후속조치 논의",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE56dHBzU1RLbVlKZXozX01OSUtpNk9LRXpGRVJQcTZfYUViVXN4Ny0zMGZmaFZMRThjczZQYnZ2ckhCa2dDQnpERVZiSC1QUkMyOTFPaTVteUxwQjgzV0FHQUJZZ0l0WmlIVkE?oc=5",
-          "published_at": "2026-12-31T00:44:21.000Z",
-          "briefing_date": "2027-01-01",
-          "target_platforms": [
-            "FA-50",
-            "LAH"
-          ],
-          "competitors": [],
-          "vip_roles": [
-            "대통령·정상",
-            "외교장관"
-          ]
-        },
-        {
-          "id": "2026-12-29_RWd5cHQgaW4g",
-          "track": "A",
-          "title_ko": "이집트, FA-50 최대 100대 도입 위한 한국과 협상 가속",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNa3lxOTRwX25EbnIxdF80V2FxUElGQ29YeUg4TFVUaTZnWDVDcXhYU1ZuT1J4ZC1XdUVwc1p6dXZjZ3dTMDc4LWtoTF9XcDJDc0tJcG5jRUtJQ2d3WFBXWjI3MmwwX0ZfZEVIOW9sTVBIMjV2Wll3R0lIenFZMko5My1xX0swbkU?oc=5",
-          "published_at": "2026-12-29T07:15:24.000Z",
-          "briefing_date": "2026-12-30",
-          "target_platforms": [
-            "FA-50"
-          ],
-          "competitors": [],
-          "vip_roles": []
-        },
-        {
-          "id": "2026-11-30_7IS46rOEIOqy",
-          "track": "A",
-          "title_ko": "세계 경공격기 평가 2위 오른 KAI 'FA-50'… 이집트 수출 가능성은",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE11QlJJeHZSZ2tyZjZNMWFiclZqSDFIdUljcE5vZUNhVDRFRm5wMG5NbVlKdkt1Z29NdTZXODNRTXIxNXRnMFo0WEF3?oc=5",
-          "published_at": "2026-11-30T08:00:00.000Z",
-          "briefing_date": "2026-11-30",
-          "target_platforms": [
-            "FA-50"
-          ],
-          "competitors": [],
           "vip_roles": []
         }
       ]
@@ -3401,21 +3413,33 @@
       "fleet_source_url": "https://en.wikipedia.org/wiki/List_of_active_United_Kingdom_military_aircraft",
       "fleet_synced_at": "2026-12-28",
       "budget_source_url": "https://api.worldbank.org/v2/en/country/GBR/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "confirmed_awards": [
+        {
+          "key": "GBR__aw149__2026",
+          "date": "2026-03-23",
+          "aircraft": "AW149",
+          "class_id": "KUH",
+          "units": 23,
+          "value_text": "$1.3B (£1B)",
+          "source": "Breaking Defense",
+          "url": "https://breakingdefense.com/"
+        }
+      ],
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 58,
-      "avg_fleet_age": 26.8,
-      "oldest_fleet_age": 36,
+      "avg_fleet_age": 27.8,
+      "oldest_fleet_age": 37,
       "platform_scores": {
-        "FA-50": 46,
+        "FA-50": 47,
         "KF-21": null,
         "KUH": 56,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 46,
-          "age": 5,
+          "net": 47,
+          "age": 6,
           "vol": 12,
           "budget": 20,
           "stage": 14,
@@ -3428,7 +3452,7 @@
           "comp_news": 3,
           "direct_news": 2,
           "vip_news": 0,
-          "avg_age": 17,
+          "avg_age": 18,
           "count": 28
         },
         "KF-21": null,
@@ -3447,7 +3471,7 @@
           "comp_news": 3,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 36,
+          "avg_age": 37,
           "count": 30
         },
         "LAH": null
@@ -3622,18 +3646,18 @@
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 35,
-      "avg_fleet_age": 36.1,
-      "oldest_fleet_age": 44,
+      "avg_fleet_age": 37.1,
+      "oldest_fleet_age": 45,
       "platform_scores": {
-        "FA-50": 55,
-        "KF-21": 37,
-        "KUH": 48,
+        "FA-50": 56,
+        "KF-21": 38,
+        "KUH": 49,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 55,
-          "age": 24,
+          "net": 56,
+          "age": 25,
           "vol": 9,
           "budget": 11,
           "stage": 14,
@@ -3645,12 +3669,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 44,
+          "avg_age": 45,
           "count": 12
         },
         "KF-21": {
-          "net": 37,
-          "age": 16,
+          "net": 38,
+          "age": 17,
           "vol": 12,
           "budget": 7,
           "stage": 14,
@@ -3664,12 +3688,12 @@
           "comp_news": 1,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 32,
+          "avg_age": 33,
           "count": 23
         },
         "KUH": {
-          "net": 48,
-          "age": 19,
+          "net": 49,
+          "age": 20,
           "vol": 4,
           "budget": 11,
           "stage": 14,
@@ -3682,7 +3706,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 36.1,
+          "avg_age": 37.1,
           "count": 0
         },
         "LAH": null
@@ -3693,7 +3717,7 @@
         "KUH": 0,
         "LAH": 0
       },
-      "opportunity_score": 55,
+      "opportunity_score": 56,
       "signal_counts": {
         "total": 1,
         "direct": 0,
@@ -3810,18 +3834,18 @@
       "stage_tier": 4,
       "stage_label": "입찰·경쟁 중",
       "total_legacy_count": 12,
-      "avg_fleet_age": 40.5,
-      "oldest_fleet_age": 41,
+      "avg_fleet_age": 41.5,
+      "oldest_fleet_age": 42,
       "platform_scores": {
-        "FA-50": 52,
+        "FA-50": 53,
         "KF-21": null,
-        "KUH": 45,
+        "KUH": 46,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 52,
-          "age": 22,
+          "net": 53,
+          "age": 23,
           "vol": 9,
           "budget": 8,
           "stage": 14,
@@ -3834,13 +3858,13 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 1,
-          "avg_age": 41,
+          "avg_age": 42,
           "count": 10
         },
         "KF-21": null,
         "KUH": {
-          "net": 45,
-          "age": 20,
+          "net": 46,
+          "age": 21,
           "vol": 4,
           "budget": 8,
           "stage": 14,
@@ -3852,7 +3876,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 1,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 2
         },
         "LAH": null
@@ -3863,7 +3887,7 @@
         "KUH": 2,
         "LAH": 0
       },
-      "opportunity_score": 52,
+      "opportunity_score": 53,
       "signal_counts": {
         "total": 2,
         "direct": 1,
@@ -3994,12 +4018,12 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 99,
-      "avg_fleet_age": 30.1,
-      "oldest_fleet_age": 31,
+      "avg_fleet_age": 31.1,
+      "oldest_fleet_age": 32,
       "platform_scores": {
         "FA-50": 56,
         "KF-21": null,
-        "KUH": 65,
+        "KUH": 66,
         "LAH": null
       },
       "platform_score_breakdown": {
@@ -4018,13 +4042,13 @@
           "comp_news": 0,
           "direct_news": 2,
           "vip_news": 13,
-          "avg_age": 26,
+          "avg_age": 27,
           "count": 18
         },
         "KF-21": null,
         "KUH": {
-          "net": 65,
-          "age": 15,
+          "net": 66,
+          "age": 16,
           "vol": 16,
           "budget": 18,
           "stage": 10,
@@ -4037,7 +4061,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 13,
-          "avg_age": 31,
+          "avg_age": 32,
           "count": 81
         },
         "LAH": null
@@ -4048,7 +4072,7 @@
         "KUH": 81,
         "LAH": 0
       },
-      "opportunity_score": 65,
+      "opportunity_score": 66,
       "signal_counts": {
         "total": 16,
         "direct": 2,
@@ -4202,18 +4226,18 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 200,
-      "avg_fleet_age": 25.2,
-      "oldest_fleet_age": 34,
+      "avg_fleet_age": 26.2,
+      "oldest_fleet_age": 35,
       "platform_scores": {
-        "FA-50": 46,
-        "KF-21": 61,
-        "KUH": 58,
-        "LAH": 57
+        "FA-50": 47,
+        "KF-21": 62,
+        "KUH": 59,
+        "LAH": 58
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 46,
-          "age": 11,
+          "net": 47,
+          "age": 12,
           "vol": 4,
           "budget": 14,
           "stage": 10,
@@ -4226,12 +4250,12 @@
           "comp_news": 0,
           "direct_news": 4,
           "vip_news": 5,
-          "avg_age": 25.2,
+          "avg_age": 26.2,
           "count": 0
         },
         "KF-21": {
-          "net": 61,
-          "age": 9,
+          "net": 62,
+          "age": 10,
           "vol": 18,
           "budget": 14,
           "stage": 10,
@@ -4243,12 +4267,12 @@
           "comp_news": 1,
           "direct_news": 10,
           "vip_news": 5,
-          "avg_age": 23,
+          "avg_age": 24,
           "count": 135
         },
         "KUH": {
-          "net": 58,
-          "age": 17,
+          "net": 59,
+          "age": 18,
           "vol": 11,
           "budget": 14,
           "stage": 10,
@@ -4260,12 +4284,12 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 5,
-          "avg_age": 34,
+          "avg_age": 35,
           "count": 20
         },
         "LAH": {
-          "net": 57,
-          "age": 13,
+          "net": 58,
+          "age": 14,
           "vol": 14,
           "budget": 14,
           "stage": 10,
@@ -4278,7 +4302,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 5,
-          "avg_age": 28,
+          "avg_age": 29,
           "count": 45
         }
       },
@@ -4288,7 +4312,7 @@
         "KUH": 20,
         "LAH": 45
       },
-      "opportunity_score": 61,
+      "opportunity_score": 62,
       "signal_counts": {
         "total": 18,
         "direct": 12,
@@ -4358,210 +4382,6 @@
             "Rafale"
           ],
           "vip_roles": []
-        }
-      ]
-    },
-    {
-      "iso3": "AUT",
-      "name_ko": "오스트리아",
-      "name_en": "Austria",
-      "continent": "Europe",
-      "coords": [
-        14.55,
-        47.52
-      ],
-      "kai_status": "유력잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [
-        "M-346",
-        "L-39NG",
-        "AW169M",
-        "UH-60"
-      ],
-      "budget_usd_b": 6.35,
-      "budget_gdp_pct": 1.1,
-      "budget_5y_cagr": 10.6,
-      "expected_window": "2026-2030",
-      "procurement_stage": "소요제기·도입검토",
-      "fleets": [
-        {
-          "model": "Saab 105OE (퇴역 공백)",
-          "category": "경전투·훈련기",
-          "count": 12,
-          "delivery_year": 1972,
-          "replacement_kai": [
-            "FA-50"
-          ],
-          "expected_window": "2026-2029",
-          "note": "고등훈련·경공격기 공백(M-346FA와 경합)",
-          "count_verified": "requirement",
-          "verified_source": "FlightGlobal World Air Forces 2026 (공식 소요·퇴역 공백)",
-          "verified_detail": "고등훈련·경공격기 공백(M-346FA와 경합)"
-        },
-        {
-          "model": "Bell 212 기동헬기",
-          "category": "기동헬기",
-          "count": 22,
-          "delivery_year": 1981,
-          "replacement_kai": [
-            "KUH"
-          ],
-          "expected_window": "2027-2031",
-          "note": "산악·소방·기동 다목적 헬기 대체",
-          "count_verified": true,
-          "verified_source": "FlightGlobal World Air Forces 2026",
-          "verified_detail": "Agusta-Bell AB 212 Utility helicopter(22)"
-        }
-      ],
-      "g2g_note": "유럽 중립국 공군 현대화(2032 플랜), 고등훈련·소방헬기 소요",
-      "kai_exports": [],
-      "kai_export_total": 0,
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 3.84
-        },
-        {
-          "year": 2021,
-          "usd_b": 4.2
-        },
-        {
-          "year": 2022,
-          "usd_b": 3.61
-        },
-        {
-          "year": 2023,
-          "usd_b": 4.45
-        },
-        {
-          "year": 2024,
-          "usd_b": 5.29
-        },
-        {
-          "year": 2025,
-          "usd_b": 6.35
-        }
-      ],
-      "fleet_source_name": "FlightGlobal World Air Forces 2026",
-      "fleet_source_url": "https://en.wikipedia.org/wiki/Austrian_Air_Force",
-      "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/AUT/indicator/MS.MIL.XPND.CD?downloadformat=csv",
-      "stage_tier": 3,
-      "stage_label": "소요 제기·검토",
-      "total_legacy_count": 34,
-      "avg_fleet_age": 48.2,
-      "oldest_fleet_age": 54,
-      "platform_scores": {
-        "FA-50": 53,
-        "KF-21": null,
-        "KUH": 58,
-        "LAH": null
-      },
-      "platform_score_breakdown": {
-        "FA-50": {
-          "net": 53,
-          "age": 25,
-          "vol": 9,
-          "budget": 11,
-          "stage": 10,
-          "momentum": 4,
-          "comp_penalty": -6,
-          "rivals": [
-            "M-346",
-            "L-39NG"
-          ],
-          "comp_news": 0,
-          "direct_news": 0,
-          "vip_news": 3,
-          "avg_age": 54,
-          "count": 12
-        },
-        "KF-21": null,
-        "KUH": {
-          "net": 58,
-          "age": 25,
-          "vol": 11,
-          "budget": 11,
-          "stage": 10,
-          "momentum": 4,
-          "comp_penalty": -3,
-          "rivals": [
-            "UH-60"
-          ],
-          "comp_news": 0,
-          "direct_news": 0,
-          "vip_news": 3,
-          "avg_age": 45,
-          "count": 22
-        },
-        "LAH": null
-      },
-      "platform_fleet_counts": {
-        "FA-50": 12,
-        "KF-21": 0,
-        "KUH": 22,
-        "LAH": 0
-      },
-      "opportunity_score": 58,
-      "signal_counts": {
-        "total": 3,
-        "direct": 0,
-        "competitor": 0,
-        "vip": 3,
-        "kr_vip": 3
-      },
-      "recent_signals": [
-        {
-          "id": "2026-03-16_7L2U66as7JWE",
-          "track": "C",
-          "title_ko": "코리아넷뉴스 - 인도네시아·프랑스 정상 잇따라 국빈 방한···이 대통령과 정상회담",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nV1dvMVRId21ITjNDOTJoaVNhWkxkcGlWQ2NsQS1lcHpmUVR4Y0J0ZHktWE1vZHY2c0NMbldKSDN3VVZSeUNCYkp3bW1UUDVfcWpITE41TWRwX3FreTBualp2UzI5dFpDYU1j?oc=5",
-          "published_at": "2026-03-16T07:00:00.000Z",
-          "briefing_date": "2026-03-31",
-          "target_platforms": [
-            "FA-50",
-            "KF-21"
-          ],
-          "competitors": [],
-          "vip_roles": [
-            "대통령·정상"
-          ]
-        },
-        {
-          "id": "2024-05-29_5bC5LCDssqsg",
-          "track": "C",
-          "title_ko": "尹, 첫 국빈 방한 UAE대통령과 창덕궁 산책…전투기4대 띄웠다",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQU5admp3NGhPSk0tZnRUZF9BcjV6Mk11bTF6MFRVV0ZPNlpaSVpXN1VuZUJjWWVLRjNad2pkc3JTQVN4NjVfdzg1RXdrbTVIUjlpRW1B?oc=5",
-          "published_at": "2024-05-29T07:00:00.000Z",
-          "briefing_date": "2024-05-31",
-          "target_platforms": [
-            "KF-21",
-            "FA-50"
-          ],
-          "competitors": [],
-          "vip_roles": [
-            "대통령·정상"
-          ]
-        },
-        {
-          "id": "2024-05-23_7L2U66as7JWE",
-          "track": "C",
-          "title_ko": "코리아넷뉴스 - UAE 대통령 28~29일 첫 국빈 방한",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2WEhCaXNuNmpkbXVPeXlfYTAzTWk2NlVrSkR1M1lHNkdocXRYaWpkalYzT1VYTmpJci1sYjVHYlRhVVBENzJJQTI4aFZrZVVwN1VuNjlOQTgzZG9MRDE2Qy1vMko4RWhpM1R3?oc=5",
-          "published_at": "2024-05-23T07:00:00.000Z",
-          "briefing_date": "2024-05-31",
-          "target_platforms": [
-            "KF-21",
-            "FA-50"
-          ],
-          "competitors": [],
-          "vip_roles": [
-            "대통령·정상"
-          ]
         }
       ]
     },
@@ -4672,18 +4492,18 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 79,
-      "avg_fleet_age": 33.9,
-      "oldest_fleet_age": 37,
+      "avg_fleet_age": 34.9,
+      "oldest_fleet_age": 38,
       "platform_scores": {
-        "FA-50": 54,
+        "FA-50": 55,
         "KF-21": null,
-        "KUH": 57,
-        "LAH": 51
+        "KUH": 58,
+        "LAH": 52
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 54,
-          "age": 18,
+          "net": 55,
+          "age": 19,
           "vol": 11,
           "budget": 13,
           "stage": 10,
@@ -4695,13 +4515,13 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 4,
-          "avg_age": 35,
+          "avg_age": 36,
           "count": 21
         },
         "KF-21": null,
         "KUH": {
-          "net": 57,
-          "age": 19,
+          "net": 58,
+          "age": 20,
           "vol": 13,
           "budget": 13,
           "stage": 10,
@@ -4713,12 +4533,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 4,
-          "avg_age": 37,
+          "avg_age": 38,
           "count": 38
         },
         "LAH": {
-          "net": 51,
-          "age": 12,
+          "net": 52,
+          "age": 13,
           "vol": 11,
           "budget": 13,
           "stage": 10,
@@ -4731,7 +4551,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 4,
-          "avg_age": 27,
+          "avg_age": 28,
           "count": 20
         }
       },
@@ -4741,7 +4561,7 @@
         "KUH": 38,
         "LAH": 20
       },
-      "opportunity_score": 57,
+      "opportunity_score": 58,
       "signal_counts": {
         "total": 5,
         "direct": 0,
@@ -4808,6 +4628,210 @@
           "target_platforms": [
             "FA-50",
             "KUH"
+          ],
+          "competitors": [],
+          "vip_roles": [
+            "대통령·정상"
+          ]
+        }
+      ]
+    },
+    {
+      "iso3": "AUT",
+      "name_ko": "오스트리아",
+      "name_en": "Austria",
+      "continent": "Europe",
+      "coords": [
+        14.55,
+        47.52
+      ],
+      "kai_status": "유력잠재국",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [
+        "M-346",
+        "L-39NG",
+        "AW169M",
+        "UH-60"
+      ],
+      "budget_usd_b": 6.35,
+      "budget_gdp_pct": 1.1,
+      "budget_5y_cagr": 10.6,
+      "expected_window": "2026-2030",
+      "procurement_stage": "소요제기·도입검토",
+      "fleets": [
+        {
+          "model": "Saab 105OE (퇴역 공백)",
+          "category": "경전투·훈련기",
+          "count": 12,
+          "delivery_year": 1972,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2026-2029",
+          "note": "고등훈련·경공격기 공백(M-346FA와 경합)",
+          "count_verified": "requirement",
+          "verified_source": "FlightGlobal World Air Forces 2026 (공식 소요·퇴역 공백)",
+          "verified_detail": "고등훈련·경공격기 공백(M-346FA와 경합)"
+        },
+        {
+          "model": "Bell 212 기동헬기",
+          "category": "기동헬기",
+          "count": 22,
+          "delivery_year": 1981,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2027-2031",
+          "note": "산악·소방·기동 다목적 헬기 대체",
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2026",
+          "verified_detail": "Agusta-Bell AB 212 Utility helicopter(22)"
+        }
+      ],
+      "g2g_note": "유럽 중립국 공군 현대화(2032 플랜), 고등훈련·소방헬기 소요",
+      "kai_exports": [],
+      "kai_export_total": 0,
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 3.84
+        },
+        {
+          "year": 2021,
+          "usd_b": 4.2
+        },
+        {
+          "year": 2022,
+          "usd_b": 3.61
+        },
+        {
+          "year": 2023,
+          "usd_b": 4.45
+        },
+        {
+          "year": 2024,
+          "usd_b": 5.29
+        },
+        {
+          "year": 2025,
+          "usd_b": 6.35
+        }
+      ],
+      "fleet_source_name": "FlightGlobal World Air Forces 2026",
+      "fleet_source_url": "https://en.wikipedia.org/wiki/Austrian_Air_Force",
+      "fleet_synced_at": "2026-12-28",
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/AUT/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "stage_tier": 3,
+      "stage_label": "소요 제기·검토",
+      "total_legacy_count": 34,
+      "avg_fleet_age": 49.2,
+      "oldest_fleet_age": 55,
+      "platform_scores": {
+        "FA-50": 53,
+        "KF-21": null,
+        "KUH": 58,
+        "LAH": null
+      },
+      "platform_score_breakdown": {
+        "FA-50": {
+          "net": 53,
+          "age": 25,
+          "vol": 9,
+          "budget": 11,
+          "stage": 10,
+          "momentum": 4,
+          "comp_penalty": -6,
+          "rivals": [
+            "M-346",
+            "L-39NG"
+          ],
+          "comp_news": 0,
+          "direct_news": 0,
+          "vip_news": 3,
+          "avg_age": 55,
+          "count": 12
+        },
+        "KF-21": null,
+        "KUH": {
+          "net": 58,
+          "age": 25,
+          "vol": 11,
+          "budget": 11,
+          "stage": 10,
+          "momentum": 4,
+          "comp_penalty": -3,
+          "rivals": [
+            "UH-60"
+          ],
+          "comp_news": 0,
+          "direct_news": 0,
+          "vip_news": 3,
+          "avg_age": 46,
+          "count": 22
+        },
+        "LAH": null
+      },
+      "platform_fleet_counts": {
+        "FA-50": 12,
+        "KF-21": 0,
+        "KUH": 22,
+        "LAH": 0
+      },
+      "opportunity_score": 58,
+      "signal_counts": {
+        "total": 3,
+        "direct": 0,
+        "competitor": 0,
+        "vip": 3,
+        "kr_vip": 3
+      },
+      "recent_signals": [
+        {
+          "id": "2026-03-16_7L2U66as7JWE",
+          "track": "C",
+          "title_ko": "코리아넷뉴스 - 인도네시아·프랑스 정상 잇따라 국빈 방한···이 대통령과 정상회담",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nV1dvMVRId21ITjNDOTJoaVNhWkxkcGlWQ2NsQS1lcHpmUVR4Y0J0ZHktWE1vZHY2c0NMbldKSDN3VVZSeUNCYkp3bW1UUDVfcWpITE41TWRwX3FreTBualp2UzI5dFpDYU1j?oc=5",
+          "published_at": "2026-03-16T07:00:00.000Z",
+          "briefing_date": "2026-03-31",
+          "target_platforms": [
+            "FA-50",
+            "KF-21"
+          ],
+          "competitors": [],
+          "vip_roles": [
+            "대통령·정상"
+          ]
+        },
+        {
+          "id": "2024-05-29_5bC5LCDssqsg",
+          "track": "C",
+          "title_ko": "尹, 첫 국빈 방한 UAE대통령과 창덕궁 산책…전투기4대 띄웠다",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQU5admp3NGhPSk0tZnRUZF9BcjV6Mk11bTF6MFRVV0ZPNlpaSVpXN1VuZUJjWWVLRjNad2pkc3JTQVN4NjVfdzg1RXdrbTVIUjlpRW1B?oc=5",
+          "published_at": "2024-05-29T07:00:00.000Z",
+          "briefing_date": "2024-05-31",
+          "target_platforms": [
+            "KF-21",
+            "FA-50"
+          ],
+          "competitors": [],
+          "vip_roles": [
+            "대통령·정상"
+          ]
+        },
+        {
+          "id": "2024-05-23_7L2U66as7JWE",
+          "track": "C",
+          "title_ko": "코리아넷뉴스 - UAE 대통령 28~29일 첫 국빈 방한",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2WEhCaXNuNmpkbXVPeXlfYTAzTWk2NlVrSkR1M1lHNkdocXRYaWpkalYzT1VYTmpJci1sYjVHYlRhVVBENzJJQTI4aFZrZVVwN1VuNjlOQTgzZG9MRDE2Qy1vMko4RWhpM1R3?oc=5",
+          "published_at": "2024-05-23T07:00:00.000Z",
+          "briefing_date": "2024-05-31",
+          "target_platforms": [
+            "KF-21",
+            "FA-50"
           ],
           "competitors": [],
           "vip_roles": [
@@ -4923,18 +4947,18 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 104,
-      "avg_fleet_age": 44.4,
-      "oldest_fleet_age": 45,
+      "avg_fleet_age": 45.4,
+      "oldest_fleet_age": 46,
       "platform_scores": {
-        "FA-50": 55,
+        "FA-50": 56,
         "KF-21": null,
         "KUH": 56,
-        "LAH": 55
+        "LAH": 56
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 55,
-          "age": 24,
+          "net": 56,
+          "age": 25,
           "vol": 14,
           "budget": 10,
           "stage": 10,
@@ -4947,7 +4971,7 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 44,
+          "avg_age": 45,
           "count": 41
         },
         "KF-21": null,
@@ -4965,12 +4989,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 45,
+          "avg_age": 46,
           "count": 44
         },
         "LAH": {
-          "net": 55,
-          "age": 24,
+          "net": 56,
+          "age": 25,
           "vol": 11,
           "budget": 10,
           "stage": 10,
@@ -4983,7 +5007,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 44,
+          "avg_age": 45,
           "count": 19
         }
       },
@@ -5109,18 +5133,18 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 55,
-      "avg_fleet_age": 39,
-      "oldest_fleet_age": 41,
+      "avg_fleet_age": 40,
+      "oldest_fleet_age": 42,
       "platform_scores": {
-        "FA-50": 54,
+        "FA-50": 55,
         "KF-21": null,
         "KUH": 52,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 54,
-          "age": 22,
+          "net": 55,
+          "age": 23,
           "vol": 13,
           "budget": 12,
           "stage": 10,
@@ -5132,7 +5156,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 41,
+          "avg_age": 42,
           "count": 33
         },
         "KF-21": null,
@@ -5151,7 +5175,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 36,
+          "avg_age": 37,
           "count": 22
         },
         "LAH": null
@@ -5162,7 +5186,7 @@
         "KUH": 22,
         "LAH": 0
       },
-      "opportunity_score": 54,
+      "opportunity_score": 55,
       "signal_counts": {
         "total": 2,
         "direct": 0,
@@ -5284,18 +5308,18 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 145,
-      "avg_fleet_age": 38.7,
-      "oldest_fleet_age": 40,
+      "avg_fleet_age": 39.7,
+      "oldest_fleet_age": 41,
       "platform_scores": {
-        "FA-50": 47,
+        "FA-50": 48,
         "KF-21": null,
-        "KUH": 50,
+        "KUH": 51,
         "LAH": 53
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 47,
-          "age": 19,
+          "net": 48,
+          "age": 20,
           "vol": 14,
           "budget": 7,
           "stage": 10,
@@ -5307,13 +5331,13 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 37,
+          "avg_age": 38,
           "count": 44
         },
         "KF-21": null,
         "KUH": {
-          "net": 50,
-          "age": 21,
+          "net": 51,
+          "age": 22,
           "vol": 15,
           "budget": 7,
           "stage": 10,
@@ -5325,7 +5349,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 39,
+          "avg_age": 40,
           "count": 60
         },
         "LAH": {
@@ -5343,7 +5367,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 40,
+          "avg_age": 41,
           "count": 41
         }
       },
@@ -5453,19 +5477,19 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 77,
-      "avg_fleet_age": 29.6,
-      "oldest_fleet_age": 35,
+      "avg_fleet_age": 30.6,
+      "oldest_fleet_age": 36,
       "platform_scores": {
         "FA-50": null,
-        "KF-21": 46,
-        "KUH": 51,
+        "KF-21": 47,
+        "KUH": 52,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": null,
         "KF-21": {
-          "net": 46,
-          "age": 13,
+          "net": 47,
+          "age": 14,
           "vol": 15,
           "budget": 15,
           "stage": 10,
@@ -5478,12 +5502,12 @@
           "comp_news": 2,
           "direct_news": 0,
           "vip_news": 4,
-          "avg_age": 28,
+          "avg_age": 29,
           "count": 59
         },
         "KUH": {
-          "net": 51,
-          "age": 18,
+          "net": 52,
+          "age": 19,
           "vol": 11,
           "budget": 15,
           "stage": 10,
@@ -5495,7 +5519,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 4,
-          "avg_age": 35,
+          "avg_age": 36,
           "count": 18
         },
         "LAH": null
@@ -5506,7 +5530,7 @@
         "KUH": 18,
         "LAH": 0
       },
-      "opportunity_score": 51,
+      "opportunity_score": 52,
       "signal_counts": {
         "total": 6,
         "direct": 0,
@@ -5683,18 +5707,18 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 31,
-      "avg_fleet_age": 38.2,
-      "oldest_fleet_age": 40,
+      "avg_fleet_age": 39.2,
+      "oldest_fleet_age": 41,
       "platform_scores": {
-        "FA-50": 46,
+        "FA-50": 47,
         "KF-21": null,
-        "KUH": 43,
+        "KUH": 44,
         "LAH": 48
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 46,
-          "age": 20,
+          "net": 47,
+          "age": 21,
           "vol": 12,
           "budget": 10,
           "stage": 10,
@@ -5707,13 +5731,13 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 25
         },
         "KF-21": null,
         "KUH": {
-          "net": 43,
-          "age": 19,
+          "net": 44,
+          "age": 20,
           "vol": 4,
           "budget": 10,
           "stage": 10,
@@ -5726,7 +5750,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 37,
+          "avg_age": 38,
           "count": 2
         },
         "LAH": {
@@ -5744,7 +5768,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 40,
+          "avg_age": 41,
           "count": 4
         }
       },
@@ -5858,18 +5882,18 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 33,
-      "avg_fleet_age": 25,
-      "oldest_fleet_age": 25,
+      "avg_fleet_age": 26,
+      "oldest_fleet_age": 26,
       "platform_scores": {
-        "FA-50": 47,
+        "FA-50": 48,
         "KF-21": null,
-        "KUH": 38,
+        "KUH": 39,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 47,
-          "age": 11,
+          "net": 48,
+          "age": 12,
           "vol": 13,
           "budget": 16,
           "stage": 10,
@@ -5882,13 +5906,13 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 25,
+          "avg_age": 26,
           "count": 33
         },
         "KF-21": null,
         "KUH": {
-          "net": 38,
-          "age": 11,
+          "net": 39,
+          "age": 12,
           "vol": 4,
           "budget": 16,
           "stage": 10,
@@ -5900,7 +5924,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 25,
+          "avg_age": 26,
           "count": 0
         },
         "LAH": null
@@ -5911,7 +5935,7 @@
         "KUH": 0,
         "LAH": 0
       },
-      "opportunity_score": 47,
+      "opportunity_score": 48,
       "signal_counts": {
         "total": 1,
         "direct": 1,
@@ -6045,18 +6069,18 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 41,
-      "avg_fleet_age": 33,
-      "oldest_fleet_age": 41,
+      "avg_fleet_age": 34,
+      "oldest_fleet_age": 42,
       "platform_scores": {
-        "FA-50": 41,
+        "FA-50": 42,
         "KF-21": null,
-        "KUH": 36,
+        "KUH": 37,
         "LAH": 31
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 41,
-          "age": 22,
+          "net": 42,
+          "age": 23,
           "vol": 11,
           "budget": 5,
           "stage": 10,
@@ -6069,13 +6093,13 @@
           "comp_news": 3,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 41,
+          "avg_age": 42,
           "count": 18
         },
         "KF-21": null,
         "KUH": {
-          "net": 36,
-          "age": 13,
+          "net": 37,
+          "age": 14,
           "vol": 8,
           "budget": 5,
           "stage": 10,
@@ -6088,7 +6112,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 28,
+          "avg_age": 29,
           "count": 8
         },
         "LAH": {
@@ -6106,7 +6130,7 @@
           "comp_news": 2,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 26,
+          "avg_age": 27,
           "count": 15
         }
       },
@@ -6116,7 +6140,7 @@
         "KUH": 8,
         "LAH": 15
       },
-      "opportunity_score": 41,
+      "opportunity_score": 42,
       "signal_counts": {
         "total": 6,
         "direct": 1,
@@ -6205,7 +6229,9 @@
         "J-10CE",
         "JF-17",
         "Eurofighter",
-        "AW139"
+        "AW139",
+        "T129",
+        "Chengdu"
       ],
       "budget_usd_b": 3.83,
       "budget_gdp_pct": 0.8,
@@ -6276,21 +6302,43 @@
       "fleet_source_url": "https://en.wikipedia.org/wiki/List_of_active_Bangladesh_military_aircraft",
       "fleet_synced_at": "2026-12-28",
       "budget_source_url": "https://api.worldbank.org/v2/en/country/BGD/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "confirmed_awards": [
+        {
+          "key": "BGD__t129__2026",
+          "date": "2026-12-29",
+          "aircraft": "T129 ATAK",
+          "class_id": "LAH",
+          "units": 6,
+          "value_text": "G2G 계약",
+          "source": "Airforce Technology",
+          "url": "https://www.airforce-technology.com/news/bangladesh-t129-helicopters-acquire/"
+        },
+        {
+          "key": "BGD__j10ce__2026",
+          "date": "2026-12-24",
+          "aircraft": "Chengdu J-10CE",
+          "class_id": "KF-21",
+          "units": 20,
+          "value_text": "$2.3B",
+          "source": "Janes / Defense News",
+          "url": "https://www.defensenews.com/"
+        }
+      ],
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 81,
-      "avg_fleet_age": 27.5,
-      "oldest_fleet_age": 30,
+      "avg_fleet_age": 28.5,
+      "oldest_fleet_age": 31,
       "platform_scores": {
-        "FA-50": 41,
+        "FA-50": 42,
         "KF-21": 21,
-        "KUH": 41,
+        "KUH": 42,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 41,
-          "age": 14,
+          "net": 42,
+          "age": 15,
           "vol": 14,
           "budget": 6,
           "stage": 10,
@@ -6302,7 +6350,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 30,
+          "avg_age": 31,
           "count": 40
         },
         "KF-21": {
@@ -6320,12 +6368,12 @@
           "comp_news": 2,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 27.5,
+          "avg_age": 28.5,
           "count": 0
         },
         "KUH": {
-          "net": 41,
-          "age": 11,
+          "net": 42,
+          "age": 12,
           "vol": 14,
           "budget": 6,
           "stage": 10,
@@ -6337,7 +6385,7 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 25,
+          "avg_age": 26,
           "count": 41
         },
         "LAH": null
@@ -6348,7 +6396,7 @@
         "KUH": 41,
         "LAH": 0
       },
-      "opportunity_score": 41,
+      "opportunity_score": 42,
       "signal_counts": {
         "total": 5,
         "direct": 2,
@@ -6509,20 +6557,20 @@
       "stage_tier": 3,
       "stage_label": "소요 제기·검토",
       "total_legacy_count": 13,
-      "avg_fleet_age": 21.2,
-      "oldest_fleet_age": 25,
+      "avg_fleet_age": 22.2,
+      "oldest_fleet_age": 26,
       "platform_scores": {
         "FA-50": null,
         "KF-21": null,
-        "KUH": 35,
+        "KUH": 36,
         "LAH": 24
       },
       "platform_score_breakdown": {
         "FA-50": null,
         "KF-21": null,
         "KUH": {
-          "net": 35,
-          "age": 11,
+          "net": 36,
+          "age": 12,
           "vol": 8,
           "budget": 6,
           "stage": 10,
@@ -6535,7 +6583,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 25,
+          "avg_age": 26,
           "count": 8
         },
         "LAH": {
@@ -6552,7 +6600,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 15,
+          "avg_age": 16,
           "count": 5
         }
       },
@@ -6562,7 +6610,7 @@
         "KUH": 8,
         "LAH": 5
       },
-      "opportunity_score": 35,
+      "opportunity_score": 36,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -6682,18 +6730,18 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 64,
-      "avg_fleet_age": 32.2,
-      "oldest_fleet_age": 44,
+      "avg_fleet_age": 33.2,
+      "oldest_fleet_age": 45,
       "platform_scores": {
-        "FA-50": 52,
+        "FA-50": 53,
         "KF-21": null,
-        "KUH": 53,
-        "LAH": 47
+        "KUH": 54,
+        "LAH": 48
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 52,
-          "age": 24,
+          "net": 53,
+          "age": 25,
           "vol": 5,
           "budget": 14,
           "stage": 6,
@@ -6706,13 +6754,13 @@
           "comp_news": 0,
           "direct_news": 3,
           "vip_news": 2,
-          "avg_age": 44,
+          "avg_age": 45,
           "count": 3
         },
         "KF-21": null,
         "KUH": {
-          "net": 53,
-          "age": 16,
+          "net": 54,
+          "age": 17,
           "vol": 14,
           "budget": 14,
           "stage": 6,
@@ -6724,12 +6772,12 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 2,
-          "avg_age": 32,
+          "avg_age": 33,
           "count": 48
         },
         "LAH": {
-          "net": 47,
-          "age": 14,
+          "net": 48,
+          "age": 15,
           "vol": 10,
           "budget": 14,
           "stage": 6,
@@ -6742,7 +6790,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 2,
-          "avg_age": 30,
+          "avg_age": 31,
           "count": 13
         }
       },
@@ -6752,7 +6800,7 @@
         "KUH": 48,
         "LAH": 13
       },
-      "opportunity_score": 53,
+      "opportunity_score": 54,
       "signal_counts": {
         "total": 5,
         "direct": 3,
@@ -6915,19 +6963,19 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 135,
-      "avg_fleet_age": 41.2,
-      "oldest_fleet_age": 43,
+      "avg_fleet_age": 42.2,
+      "oldest_fleet_age": 44,
       "platform_scores": {
         "FA-50": null,
-        "KF-21": 37,
+        "KF-21": 38,
         "KUH": 51,
-        "LAH": 53
+        "LAH": 54
       },
       "platform_score_breakdown": {
         "FA-50": null,
         "KF-21": {
-          "net": 37,
-          "age": 22,
+          "net": 38,
+          "age": 23,
           "vol": 4,
           "budget": 11,
           "stage": 6,
@@ -6940,7 +6988,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 41.2,
+          "avg_age": 42.2,
           "count": 0
         },
         "KUH": {
@@ -6958,12 +7006,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 43,
+          "avg_age": 44,
           "count": 75
         },
         "LAH": {
-          "net": 53,
-          "age": 21,
+          "net": 54,
+          "age": 22,
           "vol": 15,
           "budget": 11,
           "stage": 6,
@@ -6976,7 +7024,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 39,
+          "avg_age": 40,
           "count": 60
         }
       },
@@ -6986,7 +7034,7 @@
         "KUH": 75,
         "LAH": 60
       },
-      "opportunity_score": 53,
+      "opportunity_score": 54,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -7073,19 +7121,19 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 32,
-      "avg_fleet_age": 26.5,
-      "oldest_fleet_age": 36,
+      "avg_fleet_age": 27.5,
+      "oldest_fleet_age": 37,
       "platform_scores": {
         "FA-50": null,
-        "KF-21": 33,
-        "KUH": 38,
+        "KF-21": 34,
+        "KUH": 39,
         "LAH": 52
       },
       "platform_score_breakdown": {
         "FA-50": null,
         "KF-21": {
-          "net": 33,
-          "age": 12,
+          "net": 34,
+          "age": 13,
           "vol": 4,
           "budget": 17,
           "stage": 6,
@@ -7098,12 +7146,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 26.5,
+          "avg_age": 27.5,
           "count": 0
         },
         "KUH": {
-          "net": 38,
-          "age": 7,
+          "net": 39,
+          "age": 8,
           "vol": 11,
           "budget": 17,
           "stage": 6,
@@ -7115,7 +7163,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 20,
+          "avg_age": 21,
           "count": 19
         },
         "LAH": {
@@ -7133,7 +7181,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 36,
+          "avg_age": 37,
           "count": 13
         }
       },
@@ -7259,13 +7307,13 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 58,
-      "avg_fleet_age": 35.9,
-      "oldest_fleet_age": 40,
+      "avg_fleet_age": 36.9,
+      "oldest_fleet_age": 41,
       "platform_scores": {
         "FA-50": 44,
-        "KF-21": 41,
+        "KF-21": 42,
         "KUH": 36,
-        "LAH": 49
+        "LAH": 50
       },
       "platform_score_breakdown": {
         "FA-50": {
@@ -7282,12 +7330,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 1,
-          "avg_age": 40,
+          "avg_age": 41,
           "count": 6
         },
         "KF-21": {
-          "net": 41,
-          "age": 17,
+          "net": 42,
+          "age": 18,
           "vol": 13,
           "budget": 10,
           "stage": 6,
@@ -7299,7 +7347,7 @@
           "comp_news": 3,
           "direct_news": 0,
           "vip_news": 1,
-          "avg_age": 34,
+          "avg_age": 35,
           "count": 34
         },
         "KUH": {
@@ -7316,12 +7364,12 @@
           "comp_news": 1,
           "direct_news": 0,
           "vip_news": 1,
-          "avg_age": 35.9,
+          "avg_age": 36.9,
           "count": 0
         },
         "LAH": {
-          "net": 49,
-          "age": 20,
+          "net": 50,
+          "age": 21,
           "vol": 11,
           "budget": 10,
           "stage": 6,
@@ -7334,7 +7382,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 1,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 18
         }
       },
@@ -7344,7 +7392,7 @@
         "KUH": 0,
         "LAH": 18
       },
-      "opportunity_score": 49,
+      "opportunity_score": 50,
       "signal_counts": {
         "total": 5,
         "direct": 0,
@@ -7491,18 +7539,18 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 34,
-      "avg_fleet_age": 42,
-      "oldest_fleet_age": 42,
+      "avg_fleet_age": 43,
+      "oldest_fleet_age": 43,
       "platform_scores": {
-        "FA-50": 49,
+        "FA-50": 50,
         "KF-21": null,
         "KUH": null,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 49,
-          "age": 23,
+          "net": 50,
+          "age": 24,
           "vol": 13,
           "budget": 13,
           "stage": 6,
@@ -7515,7 +7563,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 42,
+          "avg_age": 43,
           "count": 34
         },
         "KF-21": null,
@@ -7528,7 +7576,7 @@
         "KUH": 0,
         "LAH": 0
       },
-      "opportunity_score": 49,
+      "opportunity_score": 50,
       "signal_counts": {
         "total": 3,
         "direct": 0,
@@ -7694,12 +7742,12 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 86,
-      "avg_fleet_age": 43.3,
-      "oldest_fleet_age": 45,
+      "avg_fleet_age": 44.3,
+      "oldest_fleet_age": 46,
       "platform_scores": {
         "FA-50": 48,
         "KF-21": null,
-        "KUH": 45,
+        "KUH": 46,
         "LAH": 46
       },
       "platform_score_breakdown": {
@@ -7717,13 +7765,13 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 45,
+          "avg_age": 46,
           "count": 23
         },
         "KF-21": null,
         "KUH": {
-          "net": 45,
-          "age": 23,
+          "net": 46,
+          "age": 24,
           "vol": 11,
           "budget": 5,
           "stage": 6,
@@ -7736,7 +7784,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 42,
+          "avg_age": 43,
           "count": 18
         },
         "LAH": {
@@ -7754,7 +7802,7 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 43,
+          "avg_age": 44,
           "count": 45
         }
       },
@@ -7878,12 +7926,12 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 31,
-      "avg_fleet_age": 34,
-      "oldest_fleet_age": 41,
+      "avg_fleet_age": 35,
+      "oldest_fleet_age": 42,
       "platform_scores": {
         "FA-50": 39,
         "KF-21": null,
-        "KUH": 46,
+        "KUH": 47,
         "LAH": null
       },
       "platform_score_breakdown": {
@@ -7901,13 +7949,13 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 29,
+          "avg_age": 30,
           "count": 18
         },
         "KF-21": null,
         "KUH": {
-          "net": 46,
-          "age": 22,
+          "net": 47,
+          "age": 23,
           "vol": 10,
           "budget": 8,
           "stage": 6,
@@ -7920,7 +7968,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 41,
+          "avg_age": 42,
           "count": 13
         },
         "LAH": null
@@ -7931,7 +7979,7 @@
         "KUH": 13,
         "LAH": 0
       },
-      "opportunity_score": 46,
+      "opportunity_score": 47,
       "signal_counts": {
         "total": 4,
         "direct": 1,
@@ -8091,13 +8139,13 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 71,
-      "avg_fleet_age": 41.3,
-      "oldest_fleet_age": 42,
+      "avg_fleet_age": 42.3,
+      "oldest_fleet_age": 43,
       "platform_scores": {
         "FA-50": 36,
         "KF-21": null,
-        "KUH": 43,
-        "LAH": 45
+        "KUH": 44,
+        "LAH": 46
       },
       "platform_score_breakdown": {
         "FA-50": {
@@ -8114,13 +8162,13 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 41.3,
+          "avg_age": 42.3,
           "count": 0
         },
         "KF-21": null,
         "KUH": {
-          "net": 43,
-          "age": 23,
+          "net": 44,
+          "age": 24,
           "vol": 11,
           "budget": 6,
           "stage": 6,
@@ -8132,12 +8180,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 42,
+          "avg_age": 43,
           "count": 22
         },
         "LAH": {
-          "net": 45,
-          "age": 22,
+          "net": 46,
+          "age": 23,
           "vol": 14,
           "budget": 6,
           "stage": 6,
@@ -8149,7 +8197,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 41,
+          "avg_age": 42,
           "count": 49
         }
       },
@@ -8159,7 +8207,7 @@
         "KUH": 22,
         "LAH": 49
       },
-      "opportunity_score": 45,
+      "opportunity_score": 46,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -8247,18 +8295,18 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 48,
-      "avg_fleet_age": 38,
-      "oldest_fleet_age": 38,
+      "avg_fleet_age": 39,
+      "oldest_fleet_age": 39,
       "platform_scores": {
-        "FA-50": 45,
+        "FA-50": 46,
         "KF-21": null,
         "KUH": null,
-        "LAH": 34
+        "LAH": 35
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 45,
-          "age": 20,
+          "net": 46,
+          "age": 21,
           "vol": 14,
           "budget": 14,
           "stage": 6,
@@ -8271,14 +8319,14 @@
           "comp_news": 2,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 48
         },
         "KF-21": null,
         "KUH": null,
         "LAH": {
-          "net": 34,
-          "age": 20,
+          "net": 35,
+          "age": 21,
           "vol": 4,
           "budget": 14,
           "stage": 6,
@@ -8291,7 +8339,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 0
         }
       },
@@ -8301,7 +8349,7 @@
         "KUH": 0,
         "LAH": 0
       },
-      "opportunity_score": 45,
+      "opportunity_score": 46,
       "signal_counts": {
         "total": 2,
         "direct": 0,
@@ -8452,12 +8500,12 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 71,
-      "avg_fleet_age": 38.4,
-      "oldest_fleet_age": 40,
+      "avg_fleet_age": 39.4,
+      "oldest_fleet_age": 41,
       "platform_scores": {
         "FA-50": 45,
         "KF-21": null,
-        "KUH": 41,
+        "KUH": 42,
         "LAH": 41
       },
       "platform_score_breakdown": {
@@ -8475,13 +8523,13 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 40,
+          "avg_age": 41,
           "count": 28
         },
         "KF-21": null,
         "KUH": {
-          "net": 41,
-          "age": 20,
+          "net": 42,
+          "age": 21,
           "vol": 12,
           "budget": 8,
           "stage": 6,
@@ -8493,7 +8541,7 @@
           "comp_news": 1,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 29
         },
         "LAH": {
@@ -8511,7 +8559,7 @@
           "comp_news": 1,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 36,
+          "avg_age": 37,
           "count": 14
         }
       },
@@ -8639,18 +8687,18 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 43,
-      "avg_fleet_age": 28.9,
-      "oldest_fleet_age": 38,
+      "avg_fleet_age": 29.9,
+      "oldest_fleet_age": 39,
       "platform_scores": {
-        "FA-50": 37,
+        "FA-50": 38,
         "KF-21": null,
-        "KUH": 39,
+        "KUH": 40,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 37,
-          "age": 8,
+          "net": 38,
+          "age": 9,
           "vol": 12,
           "budget": 8,
           "stage": 6,
@@ -8663,13 +8711,13 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 21,
+          "avg_age": 22,
           "count": 23
         },
         "KF-21": null,
         "KUH": {
-          "net": 39,
-          "age": 20,
+          "net": 40,
+          "age": 21,
           "vol": 11,
           "budget": 8,
           "stage": 6,
@@ -8682,7 +8730,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 20
         },
         "LAH": null
@@ -8693,7 +8741,7 @@
         "KUH": 20,
         "LAH": 0
       },
-      "opportunity_score": 39,
+      "opportunity_score": 40,
       "signal_counts": {
         "total": 1,
         "direct": 1,
@@ -8824,18 +8872,18 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 36,
-      "avg_fleet_age": 34.4,
-      "oldest_fleet_age": 38,
+      "avg_fleet_age": 35.4,
+      "oldest_fleet_age": 39,
       "platform_scores": {
-        "FA-50": 37,
+        "FA-50": 38,
         "KF-21": null,
-        "KUH": 35,
-        "LAH": 38
+        "KUH": 36,
+        "LAH": 39
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 37,
-          "age": 17,
+          "net": 38,
+          "age": 18,
           "vol": 11,
           "budget": 6,
           "stage": 6,
@@ -8847,13 +8895,13 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 34,
+          "avg_age": 35,
           "count": 17
         },
         "KF-21": null,
         "KUH": {
-          "net": 35,
-          "age": 15,
+          "net": 36,
+          "age": 16,
           "vol": 8,
           "budget": 6,
           "stage": 6,
@@ -8866,12 +8914,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 31,
+          "avg_age": 32,
           "count": 9
         },
         "LAH": {
-          "net": 38,
-          "age": 20,
+          "net": 39,
+          "age": 21,
           "vol": 9,
           "budget": 6,
           "stage": 6,
@@ -8883,7 +8931,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 10
         }
       },
@@ -8893,7 +8941,7 @@
         "KUH": 9,
         "LAH": 10
       },
-      "opportunity_score": 38,
+      "opportunity_score": 39,
       "signal_counts": {
         "total": 0,
         "direct": 0,
@@ -8902,190 +8950,6 @@
         "kr_vip": 0
       },
       "recent_signals": []
-    },
-    {
-      "iso3": "HRV",
-      "name_ko": "크로아티아",
-      "name_en": "Croatia",
-      "continent": "Europe",
-      "coords": [
-        15.2,
-        45.1
-      ],
-      "kai_status": "중장기잠재국",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [
-        "M-346",
-        "UH-60M"
-      ],
-      "budget_usd_b": 2.1,
-      "budget_gdp_pct": 2,
-      "budget_5y_cagr": 16.5,
-      "expected_window": "2027-2031",
-      "procurement_stage": "잠재",
-      "fleets": [
-        {
-          "model": "PC-9M 훈련기 (LIFT 확대)",
-          "category": "훈련기",
-          "count": 14,
-          "delivery_year": 1997,
-          "replacement_kai": [
-            "FA-50"
-          ],
-          "expected_window": "2027-2032",
-          "note": "고등전술훈련기 소요",
-          "count_verified": true,
-          "verified_source": "FlightGlobal World Air Forces 2025",
-          "verified_detail": "Pilatus PC-9 Basic trainer / (reconnaissance and CAS)(14)"
-        },
-        {
-          "model": "Mi-171Sh 기동헬기",
-          "category": "기동헬기",
-          "count": 10,
-          "delivery_year": 2007,
-          "replacement_kai": [
-            "KUH"
-          ],
-          "expected_window": "2028-2033",
-          "note": "러시아제 헬기 탈피 NATO 표준화",
-          "count_verified": true,
-          "verified_source": "FlightGlobal World Air Forces 2025",
-          "verified_detail": "Mil Mi-17 Transport / utility / armed capable(10)"
-        }
-      ],
-      "g2g_note": "NATO 국방비 2% 달성 추진, 구소련제 헬기 우크라 공여 후속 보충",
-      "budget_year": 2025,
-      "budget_history": [
-        {
-          "year": 2020,
-          "usd_b": 0.98
-        },
-        {
-          "year": 2021,
-          "usd_b": 1.36
-        },
-        {
-          "year": 2022,
-          "usd_b": 1.28
-        },
-        {
-          "year": 2023,
-          "usd_b": 1.41
-        },
-        {
-          "year": 2024,
-          "usd_b": 1.73
-        },
-        {
-          "year": 2025,
-          "usd_b": 2.1
-        }
-      ],
-      "kai_exports": [],
-      "kai_export_total": 0,
-      "fleet_source_name": "FlightGlobal World Air Forces 2025",
-      "fleet_source_url": "https://en.wikipedia.org/wiki/Croatian_Air_Force",
-      "fleet_synced_at": "2026-12-28",
-      "budget_source_url": "https://api.worldbank.org/v2/en/country/HRV/indicator/MS.MIL.XPND.CD?downloadformat=csv",
-      "stage_tier": 2,
-      "stage_label": "잠재 시장",
-      "total_legacy_count": 24,
-      "avg_fleet_age": 24.8,
-      "oldest_fleet_age": 29,
-      "platform_scores": {
-        "FA-50": 38,
-        "KF-21": null,
-        "KUH": 29,
-        "LAH": null
-      },
-      "platform_score_breakdown": {
-        "FA-50": {
-          "net": 38,
-          "age": 14,
-          "vol": 10,
-          "budget": 9,
-          "stage": 6,
-          "momentum": 2,
-          "comp_penalty": -3,
-          "rivals": [
-            "M-346"
-          ],
-          "comp_news": 0,
-          "direct_news": 0,
-          "vip_news": 1,
-          "avg_age": 29,
-          "count": 14
-        },
-        "KF-21": null,
-        "KUH": {
-          "net": 29,
-          "age": 6,
-          "vol": 9,
-          "budget": 9,
-          "stage": 6,
-          "momentum": 2,
-          "comp_penalty": -3,
-          "rivals": [
-            "UH-60M"
-          ],
-          "comp_news": 0,
-          "direct_news": 0,
-          "vip_news": 1,
-          "avg_age": 19,
-          "count": 10
-        },
-        "LAH": null
-      },
-      "platform_fleet_counts": {
-        "FA-50": 14,
-        "KF-21": 0,
-        "KUH": 10,
-        "LAH": 0
-      },
-      "opportunity_score": 38,
-      "signal_counts": {
-        "total": 2,
-        "direct": 0,
-        "competitor": 1,
-        "vip": 1,
-        "kr_vip": 0
-      },
-      "recent_signals": [
-        {
-          "id": "2026-09-09_RGVmZW5zZSBt",
-          "track": "C",
-          "title_ko": "국방장관 크로아티아 방문, 천무 수출 계약 논의",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlFQdUVGS1hGNTBXM19reDBaUEVaOFBOaWJCbE1nWnZNUVUzaHFCWjJPdEtIQzZoVnc4alhNcjlONU5hX3h0TmVndHFkdElMQU1kYVJfcFR0MV9iOWNMNFk3bjk4UXdHTmZsa216SmZjaUZBR1lfcnBBTEl4SmQ3SXJEeWN6dWlFREN5ZVVQZGZFSEgxX2k4WkxzR3RET1VJaU1ISU1FWldmalNxdTBjSExEZjJrWUdoLU1xS2tpMEl2OXV3VWxpR1VndEI?oc=5",
-          "published_at": "2026-09-09T07:00:00.000Z",
-          "briefing_date": "2026-09-30",
-          "target_platforms": [
-            "FA-50",
-            "KUH"
-          ],
-          "competitors": [],
-          "vip_roles": [
-            "국방장관"
-          ]
-        },
-        {
-          "id": "2024-04-26_7YGs66Gc7JWE",
-          "track": "B",
-          "title_ko": "크로아티아 6대의 Rafale F3-R 인수",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BX3BSbktWSUNaX3B5RFpqUzRoNFgxMTBIaXBLLXdpdzVBaHNSMDRnaVZsSHdzZzA4dUpoZ3RfNVV3N2NUdnZQYi1qV0M4MlhPYmlz?oc=5",
-          "published_at": "2024-04-26T07:00:00.000Z",
-          "briefing_date": "2024-04-30",
-          "target_platforms": [
-            "KF-21"
-          ],
-          "competitors": [
-            "Rafale"
-          ],
-          "vip_roles": []
-        }
-      ]
     },
     {
       "iso3": "CZE",
@@ -9163,20 +9027,20 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 20,
-      "avg_fleet_age": 21,
-      "oldest_fleet_age": 21,
+      "avg_fleet_age": 22,
+      "oldest_fleet_age": 22,
       "platform_scores": {
         "FA-50": null,
         "KF-21": null,
-        "KUH": 38,
+        "KUH": 39,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": null,
         "KF-21": null,
         "KUH": {
-          "net": 38,
-          "age": 8,
+          "net": 39,
+          "age": 9,
           "vol": 11,
           "budget": 13,
           "stage": 6,
@@ -9189,7 +9053,7 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 21,
+          "avg_age": 22,
           "count": 20
         },
         "LAH": null
@@ -9200,7 +9064,7 @@
         "KUH": 20,
         "LAH": 0
       },
-      "opportunity_score": 38,
+      "opportunity_score": 39,
       "signal_counts": {
         "total": 1,
         "direct": 0,
@@ -9317,18 +9181,18 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 59,
-      "avg_fleet_age": 29.8,
-      "oldest_fleet_age": 35,
+      "avg_fleet_age": 30.8,
+      "oldest_fleet_age": 36,
       "platform_scores": {
-        "FA-50": 26,
+        "FA-50": 27,
         "KF-21": null,
-        "KUH": 38,
+        "KUH": 39,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 26,
-          "age": 8,
+          "net": 27,
+          "age": 9,
           "vol": 11,
           "budget": 6,
           "stage": 6,
@@ -9340,13 +9204,13 @@
           "comp_news": 1,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 21,
+          "avg_age": 22,
           "count": 22
         },
         "KF-21": null,
         "KUH": {
-          "net": 38,
-          "age": 18,
+          "net": 39,
+          "age": 19,
           "vol": 13,
           "budget": 6,
           "stage": 6,
@@ -9358,7 +9222,7 @@
           "comp_news": 1,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 35,
+          "avg_age": 36,
           "count": 37
         },
         "LAH": null
@@ -9369,7 +9233,7 @@
         "KUH": 37,
         "LAH": 0
       },
-      "opportunity_score": 38,
+      "opportunity_score": 39,
       "signal_counts": {
         "total": 3,
         "direct": 0,
@@ -9421,6 +9285,190 @@
           ],
           "competitors": [
             "Gripen"
+          ],
+          "vip_roles": []
+        }
+      ]
+    },
+    {
+      "iso3": "HRV",
+      "name_ko": "크로아티아",
+      "name_en": "Croatia",
+      "continent": "Europe",
+      "coords": [
+        15.2,
+        45.1
+      ],
+      "kai_status": "중장기잠재국",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [
+        "M-346",
+        "UH-60M"
+      ],
+      "budget_usd_b": 2.1,
+      "budget_gdp_pct": 2,
+      "budget_5y_cagr": 16.5,
+      "expected_window": "2027-2031",
+      "procurement_stage": "잠재",
+      "fleets": [
+        {
+          "model": "PC-9M 훈련기 (LIFT 확대)",
+          "category": "훈련기",
+          "count": 14,
+          "delivery_year": 1997,
+          "replacement_kai": [
+            "FA-50"
+          ],
+          "expected_window": "2027-2032",
+          "note": "고등전술훈련기 소요",
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "Pilatus PC-9 Basic trainer / (reconnaissance and CAS)(14)"
+        },
+        {
+          "model": "Mi-171Sh 기동헬기",
+          "category": "기동헬기",
+          "count": 10,
+          "delivery_year": 2007,
+          "replacement_kai": [
+            "KUH"
+          ],
+          "expected_window": "2028-2033",
+          "note": "러시아제 헬기 탈피 NATO 표준화",
+          "count_verified": true,
+          "verified_source": "FlightGlobal World Air Forces 2025",
+          "verified_detail": "Mil Mi-17 Transport / utility / armed capable(10)"
+        }
+      ],
+      "g2g_note": "NATO 국방비 2% 달성 추진, 구소련제 헬기 우크라 공여 후속 보충",
+      "budget_year": 2025,
+      "budget_history": [
+        {
+          "year": 2020,
+          "usd_b": 0.98
+        },
+        {
+          "year": 2021,
+          "usd_b": 1.36
+        },
+        {
+          "year": 2022,
+          "usd_b": 1.28
+        },
+        {
+          "year": 2023,
+          "usd_b": 1.41
+        },
+        {
+          "year": 2024,
+          "usd_b": 1.73
+        },
+        {
+          "year": 2025,
+          "usd_b": 2.1
+        }
+      ],
+      "kai_exports": [],
+      "kai_export_total": 0,
+      "fleet_source_name": "FlightGlobal World Air Forces 2025",
+      "fleet_source_url": "https://en.wikipedia.org/wiki/Croatian_Air_Force",
+      "fleet_synced_at": "2026-12-28",
+      "budget_source_url": "https://api.worldbank.org/v2/en/country/HRV/indicator/MS.MIL.XPND.CD?downloadformat=csv",
+      "stage_tier": 2,
+      "stage_label": "잠재 시장",
+      "total_legacy_count": 24,
+      "avg_fleet_age": 25.8,
+      "oldest_fleet_age": 30,
+      "platform_scores": {
+        "FA-50": 38,
+        "KF-21": null,
+        "KUH": 30,
+        "LAH": null
+      },
+      "platform_score_breakdown": {
+        "FA-50": {
+          "net": 38,
+          "age": 14,
+          "vol": 10,
+          "budget": 9,
+          "stage": 6,
+          "momentum": 2,
+          "comp_penalty": -3,
+          "rivals": [
+            "M-346"
+          ],
+          "comp_news": 0,
+          "direct_news": 0,
+          "vip_news": 1,
+          "avg_age": 30,
+          "count": 14
+        },
+        "KF-21": null,
+        "KUH": {
+          "net": 30,
+          "age": 7,
+          "vol": 9,
+          "budget": 9,
+          "stage": 6,
+          "momentum": 2,
+          "comp_penalty": -3,
+          "rivals": [
+            "UH-60M"
+          ],
+          "comp_news": 0,
+          "direct_news": 0,
+          "vip_news": 1,
+          "avg_age": 20,
+          "count": 10
+        },
+        "LAH": null
+      },
+      "platform_fleet_counts": {
+        "FA-50": 14,
+        "KF-21": 0,
+        "KUH": 10,
+        "LAH": 0
+      },
+      "opportunity_score": 38,
+      "signal_counts": {
+        "total": 2,
+        "direct": 0,
+        "competitor": 1,
+        "vip": 1,
+        "kr_vip": 0
+      },
+      "recent_signals": [
+        {
+          "id": "2026-09-09_RGVmZW5zZSBt",
+          "track": "C",
+          "title_ko": "국방장관 크로아티아 방문, 천무 수출 계약 논의",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlFQdUVGS1hGNTBXM19reDBaUEVaOFBOaWJCbE1nWnZNUVUzaHFCWjJPdEtIQzZoVnc4alhNcjlONU5hX3h0TmVndHFkdElMQU1kYVJfcFR0MV9iOWNMNFk3bjk4UXdHTmZsa216SmZjaUZBR1lfcnBBTEl4SmQ3SXJEeWN6dWlFREN5ZVVQZGZFSEgxX2k4WkxzR3RET1VJaU1ISU1FWldmalNxdTBjSExEZjJrWUdoLU1xS2tpMEl2OXV3VWxpR1VndEI?oc=5",
+          "published_at": "2026-09-09T07:00:00.000Z",
+          "briefing_date": "2026-09-30",
+          "target_platforms": [
+            "FA-50",
+            "KUH"
+          ],
+          "competitors": [],
+          "vip_roles": [
+            "국방장관"
+          ]
+        },
+        {
+          "id": "2024-04-26_7YGs66Gc7JWE",
+          "track": "B",
+          "title_ko": "크로아티아 6대의 Rafale F3-R 인수",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5BX3BSbktWSUNaX3B5RFpqUzRoNFgxMTBIaXBLLXdpdzVBaHNSMDRnaVZsSHdzZzA4dUpoZ3RfNVV3N2NUdnZQYi1qV0M4MlhPYmlz?oc=5",
+          "published_at": "2024-04-26T07:00:00.000Z",
+          "briefing_date": "2024-04-30",
+          "target_platforms": [
+            "KF-21"
+          ],
+          "competitors": [
+            "Rafale"
           ],
           "vip_roles": []
         }
@@ -9503,18 +9551,18 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 20,
-      "avg_fleet_age": 38,
-      "oldest_fleet_age": 38,
+      "avg_fleet_age": 39,
+      "oldest_fleet_age": 39,
       "platform_scores": {
-        "FA-50": 33,
+        "FA-50": 34,
         "KF-21": null,
-        "KUH": 36,
+        "KUH": 37,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 33,
-          "age": 20,
+          "net": 34,
+          "age": 21,
           "vol": 11,
           "budget": 3,
           "stage": 6,
@@ -9528,13 +9576,13 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 20
         },
         "KF-21": null,
         "KUH": {
-          "net": 36,
-          "age": 20,
+          "net": 37,
+          "age": 21,
           "vol": 4,
           "budget": 3,
           "stage": 6,
@@ -9547,7 +9595,7 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 0,
-          "avg_age": 38,
+          "avg_age": 39,
           "count": 0
         },
         "LAH": null
@@ -9558,7 +9606,7 @@
         "KUH": 0,
         "LAH": 0
       },
-      "opportunity_score": 36,
+      "opportunity_score": 37,
       "signal_counts": {
         "total": 1,
         "direct": 1,
@@ -9659,18 +9707,18 @@
       "stage_tier": 2,
       "stage_label": "잠재 시장",
       "total_legacy_count": 19,
-      "avg_fleet_age": 19,
-      "oldest_fleet_age": 19,
+      "avg_fleet_age": 20,
+      "oldest_fleet_age": 20,
       "platform_scores": {
-        "FA-50": 24,
-        "KF-21": 23,
+        "FA-50": 25,
+        "KF-21": 24,
         "KUH": null,
         "LAH": null
       },
       "platform_score_breakdown": {
         "FA-50": {
-          "net": 24,
-          "age": 6,
+          "net": 25,
+          "age": 7,
           "vol": 11,
           "budget": 11,
           "stage": 6,
@@ -9683,12 +9731,12 @@
           "comp_news": 3,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 19,
+          "avg_age": 20,
           "count": 19
         },
         "KF-21": {
-          "net": 23,
-          "age": 6,
+          "net": 24,
+          "age": 7,
           "vol": 11,
           "budget": 7,
           "stage": 6,
@@ -9700,7 +9748,7 @@
           "comp_news": 3,
           "direct_news": 0,
           "vip_news": 0,
-          "avg_age": 19,
+          "avg_age": 20,
           "count": 19
         },
         "KUH": null,
@@ -9712,7 +9760,7 @@
         "KUH": 0,
         "LAH": 0
       },
-      "opportunity_score": 24,
+      "opportunity_score": 25,
       "signal_counts": {
         "total": 4,
         "direct": 0,
@@ -9881,13 +9929,13 @@
       "stage_tier": 1,
       "stage_label": "핵심 경쟁국",
       "total_legacy_count": 268,
-      "avg_fleet_age": 33.4,
-      "oldest_fleet_age": 40,
+      "avg_fleet_age": 34.4,
+      "oldest_fleet_age": 41,
       "platform_scores": {
         "FA-50": null,
         "KF-21": 46,
-        "KUH": 44,
-        "LAH": 30
+        "KUH": 45,
+        "LAH": 31
       },
       "platform_score_breakdown": {
         "FA-50": null,
@@ -9906,12 +9954,12 @@
           "comp_news": 22,
           "direct_news": 3,
           "vip_news": 1,
-          "avg_age": 40,
+          "avg_age": 41,
           "count": 46
         },
         "KUH": {
-          "net": 44,
-          "age": 16,
+          "net": 45,
+          "age": 17,
           "vol": 20,
           "budget": 20,
           "stage": 2,
@@ -9924,12 +9972,12 @@
           "comp_news": 0,
           "direct_news": 0,
           "vip_news": 1,
-          "avg_age": 32,
+          "avg_age": 33,
           "count": 222
         },
         "LAH": {
-          "net": 30,
-          "age": 17,
+          "net": 31,
+          "age": 18,
           "vol": 4,
           "budget": 20,
           "stage": 2,
@@ -9942,7 +9990,7 @@
           "comp_news": 0,
           "direct_news": 1,
           "vip_news": 1,
-          "avg_age": 33.4,
+          "avg_age": 34.4,
           "count": 0
         }
       },

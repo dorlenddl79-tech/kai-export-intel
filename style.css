@@ -1433,6 +1433,46 @@ body {
   font-size: 11px;
   margin-bottom: 3px;
 }
+.cat-pending-box {
+  background: #FAF8F3;
+  border: 1px solid #E4DFD3;
+  border-radius: 6px;
+  padding: 9px 11px;
+  margin-bottom: 10px;
+  font-size: 11px;
+  line-height: 1.5;
+  color: var(--ink-2);
+}
+.cp-pend-head strong {
+  display: block;
+  color: var(--ink);
+  font-size: 11.5px;
+  margin-bottom: 2px;
+}
+.cp-pend-sub {
+  margin-top: 7px;
+  font-weight: 700;
+  color: var(--ink);
+  font-size: 11px;
+}
+.cp-pend-list {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  margin-top: 5px;
+}
+.cp-pend-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 7px;
+  padding: 4px 7px;
+  background: #FFFFFF;
+  border: 1px solid #ECEAE3;
+  border-radius: 4px;
+}
+.cp-p-dt { font-size: 10.5px; color: var(--muted); }
+.cp-p-ctry { font-weight: 700; color: var(--ink); }
 .cat-radar-note { font-size: 10.5px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
 
 /* Row 2: Side-by-Side Spec Table */

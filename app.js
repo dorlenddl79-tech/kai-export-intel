@@ -94,6 +94,7 @@ const state = {
   catSelectedRivals: window.innerWidth <= 768 ? ['m346'] : ['m346', 'hurjet'],
   catShowSources: false,
   catShowFormula: false,
+  catShowPending: false,
   globeRot: [-62, -20],
   ef: {
     country: '',
@@ -1960,6 +1961,34 @@ async function renderCatalogTab() {
         </a>`).join('')
     : `<div class="empty-state" style="padding:14px 0">최근 3개년 아카이브 내 해당 기종 관련 보도가 없습니다.</div>`;
 
+  const csync = cat.contract_sync || { verified_count: 0, pending_count: 0, pending_items: [] };
+  const pBtn = document.getElementById('toggleCatPendingBtn');
+  const pBox = document.getElementById('catPendingDrawer');
+  if (pBtn && pBox) {
+    const showP = Boolean(state.catShowPending);
+    pBtn.textContent = `수주 자동반영 ${csync.verified_count || 0}건 · 확인대기 ${csync.pending_count || 0}건${showP ? ' ▲' : ' ▾'}`;
+    pBtn.classList.toggle('active', showP);
+    pBox.style.display = showP ? 'block' : 'none';
+    if (showP) {
+      const reasonKo = r => r === 'contradicted_by_verified_award'
+        ? '타 확정계약과 상충(미반영)'
+        : '단독보도·교차확인 대기(미반영)';
+      const pendRows = (csync.pending_items || []).map(p => `
+        <div class="cp-pend-row">
+          <span class="mono cp-p-dt">${esc(p.date || '')}</span>
+          <span class="cp-p-ctry">${esc(p.country)} · ${esc(p.aircraft)}${p.units ? ` ${p.units}대` : ''}</span>
+          <span class="vf-tag vf-req vf-sm">${reasonKo(p.reason)}</span>
+          ${p.url ? `<a class="spec-src-link" href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.source || '원문')} ↗</a>` : `<span>${esc(p.source || '')}</span>`}
+        </div>`).join('');
+      pBox.innerHTML = `
+        <div class="cp-pend-head">
+          <strong>공식 수주 3중 검증 자동 반영 게이트</strong>
+          <span>${esc(csync.gate_policy || '1등급 공식·통신·방산매체 또는 2개 이상 독립출처 교차확인된 완제기 최종 계약만 기수출국·운용국·성숙도 점수에 자동 반영')}</span>
+        </div>
+        ${pendRows ? `<div class="cp-pend-list"><div class="cp-pend-sub">점수 미반영 격리 목록 (확인 대기 ${csync.pending_count}건):</div>${pendRows}</div>` : '<div class="cp-pend-sub">현재 격리 중인 확인 대기 건이 없습니다.</div>'}`;
+    }
+  }
+
   const classTenders = (cat.tender_history || []).filter(t => t.class_id === state.catClass || selectedRivals.some(r => matchAircraftKeys([t.winner, ...(t.rivals || [])], r.match_keys)));
   const tendersToShow = classTenders.length ? classTenders : (cat.tender_history || []);
   const resTag = r => r === 'win' ? '<span class="vf-tag vf-exact">KAI 수주</span>'
@@ -1968,7 +1997,7 @@ async function renderCatalogTab() {
 
   const tEl = document.getElementById('catTenderLog');
   tEl.innerHTML = `
-    <thead><tr><th style="width:60px">연도</th><th style="width:90px">국가</th><th style="width:200px">사업명</th><th style="width:155px">선정 기종</th><th style="width:165px">주요 경합 기종</th><th style="width:82px">구분</th><th>시장개척 시사점</th></tr></thead>
+    <thead><tr><th style="width:60px">연도</th><th style="width:90px">국가</th><th style="width:200px">사업명</th><th style="width:155px">선정 기종</th><th style="width:165px">주요 경합 기종</th><th style="width:92px">구분</th><th>시장개척 시사점</th></tr></thead>
     <tbody>
       ${tendersToShow.map(t => `
         <tr>
@@ -1977,8 +2006,8 @@ async function renderCatalogTab() {
           <td style="font-weight:600">${esc(t.program)}</td>
           <td style="font-weight:700;color:var(--ink)">${esc(t.winner)}</td>
           <td style="color:var(--ink-2)">${esc((t.rivals || []).join(' · '))}</td>
-          <td>${resTag(t.result)}</td>
-          <td style="color:var(--ink-2)">${esc(t.note)}</td>
+          <td>${resTag(t.result)}${t.auto_synced ? '<div style="margin-top:3px"><span class="vf-tag vf-exact vf-sm">자동반영</span></div>' : ''}</td>
+          <td style="color:var(--ink-2)">${esc(t.note)}${t.source_url ? ` <a class="spec-src-link" href="${esc(t.source_url)}" target="_blank" rel="noopener">[${esc(t.source_name || '근거')} ↗]</a>` : ''}</td>
         </tr>`).join('')}
     </tbody>`;
   tEl.querySelectorAll('button[data-t-iso]').forEach(btn => {
@@ -2233,6 +2262,10 @@ function resizeAllCharts() {
     });
     document.getElementById('toggleCatFormulaBtn')?.addEventListener('click', () => {
       state.catShowFormula = !state.catShowFormula;
+      renderCatalogTab();
+    });
+    document.getElementById('toggleCatPendingBtn')?.addEventListener('click', () => {
+      state.catShowPending = !state.catShowPending;
       renderCatalogTab();
     });
     document.getElementById('exportCatWordBtn')?.addEventListener('click', exportCatalogWordBattlecard);
