@@ -172,11 +172,12 @@ function getOrInitChart(key, elId) {
 
 function getCleanFleets(c) {
   if (c._cleanFleets) return c._cleanFleets;
+  const nowYr = new Date().getFullYear();
   c._cleanFleets = (c.fleets || []).map(f => ({
     model: f.model,
     count: Number(f.count) || 0,
     delivery_year: Number(f.delivery_year) || 1992,
-    age: Math.max(0, 2026 - (Number(f.delivery_year) || 1992)),
+    age: Math.max(0, nowYr - (Number(f.delivery_year) || 1992)),
     kai: (f.replacement_kai && f.replacement_kai[0]) || 'FA-50',
     verified: f.count_verified ?? false,
     vSource: f.verified_source || '',
@@ -258,6 +259,75 @@ function showScoreFormulaPopover(ev, iso, plat, isHeaderOnly = false) {
     </div>
     <div class="spop-rivals">경합 기종: ${esc(rivalsTxt)} (최근 경쟁 보도 ${bd.comp_news}건)</div>
   `;
+}
+
+function positionScorePopover(pop, ev, prefW = 320, prefH = 240) {
+  const x = ev?.clientX ?? (window.innerWidth / 2);
+  const y = ev?.clientY ?? (window.innerHeight / 2);
+  pop.style.display = 'block';
+  pop.style.left = Math.max(12, Math.min(window.innerWidth - prefW - 12, x - prefW * 0.55)) + 'px';
+  const below = y + 16;
+  pop.style.top = (below + prefH > window.innerHeight ? Math.max(12, y - prefH - 12) : Math.max(12, below)) + 'px';
+}
+
+// Fleet Count (총 노후기) & Weighted Average Age (평균 기령) Popover — directly from country fleet baseline!
+function showFleetKpiPopover(ev, iso, ktype) {
+  const pop = document.getElementById('scoreHoverPop');
+  const c = byIso[iso];
+  if (!pop || !c) return;
+  const fls = getCleanFleets(c).filter(f => f.count > 0);
+  const nowYr = new Date().getFullYear();
+  const totCnt = fls.reduce((s, f) => s + f.count, 0);
+  const weightedSum = fls.reduce((s, f) => s + f.count * f.age, 0);
+  const calcAvg = totCnt > 0 ? (weightedSum / totCnt).toFixed(1) : '0.0';
+
+  if (ktype === 'count') {
+    const sumExpr = fls.map(f => f.count).join(' + ');
+    pop.innerHTML = `
+      <div class="spop-head"><strong>${esc(c.name_ko)} · 총 노후기 산출 근거</strong><strong class="mono">${totCnt.toLocaleString()}대</strong></div>
+      <div class="spop-formula">합산 공식: 공군·육군·해군 노후 대체대상 기단 전량 합산</div>
+      <div class="spop-grid">
+        ${fls.length ? fls.map(f => `<span>${esc(f.model)} <i style="color:#94A3B8;font-style:normal">(${esc(f.kai)})</i></span><b>${f.count}대</b>`).join('') : '<span>노후 대체대상 기단 없음</span><b>0대</b>'}
+      </div>
+      <div class="spop-rivals">합산: ${sumExpr || '0'} = ${totCnt.toLocaleString()}대 · 출처: ${esc(c.fleet_source_name || 'FlightGlobal WAF')}</div>
+    `;
+  } else {
+    pop.innerHTML = `
+      <div class="spop-head"><strong>${esc(c.name_ko)} · 평균 기령 산출 근거</strong><strong class="mono">${calcAvg}년</strong></div>
+      <div class="spop-formula">가중평균 공식: Σ(기종 대수 × 기령) ÷ 총 노후대수 (기준: ${nowYr}년)</div>
+      <div class="spop-grid">
+        ${fls.length ? fls.map(f => `<span>${esc(f.model)} (${f.delivery_year}년·${f.count}대)</span><b>${f.age}년</b>`).join('') : '<span>보유 노후기 없음</span><b>0년</b>'}
+      </div>
+      <div class="spop-rivals">계산: Σ(대수×기령) ${weightedSum.toLocaleString()} ÷ ${totCnt.toLocaleString()}대 = ${calcAvg}년</div>
+    `;
+  }
+  positionScorePopover(pop, ev, 330, 230);
+}
+
+// Tab 04 Radar Axis Popover (Identical dark floating card to Tab 01 Map Score Popover!)
+function showRadarAxisPopover(ev, ax, units, colors) {
+  const pop = document.getElementById('scoreHoverPop');
+  if (!pop || !ax) return;
+  const rowsHtml = (units || []).map((a, idx) => {
+    const sc = a.radar?.[ax.key] ?? 50;
+    const bd = a.radar_breakdown?.[ax.key] || '산출 내역 없음';
+    return `
+      <div class="spop-ax-row">
+        <div class="spop-ax-top">
+          <span><i class="cad-dot" style="background:${colors[idx] || '#93C5FD'};margin-right:5px"></i><strong>${esc(a.short_name)}</strong></span>
+          <b class="mono">${sc}점</b>
+        </div>
+        <div class="spop-ax-eq">${esc(bd)}</div>
+      </div>`;
+  }).join('');
+
+  pop.innerHTML = `
+    <div class="spop-head"><strong>${esc(ax.label)} 산출 근거</strong><strong class="mono">0~100점</strong></div>
+    <div class="spop-formula">${esc(ax.rule || '26개 전 기종 동일 물리·팩트 공식 적용')}</div>
+    <div class="spop-ax-list">${rowsHtml}</div>
+    <div class="spop-rivals">※ 전 기종(KAI 4 + 경쟁 22) 동일 기준 · 우측 상단 [6축 전체 근거]로 일괄 비교 가능</div>
+  `;
+  positionScorePopover(pop, ev, 340, 265);
 }
 
 function showImpScorePopover(ev, chip) {
@@ -479,7 +549,10 @@ function initMap() {
       tip.style.top = Math.max(10, ev.clientY - rect.top - 12) + 'px';
       const expTxt = (c.kai_exports && c.kai_exports.length)
         ? `<div class="mt-sub" style="color:#9BBDF0">KAI 기수출: ${c.kai_exports.map(x => `${esc(x.model)} ${x.count}대`).join(' · ')}</div>` : '';
-      tip.innerHTML = `<b>${esc(c.name_ko)}</b> · ${esc(c.stage_label)}<div class="mt-sub">${state.mapPlatform === 'ALL' ? `노후 ${pm.count}대 (${pm.age}년)` : `${state.mapPlatform} 적합도 ${pm.score}점 · ${pm.count}대`} · 예산 $${c.budget_usd_b}B</div>${expTxt}`;
+      const allFl = getCleanFleets(c).filter(f => f.count > 0);
+      const flLine = allFl.length
+        ? `<div class="mt-sub" style="color:#CBD5E1;margin-top:3px;border-top:1px solid rgba(255,255,255,0.12);padding-top:3px">${allFl.map(f => `${esc(f.model.split('/')[0].trim())} <b>${f.count}대</b>(${f.age}년)`).join(' · ')}</div>` : '';
+      tip.innerHTML = `<b>${esc(c.name_ko)}</b> · ${esc(c.stage_label)}<div class="mt-sub">${state.mapPlatform === 'ALL' ? `총 노후 ${pm.count}대 · 평균 ${pm.age}년` : `${state.mapPlatform} 적합도 ${pm.score}점 · ${pm.count}대 (${pm.age}년)`} · 예산 $${c.budget_usd_b}B</div>${flLine}${expTxt}`;
     })
     .on('mouseleave', () => { tip.style.display = 'none'; })
     .on('click', (ev, d) => {
@@ -882,8 +955,8 @@ async function renderCountrySpec(iso, mountId) {
     </div>
 
     <div class="kpi4">
-      <div class="kcell"><span>총 노후기</span><strong>${c.total_legacy_count}대</strong></div>
-      <div class="kcell"><span>평균 기령</span><strong>${c.avg_fleet_age}년</strong></div>
+      <div class="kcell has-pop" data-ktype="count" data-iso="${esc(c.iso3)}" title="커서/탭 시 기단별 노후 대수 합산 근거 표시"><span>총 노후기 ⓘ</span><strong>${c.total_legacy_count}대</strong></div>
+      <div class="kcell has-pop" data-ktype="age" data-iso="${esc(c.iso3)}" title="커서/탭 시 기단별 가중평균 기령 산출 근거 표시"><span>평균 기령 ⓘ</span><strong>${c.avg_fleet_age}년</strong></div>
       <div class="kcell"><span>국방예산</span><strong>$${c.budget_usd_b}B</strong></div>
       <div class="kcell"><span>예상 소요</span><strong>${esc(c.expected_window.replace(/^(\d{4})-20(\d{2})$/, '$1-$2'))}</strong></div>
     </div>
@@ -900,6 +973,7 @@ async function renderCountrySpec(iso, mountId) {
       <div style="display:flex;gap:4px;flex-wrap:wrap">
         <div class="seg" id="chronYear_${mountId}">
           <button class="active" data-yr="ALL" type="button">전체</button>
+          <button data-yr="2027" type="button">27</button>
           <button data-yr="2026" type="button">26</button>
           <button data-yr="2025" type="button">25</button>
           <button data-yr="2024" type="button">24</button>
@@ -1538,8 +1612,8 @@ function renderCountriesTable() {
       <td><div class="ct-cont" style="margin-top:0">${contKo[c.continent] || esc(c.continent)}</div></td>
       <td><span class="ct-stage" style="color:${STAGE_BADGE_LIGHT[c.stage_tier || 2]}">${esc(c.stage_label)}</span></td>
       <td>${expHtml}</td>
-      <td style="text-align:right"><div class="ct-cnt">${c.total_legacy_count}대</div></td>
-      <td style="text-align:right"><div class="ct-age" style="margin-top:0;font-weight:700;color:var(--ink-2)">${c.avg_fleet_age}년</div></td>
+      <td style="text-align:right"><div class="ct-cnt has-pop" data-ktype="count" data-iso="${esc(c.iso3)}">${c.total_legacy_count}대</div></td>
+      <td style="text-align:right"><div class="ct-age has-pop" data-ktype="age" data-iso="${esc(c.iso3)}" style="margin-top:0;font-weight:700;color:var(--ink-2)">${c.avg_fleet_age}년</div></td>
       <td>
         <div class="ft-breakdown">
           ${fls.map(f => `<div class="ft-line"><span class="ptag ptag-${f.kai.toLowerCase().replace('-', '')}">${f.kai}</span><span class="ft-cnt">${f.count}대</span><span class="ft-model">${esc(f.model)}</span><span class="ft-age">(${f.age}년)</span>${buildFleetVerifyBadge(f, true)}</div>`).join('')}
@@ -1758,7 +1832,7 @@ function bindExcelFilters() {
 // ==================== TAB 04: AIRCRAFT ENCYCLOPEDIA & COMPETITOR BATTLECARD (v10.0) ====================
 async function ensureAircraftCatalog() {
   if (aircraftCatalog) return aircraftCatalog;
-  aircraftCatalog = await fetch('./data/aircraft_catalog.json').then(r => r.json());
+  aircraftCatalog = await fetch('./data/aircraft_catalog.json?v=10.14', { cache: 'no-store' }).then(r => r.json());
   return aircraftCatalog;
 }
 
@@ -1923,44 +1997,6 @@ async function renderCatalogTab() {
   const radarAxes = cat.radar_axes || [];
   const seriesColors = [clsObj.accent || '#3A5A8C', '#8C3B48', '#B87624'];
 
-  const renderAxisDetail = (axisKey) => {
-    const ax = radarAxes.find(x => x.key === axisKey) || radarAxes[0];
-    if (!ax) return;
-    state.catActiveAxis = ax.key;
-    document.querySelectorAll('#catAxisPills .cat-ax-pill').forEach(b => {
-      b.classList.toggle('active', b.dataset.ax === ax.key);
-    });
-    const detailEl = document.getElementById('catAxisDetail');
-    if (!detailEl) return;
-    detailEl.innerHTML = `
-      <div class="cad-head">
-        <strong>${esc(ax.label)} 산출 근거</strong>
-        <span>${esc(ax.rule || '')}</span>
-      </div>
-      <div class="cad-rows">
-        ${compareUnits.map((a, idx) => `
-          <div class="cad-row">
-            <span class="cad-unit"><i class="cad-dot" style="background:${seriesColors[idx]}"></i><b>${esc(a.short_name)}</b> <em class="mono">${a.radar?.[ax.key] ?? 50}점</em></span>
-            <span class="cad-eq">${esc(a.radar_breakdown?.[ax.key] || '-')}</span>
-          </div>`).join('')}
-      </div>`;
-  };
-
-  // Interactive 6-axis score pills right under radar chart (hover OR tap immediately inspects exact math!)
-  const pillsEl = document.getElementById('catAxisPills');
-  if (pillsEl) {
-    pillsEl.innerHTML = radarAxes.map(ax => {
-      const scoresTxt = compareUnits.map(a => a.radar?.[ax.key] ?? 50).join('·');
-      const shortLbl = ax.label.replace('(도입·운용)', '');
-      return `<button type="button" class="cat-ax-pill ${ax.key === state.catActiveAxis ? 'active' : ''}" data-ax="${esc(ax.key)}"><span>${esc(shortLbl)}</span><b class="mono">${scoresTxt}</b></button>`;
-    }).join('');
-    pillsEl.querySelectorAll('.cat-ax-pill').forEach(btn => {
-      btn.addEventListener('mouseenter', () => renderAxisDetail(btn.dataset.ax));
-      btn.addEventListener('click', () => renderAxisDetail(btn.dataset.ax));
-    });
-  }
-  renderAxisDetail(state.catActiveAxis || 'export_flex');
-
   // Full 6-Axis Comparative Breakdown Table (All 6 categories side-by-side when toggled ON!)
   const fBtn = document.getElementById('toggleCatFormulaBtn');
   const fBox = document.getElementById('catFormulaBox');
@@ -2011,6 +2047,8 @@ async function renderCatalogTab() {
       borderColor: '#3F4650',
       textStyle: { color: '#F4F3EF', fontSize: 11.5 },
       formatter: (params) => {
+        // When hovering radar axis label, suppress ECharts' bare text box (we render the rich dark #scoreHoverPop instead!)
+        if (params.componentType === 'radar') return '';
         const unit = compareUnits[params.dataIndex];
         if (!unit) return '';
         const rows = radarAxes.map(ax => {
@@ -2023,11 +2061,11 @@ async function renderCatalogTab() {
     },
     legend: { bottom: 0, textStyle: { fontSize: 11.5, color: '#3F4650', fontWeight: 700 } },
     radar: {
-      radius: '60%',
+      radius: '62%',
       center: ['50%', '45%'],
       triggerEvent: true,
       indicator: radarAxes.map(ax => ({ name: ax.label, max: 100 })),
-      axisName: { color: '#24426B', fontSize: 11, fontWeight: 700 },
+      axisName: { color: '#24426B', fontSize: 11.5, fontWeight: 700 },
       splitArea: { areaStyle: { color: ['#FAF9F6', '#F3F1EC'] } },
       splitLine: { lineStyle: { color: '#DFDDD6' } }
     },
@@ -2043,17 +2081,30 @@ async function renderCatalogTab() {
       }))
     }]
   }, true);
-  // Hovering OR clicking directly on any radar axis label (e.g. "수출유연성", "납기·성숙도") immediately displays its side-by-side breakdown!
+
+  // Hovering OR clicking directly on ANY radar category label pops the EXACT SAME dark floating #scoreHoverPop as Tab 01!
   chRadar.off('mouseover');
+  chRadar.off('mouseout');
   chRadar.off('click');
-  const handleRadarAxisEvent = (params) => {
+  const openAxisPop = (params) => {
     if (params.componentType === 'radar' && params.name) {
       const hit = radarAxes.find(ax => ax.label === params.name);
-      if (hit) renderAxisDetail(hit.key);
+      if (hit) {
+        const nativeEv = params.event?.event || params.event || {};
+        showRadarAxisPopover(nativeEv, hit, compareUnits, seriesColors);
+      }
     }
   };
-  chRadar.on('mouseover', handleRadarAxisEvent);
-  chRadar.on('click', handleRadarAxisEvent);
+  chRadar.on('mouseover', openAxisPop);
+  chRadar.on('click', (params) => {
+    if (params.componentType === 'radar') {
+      openAxisPop(params);
+      params.event?.event?.stopPropagation?.();
+    }
+  });
+  chRadar.on('mouseout', (params) => {
+    if (params.componentType === 'radar') hideScoreFormulaPopover();
+  });
   chRadar.resize();
 
   const gloss = cat.glossary || {};
@@ -2339,12 +2390,12 @@ function resizeAllCharts() {
   try {
     const [g50, cSum, mts, vipT, airC, bIdx, synArch] = await Promise.all([
       fetch('./data/world-50m.json').then(r => r.json()),
-      fetch('./data/countries_summary.json').then(r => r.json()),
-      fetch('./data/map_timeseries.json').then(r => r.json()),
-      fetch('./data/vip_tracker.json').then(r => r.json()),
-      fetch('./data/airshows_calendar.json').then(r => r.json()),
-      fetch('./data/briefings_index.json').then(r => r.json()),
-      fetch('./data/synthesis_archive.json').then(r => r.json()).catch(() => ({ items: [] }))
+      fetch('./data/countries_summary.json', { cache: 'no-store' }).then(r => r.json()),
+      fetch('./data/map_timeseries.json', { cache: 'no-store' }).then(r => r.json()),
+      fetch('./data/vip_tracker.json', { cache: 'no-store' }).then(r => r.json()),
+      fetch('./data/airshows_calendar.json', { cache: 'no-store' }).then(r => r.json()),
+      fetch('./data/briefings_index.json', { cache: 'no-store' }).then(r => r.json()),
+      fetch('./data/synthesis_archive.json', { cache: 'no-store' }).then(r => r.json()).catch(() => ({ items: [] }))
     ]);
     geo50 = g50;
     countries = cSum.countries || [];
@@ -2369,13 +2420,19 @@ function resizeAllCharts() {
     });
     tbodyEl.addEventListener('mousemove', e => {
       const pill = e.target.closest('.score-mini[data-iso]');
+      const kpi = e.target.closest('[data-ktype][data-iso]');
       if (pill) showScoreFormulaPopover(e, pill.dataset.iso, pill.dataset.plat, false);
+      else if (kpi) showFleetKpiPopover(e, kpi.dataset.iso, kpi.dataset.ktype);
       else hideScoreFormulaPopover();
     });
     tbodyEl.addEventListener('click', e => {
       const pill = e.target.closest('.score-mini[data-iso]');
+      const kpi = e.target.closest('[data-ktype][data-iso]');
       if (pill) {
         showScoreFormulaPopover(e, pill.dataset.iso, pill.dataset.plat, false);
+        e.stopPropagation();
+      } else if (kpi) {
+        showFleetKpiPopover(e, kpi.dataset.iso, kpi.dataset.ktype);
         e.stopPropagation();
       }
     });
@@ -2393,12 +2450,16 @@ function resizeAllCharts() {
       const box = document.getElementById(id);
       box.addEventListener('mousemove', e => {
         const item = e.target.closest('.sp-item[data-iso][data-plat]');
+        const kpi = e.target.closest('.kcell[data-ktype][data-iso]');
         if (item) showScoreFormulaPopover(e, item.dataset.iso, item.dataset.plat, false);
+        else if (kpi) showFleetKpiPopover(e, kpi.dataset.iso, kpi.dataset.ktype);
         else hideScoreFormulaPopover();
       });
       box.addEventListener('click', e => {
         const item = e.target.closest('.sp-item[data-iso][data-plat]');
+        const kpi = e.target.closest('.kcell[data-ktype][data-iso]');
         if (item) { showScoreFormulaPopover(e, item.dataset.iso, item.dataset.plat, false); e.stopPropagation(); }
+        else if (kpi) { showFleetKpiPopover(e, kpi.dataset.iso, kpi.dataset.ktype); e.stopPropagation(); }
       });
       box.addEventListener('mouseleave', hideScoreFormulaPopover);
     });
@@ -2423,7 +2484,7 @@ function resizeAllCharts() {
     }
 
     document.addEventListener('click', e => {
-      if (!e.target.closest('.sp-item[data-iso]') && !e.target.closest('.score-mini[data-iso]') && !e.target.closest('.imp-chip[data-imp-score]')) hideScoreFormulaPopover();
+      if (!e.target.closest('.sp-item[data-iso]') && !e.target.closest('.score-mini[data-iso]') && !e.target.closest('[data-ktype][data-iso]') && !e.target.closest('.imp-chip[data-imp-score]') && !e.target.closest('#catRadarChart')) hideScoreFormulaPopover();
     });
 
     // Load only latest day initially (historical months load on demand; synthesis uses 1-request synthesis_archive.json!)

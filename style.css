@@ -1538,6 +1538,48 @@ body {
 }
 .ch-links a { color: #3A5A8C; text-decoration: none; font-weight: 600; }
 .ch-links a:hover { text-decoration: underline; }
+.kcell.has-pop, .ct-cnt.has-pop, .ct-age.has-pop {
+  cursor: help;
+  transition: background 0.14s, border-color 0.14s;
+}
+.kcell.has-pop:hover {
+  background: #EFF4FA;
+  border-color: #93AED1;
+}
+.ct-cnt.has-pop:hover, .ct-age.has-pop:hover {
+  color: #24426B !important;
+  text-decoration: underline dotted;
+}
+.spop-ax-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+}
+.spop-ax-row {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 5px;
+  padding: 5px 8px;
+}
+.spop-ax-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 11.5px;
+  color: #F8FAFC;
+}
+.spop-ax-top b {
+  color: #FDE047;
+  font-size: 12px;
+}
+.spop-ax-eq {
+  margin-top: 2px;
+  font-size: 10.5px;
+  color: #CBD5E1;
+  line-height: 1.4;
+  word-break: keep-all;
+}
 .cat-radar-box { display: flex; flex-direction: column; }
 .cat-axis-hint {
   font-size: 10px;
