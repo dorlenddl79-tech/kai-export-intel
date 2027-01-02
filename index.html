@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=10.12" />
+  <link rel="stylesheet" href="./style.css?v=10.13" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -213,6 +213,7 @@
               <button class="active" data-bsort="latest" type="button">최신순</button>
               <button data-bsort="score" type="button">중요도순</button>
             </div>
+            <button id="toggleImpRubricBtn" class="btn-mini-toggle" type="button" title="기사 중요도 점수(2~5점) 산정 기준 전체 보기">점수 기준 ▾</button>
             <div class="seg" id="briefOriginGroup" title="보도 출처 필터 (해외 외신 / 국내 언론)">
               <button class="active" data-borigin="ALL" type="button">전체출처</button>
               <button data-borigin="intl" type="button">해외만</button>
@@ -225,6 +226,8 @@
             <button id="copyDailyMdBtn" class="btn-outline" type="button">텍스트 복사</button>
           </div>
         </div>
+
+        <div id="briefImpRubricBox" class="imp-rubric-bar" style="display:none"></div>
 
         <section class="grid-3" id="dailyTracksGrid">
           <div class="track-panel">
@@ -449,13 +452,17 @@
           <div class="card-box cat-radar-box">
             <div class="cb-head">
               <h4>6대 핵심 경쟁력 비교</h4>
-              <button id="toggleCatFormulaBtn" class="btn-mini-toggle" type="button">산출 기준</button>
+              <button id="toggleCatFormulaBtn" class="btn-mini-toggle" type="button">6축 전체 근거 ▾</button>
             </div>
-            <div id="catFormulaBox" class="cat-formula-box" style="display:none"></div>
             <div id="catRadarChart" class="chart-box-270"></div>
-            <div class="cat-radar-note">※ 전 기종(26종) 동일 물리·팩트 산출식 적용 (KAI·경쟁기 동일 기준 · 0~100)</div>
+            <div class="cat-axis-hint">각 항목(또는 그래프 라벨)에 마우스를 올리거나 탭하면 점수 산출 근거가 즉시 표시됩니다</div>
+            <div id="catAxisPills" class="cat-axis-pills"></div>
+            <div id="catAxisDetail" class="cat-axis-detail"></div>
           </div>
         </div>
+
+        <!-- Expandable Full 6-Axis Comparative Score Breakdown Table (All 6 Categories Together!) -->
+        <div id="catFormulaBox" class="card-box cat-formula-full" style="display:none"></div>
 
         <!-- Row 2: Side-by-Side Verified Spec & Cost Table -->
         <div class="card-box">
@@ -675,6 +682,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=10.12"></script>
+  <script src="./app.js?v=10.13"></script>
 </body>
 </html>

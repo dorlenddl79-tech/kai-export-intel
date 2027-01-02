@@ -86,6 +86,7 @@ const state = {
   briefSort: 'latest',   // 'latest' | 'score'
   briefOrigin: 'ALL',    // 'ALL' | 'intl' | 'kr'
   dailyShowGatherGuide: false,
+  dailyShowImpRubric: false,
   briefMonth: null,
   dailyDate: null,
   ctSortKey: 'count',
@@ -95,6 +96,7 @@ const state = {
   catSelectedRivals: window.innerWidth <= 768 ? ['m346'] : ['m346', 'hurjet'],
   catShowSources: false,
   catShowFormula: false,
+  catActiveAxis: 'export_flex',
   catShowPending: false,
   globeRot: [-62, -20],
   ef: {
@@ -255,6 +257,30 @@ function showScoreFormulaPopover(ev, iso, plat, isHeaderOnly = false) {
       <span class="spop-neg">6. 경쟁기종 장벽 차감</span><b class="spop-neg">${bd.comp_penalty}</b>
     </div>
     <div class="spop-rivals">경합 기종: ${esc(rivalsTxt)} (최근 경쟁 보도 ${bd.comp_news}건)</div>
+  `;
+}
+
+function showImpScorePopover(ev, chip) {
+  const pop = document.getElementById('scoreHoverPop');
+  if (!pop || !chip) return;
+  const sc = chip.dataset.impScore || '3';
+  const lbl = chip.dataset.impLbl || '시장동향';
+  const rule = chip.dataset.impRule || '';
+  const x = ev.clientX ?? (chip.getBoundingClientRect().left + 20);
+  const y = ev.clientY ?? (chip.getBoundingClientRect().bottom + 6);
+  pop.style.display = 'block';
+  pop.style.left = Math.min(window.innerWidth - 320, Math.max(12, x - 160)) + 'px';
+  pop.style.top = Math.min(window.innerHeight - 230, Math.max(12, y + 14)) + 'px';
+  pop.innerHTML = `
+    <div class="spop-head"><strong>기사 중요도: ${esc(lbl)}</strong><strong class="mono">${esc(sc)} / 5점</strong></div>
+    <div class="spop-formula">부여 근거: ${esc(rule)}</div>
+    <div class="spop-grid">
+      <span${sc === '5' ? ' style="color:#FDE047;font-weight:700"' : ''}>5점 · 입찰·계약·구매승인·최종선정</span><b>5점</b>
+      <span${sc === '4' ? ' style="color:#93C5FD;font-weight:700"' : ''}>4점 · 자사기종·교체개량·경쟁핵심·한VIP</span><b>4점</b>
+      <span${sc === '3' ? ' style="color:#E2E8F0;font-weight:700"' : ''}>3점 · 일반 시장·경쟁사·해외VIP 동향</span><b>3점</b>
+      <span${sc === '2' ? ' style="color:#CBD5E1;font-weight:700"' : ''}>2점 · 비방산 일반외교 접점</span><b>2점</b>
+    </div>
+    <div class="spop-rivals">※ AI 임의 채점 금지 · 트랙 및 확정 키워드 1:1 고정 산출</div>
   `;
 }
 
@@ -1144,9 +1170,28 @@ function buildImportanceBasisBadge(it) {
     : sc === 4 ? '자사기종·교체개량·경쟁사 핵심동향·한국방산VIP(4점)'
     : sc === 3 ? '일반 시장·경쟁사·해외VIP 동향(3점)'
     : '비방산 일반외교 접점(2점)';
-  const tip = `${lbl} ${sc}/5점 · 기준: ${ruleText}`;
+  const tip = `${lbl} ${sc}/5점 · 기준: ${ruleText} (클릭/호버 시 상세 근거)`;
   const cls = sc >= 5 ? 's5' : sc === 4 ? 's4' : 's3';
-  return `<span class="imp-chip ${cls}" title="${esc(tip)}">${lbl} ${sc}점</span>`;
+  return `<span class="imp-chip ${cls}" data-imp-score="${sc}" data-imp-lbl="${esc(lbl)}" data-imp-rule="${esc(ruleText)}" title="${esc(tip)}">${lbl} ${sc}점</span>`;
+}
+
+function renderImpRubricBar() {
+  const box = document.getElementById('briefImpRubricBox');
+  const btn = document.getElementById('toggleImpRubricBtn');
+  if (!box || !btn) return;
+  const open = Boolean(state.dailyShowImpRubric);
+  btn.classList.toggle('active', open);
+  btn.textContent = open ? '점수 기준 숨기기 ▲' : '점수 기준 ▾';
+  box.style.display = open ? 'block' : 'none';
+  if (!open) return;
+  box.innerHTML = `
+    <div class="irb-head"><strong>기사 중요도 점수 (2~5점) 결정론적 산정 기준</strong><span>AI 임의 채점 없이 키워드·트랙 1:1 고정 규칙 적용 · 각 기사 카드의 점수 배지를 호버/탭해도 개별 근거 확인</span></div>
+    <div class="irb-grid">
+      <div class="irb-item"><span class="imp-chip s5">5점 · 입찰·계약</span><p>본계약 체결 · 추가 주문 · 구매/판매 승인 · LOA/RFP/RFI · 최종 기종 선정</p></div>
+      <div class="irb-item"><span class="imp-chip s4">4점 · 핵심 동향</span><p>KAI 4기종 직접 보도 · 노후기 교체/개량 · 예산/도입계획 · 경쟁사 비행/제안 · 한국 방산VIP</p></div>
+      <div class="irb-item"><span class="imp-chip s3">3점 · 일반 동향</span><p>일반 항공·방산 시장 동향 · 경쟁사 일반 보도 · 해외 국방 수뇌부 행보</p></div>
+      <div class="irb-item"><span class="imp-chip s3">2점 · 일반 외교</span><p>비방산 정상·고위급 외교 접점 (후속 G2G 항공·방산 의제화 참고)</p></div>
+    </div>`;
 }
 
 function itemMatchesPlatform(it, plat) {
@@ -1244,6 +1289,7 @@ function renderDailyGatheringDrawer() {
 
 function renderDailyTab() {
   renderDailyGatheringDrawer();
+  renderImpRubricBar();
   if (!currentDaily) return;
   const p = state.dailyPlatform;
   const per = state.dailyPeriod;
@@ -1875,28 +1921,113 @@ async function renderCatalogTab() {
   }).join('');
 
   const radarAxes = cat.radar_axes || [];
+  const seriesColors = [clsObj.accent || '#3A5A8C', '#8C3B48', '#B87624'];
+
+  const renderAxisDetail = (axisKey) => {
+    const ax = radarAxes.find(x => x.key === axisKey) || radarAxes[0];
+    if (!ax) return;
+    state.catActiveAxis = ax.key;
+    document.querySelectorAll('#catAxisPills .cat-ax-pill').forEach(b => {
+      b.classList.toggle('active', b.dataset.ax === ax.key);
+    });
+    const detailEl = document.getElementById('catAxisDetail');
+    if (!detailEl) return;
+    detailEl.innerHTML = `
+      <div class="cad-head">
+        <strong>${esc(ax.label)} 산출 근거</strong>
+        <span>${esc(ax.rule || '')}</span>
+      </div>
+      <div class="cad-rows">
+        ${compareUnits.map((a, idx) => `
+          <div class="cad-row">
+            <span class="cad-unit"><i class="cad-dot" style="background:${seriesColors[idx]}"></i><b>${esc(a.short_name)}</b> <em class="mono">${a.radar?.[ax.key] ?? 50}점</em></span>
+            <span class="cad-eq">${esc(a.radar_breakdown?.[ax.key] || '-')}</span>
+          </div>`).join('')}
+      </div>`;
+  };
+
+  // Interactive 6-axis score pills right under radar chart (hover OR tap immediately inspects exact math!)
+  const pillsEl = document.getElementById('catAxisPills');
+  if (pillsEl) {
+    pillsEl.innerHTML = radarAxes.map(ax => {
+      const scoresTxt = compareUnits.map(a => a.radar?.[ax.key] ?? 50).join('·');
+      const shortLbl = ax.label.replace('(도입·운용)', '');
+      return `<button type="button" class="cat-ax-pill ${ax.key === state.catActiveAxis ? 'active' : ''}" data-ax="${esc(ax.key)}"><span>${esc(shortLbl)}</span><b class="mono">${scoresTxt}</b></button>`;
+    }).join('');
+    pillsEl.querySelectorAll('.cat-ax-pill').forEach(btn => {
+      btn.addEventListener('mouseenter', () => renderAxisDetail(btn.dataset.ax));
+      btn.addEventListener('click', () => renderAxisDetail(btn.dataset.ax));
+    });
+  }
+  renderAxisDetail(state.catActiveAxis || 'export_flex');
+
+  // Full 6-Axis Comparative Breakdown Table (All 6 categories side-by-side when toggled ON!)
   const fBtn = document.getElementById('toggleCatFormulaBtn');
   const fBox = document.getElementById('catFormulaBox');
   if (fBtn && fBox) {
     const showF = Boolean(state.catShowFormula);
-    fBtn.textContent = showF ? '산출 기준 숨기기' : '산출 기준';
+    fBtn.textContent = showF ? '6축 전체 근거 숨기기 ▲' : '6축 전체 근거 ▾';
     fBtn.classList.toggle('active', showF);
     fBox.style.display = showF ? 'block' : 'none';
     if (showF) {
-      fBox.innerHTML = `<strong>전 기종 동일 객관식 산출 기준 (${esc(cat.version || 'v2.0')})</strong><div>${esc(cat.scoring_methodology || '')}</div>`;
+      fBox.innerHTML = `
+        <div class="cb-head">
+          <h4>6대 핵심 경쟁력 점수 산출 근거 전체 비교 (26개 전 기종 동일 공식)</h4>
+          <span>가공 점수(0~100)별 물리 제원·팩트 가감점 투명 공개</span>
+        </div>
+        <div class="cat-tbl-scroll">
+          <table class="cat-spec-tbl cat-formula-tbl">
+            <thead>
+              <tr>
+                <th style="width:128px">평가 항목</th>
+                <th style="width:240px">공통 산출 공식 (전 기종 동일)</th>
+                ${compareUnits.map((a, idx) => `<th class="${a.is_kai ? 'th-kai' : ''}"><i class="cad-dot" style="background:${seriesColors[idx]}"></i> ${esc(a.short_name)}</th>`).join('')}
+              </tr>
+            </thead>
+            <tbody>
+              ${radarAxes.map(ax => `
+                <tr>
+                  <td class="cs-lbl">${esc(ax.label)}</td>
+                  <td class="cf-rule">${esc(ax.rule || '')}</td>
+                  ${compareUnits.map(a => `
+                    <td class="${a.is_kai ? 'td-kai' : ''}">
+                      <div class="cf-sc mono">${a.radar?.[ax.key] ?? 50}점</div>
+                      <div class="cf-eq">${esc(a.radar_breakdown?.[ax.key] || '-')}</div>
+                    </td>`).join('')}
+                </tr>`).join('')}
+            </tbody>
+          </table>
+        </div>`;
     }
   }
+
   const chRadar = getOrInitChart('catRadar', 'catRadarChart');
-  const seriesColors = [clsObj.accent || '#3A5A8C', '#8C3B48', '#B87624'];
   chRadar.setOption({
     animationDuration: 180,
-    tooltip: { trigger: 'item' },
+    tooltip: {
+      trigger: 'item',
+      confine: true,
+      backgroundColor: '#1C2026',
+      borderColor: '#3F4650',
+      textStyle: { color: '#F4F3EF', fontSize: 11.5 },
+      formatter: (params) => {
+        const unit = compareUnits[params.dataIndex];
+        if (!unit) return '';
+        const rows = radarAxes.map(ax => {
+          const sc = unit.radar?.[ax.key] ?? 50;
+          const bd = unit.radar_breakdown?.[ax.key] || '';
+          return `<div style="margin-top:4px;line-height:1.35"><b style="color:#FDE047">${esc(ax.label)} ${sc}점</b><div style="color:#CBD5E1;font-size:10.5px">${esc(bd)}</div></div>`;
+        }).join('');
+        return `<div style="max-width:300px;white-space:normal"><div style="font-weight:800;font-size:12.5px;border-bottom:1px solid #374151;padding-bottom:4px;margin-bottom:4px">${esc(unit.name)} — 6축 산출 내역</div>${rows}</div>`;
+      }
+    },
     legend: { bottom: 0, textStyle: { fontSize: 11.5, color: '#3F4650', fontWeight: 700 } },
     radar: {
-      radius: '62%',
+      radius: '60%',
       center: ['50%', '45%'],
+      triggerEvent: true,
       indicator: radarAxes.map(ax => ({ name: ax.label, max: 100 })),
-      axisName: { color: '#3F4650', fontSize: 11, fontWeight: 700 },
+      axisName: { color: '#24426B', fontSize: 11, fontWeight: 700 },
       splitArea: { areaStyle: { color: ['#FAF9F6', '#F3F1EC'] } },
       splitLine: { lineStyle: { color: '#DFDDD6' } }
     },
@@ -1912,6 +2043,17 @@ async function renderCatalogTab() {
       }))
     }]
   }, true);
+  // Hovering OR clicking directly on any radar axis label (e.g. "수출유연성", "납기·성숙도") immediately displays its side-by-side breakdown!
+  chRadar.off('mouseover');
+  chRadar.off('click');
+  const handleRadarAxisEvent = (params) => {
+    if (params.componentType === 'radar' && params.name) {
+      const hit = radarAxes.find(ax => ax.label === params.name);
+      if (hit) renderAxisDetail(hit.key);
+    }
+  };
+  chRadar.on('mouseover', handleRadarAxisEvent);
+  chRadar.on('click', handleRadarAxisEvent);
   chRadar.resize();
 
   const gloss = cat.glossary || {};
@@ -2230,6 +2372,13 @@ function resizeAllCharts() {
       if (pill) showScoreFormulaPopover(e, pill.dataset.iso, pill.dataset.plat, false);
       else hideScoreFormulaPopover();
     });
+    tbodyEl.addEventListener('click', e => {
+      const pill = e.target.closest('.score-mini[data-iso]');
+      if (pill) {
+        showScoreFormulaPopover(e, pill.dataset.iso, pill.dataset.plat, false);
+        e.stopPropagation();
+      }
+    });
     tbodyEl.addEventListener('mouseleave', hideScoreFormulaPopover);
 
     const theadEl = document.querySelector('.excel-tbl thead');
@@ -2248,14 +2397,33 @@ function resizeAllCharts() {
         else hideScoreFormulaPopover();
       });
       box.addEventListener('click', e => {
-        if (window.innerWidth > 1100) return;
         const item = e.target.closest('.sp-item[data-iso][data-plat]');
         if (item) { showScoreFormulaPopover(e, item.dataset.iso, item.dataset.plat, false); e.stopPropagation(); }
       });
       box.addEventListener('mouseleave', hideScoreFormulaPopover);
     });
+
+    // Tab 02 Article Importance Score Chips (.imp-chip): Hover (Desktop) + Tap (Mobile) Popover!
+    const dailyGrid = document.getElementById('dailyTracksGrid');
+    if (dailyGrid) {
+      dailyGrid.addEventListener('mousemove', e => {
+        const chip = e.target.closest('.imp-chip[data-imp-score]');
+        if (chip) showImpScorePopover(e, chip);
+        else hideScoreFormulaPopover();
+      });
+      dailyGrid.addEventListener('mouseleave', hideScoreFormulaPopover);
+      dailyGrid.addEventListener('click', e => {
+        const chip = e.target.closest('.imp-chip[data-imp-score]');
+        if (chip) {
+          e.preventDefault();
+          e.stopPropagation();
+          showImpScorePopover(e, chip);
+        }
+      });
+    }
+
     document.addEventListener('click', e => {
-      if (!e.target.closest('.sp-item[data-iso]') && !e.target.closest('.score-mini[data-iso]')) hideScoreFormulaPopover();
+      if (!e.target.closest('.sp-item[data-iso]') && !e.target.closest('.score-mini[data-iso]') && !e.target.closest('.imp-chip[data-imp-score]')) hideScoreFormulaPopover();
     });
 
     // Load only latest day initially (historical months load on demand; synthesis uses 1-request synthesis_archive.json!)
@@ -2394,6 +2562,10 @@ function resizeAllCharts() {
     document.getElementById('toggleDailyGatherBtn')?.addEventListener('click', () => {
       state.dailyShowGatherGuide = !state.dailyShowGatherGuide;
       renderDailyGatheringDrawer();
+    });
+    document.getElementById('toggleImpRubricBtn')?.addEventListener('click', () => {
+      state.dailyShowImpRubric = !state.dailyShowImpRubric;
+      renderImpRubricBar();
     });
     document.getElementById('dailyPlatformGroup').addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;

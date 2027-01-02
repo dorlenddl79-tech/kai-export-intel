@@ -1,6 +1,6 @@
 {
   "updated_at": "2027-01-02",
-  "version": "2.1-objective-autosync",
+  "version": "2.2-objective-explainable",
   "scoring_methodology": "26개 전 기종(KAI 4 + 경쟁 22) 동일 물리·팩트 산출식 적용 + 공식 수주 확정 자동 동기화: ①속도(Mach/km/h) ②무장·탑재(탑재중량+실통합 무장다양성) ③항전(AESA·EW·MUM-T) ④가성비(동일 Flyaway 단가+CPFH 역비례) ⑤성숙도(양산단계+해외수출국수+누적대수+납기여유) ⑥수출유연성(수출통제+서방무장호환+민항인증)",
   "contract_sync": {
     "updated_at": "2027-01-02T11:15:30.834Z",
@@ -52,27 +52,33 @@
   "radar_axes": [
     {
       "key": "speed",
-      "label": "속도·기동"
+      "label": "속도·기동",
+      "rule": "고정익 최대 Mach(0.75=42 ~ 2.05=94, 초음속순항 +3) / 회전익 최대 km/h(235=66 ~ 325=94) 물리 비례"
     },
     {
       "key": "payload",
-      "label": "무장·탑재"
+      "label": "무장·탑재",
+      "rule": "체급별 최대 무장탑재량·MTOW 비례 점수 + 실통합 무장 다양성(비무장 -24 / 단일·제한 -6 / 표준 +4 / NATO 풀무장 +12)"
     },
     {
       "key": "avionics",
-      "label": "항전·확장"
+      "label": "항전·확장",
+      "rule": "기본 54 + 레이더/센서(기계식 0 · 통합/EO-IR +12 · 실전AESA +20 · 5세대융합 +28) + EW/IRST(+9) + 디지털콕핏(+7) + MUM-T(+5)"
     },
     {
       "key": "value",
-      "label": "가성비(도입·운용)"
+      "label": "가성비(도입·운용)",
+      "rule": "기준 94 − 체급 내 Flyaway 중위가 비중(55%) − 시간당 비행운용비 CPFH 비중(45%) 역비례 [전 기종 동일 Flyaway 기준]"
     },
     {
       "key": "maturity",
-      "label": "납기·성숙도"
+      "label": "납기·성숙도",
+      "rule": "양산단계(시제 30 · 초도 46 · 수출 56 · 글로벌표준 62) + 해외수출국 수(0~+24) + 누적대수(0~+12) + 납기·통합 보정(-14~+3)"
     },
     {
       "key": "export_flex",
-      "label": "수출유연성"
+      "label": "수출유연성",
+      "rule": "기준 82 + 수출통제(자체 +10 · EU +2 · 미엔진 -8 · FMS -16 · 엄격 -22 · 최상위 -32 · CAATSA -52) + 무장호환(-12~+8) + KUH 민항TC(±5)"
     }
   ],
   "glossary": {
@@ -418,6 +424,14 @@
         "maturity": 82,
         "export_flex": 76
       },
+      "radar_breakdown": {
+        "speed": "최대 Mach 1.5(72점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 4,500kg(81) + 표준 다목적 무장(+4)",
+        "avionics": "기본(54) + AESA 통합·옵션(+12) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $41M(−20) − CPFH $5,500/hr(−14)",
+        "maturity": "실전수출(56) + 해외수출 6국(+19) + 누적 240대(+9) + 납기·통합(-2)",
+        "export_flex": "기준(82) + 미 엔진 ITAR(-8) + 서방무장 부분호환(+2)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Philippine_Air_Force_FA-50PH.jpg/960px-Philippine_Air_Force_FA-50PH.jpg",
       "photo_license": "Public domain",
       "photo_credit": "Senior Airman Mitchell Corley",
@@ -501,6 +515,14 @@
         "maturity": 86,
         "export_flex": 92
       },
+      "radar_breakdown": {
+        "speed": "최대 Mach 0.95(50점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 3,000kg(67) + 표준 다목적 무장(+4)",
+        "avionics": "기본(54) + AESA 통합·옵션(+12) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $36M(−17) − CPFH $4,500/hr(−9)",
+        "maturity": "실전수출(56) + 해외수출 8국(+24) + 누적 120대(+6)",
+        "export_flex": "기준(82) + EU 유연수출(+2) + NATO 풀호환(+8)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg/960px-Aermacchi_M-346_%28code_MT55219%29_arrives_RIAT_Fairford_13July2017.jpg",
       "photo_license": "Public domain",
       "photo_credit": "Myself (Adrian Pingstone).",
@@ -583,6 +605,14 @@
         "maturity": 24,
         "export_flex": 68
       },
+      "radar_breakdown": {
+        "speed": "최대 Mach 1.05(54점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 500kg(43) + 비무장 훈련기(-24) → 하한 20",
+        "avionics": "기본(54) + 기계식/미장착(+0) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $31M(−13) − CPFH $4,200/hr(−8)",
+        "maturity": "시제·개발(30) + 해외수출 0국(+0) + 누적 5대(+0) + 납기·통합(-6)",
+        "export_flex": "기준(82) + 미 FMS 통제(-16) + 서방무장 부분호환(+2)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/T-7A_Red_Hawk_over_Edwards_Air_Force_Base.jpg/960px-T-7A_Red_Hawk_over_Edwards_Air_Force_Base.jpg",
       "photo_license": "Public domain",
       "photo_credit": "Air Force photo by Bryce Bennett",
@@ -663,6 +693,14 @@
         "value": 70,
         "maturity": 32,
         "export_flex": 76
+      },
+      "radar_breakdown": {
+        "speed": "최대 Mach 1.4(68점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 3,000kg(67) + 단일·제한 무장(-6)",
+        "avionics": "기본(54) + AESA 통합·옵션(+12) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $31M(−13) − CPFH $4,800/hr(−11)",
+        "maturity": "시제·개발(30) + 해외수출 1국(+6) + 누적 2대(+0) + 납기·통합(-4)",
+        "export_flex": "기준(82) + 미 엔진 ITAR(-8) + 서방무장 부분호환(+2)"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6e/TAI_H%C3%BCrjet_Teknofest_2023.jpg/960px-TAI_H%C3%BCrjet_Teknofest_2023.jpg",
       "photo_license": "CC BY 3.0",
@@ -746,6 +784,14 @@
         "maturity": 76,
         "export_flex": 80
       },
+      "radar_breakdown": {
+        "speed": "최대 Mach 1.6(76점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 4,000kg(76) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + 실전 AESA(+20) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $30M(−13) − CPFH $6,200/hr(−16)",
+        "maturity": "실전수출(56) + 해외수출 4국(+14) + 누적 170대(+6)",
+        "export_flex": "기준(82) + 자체·ITAR프리(+10) + 비NATO 체계(-12)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Pakistan_Air_Force_Chengdu_JF-17_Gu.jpg/960px-Pakistan_Air_Force_Chengdu_JF-17_Gu.jpg",
       "photo_license": "GFDL 1.2",
       "photo_credit": "Shimin Gu",
@@ -826,6 +872,14 @@
         "value": 50,
         "maturity": 41,
         "export_flex": 62
+      },
+      "radar_breakdown": {
+        "speed": "최대 Mach 1.6(76점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 3,500kg(72) + 표준 다목적 무장(+4)",
+        "avionics": "기본(54) + AESA 통합·옵션(+12) + EW·IRST(+9) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $47M(−24) − CPFH $7,000/hr(−20)",
+        "maturity": "초도양산(46) + 해외수출 0국(+0) + 누적 40대(+3) + 납기·통합(-8)",
+        "export_flex": "기준(82) + 다국적·엔진 엄격통제(-22) + 서방무장 부분호환(+2)"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Tejas_MK1_in_service_for_7_years.jpg/960px-Tejas_MK1_in_service_for_7_years.jpg",
       "photo_license": "GODL-India",
@@ -909,6 +963,14 @@
         "maturity": 70,
         "export_flex": 80
       },
+      "radar_breakdown": {
+        "speed": "최대 Mach 1.4(68점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 3,200kg(69) + 표준 다목적 무장(+4)",
+        "avionics": "기본(54) + AESA 통합·옵션(+12) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $19M(−5) − CPFH $4,200/hr(−8)",
+        "maturity": "실전수출(56) + 해외수출 2국(+10) + 누적 100대(+6) + 납기·통합(-2)",
+        "export_flex": "기준(82) + 자체·ITAR프리(+10) + 비NATO 체계(-12)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Hongdu_L-15_Falcon.jpg/960px-Hongdu_L-15_Falcon.jpg",
       "photo_license": "CC BY-SA 4.0",
       "photo_credit": "Xu Zheng",
@@ -990,6 +1052,14 @@
         "value": 92,
         "maturity": 73,
         "export_flex": 86
+      },
+      "radar_breakdown": {
+        "speed": "최대 Mach 0.75(42점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 1,650kg(54) + 단일·제한 무장(-6)",
+        "avionics": "기본(54) + 기계식/미장착(+0) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $13M(−1) − CPFH $2,500/hr(−1)",
+        "maturity": "실전수출(56) + 해외수출 3국(+14) + 누적 30대(+3)",
+        "export_flex": "기준(82) + EU 유연수출(+2) + 서방무장 부분호환(+2)"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Foto_Aero_Vodochody_L-39_SkyFox_1_%28cropped%29.png",
       "photo_license": "CC BY-SA 4.0",
@@ -1074,6 +1144,14 @@
         "value": 77,
         "maturity": 45,
         "export_flex": 76
+      },
+      "radar_breakdown": {
+        "speed": "최대 Mach 1.81(84점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 7,700kg(78) + 표준 다목적 무장(+4)",
+        "avionics": "기본(54) + AESA 통합·옵션(+12) + EW·IRST(+9) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $88M(−13) − CPFH $14,000/hr(−4)",
+        "maturity": "초도양산(46) + 해외수출 0국(+0) + 누적 10대(+3) + 납기·통합(-4)",
+        "export_flex": "기준(82) + 미 엔진 ITAR(-8) + 서방무장 부분호환(+2)"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/KF-21_Boramae_First_Production.jpg/960px-KF-21_Boramae_First_Production.jpg",
       "photo_license": "KOGL Type 1",
@@ -1169,6 +1247,14 @@
         "maturity": 92,
         "export_flex": 74
       },
+      "radar_breakdown": {
+        "speed": "최대 Mach 2(92점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 7,700kg(78) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + 실전 AESA(+20) + EW·IRST(+9) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $82M(−11) − CPFH $13,000/hr(−4)",
+        "maturity": "글로벌표준(62) + 해외수출 26국(+24) + 누적 4,624대(+12) + 납기·통합(-6)",
+        "export_flex": "기준(82) + 미 FMS 통제(-16) + NATO 풀호환(+8)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/F-16_June_2008.jpg/960px-F-16_June_2008.jpg",
       "photo_license": "Public domain",
       "photo_credit": "Master Sgt. Andy Dunaway",
@@ -1252,6 +1338,14 @@
         "maturity": 69,
         "export_flex": 82
       },
+      "radar_breakdown": {
+        "speed": "최대 Mach 2(92점) + 초음속순항(+3) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 6,800kg(73) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + 실전 AESA(+20) + EW·IRST(+9) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $95M(−15) − CPFH $8,000/hr(−1)",
+        "maturity": "실전수출(56) + 해외수출 3국(+14) + 누적 40대(+3) + 납기·통합(-4)",
+        "export_flex": "기준(82) + 미 엔진 ITAR(-8) + NATO 풀호환(+8)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg/960px-Saab_JAS_39_Gripen_at_Kaivopuisto_Air_Show%2C_June_2017_%28altered%29_copy.jpg",
       "photo_license": "CC BY-SA 4.0",
       "photo_credit": "Tuomo Salonen / SIMFinnish Aviation Museum",
@@ -1333,6 +1427,14 @@
         "value": 62,
         "maturity": 88,
         "export_flex": 94
+      },
+      "radar_breakdown": {
+        "speed": "최대 Mach 1.8(84점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 9,500kg(86) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + 실전 AESA(+20) + EW·IRST(+9) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $122M(−24) − CPFH $19,000/hr(−8)",
+        "maturity": "글로벌표준(62) + 해외수출 8국(+24) + 누적 280대(+9) + 납기·통합(-7)",
+        "export_flex": "기준(82) + 자체·ITAR프리(+10) + 서방무장 부분호환(+2)"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Rafale_-_RIAT_2009_%283751416421%29.jpg/960px-Rafale_-_RIAT_2009_%283751416421%29.jpg",
       "photo_license": "CC BY-SA 2.0",
@@ -1417,6 +1519,14 @@
         "maturity": 88,
         "export_flex": 68
       },
+      "radar_breakdown": {
+        "speed": "최대 Mach 2(92점) + 초음속순항(+3) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 9,000kg(84) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + 실전 AESA(+20) + EW·IRST(+9) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $125M(−25) − CPFH $21,500/hr(−10)",
+        "maturity": "글로벌표준(62) + 해외수출 5국(+19) + 누적 600대(+9) + 납기·통합(-2)",
+        "export_flex": "기준(82) + 다국적·엔진 엄격통제(-22) + NATO 풀호환(+8)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg/960px-RAF_Eurofighter_EF-2000_Typhoon_F2_Lofting-1.jpg",
       "photo_license": "GFDL 1.2",
       "photo_credit": "Chris Lofting",
@@ -1499,6 +1609,14 @@
         "value": 67,
         "maturity": 24,
         "export_flex": 66
+      },
+      "radar_breakdown": {
+        "speed": "최대 Mach 1.8(84점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 8,000kg(79) + 단일·제한 무장(-6)",
+        "avionics": "기본(54) + AESA 통합·옵션(+12) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $105M(−18) − CPFH $19,000/hr(−9)",
+        "maturity": "시제·개발(30) + 해외수출 0국(+0) + 누적 2대(+0) + 납기·통합(-6)",
+        "export_flex": "기준(82) + 미 엔진 ITAR(-8) + 자국무장 위주(미제 미통합)(-8)"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/12/Kaan_P1_Runway.png/960px-Kaan_P1_Runway.png",
       "photo_license": "Wikimedia Commons",
@@ -1594,6 +1712,14 @@
         "maturity": 83,
         "export_flex": 80
       },
+      "radar_breakdown": {
+        "speed": "최대 Mach 1.8(84점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 5,800kg(69) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + 실전 AESA(+20) + EW·IRST(+9) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $52M(−1) − CPFH $9,500/hr(−1)",
+        "maturity": "실전수출(56) + 해외수출 3국(+14) + 누적 370대(+9) + 납기·통합(+4)",
+        "export_flex": "기준(82) + 자체·ITAR프리(+10) + 비NATO 체계(-12)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/77/J-10B_with_PL-10_and_PL-12.jpg/960px-J-10B_with_PL-10_and_PL-12.jpg",
       "photo_license": "CC BY-SA 4.0",
       "photo_credit": "Alert5",
@@ -1675,6 +1801,14 @@
         "value": 58,
         "maturity": 94,
         "export_flex": 58
+      },
+      "radar_breakdown": {
+        "speed": "최대 Mach 1.6(76점) [Mach 0.75=42 ~ 2.05=94 선형]",
+        "payload": "무장탑재 8,160kg(80) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + 5세대 센서융합(+28) + EW·IRST(+9) + 디지털콕핏(+7) + MUM-T확장(+5) → 상한 99",
+        "value": "기준(94) − Flyaway $95M(−15) − CPFH $37,500/hr(−21)",
+        "maturity": "글로벌표준(62) + 해외수출 18국(+24) + 누적 1,100대(+12) + 납기·통합(-4)",
+        "export_flex": "기준(82) + 미 최상위 안보통제(-32) + NATO 풀호환(+8)"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/61/F-35A_flight_%28cropped%29.jpg/960px-F-35A_flight_%28cropped%29.jpg",
       "photo_license": "Public domain",
@@ -1769,6 +1903,14 @@
         "maturity": 71,
         "export_flex": 71
       },
+      "radar_breakdown": {
+        "speed": "최대 279 km/h [235km/h=66 ~ 325km/h=94 선형]",
+        "payload": "MTOW 8,709kg(76) + 표준 다목적 무장(+4)",
+        "avionics": "기본(54) + EO/IR·사격통제(+12) + EW·IRST(+9) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $21M(−5) − CPFH $3,800/hr(−1)",
+        "maturity": "실전수출(56) + 해외수출 1국(+6) + 누적 260대(+9)",
+        "export_flex": "기준(82) + 미 엔진 ITAR(-8) + 서방무장 부분호환(+2) + 민항TC 미보유(-5)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/KUH-1P_Chamsuri_Demo_Flight_%2813614397264%29.jpg/960px-KUH-1P_Chamsuri_Demo_Flight_%2813614397264%29.jpg",
       "photo_license": "CC BY 2.0",
       "photo_credit": "Korea Aerospace Industries",
@@ -1853,6 +1995,14 @@
         "value": 74,
         "maturity": 98,
         "export_flex": 69
+      },
+      "radar_breakdown": {
+        "speed": "최대 294 km/h [235km/h=66 ~ 325km/h=94 선형]",
+        "payload": "MTOW 9,979kg(80) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + EO/IR·사격통제(+12) + EW·IRST(+9) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $29M(−12) − CPFH $5,600/hr(−8)",
+        "maturity": "글로벌표준(62) + 해외수출 35국(+24) + 누적 5,000대(+12)",
+        "export_flex": "기준(82) + 미 FMS 통제(-16) + NATO 풀호환(+8) + 민항TC 미보유(-5)"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg/960px-National-Guard-UH-60-Black-Hawk-operations-at-Fort-McCoy.jpg",
       "photo_license": "Public domain",
@@ -1947,6 +2097,14 @@
         "maturity": 81,
         "export_flex": 87
       },
+      "radar_breakdown": {
+        "speed": "최대 313 km/h [235km/h=66 ~ 325km/h=94 선형]",
+        "payload": "MTOW 8,600kg(76) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + EO/IR·사격통제(+12) + EW·IRST(+9) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $28M(−11) − CPFH $5,000/hr(−6)",
+        "maturity": "실전수출(56) + 해외수출 5국(+19) + 누적 93대(+6)",
+        "export_flex": "기준(82) + EU 유연수출(+2) + NATO 풀호환(+8) + 민항TC 미보유(-5)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/AW-149_%2852229093839%29.jpg/960px-AW-149_%2852229093839%29.jpg",
       "photo_license": "CC BY-SA 2.0",
       "photo_credit": "Airwolfhound from Hertfordshire, UK",
@@ -2028,6 +2186,14 @@
         "value": 90,
         "maturity": 98,
         "export_flex": 99
+      },
+      "radar_breakdown": {
+        "speed": "최대 306 km/h [235km/h=66 ~ 325km/h=94 선형]",
+        "payload": "MTOW 7,000kg(71) + 단일·제한 무장(-6)",
+        "avionics": "기본(54) + EO/IR·사격통제(+12) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $18M(−2) − CPFH $4,100/hr(−2)",
+        "maturity": "글로벌표준(62) + 해외수출 80국(+24) + 누적 1,200대(+12)",
+        "export_flex": "기준(82) + 자체·ITAR프리(+10) + 서방무장 부분호환(+2) + 민항TC 보유(+5)"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/71/Augusta_Westland_AW-139_EC-KXA_de_Helimer%2C_Salvamento_Mar%C3%ADtimo_%28cropped%29.jpg/960px-Augusta_Westland_AW-139_EC-KXA_de_Helimer%2C_Salvamento_Mar%C3%ADtimo_%28cropped%29.jpg",
       "photo_license": "CC BY-SA 4.0",
@@ -2113,6 +2279,14 @@
         "maturity": 86,
         "export_flex": 99
       },
+      "radar_breakdown": {
+        "speed": "최대 324 km/h [235km/h=66 ~ 325km/h=94 선형]",
+        "payload": "MTOW 11,200kg(84) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + EO/IR·사격통제(+12) + EW·IRST(+9) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $41M(−24) − CPFH $9,000/hr(−19)",
+        "maturity": "실전수출(56) + 해외수출 12국(+24) + 누적 160대(+6)",
+        "export_flex": "기준(82) + 자체·ITAR프리(+10) + NATO 풀호환(+8) + 민항TC 보유(+5) → 상한 99"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/French_Air_Force_EC725_lift_off.jpg/960px-French_Air_Force_EC725_lift_off.jpg",
       "photo_license": "CC0",
       "photo_credit": "Dylan Agbagni",
@@ -2194,6 +2368,14 @@
         "value": 88,
         "maturity": 84,
         "export_flex": 20
+      },
+      "radar_breakdown": {
+        "speed": "최대 250 km/h [235km/h=66 ~ 325km/h=94 선형]",
+        "payload": "MTOW 13,000kg(90) + 표준 다목적 무장(+4)",
+        "avionics": "기본(54) + 기계식/미장착(+0)",
+        "value": "기준(94) − Flyaway $18M(−2) − CPFH $4,500/hr(−4)",
+        "maturity": "글로벌표준(62) + 해외수출 60국(+24) + 누적 12,000대(+12) + 납기·통합(-14)",
+        "export_flex": "기준(82) + CAATSA 대러제재(-52) + 비NATO 체계(-12) + 민항TC 미보유(-5) → 하한 20"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Russian_Air_Force_Mil_Mi-17_yellow_62.jpg/960px-Russian_Air_Force_Mil_Mi-17_yellow_62.jpg",
       "photo_license": "CC BY-SA 4.0",
@@ -2278,6 +2460,14 @@
         "maturity": 45,
         "export_flex": 76
       },
+      "radar_breakdown": {
+        "speed": "최대 243 km/h [235km/h=66 ~ 325km/h=94 선형]",
+        "payload": "MTOW 4,920kg(80) + 단일·제한 무장(-6)",
+        "avionics": "기본(54) + EO/IR·사격통제(+12) + EW·IRST(+9) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $19M(−13) − CPFH $2,800/hr(−9)",
+        "maturity": "초도양산(46) + 해외수출 0국(+0) + 누적 15대(+3) + 납기·통합(-4)",
+        "export_flex": "기준(82) + EU 유연수출(+2) + 자국무장 위주(미제 미통합)(-8)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/KAI_LAH-1_Miron_Armed_Helicopter_-_1.jpg/960px-KAI_LAH-1_Miron_Armed_Helicopter_-_1.jpg",
       "photo_license": "KOGL Type 1",
       "photo_credit": "방위사업청 - Defense Acquisition Program Administration (DAPA)",
@@ -2360,6 +2550,14 @@
         "value": 75,
         "maturity": 95,
         "export_flex": 92
+      },
+      "radar_breakdown": {
+        "speed": "최대 240 km/h [235km/h=66 ~ 325km/h=94 선형]",
+        "payload": "MTOW 3,800kg(70) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + EO/IR·사격통제(+12) + EW·IRST(+9) + 디지털콕핏(+7) + MUM-T확장(+5)",
+        "value": "기준(94) − Flyaway $18M(−12) − CPFH $2,400/hr(−7)",
+        "maturity": "글로벌표준(62) + 해외수출 10국(+24) + 누적 200대(+9)",
+        "export_flex": "기준(82) + EU 유연수출(+2) + NATO 풀호환(+8)"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/Airbus_H145M_%2841811163822%29.jpg/960px-Airbus_H145M_%2841811163822%29.jpg",
       "photo_license": "CC BY-SA 2.0",
@@ -2454,6 +2652,14 @@
         "maturity": 72,
         "export_flex": 52
       },
+      "radar_breakdown": {
+        "speed": "최대 281 km/h [235km/h=66 ~ 325km/h=94 선형]",
+        "payload": "MTOW 5,065kg(81) + NATO·실전 풀무장(+12)",
+        "avionics": "기본(54) + EO/IR·사격통제(+12) + EW·IRST(+9) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $28M(−24) − CPFH $4,700/hr(−20)",
+        "maturity": "실전수출(56) + 해외수출 3국(+14) + 누적 85대(+6) + 납기·통합(-4)",
+        "export_flex": "기준(82) + 다국적·엔진 엄격통제(-22) + 자국무장 위주(미제 미통합)(-8)"
+      },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/BG12-1001_%2814662033896%29.jpg/960px-BG12-1001_%2814662033896%29.jpg",
       "photo_license": "CC BY-SA 2.0",
       "photo_credit": "wiltshirespotter",
@@ -2534,6 +2740,14 @@
         "value": 94,
         "maturity": 86,
         "export_flex": 68
+      },
+      "radar_breakdown": {
+        "speed": "최대 248 km/h [235km/h=66 ~ 325km/h=94 선형]",
+        "payload": "MTOW 1,610kg(50) + 단일·제한 무장(-6)",
+        "avionics": "기본(54) + 기계식/미장착(+0) + 디지털콕핏(+7)",
+        "value": "기준(94) − Flyaway $8M(−0) − CPFH $1,200/hr(−0)",
+        "maturity": "실전수출(56) + 해외수출 8국(+24) + 누적 150대(+6)",
+        "export_flex": "기준(82) + 미 FMS 통제(-16) + 서방무장 부분호환(+2)"
       },
       "photo_url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Md_helicopters_md-500e_g-sscl_arp.jpg/960px-Md_helicopters_md-500e_g-sscl_arp.jpg",
       "photo_license": "Public domain",

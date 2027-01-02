@@ -29,41 +29,63 @@ const photoMap = Object.fromEntries(
 
 const clamp = (v, lo = 20, hi = 99) => Math.max(lo, Math.min(hi, Math.round(v)));
 
-// ==================== UNIFIED OBJECTIVE 6-AXIS SCORING FORMULA (ZERO KAI SELF-BIAS!) ====================
+// ==================== UNIFIED OBJECTIVE 6-AXIS SCORING FORMULA + EXACT BREAKDOWN (ZERO KAI SELF-BIAS!) ====================
 // Applied identically to ALL 26 aircraft (4 KAI + 22 rivals) from objective factual metrics `m`.
+// Returns BOTH numeric `radar` AND human-readable `radar_breakdown` from the exact same arithmetic!
 function computeObjectiveRadar(a) {
   const m = a.metrics;
   const isFixed = a.class_id === 'FA-50' || a.class_id === 'KF-21';
+  const fmtSign = (n) => (n > 0 ? `+${n}` : `${n}`);
 
   // 1. Speed & Maneuverability (Physical Mach or km/h)
-  let speed;
+  let speed, speedDetail;
   if (isFixed) {
-    // Mach 0.75 -> 42, Mach 1.5 -> 78, Mach 2.0 -> 95 (+supercruise)
+    const baseSpd = Math.round(42 + ((m.mach - 0.75) / (2.05 - 0.75)) * 52);
     speed = 42 + ((m.mach - 0.75) / (2.05 - 0.75)) * 52 + (m.supercruise ? 3 : 0);
+    speedDetail = `최대 Mach ${m.mach}(${baseSpd}점)${m.supercruise ? ' + 초음속순항(+3)' : ''} [Mach 0.75=42 ~ 2.05=94 선형]`;
   } else {
-    // Rotorcraft: 235 km/h -> 66, 325 km/h -> 94
     speed = 66 + ((m.kmh - 235) / (325 - 235)) * 28;
+    speedDetail = `최대 ${m.kmh} km/h [235km/h=66 ~ 325km/h=94 선형]`;
   }
 
   // 2. Payload & Weapon Integration (Physical capacity 70% + verified weapon suite breadth 30%)
-  // weapon_breadth: 0=unarmed trainer, 1=single/limited weapon suite (e.g. LAH TAipers-only / MD530F), 2=standard multi-weapon, 3=full NATO/multi-role proven suite
-  const wBonus = { 0: -24, 1: -6, 2: 4, 3: 12 }[m.weapon_breadth] ?? 0;
-  let payload;
+  const wBonusMap = { 0: -24, 1: -6, 2: 4, 3: 12 };
+  const wLabelMap = { 0: '비무장 훈련기', 1: '단일·제한 무장', 2: '표준 다목적 무장', 3: 'NATO·실전 풀무장' };
+  const wBonus = wBonusMap[m.weapon_breadth] ?? 0;
+  const wLabel = wLabelMap[m.weapon_breadth] || '표준';
+  let payload, payDetail;
   if (a.class_id === 'FA-50') {
     payload = 38 + (Math.min(m.payload_kg, 4800) / 4800) * 46 + wBonus;
+    const rawPay = Math.round(payload);
+    const payBase = rawPay - wBonus;
+    payDetail = `무장탑재 ${m.payload_kg.toLocaleString()}kg(${payBase}) + ${wLabel}(${fmtSign(wBonus)})${rawPay < 20 ? ' → 하한 20' : rawPay > 99 ? ' → 상한 99' : ''}`;
   } else if (a.class_id === 'KF-21') {
     payload = 42 + (Math.min(m.payload_kg, 9500) / 9500) * 44 + wBonus;
+    const rawPay = Math.round(payload);
+    const payBase = rawPay - wBonus;
+    payDetail = `무장탑재 ${m.payload_kg.toLocaleString()}kg(${payBase}) + ${wLabel}(${fmtSign(wBonus)})${rawPay < 20 ? ' → 하한 20' : rawPay > 99 ? ' → 상한 99' : ''}`;
   } else if (a.class_id === 'KUH') {
     payload = 48 + (Math.min(m.mtow_kg, 13000) / 13000) * 42 + wBonus;
+    const rawPay = Math.round(payload);
+    const payBase = rawPay - wBonus;
+    payDetail = `MTOW ${m.mtow_kg.toLocaleString()}kg(${payBase}) + ${wLabel}(${fmtSign(wBonus)})${rawPay < 20 ? ' → 하한 20' : rawPay > 99 ? ' → 상한 99' : ''}`;
   } else {
-    // LAH class: 1.6t ~ 5.1t
     payload = 36 + (Math.min(m.mtow_kg, 5200) / 5200) * 46 + wBonus;
+    const rawPay = Math.round(payload);
+    const payBase = rawPay - wBonus;
+    payDetail = `MTOW ${m.mtow_kg.toLocaleString()}kg(${payBase}) + ${wLabel}(${fmtSign(wBonus)})${rawPay < 20 ? ' → 하한 20' : rawPay > 99 ? ' → 상한 99' : ''}`;
   }
 
   // 3. Avionics, Sensors & Growth (Factual hardware stack — identical rubric across all 26 aircraft)
-  // aesa_tier: 3=5th-gen sensor fusion, 2=operational/combat-proven AESA, 1=AESA/modern EO-IR integrating or option, 0=none/mech
   const aesaPts = { 3: 28, 2: 20, 1: 12, 0: 0 }[m.aesa_tier] ?? 0;
-  const avionics = 54 + aesaPts + (m.ew_irst ? 9 : 0) + (m.digital_cockpit ? 7 : 0) + (m.mumt_growth ? 5 : 0);
+  const aesaLbl = { 3: '5세대 센서융합', 2: '실전 AESA', 1: isFixed ? 'AESA 통합·옵션' : 'EO/IR·사격통제', 0: '기계식/미장착' }[m.aesa_tier] || '기본';
+  const aviRaw = 54 + aesaPts + (m.ew_irst ? 9 : 0) + (m.digital_cockpit ? 7 : 0) + (m.mumt_growth ? 5 : 0);
+  const avionics = aviRaw;
+  const aviParts = [`기본(54)`, `${aesaLbl}(+${aesaPts})`];
+  if (m.ew_irst) aviParts.push('EW·IRST(+9)');
+  if (m.digital_cockpit) aviParts.push('디지털콕핏(+7)');
+  if (m.mumt_growth) aviParts.push('MUM-T확장(+5)');
+  const aviDetail = aviParts.join(' + ') + (aviRaw > 99 ? ' → 상한 99' : '');
 
   // 4. Value (Fair Flyaway Unit Cost $M + CPFH $/hr — SAME Flyaway basis for every single aircraft!)
   const classCostRef = {
@@ -75,24 +97,44 @@ function computeObjectiveRadar(a) {
   const pNorm = Math.max(0, Math.min(1, (m.flyaway_mid_m - classCostRef.pMin) / (classCostRef.pMax - classCostRef.pMin)));
   const cNorm = Math.max(0, Math.min(1, (m.cpfh_mid - classCostRef.cMin) / (classCostRef.cMax - classCostRef.cMin)));
   const value = 94 - (pNorm * 0.55 + cNorm * 0.45) * 48;
+  const totalValDed = 94 - clamp(value);
+  const pDed = Math.min(totalValDed, Math.round(pNorm * 0.55 * 48));
+  const cDed = totalValDed - pDed;
+  const valDetail = `기준(94) − Flyaway $${m.flyaway_mid_m}M(−${pDed}) − CPFH $${m.cpfh_mid.toLocaleString()}/hr(−${cDed})`;
 
   // 5. Delivery & Operational Maturity (100% factual: stage + export countries + fleet size + delivery backlog)
-  // stage: 'proto'(30) | 'lrip'(46) | 'proven'(56) | 'global_std'(62)
   const stagePts = { proto: 30, lrip: 46, proven: 56, global_std: 62 }[m.stage] ?? 46;
+  const stageLbl = { proto: '시제·개발', lrip: '초도양산', proven: '실전수출', global_std: '글로벌표준' }[m.stage] || '양산';
   const expPts = m.export_countries >= 8 ? 24 : m.export_countries >= 5 ? 19 : m.export_countries >= 3 ? 14 : m.export_countries >= 2 ? 10 : m.export_countries === 1 ? 6 : 0;
   const fleetPts = m.fleet_built >= 1000 ? 12 : m.fleet_built >= 200 ? 9 : m.fleet_built >= 50 ? 6 : m.fleet_built >= 10 ? 3 : 0;
-  // delivery_mod: +3 fast, 0 normal, -2~-4 ongoing integration/domestic priority, -6~-8 heavy backlog/program delay, -14 war sanctions
-  const maturity = stagePts + expPts + fleetPts + (m.delivery_mod || 0);
+  const delMod = m.delivery_mod || 0;
+  const maturity = stagePts + expPts + fleetPts + delMod;
+  const matDetail = `${stageLbl}(${stagePts}) + 해외수출 ${m.export_countries}국(+${expPts}) + 누적 ${m.fleet_built.toLocaleString()}대(+${fleetPts})${delMod !== 0 ? ` + 납기·통합(${fmtSign(delMod)})` : ''}`;
 
   // 6. Export Flexibility (Export control regime + weapon/standard compatibility + civil cert if KUH)
-  // control: 'free'(+10) | 'eu_flex'(+2) | 'us_engine'(-8) | 'us_fms'(-16) | 'multi_strict'(-22) | 'us_top'(-32) | 'caatsa'(-52)
   const ctrlPts = { free: 10, eu_flex: 2, us_engine: -8, us_fms: -16, multi_strict: -22, us_top: -32, caatsa: -52 }[m.export_ctrl] ?? 0;
-  // compat: 'nato_full'(+8) | 'nato_partial'(+2) | 'domestic_only'(-8) | 'non_nato'(-12)
+  const ctrlLbl = {
+    free: '자체·ITAR프리',
+    eu_flex: 'EU 유연수출',
+    us_engine: '미 엔진 ITAR',
+    us_fms: '미 FMS 통제',
+    multi_strict: '다국적·엔진 엄격통제',
+    us_top: '미 최상위 안보통제',
+    caatsa: 'CAATSA 대러제재'
+  }[m.export_ctrl] || '수출통제';
   const compatPts = { nato_full: 8, nato_partial: 2, domestic_only: -8, non_nato: -12 }[m.weapon_compat] ?? 0;
+  const compatLbl = {
+    nato_full: 'NATO 풀호환',
+    nato_partial: '서방무장 부분호환',
+    domestic_only: '자국무장 위주(미제 미통합)',
+    non_nato: '비NATO 체계'
+  }[m.weapon_compat] || '무장호환';
   const certPts = a.class_id === 'KUH' ? (m.civil_tc ? 5 : -5) : 0;
-  const export_flex = 82 + ctrlPts + compatPts + certPts;
+  const expRaw = 82 + ctrlPts + compatPts + certPts;
+  const export_flex = expRaw;
+  const expDetail = `기준(82) + ${ctrlLbl}(${fmtSign(ctrlPts)}) + ${compatLbl}(${fmtSign(compatPts)})${a.class_id === 'KUH' ? ` + 민항TC ${m.civil_tc ? '보유(+5)' : '미보유(-5)'}` : ''}${expRaw < 20 ? ' → 하한 20' : expRaw > 99 ? ' → 상한 99' : ''}`;
 
-  return {
+  const radar = {
     speed: clamp(speed),
     payload: clamp(payload),
     avionics: clamp(avionics),
@@ -100,6 +142,15 @@ function computeObjectiveRadar(a) {
     maturity: clamp(maturity),
     export_flex: clamp(export_flex)
   };
+  const radar_breakdown = {
+    speed: speedDetail,
+    payload: payDetail,
+    avionics: aviDetail,
+    value: valDetail,
+    maturity: matDetail,
+    export_flex: expDetail
+  };
+  return { radar, radar_breakdown };
 }
 
 const GLOSSARY = {
@@ -1427,15 +1478,19 @@ export function buildAircraftCatalog({ confirmedContractsLedger = null, silent =
 
   workingTenders.sort((a, b) => String(b.contract_date || `${b.year}-01-01`).localeCompare(String(a.contract_date || `${a.year}-01-01`)));
 
-  const computedAircraft = workingAircraft.map((a) => ({
-    ...a,
-    radar: computeObjectiveRadar(a),
-    ...(photoMap[a.id] || {})
-  }));
+  const computedAircraft = workingAircraft.map((a) => {
+    const { radar, radar_breakdown } = computeObjectiveRadar(a);
+    return {
+      ...a,
+      radar,
+      radar_breakdown,
+      ...(photoMap[a.id] || {})
+    };
+  });
 
   const catalog = {
     updated_at: new Date().toISOString().slice(0, 10),
-    version: '2.1-objective-autosync',
+    version: '2.2-objective-explainable',
     scoring_methodology: '26개 전 기종(KAI 4 + 경쟁 22) 동일 물리·팩트 산출식 적용 + 공식 수주 확정 자동 동기화: ①속도(Mach/km/h) ②무장·탑재(탑재중량+실통합 무장다양성) ③항전(AESA·EW·MUM-T) ④가성비(동일 Flyaway 단가+CPFH 역비례) ⑤성숙도(양산단계+해외수출국수+누적대수+납기여유) ⑥수출유연성(수출통제+서방무장호환+민항인증)',
     contract_sync: {
       updated_at: ledger.updated_at || new Date().toISOString(),
@@ -1461,12 +1516,12 @@ export function buildAircraftCatalog({ confirmedContractsLedger = null, silent =
       classes: CLASSES.length
     },
     radar_axes: [
-      { key: 'speed', label: '속도·기동' },
-      { key: 'payload', label: '무장·탑재' },
-      { key: 'avionics', label: '항전·확장' },
-      { key: 'value', label: '가성비(도입·운용)' },
-      { key: 'maturity', label: '납기·성숙도' },
-      { key: 'export_flex', label: '수출유연성' }
+      { key: 'speed', label: '속도·기동', rule: '고정익 최대 Mach(0.75=42 ~ 2.05=94, 초음속순항 +3) / 회전익 최대 km/h(235=66 ~ 325=94) 물리 비례' },
+      { key: 'payload', label: '무장·탑재', rule: '체급별 최대 무장탑재량·MTOW 비례 점수 + 실통합 무장 다양성(비무장 -24 / 단일·제한 -6 / 표준 +4 / NATO 풀무장 +12)' },
+      { key: 'avionics', label: '항전·확장', rule: '기본 54 + 레이더/센서(기계식 0 · 통합/EO-IR +12 · 실전AESA +20 · 5세대융합 +28) + EW/IRST(+9) + 디지털콕핏(+7) + MUM-T(+5)' },
+      { key: 'value', label: '가성비(도입·운용)', rule: '기준 94 − 체급 내 Flyaway 중위가 비중(55%) − 시간당 비행운용비 CPFH 비중(45%) 역비례 [전 기종 동일 Flyaway 기준]' },
+      { key: 'maturity', label: '납기·성숙도', rule: '양산단계(시제 30 · 초도 46 · 수출 56 · 글로벌표준 62) + 해외수출국 수(0~+24) + 누적대수(0~+12) + 납기·통합 보정(-14~+3)' },
+      { key: 'export_flex', label: '수출유연성', rule: '기준 82 + 수출통제(자체 +10 · EU +2 · 미엔진 -8 · FMS -16 · 엄격 -22 · 최상위 -32 · CAATSA -52) + 무장호환(-12~+8) + KUH 민항TC(±5)' }
     ],
     glossary: GLOSSARY,
     classes: CLASSES,
