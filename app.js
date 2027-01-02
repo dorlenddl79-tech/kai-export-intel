@@ -2159,6 +2159,13 @@ function resizeAllCharts() {
     renderCountrySpec(state.selectedIso, 'countryDrawer');
     renderAirshowRail();
 
+    // Smoothly dismiss launch splash once initial map & spec are ready
+    const spEl = document.getElementById('appSplash');
+    if (spEl) {
+      requestAnimationFrame(() => spEl.classList.add('hide'));
+      setTimeout(() => spEl.remove(), 420);
+    }
+
     initDailySelectors();
 
     // Smooth Draggable Splitters (No heavy SVG rebuilds during drag!)
@@ -2392,6 +2399,7 @@ function resizeAllCharts() {
     }
   } catch (err) {
     console.error('[K-Aero Boot Error]', err);
+    document.getElementById('appSplash')?.remove();
     document.getElementById('metaSyncBadge').textContent = '로딩 오류';
   }
 })();
