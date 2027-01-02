@@ -579,6 +579,7 @@ function initMap(forceRebuild = false) {
   svg.selectAll('*').remove();
 
   const is3d = state.mapEngine === '3d';
+  box.classList.toggle('is-3d', is3d);
   document.getElementById('globeQuickNav').style.display = is3d ? 'flex' : 'none';
 
   const featuresToDraw = is3d ? (geo3d || geo50) : (geo2d || geo50);
@@ -1075,7 +1076,7 @@ async function renderCountrySpec(iso, mountId) {
         <div class="keb-list">
           ${expList.map(x => `<div class="keb-row"><strong>${esc(x.model)} ${x.count}대</strong> <span>(${esc(x.year)}) · ${esc(x.note)}</span></div>`).join('')}
         </div>
-        <div class="spec-src-note">※ 출처: 한국항공우주산업(KAI) 공식 발표 · koreaaero.com (2026-12 기준)</div>
+        <div class="spec-src-note">※ 출처: 한국항공우주산업(KAI) 공식 발표 · koreaaero.com (${esc(syncDt.slice(0, 7))} 기준)</div>
       </div>`
     : '';
 
@@ -2818,7 +2819,14 @@ function resizeAllCharts() {
       if (state.mapEngine === b.dataset.engine) return;
       state.mapEngine = b.dataset.engine;
       document.querySelectorAll('#mapEngineGroup button').forEach(x => x.classList.toggle('active', x === b));
+      if (state.mapEngine === '3d' && state.mapFocused && byIso[state.selectedIso]) {
+        const sc = byIso[state.selectedIso];
+        state.globeRot = [-sc.coords[0], -sc.coords[1]];
+      }
       initMap(true);
+      if (state.mapFocused && byIso[state.selectedIso]) {
+        flyToCountryOnMap(state.selectedIso);
+      }
     });
     document.getElementById('mapPeriodGroup').addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;

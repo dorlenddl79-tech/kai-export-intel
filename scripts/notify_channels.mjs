@@ -18,14 +18,14 @@ async function main() {
   const topC = (daily.tracks?.C_vip_diplomacy || []).slice(0, 2);
 
   const lines = [
-    `✈️ [K-Aero Market Desk] ${daily.date} 데일리 수출 인텔리전스`,
-    `• 직접수요 ${daily.stats.track_a}건 | 경쟁기종 ${daily.stats.track_b}건 | VIP·G2G ${daily.stats.track_c}건`,
+    `✈️ [MarketRadar24 · KAI 수출기획팀] ${daily.date} 데일리 시장 동향`,
+    `• 자사기종·수출 ${daily.stats.track_a}건 | 경쟁사 ${daily.stats.track_b}건 | VIP·외교 ${daily.stats.track_c}건`,
     '',
-    '▶ 주요 직접·경쟁 시그널:',
+    '▶ 주요 자사·경쟁 동향:',
     ...[...topA, ...topB].map((x) => `- [${x.country_name_ko}] ${x.title_ko || x.title}`),
     ...(topC.length ? ['', '▶ VIP · G2G 외교 동향:', ...topC.map((x) => `- [${x.country_name_ko}/${x.vip_subtype || '외교'}] ${x.title_ko || x.title}`)] : []),
     '',
-    `🌐 대시보드: ${liveUrl}#${daily.date}`
+    `🌐 대시보드: ${liveUrl}`
   ];
   const text = lines.join('\n');
 
