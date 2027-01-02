@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=10.9" />
+  <link rel="stylesheet" href="./style.css?v=10.10" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -416,7 +416,7 @@
           <span class="excel-stat-pill" id="catCountPill">26개 기종 (KAI 4 · 경쟁 22)</span>
         </div>
         <div class="st-grp">
-          <button id="toggleGlossaryBtn" class="btn-outline" type="button">방산 용어 10선</button>
+          <button id="toggleGlossaryBtn" class="btn-outline" type="button">방산 용어 11선</button>
           <button id="exportCatWordBtn" class="btn-primary" type="button">비교 배틀카드 (.doc)</button>
         </div>
       </div>
@@ -440,10 +440,11 @@
           <div class="card-box cat-radar-box">
             <div class="cb-head">
               <h4>6대 핵심 경쟁력 비교</h4>
-              <span>KAI vs 선택 경쟁기</span>
+              <button id="toggleCatFormulaBtn" class="btn-mini-toggle" type="button">산출 기준</button>
             </div>
+            <div id="catFormulaBox" class="cat-formula-box" style="display:none"></div>
             <div id="catRadarChart" class="chart-box-270"></div>
-            <div class="cat-radar-note">※ 6축 지표(0~100): 속도·기동 / 무장·탑재 / 항전·확장 / 가성비(도입·운용) / 납기·성숙도 / 수출유연성</div>
+            <div class="cat-radar-note">※ 전 기종(26종) 동일 물리·팩트 산출식 적용 (KAI·경쟁기 동일 기준 · 0~100)</div>
           </div>
         </div>
 
@@ -664,6 +665,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=10.9"></script>
+  <script src="./app.js?v=10.10"></script>
 </body>
 </html>

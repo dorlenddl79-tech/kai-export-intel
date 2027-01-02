@@ -93,6 +93,7 @@ const state = {
   catClass: 'FA-50',
   catSelectedRivals: window.innerWidth <= 768 ? ['m346'] : ['m346', 'hurjet'],
   catShowSources: false,
+  catShowFormula: false,
   globeRot: [-62, -20],
   ef: {
     country: '',
@@ -1722,7 +1723,7 @@ async function renderCatalogTab() {
   if (gBox && !gBox.dataset.ready) {
     gBox.dataset.ready = '1';
     gBox.innerHTML = `
-      <div class="cg-head"><strong>시장개척 실무 핵심 용어 10선</strong><span>비교표 내 점선 밑줄 용어에 마우스를 올려도 즉시 확인 가능</span></div>
+      <div class="cg-head"><strong>시장개척 실무 핵심 용어 ${Object.keys(cat.glossary || {}).length}선</strong><span>비교표 내 점선 밑줄 용어에 마우스를 올려도 즉시 확인 가능</span></div>
       <div class="cg-grid">
         ${Object.entries(cat.glossary || {}).map(([k, v]) => `
           <div class="cg-item"><span class="cg-term">${esc(k)}</span><span class="cg-def">${esc(v)}</span></div>
@@ -1803,6 +1804,17 @@ async function renderCatalogTab() {
   }).join('');
 
   const radarAxes = cat.radar_axes || [];
+  const fBtn = document.getElementById('toggleCatFormulaBtn');
+  const fBox = document.getElementById('catFormulaBox');
+  if (fBtn && fBox) {
+    const showF = Boolean(state.catShowFormula);
+    fBtn.textContent = showF ? '산출 기준 숨기기' : '산출 기준';
+    fBtn.classList.toggle('active', showF);
+    fBox.style.display = showF ? 'block' : 'none';
+    if (showF) {
+      fBox.innerHTML = `<strong>전 기종 동일 객관식 산출 기준 (${esc(cat.version || 'v2.0')})</strong><div>${esc(cat.scoring_methodology || '')}</div>`;
+    }
+  }
   const chRadar = getOrInitChart('catRadar', 'catRadarChart');
   const seriesColors = [clsObj.accent || '#3A5A8C', '#8C3B48', '#B87624'];
   chRadar.setOption({
@@ -2030,7 +2042,8 @@ async function exportCatalogWordBattlecard() {
       <tr><th style="color:#1F6351">KAI 필승 논리</th><td>${(rv.battlecard.kai_advantages || []).map(x => `• ${esc(x)}`).join('<br/>')}</td></tr>
       <tr><th>바이어 Q&A 대응</th><td>${(rv.battlecard.buyer_qa || []).map(q => `<b>Q. ${esc(q.q)}</b><br/>A. ${esc(q.a)}`).join('<br/><br/>')}</td></tr>
     </table>`).join('')}
-  <div style="margin-top:14pt;font-size:8.2pt;color:#6B7280">※ 본 자료는 각 제조사 공식 공개 제원 및 미 GAO/DSCA·FlightGlobal WAF 공개 추정치를 바탕으로 자동 생성되었습니다.</div>
+  <div style="margin-top:10pt;font-size:8.5pt;color:#3F4650"><b>※ 6축 객관 점수(전 기종 동일 산출식):</b> ${units.map(u => `${esc(u.short_name)}(속도${u.radar.speed}·무장${u.radar.payload}·항전${u.radar.avionics}·가성비${u.radar.value}·성숙도${u.radar.maturity}·수출${u.radar.export_flex})`).join(' / ')}</div>
+  <div style="margin-top:4pt;font-size:8.2pt;color:#6B7280">※ ${esc(cat.scoring_methodology || '본 자료는 각 제조사 공식 공개 제원 및 미 GAO/DSCA·FlightGlobal WAF 공개 추정치를 바탕으로 자동 생성되었습니다.')}</div>
 </body></html>`;
 
   const blob = new Blob(['\uFEFF' + htmlDoc], { type: 'application/msword;charset=utf-8' });
@@ -2216,6 +2229,10 @@ function resizeAllCharts() {
     });
     document.getElementById('toggleCatSourcesBtn')?.addEventListener('click', () => {
       state.catShowSources = !state.catShowSources;
+      renderCatalogTab();
+    });
+    document.getElementById('toggleCatFormulaBtn')?.addEventListener('click', () => {
+      state.catShowFormula = !state.catShowFormula;
       renderCatalogTab();
     });
     document.getElementById('exportCatWordBtn')?.addEventListener('click', exportCatalogWordBattlecard);

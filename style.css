@@ -1416,6 +1416,23 @@ body {
 .ch-links a { color: #3A5A8C; text-decoration: none; font-weight: 600; }
 .ch-links a:hover { text-decoration: underline; }
 .cat-radar-box { display: flex; flex-direction: column; }
+.cat-formula-box {
+  background: #F6F5F0;
+  border: 1px solid #DFDDD5;
+  border-radius: 6px;
+  padding: 7px 9px;
+  margin-bottom: 6px;
+  font-size: 10.5px;
+  line-height: 1.48;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+.cat-formula-box strong {
+  display: block;
+  color: var(--ink);
+  font-size: 11px;
+  margin-bottom: 3px;
+}
 .cat-radar-note { font-size: 10.5px; color: var(--muted); margin-top: 6px; line-height: 1.4; }
 
 /* Row 2: Side-by-Side Spec Table */
