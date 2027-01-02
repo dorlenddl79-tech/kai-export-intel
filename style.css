@@ -162,7 +162,7 @@ body {
   to { opacity: 1; transform: translateX(0); }
 }
 .spec-reveal > * {
-  animation: specRevealIn 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+  animation: specRevealIn 0.13s cubic-bezier(0.22, 1, 0.36, 1);
 }
 
 .app-main { width: 100%; }
@@ -1538,6 +1538,11 @@ body {
 }
 .ch-links a { color: #3A5A8C; text-decoration: none; font-weight: 600; }
 .ch-links a:hover { text-decoration: underline; }
+/* GPU-Accelerated Non-Scaling Map Strokes + Snappy Layout Containment (v10.15) */
+#mapSvg { shape-rendering: geometricPrecision; }
+#mapSvg .c-path { vector-effect: non-scaling-stroke; }
+#mapSvg > g { will-change: transform; }
+.card-box, .track-panel, .cat-hero-card, .dcard { contain: layout style; }
 .kcell.has-pop, .ct-cnt.has-pop, .ct-age.has-pop {
   cursor: help;
   transition: background 0.14s, border-color 0.14s;
