@@ -261,10 +261,15 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-이라크 방산·안보 고위급 접촉 — KUH·FA-50 세일즈 모멘텀",
+        "kai_implication": "한-이라크 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
         "title_ko": "한-이라크 국방장관회담…\"국방방산 협력 강화\""
       }
     ]
+  },
+  "stats": {
+    "track_a": 7,
+    "track_b": 1,
+    "track_c": 1
   }
 }

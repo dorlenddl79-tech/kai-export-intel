@@ -20,9 +20,9 @@
         "vip_roles": [],
         "has_korean_vip": false,
         "is_defense_agenda": true,
-        "country_iso3": "IND",
-        "country_name_ko": "인도",
-        "continent": "APAC",
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
         "target_platforms": [
           "LAH"
         ],
@@ -264,37 +264,11 @@
         "title_ko": "F-35 조롱한 머스크 \"멍청이들이 제작, 공중전 미래는 드론\""
       }
     ],
-    "C_vip_diplomacy": [
-      {
-        "id": "2024-12-05_5bC5LCDquYDs",
-        "title": "尹, 김용현 국방장관 면직...후임에 최병혁 주사우디 대사 지명",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1Ob2E1V0FVcVVVUEFIMTVodFZWMWtMLXo2b3gyaTBZcGd0b3ZLTGcyeUwxRGFxelAxZTVKNm8tOGtnQXVadDRXU25zOEVwT3d3ZkNFS3hZTUozUl9VWUMwdzlpX3RWZ2F1dHc?oc=5",
-        "source": "SPN 서울평양뉴스",
-        "lang": "ko",
-        "published_at": "2024-12-05T08:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "SAU",
-        "country_name_ko": "사우디아라비아",
-        "continent": "MENA",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
-        "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-        "title_ko": "尹, 김용현 국방장관 면직...후임에 최병혁 주사우디 대사 지명"
-      }
-    ]
+    "C_vip_diplomacy": []
+  },
+  "stats": {
+    "track_a": 5,
+    "track_b": 4,
+    "track_c": 0
   }
 }

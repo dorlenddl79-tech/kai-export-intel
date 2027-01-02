@@ -305,9 +305,9 @@
         "vip_roles": [],
         "has_korean_vip": false,
         "is_defense_agenda": true,
-        "country_iso3": "IND",
-        "country_name_ko": "인도",
-        "continent": "APAC",
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
         "target_platforms": [
           "KF-21",
           "FA-50"
@@ -326,36 +326,6 @@
     ],
     "C_vip_diplomacy": [
       {
-        "id": "2024-05-29_5bC5LCDssqsg",
-        "title": "尹, 첫 국빈 방한 UAE대통령과 창덕궁 산책…전투기4대 띄웠다",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jQU5admp3NGhPSk0tZnRUZF9BcjV6Mk11bTF6MFRVV0ZPNlpaSVpXN1VuZUJjWWVLRjNad2pkc3JTQVN4NjVfdzg1RXdrbTVIUjlpRW1B?oc=5",
-        "source": "중앙일보",
-        "lang": "ko",
-        "published_at": "2024-05-29T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "AUT",
-        "country_name_ko": "오스트리아",
-        "continent": "Europe",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "한-아랍에미리트(UAE) 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
-        "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
-        "title_ko": "尹, 첫 국빈 방한 UAE대통령과 창덕궁 산책…전투기4대 띄웠다"
-      },
-      {
         "id": "2024-05-23_7L2U66as7JWE",
         "title": "코리아넷뉴스 - UAE 대통령 28~29일 첫 국빈 방한",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2WEhCaXNuNmpkbXVPeXlfYTAzTWk2NlVrSkR1M1lHNkdocXRYaWpkalYzT1VYTmpJci1sYjVHYlRhVVBENzJJQTI4aFZrZVVwN1VuNjlOQTgzZG9MRDE2Qy1vMko4RWhpM1R3?oc=5",
@@ -369,9 +339,9 @@
         ],
         "has_korean_vip": true,
         "is_defense_agenda": false,
-        "country_iso3": "AUT",
-        "country_name_ko": "오스트리아",
-        "continent": "Europe",
+        "country_iso3": "ARE",
+        "country_name_ko": "아랍에미리트(UAE)",
+        "continent": "MENA",
         "target_platforms": [
           "KF-21",
           "FA-50"
@@ -386,5 +356,10 @@
         "title_ko": "코리아넷뉴스 - UAE 대통령 28~29일 첫 국빈 방한"
       }
     ]
+  },
+  "stats": {
+    "track_a": 6,
+    "track_b": 5,
+    "track_c": 1
   }
 }

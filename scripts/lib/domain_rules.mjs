@@ -49,7 +49,7 @@ export const COUNTRY_ALIASES = {
   TUR: ['turkey', 'turkiye', 'türkiye', 'ankara', '튀르키예', '터키', '앙카라'],
   SGP: ['singapore', 'singaporean', '싱가포르'],
   PRT: ['portugal', 'portuguese', 'lisbon', '포르투갈', '리스본'],
-  AUT: ['austria', 'austrian', 'vienna', '오스트리아', '빈'],
+  AUT: ['austria', 'austrian', 'vienna', '오스트리아', '비엔나', '오스트리아 빈'],
   UZB: ['uzbekistan', 'uzbek', 'tashkent', '우즈베키스탄', '우즈벡', '타슈켄트']
 };
 
@@ -195,7 +195,15 @@ export const NON_DEFENSE_NOISE_TERMS = [
   '인도네시아 대선:', '바타네스 제도 병력 증강', '남중국해 관련 주권 무시',
   '일총리, 미국 국빈 방문', '日총리, 미국 국빈 방문', '리창 중국 총리, 뉴질랜드',
   '일본 총리, 캐나다·몽골', '시진핑 두다 폴란드', '사막 한가운데 떡하니', '섬광탄 발사',
-  '6세대 전투기 엔진 도전', '세이버 전투기 운용 역사'
+  '6세대 전투기 엔진 도전', '세이버 전투기 운용 역사',
+  // Tabloid, non-defense domestic politics, 3rd-country geopolitics & empty protocol/travel items (Track C Gate!)
+  '금빛 하이힐', '소고기 韓 수출', '소고기 한 수출', '암살 시도 정황', '쿠데타설', '국방장관 면직',
+  '40분 병풍', '아브라함 협정', '수자원 문제', '비공개 서신', '사악한 행위', '창덕궁 산책',
+  '악수하는 한-', '스캠 대응', '마두로 축출', 'cia 국장', '극비 방문', '푸틴과 회담',
+  '이란전 논의', '순방서 한국 제외', '동유럽 미군 유지', '취임 이틀 만에', '8년 만에 중국 방문',
+  '시진핑 중국 국가주석-패통탄', '트럼프-이스라엘 회담', '이스라엘-uae 정상',
+  '정상회의 일정 마치고 귀국', '순방 마지막 날…오늘 귀국', '순방 마지막 날', '향발',
+  '방문…ai·원전 논의', '한미동맹 균열설', "'처' 승격", '’처’ 승격', '처 승격'
 ];
 
 export const BLOCKED_NOISE_DOMAINS = [
@@ -204,8 +212,8 @@ export const BLOCKED_NOISE_DOMAINS = [
   'wikipedia.org', 'uniforminsignia.', 'flightradar24.com', 'facebook.com'
 ];
 
-// Ground / Naval / Non-Aviation weapon-only exclusion terms (blocked unless KAI or military aircraft is also in headline)
-export const NON_AVIATION_WEAPON_PAT = /(\b(k2|k9|chunmoo|cheongung|submarine|submarines|tank|tanks|howitzer|howitzers|armored|ifv|frigate|destroyer|corvette|palantir)\b|전차|자주포|천무|천궁|잠수함|장갑차|구축함|군함 이전|군함 격침|현대로템|한화오션|팔란티어|lig넥스원.*입찰 금지|한화에어로.*루마니아|한화에어로.*천궁|구미산 유도무기)/i;
+// Ground / Naval / Non-Aviation weapon-only exclusion terms (HARD BLOCKED across ALL tracks A/B/C unless KAI or military aircraft is ALSO in headline!)
+export const NON_AVIATION_WEAPON_PAT = /(\b(k2|k9|chunmoo|cheongung|l-sam|m-sam|haeseong|212cd|tkms|submarine|submarines|tank|tanks|howitzer|howitzers|armored|ifv|frigate|destroyer|corvette|shipyard|anti-ship|palantir)\b|전차|자주포|천무|천궁|해성|비궁|신궁|잠수함|조선소|장갑차|레드백|호위함|구축함|초계함|경비함|군함 이전|군함 격침|현대로템|한화오션|hd현대중공업|팔란티어|lig넥스원.*입찰 금지|lig\s*d&a\s*해성|한화에어로.*루마니아|한화에어로.*천궁|구미산 유도무기)/i;
 
 export function isHardNonDefenseNoise(article = {}) {
   const txt = ` ${article.title || ''} ${article.title_ko || ''} ${article.snippet || ''} ${article.kai_implication || ''} `.toLowerCase();
@@ -224,10 +232,10 @@ export function isHardNonDefenseNoise(article = {}) {
   const rawTitle = String(article.title || '').trim();
   if (/^(botswana defence force|chilean air force|air force bases)\b/i.test(rawTitle) && rawTitle.length < 48) return true;
 
-  // Block pure ground/naval weapon-only or general non-aviation geopolitics from Track A/B (keep Korean VIP bilateral visits in Track C!)
-  const isKoreanTargetVip = article.track === 'C' && Boolean(article.country_iso3) && (article.has_korean_vip || /(이 대통령|이재명|윤 대통령|尹|국방장관|방사청장|방위사업청장)/.test(headlineTxt));
-  const hasHeadlineAviation = /(\b(fa-50|t-50|kf-21|boramae|kuh|surion|lah|miron|fighter|aircraft|jet|helicopter|trainer|f-35|f-16|f-15|rafale|gripen|eurofighter|kaan|hurjet|m-346|j-10|kai)\b|전투기|항공기|헬기|훈련기|수리온|미르온|보라매|한국항공우주)/i.test(headlineTxt);
-  if (!hasHeadlineAviation && !isKoreanTargetVip) {
+  // ZERO-EXEMPTION Non-Aviation Weapon Hard Gate (applies to ALL Tracks A, B, AND C including VIP!)
+  // Submarines, K2 tanks, K9 howitzers, Chunmoo MLRS, Cheongung SAM, anti-ship missiles, shipyards are BLOCKED unless an aircraft/KAI platform is ALSO explicitly in the headline!
+  const hasHeadlineAviation = /(\b(fa-50|t-50|kf-21|boramae|kuh|surion|lah|miron|fighter|aircraft|jet|helicopter|trainer|f-35|f-16|f-15|rafale|gripen|eurofighter|kaan|hurjet|m-346|j-10|kai)\b|전투기|항공기|헬기|훈련기|수리온|미르온|보라매|한국항공우주|공군\s*현대화)/i.test(headlineTxt);
+  if (!hasHeadlineAviation) {
     if (NON_AVIATION_WEAPON_PAT.test(headlineTxt)) return true;
     if (/(러시안룰렛|한국만 ‘패싱’|한국만 '패싱'|트럼프 내각, 외교안보는|테러단체 지정한 이란|신임 국방부 장관 후보자 지명|서던 어코드|해공군 훈련 실시|국방 파트너십 강화|국방 실무그룹 회의|방위 의존도 줄이기|방위지원 중단될|동맹조약, 태평양)/i.test(headlineTxt)) {
       return true;
@@ -312,8 +320,19 @@ export function computeArticleScore({ title = '', title_ko = '', track = 'A', ta
 }
 
 export function detectCountries(text) {
-  const lower = ` ${text.toLowerCase()} `;
+  // Korean Homonym Sanitizer Gate: prevents "인도(delivery)" / "인도네시아" / "인도·태평양" -> IND,
+  // "오만한" -> OMN, "도하 작전" -> QAT, etc.
+  const sanitized = String(text || '')
+    .replace(/인도네시아/g, ' IDN_SAFE ')
+    .replace(/인도[·\-\s]?태평양/g, ' INDOPAC_SAFE ')
+    .replace(/(?:실기체|1호기|\d+호기|양산기|공군|해병대|초도|최초|조기|신속|첫|물량|전투기|헬기|우크라에|공군에|한꺼번에|\d+대)\s*인도/g, ' DELIVERY_SAFE ')
+    .replace(/인도(?:\s*(?:시작|완료|개시|확정|예정|가능|임박|착수|지연|속도|일정|물량|초도|까지|된|돼|받|해|하|앞두))/g, ' DELIVERY_SAFE ')
+    .replace(/오만(?:한|함|방자|불손)/g, ' ')
+    .replace(/도하\s*(?:작전|훈련|장비)/g, ' ');
+
+  const lower = ` ${sanitized.toLowerCase()} `;
   const found = [];
+  if (sanitized.includes('IDN_SAFE')) found.push('IDN');
   for (const [iso3, aliases] of Object.entries(COUNTRY_ALIASES)) {
     for (const alias of aliases) {
       // Short ascii terms require boundary check to avoid false positives
@@ -414,12 +433,16 @@ export function classifyArticleHeuristic(article, baselineByIso) {
     vipSubtype = isDefenseAgenda ? '방산·안보 의제' : '비방산(경제·정상외교)';
   }
 
-  // Filter out pure non-defense domestic noise AND enforce Target Country requirement for Track C VIP!
+  // Filter out pure non-defense domestic noise AND enforce Target Country + Korea/Aviation Relevance Gate for Track C VIP!
   if (!isDefenseAgenda && !(track === 'C' && hasKoreanVip && primaryIso)) {
     return null;
   }
-  if (track === 'C' && !primaryIso) {
-    return null;
+  if (track === 'C') {
+    if (!primaryIso) return null;
+    // Foreign-only VIP without Korean involvement MUST explicitly concern aviation/air-force modernization or arms procurement!
+    if (!hasKoreanVip && !hasAviationCore && !/(공군\s*현대화|무기체계\s*도입|방산\s*협력|무기\s*도입|방산\s*계약|air\s*force|fighter|helicopter|arms\s+deal|defense\s+procurement)/i.test(titleLower)) {
+      return null;
+    }
   }
 
   // Aviation & Export Relevance Gate for Track A and Track B:
@@ -458,7 +481,7 @@ export function classifyArticleHeuristic(article, baselineByIso) {
 
   const cName = baseline ? baseline.name_ko : (primaryIso || '글로벌');
   const mainFleet = baseline?.fleets?.[0];
-  const fleetAge = mainFleet ? (2026 - mainFleet.delivery_year) : null;
+  const fleetAge = mainFleet ? (new Date().getFullYear() - mainFleet.delivery_year) : null;
   const shortFleet = mainFleet
     ? `${mainFleet.model.split('/')[0].trim()} 외 ${mainFleet.count}대(${fleetAge}년) → ${(mainFleet.replacement_kai || []).slice(0, 2).join('·')}`
     : '';
@@ -467,12 +490,12 @@ export function classifyArticleHeuristic(article, baselineByIso) {
     polarity = hasKoreanVip ? '기회' : '주시';
     if (!isDefenseAgenda) {
       kaiImplication = hasKoreanVip
-        ? `비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회`
+        ? `한-${cName} 정상·고위급 외교 접점 — 후속 교류 시 G2G 항공·방산 의제화 기회`
         : `${cName} 외교·통상 지형 변화 — 중장기 방산 협력 여건 주시`;
       fleetBridge = shortFleet;
     } else {
       kaiImplication = hasKoreanVip
-        ? `한-${cName} 방산·안보 고위급 접촉 — ${(baseline?.target_platforms || ['KAI']).slice(0, 2).join('·')} 세일즈 모멘텀`
+        ? `한-${cName} 최고위급 방산·안보 접촉 — ${(baseline?.target_platforms || ['KAI']).slice(0, 2).join('·')} 항공 협력 의제화 여건 점검`
         : `${cName} 국방 수뇌부 대외 행보 — 경쟁국 계약·협력 변수 점검`;
       fleetBridge = shortFleet;
     }

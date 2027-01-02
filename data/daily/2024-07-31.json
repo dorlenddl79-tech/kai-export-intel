@@ -300,10 +300,15 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
+        "kai_implication": "한-캐나다 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
         "title_ko": "한-캐나다 외교장관 회담 '안보 및 한반도 정세 논의' [TF사진관]"
       }
     ]
+  },
+  "stats": {
+    "track_a": 4,
+    "track_b": 5,
+    "track_c": 1
   }
 }

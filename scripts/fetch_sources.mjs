@@ -51,25 +51,25 @@ const FEEDS = [
     hint: 'vip_global',
     url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("defense minister" OR "air force chief" OR "president") ("Saudi Arabia" OR "Poland" OR "Philippines" OR "Malaysia" OR "Peru" OR "Colombia" OR "Egypt" OR "UAE" OR "Iraq" OR "Morocco") (fighter OR helicopter OR defense OR aviation) -"Air Force 1" -Nike -soccer -crash when:14d') + '&hl=en-US&gl=US&ceid=US:en'
   },
-  // 6. Google News KR RSS — KAI & K-Defense Export News (Including KUH Firefighting/Parapublic Helicopters!)
+  // 6. Google News KR RSS — KAI & K-Defense Export News (Including KUH Firefighting/Parapublic Helicopters; Exclude Ships/Tanks/Subs!)
   {
     source: 'Google News KR (KAI·방산)',
     lang: 'ko',
     hint: 'kai_direct',
-    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(KAI OR "한국항공우주" OR "FA-50" OR "KF-21" OR "수리온" OR "미르온" OR "LAH" OR "소방헬기" OR "산림헬기") (수출 OR 계약 OR 방산 OR 도입 OR 입찰 OR 비행) when:14d') + '&hl=ko&gl=KR&ceid=KR:ko'
+    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('(KAI OR "한국항공우주" OR "FA-50" OR "KF-21" OR "수리온" OR "미르온" OR "LAH" OR "소방헬기" OR "산림헬기") (수출 OR 계약 OR 방산 OR 도입 OR 입찰 OR 비행) -잠수함 -전차 -자주포 -천무 -함정 when:14d') + '&hl=ko&gl=KR&ceid=KR:ko'
   },
-  // 7. Google News KR RSS — Korean VIP ↔ Export Target Country VIP (Split by Region for High Diversity!)
+  // 7. Google News KR RSS — Korean VIP ↔ Export Target Country VIP (Strict Aviation/Defense; Exclude Submarines/Tanks/Tariff Gossip!)
   {
     source: 'Google News KR (VIP 미주·유럽)',
     lang: 'ko',
     hint: 'vip_kr',
-    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("정상회담" OR "대통령" OR "국방장관" OR "방사청장") ("폴란드" OR "페루" OR "콜롬비아" OR "멕시코" OR "캐나다" OR "루마니아" OR "스페인" OR "슬로바키아") (회담 OR 방한 OR 순방 OR MOU OR 협력 OR 관세) when:21d') + '&hl=ko&gl=KR&ceid=KR:ko'
+    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("정상회담" OR "대통령" OR "국방장관" OR "방사청장") ("폴란드" OR "페루" OR "콜롬비아" OR "멕시코" OR "캐나다" OR "루마니아" OR "스페인" OR "슬로바키아") (방산 OR 전투기 OR 헬기 OR 국방협력 OR 회담 OR MOU) -잠수함 -전차 -자주포 -천무 -천궁 -조선소 -소고기 -하이힐 -암살 when:21d') + '&hl=ko&gl=KR&ceid=KR:ko'
   },
   {
     source: 'Google News KR (VIP 중동·아태)',
     lang: 'ko',
     hint: 'vip_kr',
-    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("정상회담" OR "대통령" OR "국방장관" OR "방사청장" OR "외교장관") ("사우디" OR "UAE" OR "필리핀" OR "말레이시아" OR "인도네시아" OR "이집트" OR "베트남" OR "호주" OR "태국" OR "모로코") (회담 OR 방한 OR 순방 OR MOU OR 협력 OR 방산) when:21d') + '&hl=ko&gl=KR&ceid=KR:ko'
+    url: 'https://news.google.com/rss/search?q=' + encodeURIComponent('("정상회담" OR "대통령" OR "국방장관" OR "방사청장" OR "외교장관") ("사우디" OR "UAE" OR "필리핀" OR "말레이시아" OR "인도네시아" OR "이집트" OR "베트남" OR "호주" OR "태국" OR "모로코") (방산 OR 전투기 OR 헬기 OR 국방협력 OR 회담 OR MOU) -잠수함 -전차 -자주포 -천무 -천궁 -해성 -쿠데타 -면직 -병풍 when:21d') + '&hl=ko&gl=KR&ceid=KR:ko'
   }
 ];
 

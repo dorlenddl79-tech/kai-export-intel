@@ -209,40 +209,15 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+        "kai_implication": "한-폴란드 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "폴란드 국방장관 \"9월 한국과 무기 거래 체결 가능성 있다\""
-      },
-      {
-        "id": "2024-06-19_7JWF7IiY7ZWY",
-        "title": "악수하는 한-루마니아 국방장관",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1tRjBFczR4MjlJYy1OQ0NoajNrYmZfSkhMSUVGRmZMcHpMNU80eDNiMlFCTmRuc3VIYkhWVGh2MlMxWWhXR05jWW94MFlOR0RtaEJlbGxoZkIwQWvSAWBBVV95cUxNS3NYbHJpTEc2MXNjM09rcHRoTHlZUDdjTmxRS1pBMGQza29UV0tVclhFMGdsa3g2elNpdjhkTlhQSF9zU3NxYnhOZGRqdERXeDkwbHVyb3gyS2NFX2Y1SGY?oc=5",
-        "source": "연합뉴스",
-        "lang": "ko",
-        "published_at": "2024-06-19T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "ROU",
-        "country_name_ko": "루마니아",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "한-루마니아 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
-        "fleet_bridge": "IAR-99 Soim 훈련기 외 21대(35년) → FA-50",
-        "title_ko": "악수하는 한-루마니아 국방장관"
       }
     ]
+  },
+  "stats": {
+    "track_a": 3,
+    "track_b": 3,
+    "track_c": 1
   }
 }

@@ -468,7 +468,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-태국 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+        "kai_implication": "한-태국 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "F-5T 외 28대(39년) → FA-50",
         "title_ko": "윤 대통령, 태국과 교역·투자, 전기차, 방산 분야 협력 확대 추진"
       },
@@ -498,7 +498,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-페루 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+        "kai_implication": "한-페루 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
         "title_ko": "페루 국방부 장관, 한국과 전투기 부품 제조 독려"
       },
@@ -533,5 +533,10 @@
         "title_ko": "윤 대통령, 오늘 마르코스 필리핀 대통령과 정상회담"
       }
     ]
+  },
+  "stats": {
+    "track_a": 6,
+    "track_b": 6,
+    "track_c": 6
   }
 }

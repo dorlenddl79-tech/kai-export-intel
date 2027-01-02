@@ -200,10 +200,15 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
+        "kai_implication": "한-사우디아라비아 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
         "title_ko": "한국-사우디 국방장관, 안보협력협정 체결"
       }
     ]
+  },
+  "stats": {
+    "track_a": 6,
+    "track_b": 0,
+    "track_c": 1
   }
 }

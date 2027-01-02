@@ -321,36 +321,6 @@
     ],
     "C_vip_diplomacy": [
       {
-        "id": "2025-09-30_7ZiE64yA66Gc",
-        "title": "현대로템 '당혹'…슬로바키아 국방장관 \"K2, 전차 공급 제외\" 뜬금 언급",
-        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pckdXRWVhQlhuSHRoWGRWNHE2RHFWNHdDX09OdjI4LXZYS3Z4Q0llbUhTVFlyUG9PbUNyc3pkMjJpWlZwUG9qeUJwaFdFa1dZNUNPWU5YbmQ5Z3VvODVNT3p3?oc=5",
-        "source": "더구루",
-        "lang": "ko",
-        "published_at": "2025-09-30T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "SVK",
-        "country_name_ko": "슬로바키아",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KUH"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "한-슬로바키아 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
-        "fleet_bridge": "L-39 Albatros 외 10대(41년) → FA-50",
-        "title_ko": "현대로템 '당혹'…슬로바키아 국방장관 \"K2, 전차 공급 제외\" 뜬금 언급"
-      },
-      {
         "id": "2025-09-28_7ZWcwrftj7Tr",
         "title": "한·폴란드 정상회담 하는 이재명 대통령",
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9mQzZGRkNVdUN2RGZBVG5mQzd4YXZwR1dycXVBMkhGdDJ2TWZWaVZzT2J6cGNuak1ZdE54X1JKTWRuWDQ4OFdnbmJjYw?oc=5",
@@ -407,7 +377,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-이라크 방산·안보 고위급 접촉 — KUH·FA-50 세일즈 모멘텀",
+        "kai_implication": "한-이라크 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
         "title_ko": "안규백 국방장관, 이라크 총리·국방장관 만나 \"방산협력 확대\""
       },
@@ -437,7 +407,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+        "kai_implication": "한-폴란드 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "李대통령, 폴란드 정상 만나 \"韓 무기, 품질 좋고 납품도 정확\"(종합)"
       },
@@ -467,39 +437,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
+        "kai_implication": "한-사우디아라비아 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
         "title_ko": "안규백 국방장관, 취임 후 첫 중동행…사우디서 방산 협력 논의"
-      },
-      {
-        "id": "2025-09-15_7J2065287YGs",
-        "title": "이라크 국방장관 \"LIG넥스원과 '28억 달러' 천궁II 도입계약 체결…내년 초 첫 인도\"",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ubXJUTkxYNEJYTUJITFpZMklGcFJMZElkcDM0bW1PN09QalluWWtoZV9Sd1hXM1ZMQnMtYVhUX1V3MTJUOVViUGZpcGJrbjRSRTN1WjFYb29Jb0VU?oc=5",
-        "source": "더구루",
-        "lang": "ko",
-        "published_at": "2025-09-15T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "IRQ",
-        "country_name_ko": "이라크",
-        "continent": "MENA",
-        "target_platforms": [
-          "KUH",
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "한-이라크 방산·안보 고위급 접촉 — KUH·FA-50 세일즈 모멘텀",
-        "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
-        "title_ko": "이라크 국방장관 \"LIG넥스원과 '28억 달러' 천궁II 도입계약 체결…내년 초 첫 인도\""
       },
       {
         "id": "2025-09-11_WuLqOuPhV0g7",
@@ -527,10 +467,15 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-필리핀 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+        "kai_implication": "한-필리핀 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
         "title_ko": "[단독] 필리핀 국방장관 “군 현대화 계획 앞당기겠다 …한국과 방산 넘어 경제협력도 희망”"
       }
     ]
+  },
+  "stats": {
+    "track_a": 8,
+    "track_b": 3,
+    "track_c": 5
   }
 }

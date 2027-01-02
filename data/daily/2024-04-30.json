@@ -388,7 +388,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+        "kai_implication": "한-폴란드 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
         "title_ko": "국방장관, 폴란드 국방차관 접견…방산협력 논의"
       },
@@ -418,39 +418,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-루마니아 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
+        "kai_implication": "한-루마니아 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "IAR-99 Soim 훈련기 외 21대(35년) → FA-50",
         "title_ko": "윤 대통령, 정상회의서 \"한국-루마니아 방산·원전 결실 희망\""
-      },
-      {
-        "id": "2024-04-22_7YqA66W07YKk",
-        "title": "튀르키예 대통령, 오늘 이라크 방문...안보∙수자원 문제 논의 예정",
-        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5IMnF5RGdvdFNwVlNvNHY3azl5V2RLNG0tX0hXVi1QM2EtbFlfZUpIWkZ2VTY2QjhPRk1zeEM3TXZHVFpQU2Z0bGpwWEJyd0lZ0gFTQVVfeXFMTUNETjVvOV9ObjZwallnU1E3ZHJZM095Y3pna1RNNlEzV3JhbDhwWVgtemRSR0FmQ0RsZTBZU1BheDRNSENMNVpZblh6OGVaS0hVSjQ?oc=5",
-        "source": "VOA 한국어 홈페이지",
-        "lang": "ko",
-        "published_at": "2024-04-22T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "대통령·정상"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "IRQ",
-        "country_name_ko": "이라크",
-        "continent": "MENA",
-        "target_platforms": [
-          "KUH",
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "한-이라크 방산·안보 고위급 접촉 — KUH·FA-50 세일즈 모멘텀",
-        "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
-        "title_ko": "튀르키예 대통령, 오늘 이라크 방문...안보∙수자원 문제 논의 예정"
       },
       {
         "id": "2024-04-19_5bC5LCDri6Ts",
@@ -513,5 +483,10 @@
         "title_ko": "쿠웨이트 국방장관, 공군 현대화 추진 의지 표명"
       }
     ]
+  },
+  "stats": {
+    "track_a": 3,
+    "track_b": 8,
+    "track_c": 5
   }
 }

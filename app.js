@@ -85,6 +85,7 @@ const state = {
   briefMode: 'daily',    // 'daily' | 'monthly'
   briefSort: 'latest',   // 'latest' | 'score'
   briefOrigin: 'ALL',    // 'ALL' | 'intl' | 'kr'
+  dailyShowGatherGuide: false,
   briefMonth: null,
   dailyDate: null,
   ctSortKey: 'count',
@@ -1173,7 +1174,76 @@ function synthItemMatches(it, plat, period) {
   return false;
 }
 
+function renderDailyGatheringDrawer() {
+  const drawer = document.getElementById('dailyGatheringDrawer');
+  const btn = document.getElementById('toggleDailyGatherBtn');
+  if (!drawer || !btn) return;
+  const open = Boolean(state.dailyShowGatherGuide);
+  btn.classList.toggle('active', open);
+  const lbl = btn.querySelector('span');
+  if (lbl) lbl.textContent = open ? '수집·필터링 기준 숨기기 ▲' : '수집·필터링 기준 ▾';
+  drawer.style.display = open ? 'block' : 'none';
+  if (!open) return;
+
+  const all = synthesisArchive.items || [];
+  const total = all.length;
+  const intlCnt = all.filter(it => (it.o || detectNewsOrigin(it.s, it.ti)) === 'intl').length;
+  const krCnt = total - intlCnt;
+  const intlPct = total ? ((intlCnt / total) * 100).toFixed(1) : '0.0';
+  const krPct = total ? ((krCnt / total) * 100).toFixed(1) : '0.0';
+  const latestDt = briefingsIndex.latest_date || '-';
+
+  drawer.innerHTML = `
+    <div class="gd-head">
+      <div>
+        <strong>뉴스 게더링 · 필터링 기준 (Zero-Noise 항공방산 전용 코드 게이트)</strong>
+        <span>모든 카드에 원문 링크 100% 연결 · 매일 2회(06:17 · 07:43 KST) 자동 수집 → 코드 게이트 1차 차단 → Gemini AI 2차 검수 → 공식 수주 자동 동기화</span>
+      </div>
+      <div class="gd-live-pills">
+        <span class="gd-pill">누적 검증 <b>${total}건</b></span>
+        <span class="gd-pill">해외 외신 <b>${intlCnt}건 (${intlPct}%)</b></span>
+        <span class="gd-pill">국내 언론 <b>${krCnt}건 (${krPct}%)</b></span>
+        <span class="gd-pill">최신 기준 <b>${esc(latestDt)}</b></span>
+      </div>
+    </div>
+    <div class="gd-grid">
+      <div class="gd-card">
+        <div class="gd-ctitle"><span class="gd-step">01</span>수집 채널 (무료 공식 OSINT 13개 피드)</div>
+        <ul>
+          <li><b>글로벌 5대 방산 전문지 RSS:</b> Defense News · Breaking Defense · Airforce Technology · Naval News · Army Recognition</li>
+          <li><b>영문 Google News 5대 정밀 쿼리:</b> KAI 4기종 직접 · 22개 경쟁기종 수주/입찰 · 군용기/소방·관용헬기 교체 · 타겟국 VIP 행보</li>
+          <li><b>국문 Google News 3대 쿼리:</b> KAI 4기종·소방/산림헬기 수출 · 한-타겟국 정상/국방/방사청 협력 (수집 단계부터 잠수함·전차·자주포·천궁·관세 제외)</li>
+        </ul>
+      </div>
+      <div class="gd-card gd-allow">
+        <div class="gd-ctitle"><span class="gd-step">02</span>3대 영역 수집 허용 기준 (Inclusion)</div>
+        <ul>
+          <li><b>자사기종·수출:</b> FA-50·KF-21·KUH(군·소방·경찰·해경)·LAH 직접 보도, 또는 48개 타겟국 노후 항공기 교체·RFI/RFP·예산</li>
+          <li><b>경쟁사 동향:</b> 22개 핵심 경쟁기종(F-35·Rafale·Gripen·F-16V·M-346·Hürjet·AW149·H145M·T129 등)의 수주·제안·비행·개발</li>
+          <li><b>VIP·G2G 외교:</b> 한-타겟국 정상·국방·외교·방사청의 포괄 방산·항공 협력, 또는 타겟국 공군/국방 수뇌부의 항공·무기 현대화</li>
+        </ul>
+      </div>
+      <div class="gd-card gd-block">
+        <div class="gd-ctitle"><span class="gd-step">03</span>4중 노이즈 원천 차단 게이트 (Exclusion)</div>
+        <ul>
+          <li><b>비항공 무기 단독 전 트랙 차단:</b> 잠수함·K2 전차·K9 자주포·천무·천궁·해성·함정·조선소 단독 기사는 <b>VIP 포함 전 트랙 영구 차단</b> (항공기 동시 언급 시만 허용)</li>
+          <li><b>비방산·가십·제3국 정쟁 차단:</b> 소비재(나이키 등)·관광·스포츠·단순 추락·국내 인사/면직·쿠데타·암살·관세·제3국 일반 외교 차단</li>
+          <li><b>국어 동음이의어·매체명 오매칭 차단:</b> <code>국빈 방한→오스트리아(빈)</code>, <code>기체 인도→인도</code>, <code>Times of India→인도</code> 원천 방지</li>
+          <li><b>중복·구기사 차단:</b> 30일 교차 중복제거(URL + 제목 유사도 ≥72%) · 72시간 신선도 컷오프 · 당일 동일 경쟁기종 통합</li>
+        </ul>
+      </div>
+      <div class="gd-card gd-sync">
+        <div class="gd-ctitle"><span class="gd-step">04</span>점수 공정성 & 공식 수주 자동반영</div>
+        <ul>
+          <li><b>결정론적 중요도 점수(2~5점):</b> AI 임의 채점 금지 — <code>5점</code> 입찰·계약·승인 / <code>4점</code> 자사기종·교체·경쟁핵심·한-방산VIP / <code>3점</code> 일반동향 / <code>2점</code> 일반외교</li>
+          <li><b>공식 수주 3중 검증 자동동기화:</b> 협상·MOU·미래형("할 것") 차단 후, <b>1등급 매체(+대수/금액) 또는 2개 이상 독립출처 교차확인</b> 시에만 1P·3P 기수출국 및 4P 기종 도감·성숙도 점수 자동 갱신 (단독 일반보도는 미반영 격리)</li>
+        </ul>
+      </div>
+    </div>`;
+}
+
 function renderDailyTab() {
+  renderDailyGatheringDrawer();
   if (!currentDaily) return;
   const p = state.dailyPlatform;
   const per = state.dailyPeriod;
@@ -2321,6 +2391,10 @@ function resizeAllCharts() {
     });
 
     // Daily Platform & 3-Year Period Filter + Copy Briefing
+    document.getElementById('toggleDailyGatherBtn')?.addEventListener('click', () => {
+      state.dailyShowGatherGuide = !state.dailyShowGatherGuide;
+      renderDailyGatheringDrawer();
+    });
     document.getElementById('dailyPlatformGroup').addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
       state.dailyPlatform = b.dataset.platform;

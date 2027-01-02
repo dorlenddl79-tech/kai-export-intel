@@ -325,10 +325,15 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-아랍에미리트(UAE) 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
+        "kai_implication": "한-아랍에미리트(UAE) 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
         "title_ko": "안규백, 방한 UAE 국방장관과 회담…방산협력 집중 논의"
       }
     ]
+  },
+  "stats": {
+    "track_a": 4,
+    "track_b": 6,
+    "track_c": 1
   }
 }

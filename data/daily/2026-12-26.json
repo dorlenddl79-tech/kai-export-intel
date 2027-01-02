@@ -527,39 +527,9 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
+        "kai_implication": "한-사우디아라비아 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
         "title_ko": "사우디 국방장관, 중국서 국왕 친서 전달·항행의 자유 협력 확인"
-      },
-      {
-        "id": "2026-12-21_7Yq46587ZSEw",
-        "title": "트럼프·이스라엘 신임 총리 22일 첫 회담...사우디 수교 논의 주목",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03bHFUMnNDNVd3X2x3ZEJHYUIxTnV5eXNFOVRhQ3pHUVBRM2RKbHlBTC1ieGRQanhEQV9IT3RSLUxJbFpuNFo0YTF4SnRvdTlQa1RKZVRJeHA2NVFUMy1mOA?oc=5",
-        "source": "메트로신문",
-        "lang": "ko",
-        "published_at": "2026-12-21T01:25:56.000Z",
-        "track": "C",
-        "vip_subtype": "비방산(경제·정상외교)",
-        "has_korean_vip": true,
-        "is_defense_agenda": false,
-        "country_iso3": "SAU",
-        "country_name_ko": "사우디아라비아",
-        "continent": "MENA",
-        "target_platforms": [
-          "KF-21",
-          "FA-50"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 2,
-        "summary_ko": "",
-        "kai_implication": "미-사우디 관계 정상화 시 미국산 무기 도입 우선 가능성, KF-21 입지 점검",
-        "fleet_bridge": "Tornado 등 140대(86년) → KF-21/FA-50",
-        "title_ko": "트럼프-이스라엘 회담 예정, 사우디 수교 논의 주목",
-        "vip_roles": [
-          "대통령·정상"
-        ]
       },
       {
         "id": "2026-12-21_7J20IOuMgO2G",
@@ -647,7 +617,7 @@
         "polarity": "기회",
         "impact_score": 4,
         "summary_ko": "",
-        "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
+        "kai_implication": "한-캐나다 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
         "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
         "title_ko": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대"
       },
@@ -711,5 +681,10 @@
         "title_ko": "국방장관, 사우디·쿠웨이트와 중동 방산 협력 강화 논의"
       }
     ]
+  },
+  "stats": {
+    "track_a": 6,
+    "track_b": 11,
+    "track_c": 6
   }
 }

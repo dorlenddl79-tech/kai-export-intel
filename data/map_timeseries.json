@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:10:51.151Z",
+  "updated_at": "2027-01-02T11:15:30.956Z",
   "vip_pins": [
     {
       "iso3": "POL",
@@ -9,32 +9,16 @@
         19.14,
         51.92
       ],
-      "vip_count": 17,
-      "kr_vip": 16,
+      "vip_count": 10,
+      "kr_vip": 10,
       "vip_roles": [
+        "방사청장",
         "대통령·정상",
         "국방장관",
-        "방사청장",
         "외교장관",
         "참모총장"
       ],
-      "latest_title": "폴란드 총리 및 국방장관 대상 암살 시도 정황 포착"
-    },
-    {
-      "iso3": "THA",
-      "name": "태국",
-      "continent": "APAC",
-      "coords": [
-        100.99,
-        15.87
-      ],
-      "vip_count": 5,
-      "kr_vip": 5,
-      "vip_roles": [
-        "대통령·정상",
-        "국방장관"
-      ],
-      "latest_title": "이재명-아누틴, 한-태국 정상회담 \"CEPA 협상 가속페달\""
+      "latest_title": "방사청장, 폴란드 방산전시회서 유럽 시장 공략"
     },
     {
       "iso3": "IDN",
@@ -44,13 +28,28 @@
         113.92,
         -0.79
       ],
-      "vip_count": 5,
-      "kr_vip": 5,
+      "vip_count": 6,
+      "kr_vip": 6,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
       ],
       "latest_title": "한-인니, '특별 포괄적 전략동반자 관계' 격상···방산·광물 등 MOU 16건 체결"
+    },
+    {
+      "iso3": "THA",
+      "name": "태국",
+      "continent": "APAC",
+      "coords": [
+        100.99,
+        15.87
+      ],
+      "vip_count": 3,
+      "kr_vip": 3,
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "latest_title": "이재명-아누틴, 한-태국 정상회담 \"CEPA 협상 가속페달\""
     },
     {
       "iso3": "PHL",
@@ -60,8 +59,8 @@
         121.77,
         12.88
       ],
-      "vip_count": 12,
-      "kr_vip": 10,
+      "vip_count": 7,
+      "kr_vip": 7,
       "vip_roles": [
         "국방장관",
         "대통령·정상"
@@ -76,28 +75,13 @@
         -75.02,
         -9.19
       ],
-      "vip_count": 5,
-      "kr_vip": 5,
+      "vip_count": 4,
+      "kr_vip": 4,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
       ],
       "latest_title": "尹 대통령, 페루 순방 마치고 귀국… 방산 외교 성과 기대"
-    },
-    {
-      "iso3": "MYS",
-      "name": "말레이시아",
-      "continent": "APAC",
-      "coords": [
-        101.98,
-        4.21
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "vip_roles": [
-        "국방장관"
-      ],
-      "latest_title": "말레이시아 국방장관, 튀르키예산 미사일 도입 부인....\"LIG D&A 해성 등 4개 제품 검토\""
     },
     {
       "iso3": "IRQ",
@@ -107,8 +91,8 @@
         43.68,
         33.22
       ],
-      "vip_count": 4,
-      "kr_vip": 4,
+      "vip_count": 2,
+      "kr_vip": 2,
       "vip_roles": [
         "대통령·정상",
         "국방장관"
@@ -123,8 +107,8 @@
         45.08,
         23.89
       ],
-      "vip_count": 14,
-      "kr_vip": 13,
+      "vip_count": 8,
+      "kr_vip": 7,
       "vip_roles": [
         "대통령·정상",
         "국방장관",
@@ -140,7 +124,7 @@
         -98.58,
         39.83
       ],
-      "vip_count": 4,
+      "vip_count": 3,
       "kr_vip": 2,
       "vip_roles": [
         "국방장관",
@@ -165,36 +149,6 @@
       "latest_title": "한-이집트 외교장관 통화, 전략적 동반자 관계 강화"
     },
     {
-      "iso3": "COL",
-      "name": "콜롬비아",
-      "continent": "Latin America",
-      "coords": [
-        -74.3,
-        4.57
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "latest_title": "마두로 축출 한 달…트럼프, 콜롬비아 대통령과 첫 정상회담"
-    },
-    {
-      "iso3": "SVK",
-      "name": "슬로바키아",
-      "continent": "Europe",
-      "coords": [
-        19.7,
-        48.67
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "vip_roles": [
-        "국방장관"
-      ],
-      "latest_title": "현대로템 '당혹'…슬로바키아 국방장관 \"K2, 전차 공급 제외\" 뜬금 언급"
-    },
-    {
       "iso3": "CAN",
       "name": "캐나다",
       "continent": "North America",
@@ -202,11 +156,10 @@
         -106.35,
         56.13
       ],
-      "vip_count": 13,
-      "kr_vip": 13,
+      "vip_count": 3,
+      "kr_vip": 3,
       "vip_roles": [
         "대통령·정상",
-        "방사청장",
         "국방장관",
         "외교장관"
       ],
@@ -224,8 +177,8 @@
       "kr_vip": 5,
       "vip_roles": [
         "외교장관",
-        "대통령·정상",
-        "국방장관"
+        "국방장관",
+        "대통령·정상"
       ],
       "latest_title": "한-UAE 외교장관 통화, 특별 전략적 동반자 협력 강화"
     },
@@ -237,28 +190,12 @@
         24.97,
         45.94
       ],
-      "vip_count": 4,
-      "kr_vip": 4,
-      "vip_roles": [
-        "국방장관",
-        "대통령·정상"
-      ],
-      "latest_title": "악수하는 한-루마니아 국방장관"
-    },
-    {
-      "iso3": "AUT",
-      "name": "오스트리아",
-      "continent": "Europe",
-      "coords": [
-        14.55,
-        47.52
-      ],
       "vip_count": 3,
       "kr_vip": 3,
       "vip_roles": [
         "대통령·정상"
       ],
-      "latest_title": "코리아넷뉴스 - 인도네시아·프랑스 정상 잇따라 국빈 방한···이 대통령과 정상회담"
+      "latest_title": "한·루마니아 “전략적 동반자 관계 강화 방산·원전 등 협력 확대” - K-공감"
     },
     {
       "iso3": "SGP",
@@ -268,11 +205,10 @@
         103.82,
         1.35
       ],
-      "vip_count": 4,
-      "kr_vip": 4,
+      "vip_count": 2,
+      "kr_vip": 2,
       "vip_roles": [
-        "국방장관",
-        "대통령·정상"
+        "국방장관"
       ],
       "latest_title": "안규백 국방장관, 싱가포르서 싱가포르·태국·호주 국방 수장과 연쇄 회담"
     },
@@ -305,37 +241,6 @@
         "국방장관"
       ],
       "latest_title": "쿠웨이트 국방장관, 공군 현대화 추진 의지 표명"
-    },
-    {
-      "iso3": "HRV",
-      "name": "크로아티아",
-      "continent": "Europe",
-      "coords": [
-        15.2,
-        45.1
-      ],
-      "vip_count": 1,
-      "kr_vip": 0,
-      "vip_roles": [
-        "국방장관"
-      ],
-      "latest_title": "국방장관 크로아티아 방문, 천무 수출 계약 논의"
-    },
-    {
-      "iso3": "IND",
-      "name": "인도",
-      "continent": "APAC",
-      "coords": [
-        78.96,
-        20.59
-      ],
-      "vip_count": 1,
-      "kr_vip": 1,
-      "vip_roles": [
-        "대통령·정상",
-        "국방장관"
-      ],
-      "latest_title": "미 국방장관, 취임 뒤 첫 인도·태평양 순방서 한국 제외"
     }
   ],
   "competitor_pins": [
@@ -356,20 +261,6 @@
       "latest_title": "폴란드 공군 현대화, FA-50PL과 미제 기종 혼합 운용"
     },
     {
-      "iso3": "THA",
-      "name": "태국",
-      "continent": "APAC",
-      "coords": [
-        100.99,
-        15.87
-      ],
-      "comp_count": 6,
-      "competitors": [
-        "Gripen"
-      ],
-      "latest_title": "태국, 5억5천만 달러 규모 스웨덴 그리펜 E/F 전투기 4대 추가 도입"
-    },
-    {
       "iso3": "IDN",
       "name": "인도네시아",
       "continent": "APAC",
@@ -384,6 +275,20 @@
         "KAAN"
       ],
       "latest_title": "인도네시아, 라팔 도입 4년 만에 伊 레오나르도와 M-346 계약…공군력 재무장 속도"
+    },
+    {
+      "iso3": "THA",
+      "name": "태국",
+      "continent": "APAC",
+      "coords": [
+        100.99,
+        15.87
+      ],
+      "comp_count": 6,
+      "competitors": [
+        "Gripen"
+      ],
+      "latest_title": "태국, 5억5천만 달러 규모 스웨덴 그리펜 E/F 전투기 4대 추가 도입"
     },
     {
       "iso3": "PER",
@@ -446,20 +351,6 @@
       "latest_title": "이집트, 프랑스 '라팔' 24대 추가 도입 협상…총 78대 중동 최대 편대"
     },
     {
-      "iso3": "COL",
-      "name": "콜롬비아",
-      "continent": "Latin America",
-      "coords": [
-        -74.3,
-        4.57
-      ],
-      "comp_count": 4,
-      "competitors": [
-        "Gripen"
-      ],
-      "latest_title": "콜롬비아, 차세대 전투기 그리펜 E/F 위장 도색 선정"
-    },
-    {
       "iso3": "ESP",
       "name": "스페인",
       "continent": "Europe",
@@ -474,6 +365,20 @@
         "Rafale"
       ],
       "latest_title": "美 F-35 전투기 능가 꿈꿨는데… 프랑스∙독일∙스페인 공동개발 무산"
+    },
+    {
+      "iso3": "COL",
+      "name": "콜롬비아",
+      "continent": "Latin America",
+      "coords": [
+        -74.3,
+        4.57
+      ],
+      "comp_count": 4,
+      "competitors": [
+        "Gripen"
+      ],
+      "latest_title": "콜롬비아, 차세대 전투기 그리펜 E/F 위장 도색 선정"
     },
     {
       "iso3": "GBR",
@@ -762,7 +667,7 @@
         78.96,
         20.59
       ],
-      "comp_count": 22,
+      "comp_count": 16,
       "competitors": [
         "F-35A",
         "Rafale",

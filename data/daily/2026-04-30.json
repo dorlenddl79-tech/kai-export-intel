@@ -245,36 +245,6 @@
     ],
     "C_vip_diplomacy": [
       {
-        "id": "2026-04-25_WuwleykgOq3n",
-        "title": "[박준규의 이슈 언박싱] 폴란드 국방장관 \"소고기 韓 수출 자랑스러워\"...정작 폴란드인들은 싸늘한 이유",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JbDVmODQ5SnltRHlMYTZSUTRHczJxUDlrOGZoektDNnphZVZBV1czaGtTNXM5MGViUnZqOWhDUkpuekU5a0w4QlhoMF9qVEFJTTVpbkk1d01DXzFDMENlQ1RNS1FhWEo3RVFv0gFvQVVfeXFMUE04QXQwblZLTEV6YUFTOTBFSERmTFJIam44dUtRdzdORUl6bWExY2o4aTBkbWNueXExYUNGbEtyM1JvLVBEbnpsTHFGTmxkempXTXdwTC1wUjRVYS1oYWk3WmtaaVB2ajBNeHRRM1Br?oc=5",
-        "source": "펜앤마이크",
-        "lang": "ko",
-        "published_at": "2026-04-25T07:00:00.000Z",
-        "track": "C",
-        "vip_subtype": "방산·안보 의제",
-        "vip_roles": [
-          "국방장관"
-        ],
-        "has_korean_vip": true,
-        "is_defense_agenda": true,
-        "country_iso3": "POL",
-        "country_name_ko": "폴란드",
-        "continent": "Europe",
-        "target_platforms": [
-          "FA-50",
-          "KF-21"
-        ],
-        "competitors": [],
-        "signal_type": "G2G·외교협력",
-        "polarity": "기회",
-        "impact_score": 4,
-        "summary_ko": "",
-        "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-        "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-        "title_ko": "[박준규의 이슈 언박싱] 폴란드 국방장관 \"소고기 韓 수출 자랑스러워\"...정작 폴란드인들은 싸늘한 이유"
-      },
-      {
         "id": "2026-04-13_7ZWcLe2PtCDs",
         "title": "한-폴 정상회담: 'K-방산 큰 손' 폴란드와 정상회담…어떤 얘기 오갔나",
         "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zMThTcHdQT1RLMWpkam1EVXUtckJrWUZyc2YtVnFPc255ZzhWVDhPSGtuZS1QUzdDcTFUTjNLeXdPS3M3blhzc1lncmk0Y0pEOXJyN0JOZDIxbEwz0gFiQVVfeXFMTS1DN0FVeng1Z2lBY2puLXFFSS1WZDRFUzNxZHgwVkRNS21naFlMSV9mQkZlYjFGODB5RWo3ZnBUUm1UMV8xX2I1SXpWd1NFbURTZmJHWEM1UWJzd0pxeGpEa2c?oc=5",
@@ -365,5 +335,10 @@
         "title_ko": "이 대통령, 인도네시아 대통령과 정상회담"
       }
     ]
+  },
+  "stats": {
+    "track_a": 4,
+    "track_b": 4,
+    "track_c": 3
   }
 }

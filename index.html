@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=10.11" />
+  <link rel="stylesheet" href="./style.css?v=10.12" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -135,7 +135,7 @@
 
     <!-- ==================== TAB 02: DAILY BRIEFING (CLEAN TERMINOLOGY + ACTIONABLE VISUALS) ==================== -->
     <section id="tab-daily" class="tab-view">
-      <!-- TOP COMMON BAR: Platform Filter ONLY -->
+      <!-- TOP COMMON BAR: Platform Filter + Transparent News Gathering Criteria Toggle -->
       <div class="sub-toolbar">
         <div class="st-grp">
           <span class="st-lbl">기종 선택</span>
@@ -148,9 +148,17 @@
           </div>
           <span class="st-muted">상단 요약 도식과 하단 일일 브리핑·Word 보고서에 공통 적용</span>
         </div>
+        <div class="st-grp">
+          <button id="toggleDailyGatherBtn" class="btn-gather-guide" type="button" title="뉴스 수집 채널·허용 기준·노이즈 차단 코드 게이트 확인">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            <span>수집·필터링 기준 ▾</span>
+          </button>
+        </div>
       </div>
 
       <div class="daily-wrap">
+        <!-- COLLAPSIBLE NEWS GATHERING & QUALITY GATE SPECIFICATION PANEL -->
+        <section id="dailyGatheringDrawer" class="gather-drawer" style="display:none"></section>
         <!-- UPPER: ACTIONABLE MARKET SUMMARY (OWNED PERIOD FILTER) -->
         <div class="synth-bridge">
           <div class="sb-left">
@@ -163,6 +171,7 @@
             <div class="seg seg-dark" id="dailyPeriodGroup" title="상단 요약 도식 전용 기간 선택">
               <button class="active" data-period="ALL" type="button">전체 (24.01~)</button>
               <button data-period="90D" type="button">최근 90일</button>
+              <button data-period="2027" type="button">2027년</button>
               <button data-period="2026" type="button">2026년</button>
               <button data-period="2025" type="button">2025년</button>
               <button data-period="2024" type="button">2024년</button>
@@ -666,6 +675,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=10.11"></script>
+  <script src="./app.js?v=10.12"></script>
 </body>
 </html>

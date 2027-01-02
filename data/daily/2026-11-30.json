@@ -182,9 +182,9 @@
         "vip_roles": [],
         "has_korean_vip": false,
         "is_defense_agenda": true,
-        "country_iso3": "IND",
-        "country_name_ko": "인도",
-        "continent": "APAC",
+        "country_iso3": null,
+        "country_name_ko": "글로벌",
+        "continent": "Global",
         "target_platforms": [
           "FA-50"
         ],
@@ -496,5 +496,10 @@
         "title_ko": "이재명-아누틴, 한-태국 정상회담 \"CEPA 협상 가속페달\""
       }
     ]
+  },
+  "stats": {
+    "track_a": 9,
+    "track_b": 6,
+    "track_c": 2
   }
 }

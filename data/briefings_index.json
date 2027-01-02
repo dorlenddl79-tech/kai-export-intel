@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T11:10:51.122Z",
+  "updated_at": "2027-01-02T11:15:30.929Z",
   "latest_date": "2027-01-02",
   "total_days": 43,
   "months": [
@@ -43,39 +43,39 @@
   ],
   "month_counts": {
     "2027-01": 1,
-    "2026-12": 44,
+    "2026-12": 42,
     "2026-11": 17,
-    "2026-10": 19,
-    "2026-09": 17,
+    "2026-10": 16,
+    "2026-09": 15,
     "2026-08": 18,
-    "2026-07": 9,
-    "2026-06": 21,
-    "2026-05": 14,
-    "2026-04": 12,
-    "2026-03": 13,
-    "2026-02": 21,
-    "2026-01": 18,
+    "2026-07": 6,
+    "2026-06": 18,
+    "2026-05": 13,
+    "2026-04": 11,
+    "2026-03": 11,
+    "2026-02": 17,
+    "2026-01": 16,
     "2025-12": 11,
     "2025-11": 20,
-    "2025-10": 14,
-    "2025-09": 18,
-    "2025-08": 21,
-    "2025-07": 18,
-    "2025-06": 14,
+    "2025-10": 12,
+    "2025-09": 16,
+    "2025-08": 19,
+    "2025-07": 15,
+    "2025-06": 12,
     "2025-05": 16,
     "2025-04": 16,
-    "2025-03": 9,
-    "2025-02": 10,
+    "2025-03": 7,
+    "2025-02": 6,
     "2025-01": 8,
-    "2024-12": 10,
-    "2024-11": 12,
+    "2024-12": 9,
+    "2024-11": 11,
     "2024-10": 18,
     "2024-09": 7,
     "2024-08": 8,
     "2024-07": 10,
-    "2024-06": 8,
-    "2024-05": 13,
-    "2024-04": 16,
+    "2024-06": 7,
+    "2024-05": 12,
+    "2024-04": 15,
     "2024-03": 9,
     "2024-02": 7,
     "2024-01": 5
@@ -148,7 +148,7 @@
       "ai_mode": "gemini:gemini-3-flash-preview",
       "track_a": 2,
       "track_b": 2,
-      "track_c": 2,
+      "track_c": 1,
       "headline": "필리핀 FA-50 개량기 11대 계약 및 인도 일정 구체화"
     },
     {
@@ -158,7 +158,7 @@
       "ai_mode": "historical-osint",
       "track_a": 6,
       "track_b": 11,
-      "track_c": 7,
+      "track_c": 6,
       "headline": "한국, 필리핀 공군 대상 KF-21 전투기 수출 추진 가속"
     },
     {
@@ -178,7 +178,7 @@
       "ai_mode": "historical-osint",
       "track_a": 5,
       "track_b": 12,
-      "track_c": 3,
+      "track_c": 0,
       "headline": "KF-21, 美와 첫 편대비행…U-2 정찰기·F-35 전투기와 호흡맞춰"
     },
     {
@@ -188,7 +188,7 @@
       "ai_mode": "historical-osint",
       "track_a": 6,
       "track_b": 7,
-      "track_c": 4,
+      "track_c": 2,
       "headline": "김종출 KAI 대표, 해외사업 전략 구체화…FA-50 수출 기반 넓혀"
     },
     {
@@ -208,7 +208,7 @@
       "ai_mode": "historical-osint",
       "track_a": 1,
       "track_b": 5,
-      "track_c": 3,
+      "track_c": 0,
       "headline": "한국형 전투기 KF-21 보라매 체계 개발 완료"
     },
     {
@@ -218,7 +218,7 @@
       "ai_mode": "historical-osint",
       "track_a": 7,
       "track_b": 10,
-      "track_c": 4,
+      "track_c": 1,
       "headline": "[기획] 한국항공우주산업, KF-21 양산 거쳐 첫 수출 정조준"
     },
     {
@@ -228,7 +228,7 @@
       "ai_mode": "historical-osint",
       "track_a": 4,
       "track_b": 7,
-      "track_c": 3,
+      "track_c": 2,
       "headline": "美 부품사 ‘갑질’에 발목 잡힌 KF-21…‘K-방산’ 공급망 리스크 촉발"
     },
     {
@@ -238,7 +238,7 @@
       "ai_mode": "historical-osint",
       "track_a": 4,
       "track_b": 4,
-      "track_c": 4,
+      "track_c": 3,
       "headline": "'국산화 성공' 수리온 기어박스, 공격헬기에 적용할 수 있을까"
     },
     {
@@ -248,7 +248,7 @@
       "ai_mode": "historical-osint",
       "track_a": 5,
       "track_b": 6,
-      "track_c": 3,
+      "track_c": 1,
       "headline": "'분담금·기술유출' 잠재운 ‘신뢰의 힘’…KF-21 수출 관문 열까 [K-방산, 50년 런칭 파트너]"
     },
     {
@@ -258,7 +258,7 @@
       "ai_mode": "historical-osint",
       "track_a": 9,
       "track_b": 8,
-      "track_c": 4,
+      "track_c": 1,
       "headline": "한국 국방 대표단 오만 방문…KAI FA-50 도입 논의 급물살"
     },
     {
@@ -268,7 +268,7 @@
       "ai_mode": "historical-osint",
       "track_a": 6,
       "track_b": 9,
-      "track_c": 3,
+      "track_c": 1,
       "headline": "말레이시아, 신형 전투기 확보 총력 공식화…한국산 FA-50 도입 유력"
     },
     {
@@ -298,7 +298,7 @@
       "ai_mode": "historical-osint",
       "track_a": 3,
       "track_b": 7,
-      "track_c": 4,
+      "track_c": 2,
       "headline": "필리핀, FA-50 이어 한국산 KF-21 추가 도입 추진"
     },
     {
@@ -308,7 +308,7 @@
       "ai_mode": "historical-osint",
       "track_a": 8,
       "track_b": 3,
-      "track_c": 7,
+      "track_c": 5,
       "headline": "폴란드 국방부 \"FA-50 전투기 예정대로 인도…한국과 협력 차질없어\""
     },
     {
@@ -318,7 +318,7 @@
       "ai_mode": "historical-osint",
       "track_a": 8,
       "track_b": 10,
-      "track_c": 3,
+      "track_c": 1,
       "headline": "말레이시아, 한국산 FA-50 경전투기 18대 도입 확정…2026년 인도"
     },
     {
@@ -328,7 +328,7 @@
       "ai_mode": "historical-osint",
       "track_a": 5,
       "track_b": 8,
-      "track_c": 5,
+      "track_c": 2,
       "headline": "영국 차세대 고등훈련기 사업에 글로벌 후보군 부상"
     },
     {
@@ -338,7 +338,7 @@
       "ai_mode": "historical-osint",
       "track_a": 6,
       "track_b": 5,
-      "track_c": 3,
+      "track_c": 1,
       "headline": "KAI, KF-21 20대 최초 양산 잔여 계약 체결…내년 말부터 공군 전력화"
     },
     {
@@ -368,7 +368,7 @@
       "ai_mode": "historical-osint",
       "track_a": 6,
       "track_b": 0,
-      "track_c": 3,
+      "track_c": 1,
       "headline": "폴란드에 이어 \"슬로바키아도 K2 전차와 FA-50에 눈독\""
     },
     {
@@ -378,7 +378,7 @@
       "ai_mode": "historical-osint",
       "track_a": 5,
       "track_b": 1,
-      "track_c": 4,
+      "track_c": 0,
       "headline": "말레이시아 공군총장, FA-50 개발 상황 점검 KAI 실무 방문"
     },
     {
@@ -398,7 +398,7 @@
       "ai_mode": "historical-osint",
       "track_a": 5,
       "track_b": 4,
-      "track_c": 1,
+      "track_c": 0,
       "headline": "소형무장헬기 '미르온' 1호기 인도…2031년까지 160여대 전력화"
     },
     {
@@ -408,7 +408,7 @@
       "ai_mode": "historical-osint",
       "track_a": 4,
       "track_b": 4,
-      "track_c": 4,
+      "track_c": 3,
       "headline": "KF-21, 무사고 비행 ‘1000소티’ 달성…2026년 전력화 순항"
     },
     {
@@ -458,7 +458,7 @@
       "ai_mode": "historical-osint",
       "track_a": 3,
       "track_b": 3,
-      "track_c": 2,
+      "track_c": 1,
       "headline": "첫 양산돌입 KF-21 대당 1100여억원 가격경쟁력 있을까"
     },
     {
@@ -468,7 +468,7 @@
       "ai_mode": "historical-osint",
       "track_a": 6,
       "track_b": 5,
-      "track_c": 2,
+      "track_c": 1,
       "headline": "'수리온' 최종 210호기 수락시험 비행 완료…전력화 곧 마무리"
     },
     {
@@ -478,7 +478,7 @@
       "ai_mode": "historical-osint",
       "track_a": 3,
       "track_b": 8,
-      "track_c": 6,
+      "track_c": 5,
       "headline": "KF-21, '극한 강우·결빙' 환경서도 정상 작동 확인…올해 첫 양산"
     },
     {

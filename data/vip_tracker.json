@@ -1,12 +1,10 @@
 {
-  "updated_at": "2027-01-02T11:10:51.163Z",
-  "total_events": 106,
+  "updated_at": "2027-01-02T11:15:30.969Z",
+  "total_events": 62,
   "months": [
     "2026-12",
     "2026-11",
-    "2026-10",
     "2026-09",
-    "2026-07",
     "2026-06",
     "2026-05",
     "2026-04",
@@ -22,9 +20,7 @@
     "2025-06",
     "2025-05",
     "2025-03",
-    "2025-02",
     "2025-01",
-    "2024-12",
     "2024-11",
     "2024-10",
     "2024-09",
@@ -194,68 +190,6 @@
       "briefing_date": "2026-12-27"
     },
     {
-      "id": "2026-12-25_KOuJtOyKpCDr",
-      "title": "(뉴스 번역) 이스라엘 총리, UAE 대통령과 통화...\"양국 관계 심화할 것\"-Xinhua",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xOUEtWTcxdTJDbGxlc245S1Y0UmdMQm93TnpPWEZEeU5TTzVFWkpmVlNjTFFkenFiOTFvU1MtS2VKbUJFeDZERzVUeDRQNEJkdDlzOWUzVkxCV1VKZDBmS0prNFVULUxBcXZsWE1hUno5QXdR?oc=5",
-      "source": "신화망",
-      "lang": "ko",
-      "published_at": "2026-12-25T02:25:17.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "ARE",
-      "country_name_ko": "아랍에미리트(UAE)",
-      "continent": "MENA",
-      "target_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "중동 정세 변화 모니터링 및 UAE와의 방산 협력 의제 지속 유지 필요",
-      "fleet_bridge": "Mirage 등 136대(03년) → KF-21/FA-50",
-      "title_ko": "이스라엘-UAE 정상 통화, 양국 관계 심화 논의",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "briefing_date": "2026-12-27"
-    },
-    {
-      "id": "2026-12-21_7Yq46587ZSEw",
-      "title": "트럼프·이스라엘 신임 총리 22일 첫 회담...사우디 수교 논의 주목",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03bHFUMnNDNVd3X2x3ZEJHYUIxTnV5eXNFOVRhQ3pHUVBRM2RKbHlBTC1ieGRQanhEQV9IT3RSLUxJbFpuNFo0YTF4SnRvdTlQa1RKZVRJeHA2NVFUMy1mOA?oc=5",
-      "source": "메트로신문",
-      "lang": "ko",
-      "published_at": "2026-12-21T01:25:56.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "SAU",
-      "country_name_ko": "사우디아라비아",
-      "continent": "MENA",
-      "target_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "미-사우디 관계 정상화 시 미국산 무기 도입 우선 가능성, KF-21 입지 점검",
-      "fleet_bridge": "Tornado 등 140대(86년) → KF-21/FA-50",
-      "title_ko": "트럼프-이스라엘 회담 예정, 사우디 수교 논의 주목",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "briefing_date": "2026-12-26"
-    },
-    {
       "id": "2026-12-21_7J20IOuMgO2G",
       "title": "이 대통령, 미·페루 순방 마치고 귀국……공항엔 한준호 대신 행안차관 참석",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4ySzRycVlhbzlsLVBoVVFwT2M5NGNwdVhObUtoM05lVmxNTkZnOVBpbUdScUtzUUROMHdIajB1OVV0cDE0cGdWekRnTnJtSi00QWdCdEVKckFHWm1mZGNIQmxlRlRIekk?oc=5",
@@ -343,7 +277,7 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
+      "kai_implication": "한-캐나다 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
       "title_ko": "이 대통령, 캐나다 총리와 정상회담…AI·핵심광물·방산 협력 확대",
       "briefing_date": "2026-12-26"
@@ -472,99 +406,6 @@
       "briefing_date": "2026-11-30"
     },
     {
-      "id": "2026-10-30_SGVnc2V0aCBj",
-      "title": "Hegseth calls talk of shaky S. Korea-U.S. alliance 'fake news:' Seoul's defense minister",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBMR0MzcmNGRzNoM3ZhdkRHdDE3eFB1VjZuTXlhZncwVFpoNnBmeVA0SThVaTgwWlZacjllUTlMYkxYVzJCQ0xhbDgyRmFId2lHa1lBQmg5eXM1QQ?oc=5",
-      "source": "Yonhap News Agency",
-      "lang": "en",
-      "published_at": "2026-10-30T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": false,
-      "is_defense_agenda": true,
-      "country_iso3": "USA",
-      "country_name_ko": "미국",
-      "continent": "North America",
-      "target_platforms": [
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "주시",
-      "impact_score": 3,
-      "summary_ko": "",
-      "kai_implication": "한미 동맹 공고화 기반 FA-50 미 해군 훈련기 사업 추진 동력 유지",
-      "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
-      "title_ko": "헤그세스 미 국방장관 지명자, 한미동맹 균열설 일축",
-      "briefing_date": "2026-10-31"
-    },
-    {
-      "id": "2026-10-27_RGVmZW5zZSBN",
-      "title": "Defense Minister Kang Meets U.S. Defense Secretary in Philippines",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPd2ZxUFJOQ0RiVnJtWXNrYVgtMWtEc0s2QnQ0NERHclNvSnZpaE5ob215SlBSUjg2dUdnd2Z0MEpCaW1xYjJ2Y2RNdTNwbUtTZXpNaDlITzQ2aHoyWDZKWjRVLWVoZU1BaXVQRFZSSFp5M2Z6c0hOQUtRQ1dpRGlQR0dveEUyNGNJ?oc=5",
-      "source": "조선일보",
-      "lang": "en",
-      "published_at": "2026-10-27T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": false,
-      "is_defense_agenda": true,
-      "country_iso3": "PHL",
-      "country_name_ko": "필리핀",
-      "continent": "APAC",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "주시",
-      "impact_score": 3,
-      "summary_ko": "",
-      "kai_implication": "필리핀 내 한국산 무기체계 신뢰도 제고 및 KF-21 추가 수출 지원",
-      "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-      "title_ko": "한미 국방수장, 필리핀서 회담 및 안보 협력 논의",
-      "briefing_date": "2026-10-31"
-    },
-    {
-      "id": "2026-10-11_UG9sYW5kIHN1",
-      "title": "Poland suspects assassination attempts on PM, defense minister",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcjk2UERaTEx4MHVrRnh6OVBJSFMyVHdHRnJLY2dYaWQzdTNXNWRJRXppZ0lwcTgyVTNRVFRDeWFBYjk2WGJkOVN3LWVJclFZak1sdFZNVWcwdDN3S19WNC11SHFGVTMya2VjWnhScENFYnlsbm9hdkR4Sk1BSnZhUVJDcVFIdXBHQlNoV0FvdWlaLWRUem1yUTJ2TU1HZ2NKTlppMDZxQzTSAa4BQVVfeXFMTThKbGZtNEdNeGcyenJmQlk3TU5WRWt0UERaVWlfTktNazI0Y2d6X3pjQVFaU0l6WTBad1AwblJsQjkxRm1MNUFwLVhxclp6RnhpVEVZekRkLUZ6STFKNFRBM1ptSDFDLUFjUERfaGpEZF9MczNXMEpFbHVTbmxQZ0JsWGhhUno2QTI5eEgwa0hZWWtOSFZ0ODBxdFJneGItQ3NNTTVHYS1VU21wYlVn?oc=5",
-      "source": "The Korea Times",
-      "lang": "en",
-      "published_at": "2026-10-11T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "대통령·정상",
-        "국방장관"
-      ],
-      "has_korean_vip": false,
-      "is_defense_agenda": true,
-      "country_iso3": "POL",
-      "country_name_ko": "폴란드",
-      "continent": "Europe",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "주시",
-      "impact_score": 3,
-      "summary_ko": "",
-      "kai_implication": "폴란드 정세 불안정성 모니터링 및 FA-50 현지 후속지원 체계 점검",
-      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-      "title_ko": "폴란드 총리 및 국방장관 대상 암살 시도 정황 포착",
-      "briefing_date": "2026-10-31"
-    },
-    {
       "id": "2026-09-25_7J20IOuMgO2G",
       "title": "이 대통령, 멕시코와 정상회담서 한국산 전투기 수출 발판 마련",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9saEw4LVNpQ0NnQlZtRGVYbl82MzRHbXF3N3Yza0IyMnJoT2dXQ0puaExYNlFYWXJfRm4tdHdmSi12UmFQeVktZVFSNXdCbUE2ZkRPRm51ekhQMFhPLVItTWRJZ1BMUVVKZlJ4NmJn0gFzQVVfeXFMUEdfeFVVU2pUSkwxd1IydWd5bE1teG5Gc2tZejdyUGJTbXBhRjQ4UkZvQVEyd1Izb1U5dlF4SWpJUnVYZ25iRU15dHFTcFVWWWpUWTcyMEhKNmVBUHA1OHJnZlFzRmdjeUpudUE4OUdmdk5CQQ?oc=5",
@@ -590,7 +431,7 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-멕시코 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
+      "kai_implication": "한-멕시코 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "F-5E 외 10대(44년) → FA-50",
       "title_ko": "이 대통령, 멕시코와 정상회담서 한국산 전투기 수출 발판 마련",
       "briefing_date": "2026-09-30"
@@ -627,254 +468,6 @@
       "briefing_date": "2026-09-30"
     },
     {
-      "id": "2026-09-10_UGhpbGlwcGlu",
-      "title": "Philippines defense minister reads private note from China to live audience",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPSi1MWmpTVjZNYzVjN3FaYWc3RWFUOUEtUktGaVNKcHFPS2hNYVV4Q3lVdEFaZjlqQUJlTjE1eEZMSEsta2Q1UE5hLXlZakZFam9JanMwN2k0cnB1dlBvLUs2LVF6VVI3VUNLV3M1U3dxSWliN19ZUzJUU2JkeG9wYkRfQ2N1ZF94SGM5Yllmai1PVTAzV05fQWNPcG9Nd3JDVVE3ckNQc1d2MXM5WHRPaEJFMjgtRkJQ?oc=5",
-      "source": "The Washington Post",
-      "lang": "en",
-      "published_at": "2026-09-10T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": false,
-      "is_defense_agenda": true,
-      "country_iso3": "PHL",
-      "country_name_ko": "필리핀",
-      "continent": "APAC",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "주시",
-      "impact_score": 3,
-      "summary_ko": "",
-      "kai_implication": "남중국해 긴장 고조에 따른 필리핀 공군력 증강 및 FA-50 추가 수요",
-      "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-      "title_ko": "필리핀 국방장관, 중국의 비공개 서신 대중 공개",
-      "briefing_date": "2026-09-30"
-    },
-    {
-      "id": "2026-09-09_RGVmZW5zZSBt",
-      "title": "Defense minister heads to Croatia for landmark Chunmoo rocket launcher export deal",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPdlFQdUVGS1hGNTBXM19reDBaUEVaOFBOaWJCbE1nWnZNUVUzaHFCWjJPdEtIQzZoVnc4alhNcjlONU5hX3h0TmVndHFkdElMQU1kYVJfcFR0MV9iOWNMNFk3bjk4UXdHTmZsa216SmZjaUZBR1lfcnBBTEl4SmQ3SXJEeWN6dWlFREN5ZVVQZGZFSEgxX2k4WkxzR3RET1VJaU1ISU1FWldmalNxdTBjSExEZjJrWUdoLU1xS2tpMEl2OXV3VWxpR1VndEI?oc=5",
-      "source": "Korea JoongAng Daily",
-      "lang": "en",
-      "published_at": "2026-09-09T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": false,
-      "is_defense_agenda": true,
-      "country_iso3": "HRV",
-      "country_name_ko": "크로아티아",
-      "continent": "Europe",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "주시",
-      "impact_score": 3,
-      "summary_ko": "",
-      "kai_implication": "지상무기 수출과 연계한 FA-50 및 KUH 패키지 수출 가능성 타진",
-      "fleet_bridge": "PC-9M 훈련기 (LIFT 확대) 외 14대(29년) → FA-50",
-      "title_ko": "국방장관 크로아티아 방문, 천무 수출 계약 논의",
-      "briefing_date": "2026-09-30"
-    },
-    {
-      "id": "2026-07-30_7IKs7Jqw65SU",
-      "title": "사우디 국방장관, 밴스 부통령과 회담…\"이란전 논의\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IZnVINFpHcHBYeGhNUG41MVpnUnMzMl9EeDZpUnpRMDRkdjRnUUxmNzkwMmRCektsZ0pldmxCbnp4ZlNtUjRBajJxWkIzc3hhZHBTTWp6cjBIMHJu?oc=5",
-      "source": "뉴스핌",
-      "lang": "ko",
-      "published_at": "2026-07-30T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "SAU",
-      "country_name_ko": "사우디아라비아",
-      "continent": "MENA",
-      "target_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
-      "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-      "title_ko": "사우디 국방장관, 밴스 부통령과 회담…\"이란전 논의\"",
-      "briefing_date": "2026-07-31"
-    },
-    {
-      "id": "2026-07-08_7J207Jqp7LKg",
-      "title": "이용철 방사청장 “캐나다 잠수함 수주 실패 죄송…방위산업 혁신”",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE41WkVWdk42S1Fhc0JxUGwxS1hGcVZUV210c1lPaXdxWHN6Vi1PUVliTnN1NVlYVWxZazJKQjJwVkdoYXF5N2FhNWM1N201ZTVyaUNWTElteUNRTGNodGpEVk1qYTJjTXYzTWk2eFBkONIBc0FVX3lxTE84Mlk2SUROU29CUjFlNERVeFFkZnh1dFltT2xEa3ZxeHBkNUM0Tl9CNmIzWHRnV1hLSC1peksyTVc5MUttVGRFc3M2U1RlTWVKbVNvZExmZ0x5dkZwLXJWdmp4M1h0RUs5dV9jY2dKemFGdUk?oc=5",
-      "source": "시사저널",
-      "lang": "ko",
-      "published_at": "2026-07-08T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "방사청장"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "CAN",
-      "country_name_ko": "캐나다",
-      "continent": "North America",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
-      "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-      "title_ko": "이용철 방사청장 “캐나다 잠수함 수주 실패 죄송…방위산업 혁신”",
-      "briefing_date": "2026-07-31"
-    },
-    {
-      "id": "2026-07-02_66eQ66CI7J20",
-      "title": "말레이시아 국방장관, 튀르키예산 미사일 도입 부인....\"LIG D&A 해성 등 4개 제품 검토\"",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1uT2NNTW9lMkQwYkh5Wm9sTFh2SnVOZC01RnF2YWN0XzVNNlluUW1oSVZ3Rl9RMU1VNG1Fc1ZGY1ZXbWtFTThoSWVucGpVdFN6eENnZ1ZZdWkwMzRtQWc?oc=5",
-      "source": "더구루",
-      "lang": "ko",
-      "published_at": "2026-07-02T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "MYS",
-      "country_name_ko": "말레이시아",
-      "continent": "APAC",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-말레이시아 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-      "fleet_bridge": "Hawk 108 외 18대(32년) → FA-50",
-      "title_ko": "말레이시아 국방장관, 튀르키예산 미사일 도입 부인....\"LIG D&A 해성 등 4개 제품 검토\"",
-      "briefing_date": "2026-07-31"
-    },
-    {
-      "id": "2026-06-30_7LqQ64KY64uk",
-      "title": "캐나다 잠수함 韓·獨 분할발주?…국방장관 “가능성 낮아”",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1adVRHaTBydkNlY3BYWkUySVF1RUwtcTByTkdnMXg4U0lyV1o2U0FndDZOS3pwRzNGQnBBOWFSU0FlcnhTMm1iV0tncjktQQ?oc=5",
-      "source": "전자신문",
-      "lang": "ko",
-      "published_at": "2026-06-30T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "CAN",
-      "country_name_ko": "캐나다",
-      "continent": "North America",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
-      "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-      "title_ko": "캐나다 잠수함 韓·獨 분할발주?…국방장관 “가능성 낮아”",
-      "briefing_date": "2026-06-30"
-    },
-    {
-      "id": "2026-06-17_7J20IOuMgO2G",
-      "title": "이 대통령, “방산 강국 한국, 캐나다 안보 기여 준비돼 있다”…잠수함 수주전 속 한·캐나다 정상회담",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rRl9Nc0p0QnJLUTJmWHdzZUJ3a3ZSalpTWnQyT3ZHNkhWOXg1MUF6SkhKZ1pJSGpnT3B3ckg4LUo1MDNSLW16ZW5PUWg1bnd4RnFCUk5BbC1FZw?oc=5",
-      "source": "경향신문",
-      "lang": "ko",
-      "published_at": "2026-06-17T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "CAN",
-      "country_name_ko": "캐나다",
-      "continent": "North America",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
-      "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-      "title_ko": "이 대통령, “방산 강국 한국, 캐나다 안보 기여 준비돼 있다”…잠수함 수주전 속 한·캐나다 정상회담",
-      "briefing_date": "2026-06-30"
-    },
-    {
-      "id": "2026-06-12_4oCZ7KSR6rWt",
-      "title": "’중국 위협’ 발언 뒤 제재당한 필리핀 국방장관, “사악한 행위“ 반발",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiZXlkTHBlUXpkTVVtNFlYY0dJV1Izd2otWVpCWEVLMUY4YjdZV1BydUY4VTZ4ZDAxZEJ6OG5WSUhGWHFYYVBRcnNzOURXeXRaYW9UUkNiNDVvR1B1TEVqZDRya3FjTFE?oc=5",
-      "source": "연합뉴스TV",
-      "lang": "ko",
-      "published_at": "2026-06-12T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "PHL",
-      "country_name_ko": "필리핀",
-      "continent": "APAC",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-필리핀 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-      "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-      "title_ko": "’중국 위협’ 발언 뒤 제재당한 필리핀 국방장관, “사악한 행위“ 반발",
-      "briefing_date": "2026-06-30"
-    },
-    {
       "id": "2026-06-01_7JWI6rec67Cx",
       "title": "안규백 국방장관, 싱가포르서 싱가포르·태국·호주 국방 수장과 연쇄 회담",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5yX05yZ1NlejNxR05qUXI4ODJGTldpVXNHQ1hvTl85V3EzbDVheldjeDQycGxOSUlTSUFNd3BpSW80X1gxOVBwWmxabkJCNlBxa0V0VExTcVFfOVN1Qm1lUzRIYUJXR0RYRmRn?oc=5",
@@ -900,41 +493,10 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-태국 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+      "kai_implication": "한-싱가포르 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "F-5T 외 28대(39년) → FA-50",
       "title_ko": "안규백 국방장관, 싱가포르서 싱가포르·태국·호주 국방 수장과 연쇄 회담",
       "briefing_date": "2026-06-30"
-    },
-    {
-      "id": "2026-05-31_NjDsobDsm5Dr",
-      "title": "60조원대 잠수함 사업 수주전 지원 총력위해 방사청장, 캐나다 현지서 전방위 협력 수주 활동",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBzcVBDT3k2cTBMQUxFeHRtTHdUd1NwaF9yS1YxU0ZZUXI3ajVkSUQ1UTV5eVBNemkzWGp5QUF3V2xfVHVzanhwMGlOZnFLc29ESmx6QTlKWjRnZzZzeDBxVGxZN3N2SEQ1OGNSajB3?oc=5",
-      "source": "디펜스투데이",
-      "lang": "ko",
-      "published_at": "2026-05-31T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "방사청장"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "CAN",
-      "country_name_ko": "캐나다",
-      "continent": "North America",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
-      "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-      "title_ko": "60조원대 잠수함 사업 수주전 지원 총력위해 방사청장, 캐나다 현지서 전방위 협력 수주 활동",
-      "briefing_date": "2026-05-31"
     },
     {
       "id": "2026-05-31_7ZWcLeyLseqw",
@@ -959,7 +521,7 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-글로벌 방산·안보 고위급 접촉 — KAI 세일즈 모멘텀",
+      "kai_implication": "한-싱가포르 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "",
       "title_ko": "한-싱가포르 국방장관회담…\"대북정책 지지 당부\"",
       "briefing_date": "2026-05-31"
@@ -990,41 +552,10 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-필리핀 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+      "kai_implication": "한-필리핀 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
       "title_ko": "안규백, 필리핀·노르웨이·네덜란드 국방장관과 회담…“북핵, 역내 안보에 중대 위협”",
       "briefing_date": "2026-05-31"
-    },
-    {
-      "id": "2026-04-25_WuwleykgOq3n",
-      "title": "[박준규의 이슈 언박싱] 폴란드 국방장관 \"소고기 韓 수출 자랑스러워\"...정작 폴란드인들은 싸늘한 이유",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1JbDVmODQ5SnltRHlMYTZSUTRHczJxUDlrOGZoektDNnphZVZBV1czaGtTNXM5MGViUnZqOWhDUkpuekU5a0w4QlhoMF9qVEFJTTVpbkk1d01DXzFDMENlQ1RNS1FhWEo3RVFv0gFvQVVfeXFMUE04QXQwblZLTEV6YUFTOTBFSERmTFJIam44dUtRdzdORUl6bWExY2o4aTBkbWNueXExYUNGbEtyM1JvLVBEbnpsTHFGTmxkempXTXdwTC1wUjRVYS1oYWk3WmtaaVB2ajBNeHRRM1Br?oc=5",
-      "source": "펜앤마이크",
-      "lang": "ko",
-      "published_at": "2026-04-25T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "POL",
-      "country_name_ko": "폴란드",
-      "continent": "Europe",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-      "title_ko": "[박준규의 이슈 언박싱] 폴란드 국방장관 \"소고기 韓 수출 자랑스러워\"...정작 폴란드인들은 싸늘한 이유",
-      "briefing_date": "2026-04-30"
     },
     {
       "id": "2026-04-13_7ZWcLe2PtCDs",
@@ -1120,38 +651,6 @@
       "briefing_date": "2026-04-30"
     },
     {
-      "id": "2026-03-20_67Cp7JyE7IKs",
-      "title": "방위사업청장 “’처’ 승격, 대통령 결정 기다려...캐나다 잠수함 수주 가능성 5대5“",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BUFlGTFRTT01nY1l4LWRzaW1DU3hNVEM4cW9ZOGlES2Nsb1k5OU1BZ0JVdnhXMU9jaVRXZXN6NE50cm5udnBlRVBFTEpJeEpjR3ZHMUdnUWtld2JxR2dfSEFLVHRHOHM?oc=5",
-      "source": "연합뉴스TV",
-      "lang": "ko",
-      "published_at": "2026-03-20T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "대통령·정상",
-        "방사청장"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "CAN",
-      "country_name_ko": "캐나다",
-      "continent": "North America",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
-      "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-      "title_ko": "방위사업청장 “’처’ 승격, 대통령 결정 기다려...캐나다 잠수함 수주 가능성 5대5“",
-      "briefing_date": "2026-03-31"
-    },
-    {
       "id": "2026-03-16_7L2U66as7JWE",
       "title": "코리아넷뉴스 - 인도네시아·프랑스 정상 잇따라 국빈 방한···이 대통령과 정상회담",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5nV1dvMVRId21ITjNDOTJoaVNhWkxkcGlWQ2NsQS1lcHpmUVR4Y0J0ZHktWE1vZHY2c0NMbldKSDN3VVZSeUNCYkp3bW1UUDVfcWpITE41TWRwX3FreTBualp2UzI5dFpDYU1j?oc=5",
@@ -1165,9 +664,9 @@
       ],
       "has_korean_vip": true,
       "is_defense_agenda": false,
-      "country_iso3": "AUT",
-      "country_name_ko": "오스트리아",
-      "continent": "Europe",
+      "country_iso3": "IDN",
+      "country_name_ko": "인도네시아",
+      "continent": "APAC",
       "target_platforms": [
         "FA-50",
         "KF-21"
@@ -1181,68 +680,6 @@
       "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
       "title_ko": "코리아넷뉴스 - 인도네시아·프랑스 정상 잇따라 국빈 방한···이 대통령과 정상회담",
       "briefing_date": "2026-03-31"
-    },
-    {
-      "id": "2026-03-04_76eh64yA7Ya1",
-      "title": "李대통령, 싱가포르·필리핀 3박 4일 순방 마지막 날…오늘 귀국",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYU2h1QUwxc0pOQjlHdDJncE9aSG90NFBDRTM3TlZPLTlnTHFILWtzV0ZnbTJGSHBvcnJlcFBHeTF5REtsQjVPMzlhY2lRXzhvRVlXZWdINkxiNGPSAWBBVV95cUxPTGhXMVc1MnRiX3FmX2haYTBqUExoSVRfRnNKenhMTm9nekd4YXVSTXJXTmZQOGxDV0Z1blM4ZG5KQTNoU0ZsZDhuQXlwWk5iVlVES3JrYWJqOWRnUnRxZFM?oc=5",
-      "source": "연합뉴스",
-      "lang": "ko",
-      "published_at": "2026-03-04T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "SGP",
-      "country_name_ko": "싱가포르",
-      "continent": "APAC",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-      "title_ko": "李대통령, 싱가포르·필리핀 3박 4일 순방 마지막 날…오늘 귀국",
-      "briefing_date": "2026-03-31"
-    },
-    {
-      "id": "2026-02-27_76eh64yA7Ya1",
-      "title": "李대통령, 내달 1∼4일 싱가포르·필리핀 방문…AI·원전 논의",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBOYnFpZnFRdFVORkRhRFZhYWxWVS1YemtxYVV4dGJ3U2NlWDhGNHRzaHAxN3FpdVNwU1ZjMTNPZjQtdmkyaDlwR0taWS1aTzVkSmpyZ1JieTNnZFnSAWBBVV95cUxQeXJGSkRwWG9zNTNHbHRfZU5VNmNWVWl4YVRBSkYyd0swa3ZnVm5Fam1DNzNMalZPYXRwakhaZTI5ZUxzTlNpbmJESUoyaDNoRVdBd3E2dUVwY3JPUFROa08?oc=5",
-      "source": "연합뉴스",
-      "lang": "ko",
-      "published_at": "2026-02-27T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "SGP",
-      "country_name_ko": "싱가포르",
-      "continent": "APAC",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-      "title_ko": "李대통령, 내달 1∼4일 싱가포르·필리핀 방문…AI·원전 논의",
-      "briefing_date": "2026-02-28"
     },
     {
       "id": "2026-02-26_6ZTwrfsupDrg",
@@ -1270,103 +707,10 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-캐나다 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
+      "kai_implication": "한-캐나다 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
       "title_ko": "韓·캐나다 국방장관회담…\"국방·방산협력 강화 논의\"",
       "briefing_date": "2026-02-28"
-    },
-    {
-      "id": "2026-02-11_67Cp7IKs7LKt",
-      "title": "방사청장, 40개 한국기업 찾은 사우디 대신 루마니아로 간 이유는?…K9 자주포 공장 착공식·K-방산 홍보",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtYXVfZVJ2V0xHZURyNXN6eHlRUzEtMTdNSEFiWC1QMHJKN3NtNktMSGY5RU1VVFAxZXZKazBwcjBLYkdLQVlrRk45QURiSUFW?oc=5",
-      "source": "문화일보",
-      "lang": "ko",
-      "published_at": "2026-02-11T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "방사청장"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "SAU",
-      "country_name_ko": "사우디아라비아",
-      "continent": "MENA",
-      "target_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
-      "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-      "title_ko": "방사청장, 40개 한국기업 찾은 사우디 대신 루마니아로 간 이유는?…K9 자주포 공장 착공식·K-방산 홍보",
-      "briefing_date": "2026-02-28"
-    },
-    {
-      "id": "2026-02-04_66eI65GQ66Gc",
-      "title": "마두로 축출 한 달…트럼프, 콜롬비아 대통령과 첫 정상회담",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9XN1BFX0J6dmxkMWd1aHk1ZVVVMGlwdlduTEdBSU5fTXh4YnNEcVJpbFQwVkU4N1kwSVdWRTlZMVVCVmtYR0NuQnVxRGNzRUladjBXTlJ4TkRKbndJdVB6Q3JYUXp6ZEU?oc=5",
-      "source": "연합뉴스TV",
-      "lang": "ko",
-      "published_at": "2026-02-04T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "COL",
-      "country_name_ko": "콜롬비아",
-      "continent": "Latin America",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "IAI Kfir C10 외 18대(37년) → KF-21",
-      "title_ko": "마두로 축출 한 달…트럼프, 콜롬비아 대통령과 첫 정상회담",
-      "briefing_date": "2026-02-28"
-    },
-    {
-      "id": "2026-01-27_Q0lBIOq1reye",
-      "title": "CIA 국장, 폴란드 극비 방문…국방장관과 비공개 회담",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE56aXIzclkxTGFYSkFuZDNRMGtWcS1aMENqYXZSaHJxQ3BJQTJmRmdjTFAwcmdWa3lNSDJJaE8zTWNKQ1U1UVVobG1JaWpZOENDRmx5dnFIbnNJVm5LTUZxR05n?oc=5",
-      "source": "더구루",
-      "lang": "ko",
-      "published_at": "2026-01-27T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "POL",
-      "country_name_ko": "폴란드",
-      "continent": "Europe",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-      "title_ko": "CIA 국장, 폴란드 극비 방문…국방장관과 비공개 회담",
-      "briefing_date": "2026-01-31"
     },
     {
       "id": "2026-01-09_VUFFIOq1reuw",
@@ -1394,40 +738,9 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-아랍에미리트(UAE) 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
+      "kai_implication": "한-아랍에미리트(UAE) 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
       "title_ko": "UAE 국방장관 \"올해 무기체계 도입사업 완료\"…韓 전투기·잠수함 계약 '청신호'",
-      "briefing_date": "2026-01-31"
-    },
-    {
-      "id": "2026-01-08_7LqQ64KY64uk",
-      "title": "캐나다 총리, 8년 만에 중국 방문 \"美 의존도 낮춘다\"",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOekZVcWRsZ1JuWW11a3FuYlZsMGc4eVZSQ1hIZm1vN1ZzQnNzSlN3aEhQNkJUMEVXc1BtWWhvZEh2QUNvcG9EeGR1Q0lwa1hmLXlkd1lDOVVadnRwUDFUeE9seXh2R0dvbmdZVXVYNWZRLXJiRk1NVXJqbnlwSVFJVVg3U1RzWG53dm1uUE83YzNKemFXZmd2RUp4QlREZw?oc=5",
-      "source": "조선일보",
-      "lang": "ko",
-      "published_at": "2026-01-08T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "CAN",
-      "country_name_ko": "캐나다",
-      "continent": "North America",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-      "title_ko": "캐나다 총리, 8년 만에 중국 방문 \"美 의존도 낮춘다\"",
       "briefing_date": "2026-01-31"
     },
     {
@@ -1456,7 +769,7 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-아랍에미리트(UAE) 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
+      "kai_implication": "한-아랍에미리트(UAE) 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
       "title_ko": "안규백, 방한 UAE 국방장관과 회담…방산협력 집중 논의",
       "briefing_date": "2025-12-31"
@@ -1555,68 +868,6 @@
       "briefing_date": "2025-11-30"
     },
     {
-      "id": "2025-10-31_7J20IOuMgO2G",
-      "title": "이 대통령, 필리핀·칠레 정상회담…“스캠 대응 공조” “상호호혜적 FTA”",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40cEhiWmVVMk0zT3dvbFVvZnRjWll3Skk2TnE3Uy01cHV5bnRJRTVwZmpmTGFaYzBqdy1ZRnVCNzBYa25PanFnU09JTWYxSE0zN2MzZmFIWWhYWlU?oc=5",
-      "source": "KBS 뉴스",
-      "lang": "ko",
-      "published_at": "2025-10-31T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "PHL",
-      "country_name_ko": "필리핀",
-      "continent": "APAC",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-      "title_ko": "이 대통령, 필리핀·칠레 정상회담…“스캠 대응 공조” “상호호혜적 FTA”",
-      "briefing_date": "2025-10-31"
-    },
-    {
-      "id": "2025-10-31_W0FQRUMgNuqw",
-      "title": "[APEC 6개국 정상회담 정리] 이재명 대통령, 캐나다와는 ‘60조 잠수함 사업’ 수주 얘기 나눴다? 🇰🇷🤝",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBJZXdEbTV3STNUTVhhLUt3R05NTW5CV0I0SVdpWXJfR3RnS0VpNE1iMFVsa3R4RWFLMlh2eEpQNXRhNzlKWGN1eGZ6cXRkRmMtODU4?oc=5",
-      "source": "뉴닉",
-      "lang": "ko",
-      "published_at": "2025-10-31T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "CAN",
-      "country_name_ko": "캐나다",
-      "continent": "North America",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-      "title_ko": "[APEC 6개국 정상회담 정리] 이재명 대통령, 캐나다와는 ‘60조 잠수함 사업’ 수주 얘기 나눴다? 🇰🇷🤝",
-      "briefing_date": "2025-10-31"
-    },
-    {
       "id": "2025-10-30_7ISd7KKF6rG0",
       "title": "석종건 방사청장, '중동 최대 방산파트너' 사우디 GAMI 수장과 회동…올해만 네 번째",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTOEx1Tm9fYm1aUnVQTEpBYzFoVXBWaGdGbUpaOFdkbndPZkxlaXV6X1luLXc0WHE0dzJpTVlWSVFUTmtQOGhUVVk1UFp4eHJ2RXlmNkVkOXBzWVhY?oc=5",
@@ -1642,7 +893,7 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
+      "kai_implication": "한-사우디아라비아 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
       "title_ko": "석종건 방사청장, '중동 최대 방산파트너' 사우디 GAMI 수장과 회동…올해만 네 번째",
       "briefing_date": "2025-10-31"
@@ -1673,41 +924,10 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+      "kai_implication": "한-폴란드 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
       "title_ko": "'K방산 세일즈' 나선 강훈식, 폴란드 국방장관 만나 협력 논의",
       "briefing_date": "2025-10-31"
-    },
-    {
-      "id": "2025-09-30_7ZiE64yA66Gc",
-      "title": "현대로템 '당혹'…슬로바키아 국방장관 \"K2, 전차 공급 제외\" 뜬금 언급",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1pckdXRWVhQlhuSHRoWGRWNHE2RHFWNHdDX09OdjI4LXZYS3Z4Q0llbUhTVFlyUG9PbUNyc3pkMjJpWlZwUG9qeUJwaFdFa1dZNUNPWU5YbmQ5Z3VvODVNT3p3?oc=5",
-      "source": "더구루",
-      "lang": "ko",
-      "published_at": "2025-09-30T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "SVK",
-      "country_name_ko": "슬로바키아",
-      "continent": "Europe",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-슬로바키아 방산·안보 고위급 접촉 — FA-50·KUH 세일즈 모멘텀",
-      "fleet_bridge": "L-39 Albatros 외 10대(41년) → FA-50",
-      "title_ko": "현대로템 '당혹'…슬로바키아 국방장관 \"K2, 전차 공급 제외\" 뜬금 언급",
-      "briefing_date": "2025-09-30"
     },
     {
       "id": "2025-09-28_7ZWcwrftj7Tr",
@@ -1767,7 +987,7 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-이라크 방산·안보 고위급 접촉 — KUH·FA-50 세일즈 모멘텀",
+      "kai_implication": "한-이라크 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
       "title_ko": "안규백 국방장관, 이라크 총리·국방장관 만나 \"방산협력 확대\"",
       "briefing_date": "2025-09-30"
@@ -1798,7 +1018,7 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+      "kai_implication": "한-폴란드 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
       "title_ko": "李대통령, 폴란드 정상 만나 \"韓 무기, 품질 좋고 납품도 정확\"(종합)",
       "briefing_date": "2025-09-30"
@@ -1829,40 +1049,9 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
+      "kai_implication": "한-사우디아라비아 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
       "title_ko": "안규백 국방장관, 취임 후 첫 중동행…사우디서 방산 협력 논의",
-      "briefing_date": "2025-09-30"
-    },
-    {
-      "id": "2025-09-15_7J2065287YGs",
-      "title": "이라크 국방장관 \"LIG넥스원과 '28억 달러' 천궁II 도입계약 체결…내년 초 첫 인도\"",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ubXJUTkxYNEJYTUJITFpZMklGcFJMZElkcDM0bW1PN09QalluWWtoZV9Sd1hXM1ZMQnMtYVhUX1V3MTJUOVViUGZpcGJrbjRSRTN1WjFYb29Jb0VU?oc=5",
-      "source": "더구루",
-      "lang": "ko",
-      "published_at": "2025-09-15T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "IRQ",
-      "country_name_ko": "이라크",
-      "continent": "MENA",
-      "target_platforms": [
-        "KUH",
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-이라크 방산·안보 고위급 접촉 — KUH·FA-50 세일즈 모멘텀",
-      "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
-      "title_ko": "이라크 국방장관 \"LIG넥스원과 '28억 달러' 천궁II 도입계약 체결…내년 초 첫 인도\"",
       "briefing_date": "2025-09-30"
     },
     {
@@ -1891,41 +1080,10 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-필리핀 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+      "kai_implication": "한-필리핀 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
       "title_ko": "[단독] 필리핀 국방장관 “군 현대화 계획 앞당기겠다 …한국과 방산 넘어 경제협력도 희망”",
       "briefing_date": "2025-09-30"
-    },
-    {
-      "id": "2025-08-27_7LqQ64KY64uk",
-      "title": "캐나다 총리, 독일 킬 조선소 전격 방문…TKMS 212CD, 입찰 최종 라운드 진입",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83aGsydmFqWktER0lyY3BTZ0JCV082YVRVRVYtRGJlOXdrZjl3T3NFdy0tWEpldTVlcDFLaHZoNzkzLXVOMnNCZzNwNkVja3JJTktGWXVjUm81THpQZ0FhX1JndTR4bmR4S2JV?oc=5",
-      "source": "해사신문",
-      "lang": "ko",
-      "published_at": "2025-08-27T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "CAN",
-      "country_name_ko": "캐나다",
-      "continent": "North America",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-      "title_ko": "캐나다 총리, 독일 킬 조선소 전격 방문…TKMS 212CD, 입찰 최종 라운드 진입",
-      "briefing_date": "2025-08-31"
     },
     {
       "id": "2025-08-23_7J207J6s66qF",
@@ -1955,37 +1113,6 @@
       "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
       "fleet_bridge": "T-45 Goshawk (해군 UJTS) & T-38 (공군 ATT) 외 400대(42년) → FA-50",
       "title_ko": "이재명 대통령, 일본·미국 순방 시작...정상 회담 '3박 6일' 일정",
-      "briefing_date": "2025-08-31"
-    },
-    {
-      "id": "2025-08-01_7JWI6rec67Cx",
-      "title": "안규백, 폴란드 국방장관과 회담…K2 전차 수출계약 서명식 참석",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1rVW9Qa01KLTdkM2JqYW94RnplUzZWMDktWWxtbGhCTm4zMXVtZzd5OEJKRVZzd3ZvdDFtakFkOW13V2lsTWF1a2pxYWJZYmoyblNjWF9Sb05vc3pKRXpLYU5LQ3JJOTg?oc=5",
-      "source": "연합뉴스TV",
-      "lang": "ko",
-      "published_at": "2025-08-01T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "POL",
-      "country_name_ko": "폴란드",
-      "continent": "Europe",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-      "title_ko": "안규백, 폴란드 국방장관과 회담…K2 전차 수출계약 서명식 참석",
       "briefing_date": "2025-08-31"
     },
     {
@@ -2019,68 +1146,6 @@
       "briefing_date": "2025-07-31"
     },
     {
-      "id": "2025-07-30_7JWI6rec67Cx",
-      "title": "안규백 국방장관, 폴란드서 K2 전차 계약 서명…美 국방장관 통화도",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE90RktLdHVQT2lobEpUa1dSVGIwLUZYZmprVExLdlpqc2djaWc1MW13bnJZXzB6b2M3dmdrZzYyc2FCRXphTXVGVm9VNThaV3NrZ2JPSHZzel8xdw?oc=5",
-      "source": "한국경제",
-      "lang": "ko",
-      "published_at": "2025-07-30T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "POL",
-      "country_name_ko": "폴란드",
-      "continent": "Europe",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-      "title_ko": "안규백 국방장관, 폴란드서 K2 전차 계약 서명…美 국방장관 통화도",
-      "briefing_date": "2025-07-31"
-    },
-    {
-      "id": "2025-07-23_6rSA7IS4IDEl",
-      "title": "관세 1%P 깎아주고…트럼프, 필리핀 대통령 ‘40분 병풍’ 세웠다",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jZjc5MzRhX3FibzZpdG9xSjhpeU9fOXVrdTNDMVY0ZVIzNGFNazBVWnl0NjcxdVRCM2E4elEya19jMy1PSG9DRWJqMHpGMHJiUnV4UURR?oc=5",
-      "source": "중앙일보",
-      "lang": "ko",
-      "published_at": "2025-07-23T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "PHL",
-      "country_name_ko": "필리핀",
-      "continent": "APAC",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
-      "title_ko": "관세 1%P 깎아주고…트럼프, 필리핀 대통령 ‘40분 병풍’ 세웠다",
-      "briefing_date": "2025-07-31"
-    },
-    {
       "id": "2025-07-19_6rWt67Cp7J6l",
       "title": "국방장관, “미제재에도 인도네시아군 무기 도입 제한 없을 것”",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0aWpXNUY4UDRvTUJDTGdFNnUzNXdGWmZxU29OdHR0VE55MGRWTVFqZ0FBSTk5VWNhN0dIT2drX0ZobFJTdFpIZlJhV0FCZw?oc=5",
@@ -2106,105 +1171,10 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-인도네시아 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+      "kai_implication": "한-인도네시아 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
       "title_ko": "국방장관, “미제재에도 인도네시아군 무기 도입 제한 없을 것”",
       "briefing_date": "2025-07-31"
-    },
-    {
-      "id": "2025-07-04_7Yq46587ZSEL",
-      "title": "트럼프, 사우디 국방장관 만나…‘아브라함 협정’ 확대 시도",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzdEdKbVhBYU9ybV95MnFTd3lka1pSTUdaWU8tYmctQ1kxYnU1d1c2eUpRMkh4SEZZUzgtRXFNMkxNSGV4cHpBNzRtNUN4WXk1VU9pUEZuekdTUdIBX0FVX3lxTE1zZVNjUjF6WlBPQmFFejMwT2g3Rng5dmRCTllVOFJIV0o0by0xTjl5bUhmQTVqV1UtbGlNZkZqVXVpUWJHOFl0SmpEMDdaT0xHcnIyMVBpZGtSZ3ItYndr?oc=5",
-      "source": "경향신문",
-      "lang": "ko",
-      "published_at": "2025-07-04T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "대통령·정상",
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "SAU",
-      "country_name_ko": "사우디아라비아",
-      "continent": "MENA",
-      "target_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-사우디아라비아 방산·안보 고위급 접촉 — KF-21·FA-50 세일즈 모멘텀",
-      "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-      "title_ko": "트럼프, 사우디 국방장관 만나…‘아브라함 협정’ 확대 시도",
-      "briefing_date": "2025-07-31"
-    },
-    {
-      "id": "2025-06-30_Jy0neumrCDsi",
-      "title": "'총리 실언' 태국 쿠데타설…시위 확산에 국방장관 \"그럴 일 없어\"",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ma3RmdHVtbElpX2EzNzhQaW04b3prc0VZUW9IaXZFTXB1VlNvOGk2TU9tckRvbDNKYWQ1QUNvb3RvQWxabzQyYnJYZ3lXb0J0a1o3V1BldHQ5M2FLdnc?oc=5",
-      "source": "뉴스1",
-      "lang": "ko",
-      "published_at": "2025-06-30T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "대통령·정상",
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "THA",
-      "country_name_ko": "태국",
-      "continent": "APAC",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-태국 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-      "fleet_bridge": "F-5T 외 28대(39년) → FA-50",
-      "title_ko": "'총리 실언' 태국 쿠데타설…시위 확산에 국방장관 \"그럴 일 없어\"",
-      "briefing_date": "2025-06-30"
-    },
-    {
-      "id": "2025-06-19_WyGjeuztF0g7",
-      "title": "[속보] 이 대통령, 캐나다 G7 정상회의 일정 마치고 귀국",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByYkNvV2h4aDRNZHhDSVV0cWxHSVdFV255d2RKU3A2VVZsTTBrcEVCbml0UnQ0T3V6TmcwU3d4Ynd3WFdPdnZUbG8wdXhHN19Eem43b1FNVlZiWGtBN3ZmM21VN3dYcURRYVlPT1BaMA?oc=5",
-      "source": "YTN",
-      "lang": "ko",
-      "published_at": "2025-06-19T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "CAN",
-      "country_name_ko": "캐나다",
-      "continent": "North America",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-      "title_ko": "[속보] 이 대통령, 캐나다 G7 정상회의 일정 마치고 귀국",
-      "briefing_date": "2025-06-30"
     },
     {
       "id": "2025-06-18_7J20IOuMgO2G",
@@ -2269,69 +1239,6 @@
       "briefing_date": "2025-05-31"
     },
     {
-      "id": "2025-03-17_7LqQ64KY64uk",
-      "title": "캐나다 총리, 취임 이틀 만에 영·불行…트럼프 대응방안 협의",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE50WjFpM29aME13em9jTk5pQWpKb0Zxdy1KNjFyaDc0OWhuc2dLdU1KelRENXptQ09haU9kb05tZlE5ZzAzdlBBMDN5RF9Db1ZuSEhjZU02VmpHb1XSAWBBVV95cUxNRGJzMnI1eFJNTDhTZExhcXhyOV9zTXhmWWZtd21Jb1NnU1docm5tNjBBbXhfeXFLTjBYaW9NMm5mUW8xTmVWdVZhOGFzVXZ3TzdSY2x2VHNSenFvTUU4NXY?oc=5",
-      "source": "연합뉴스",
-      "lang": "ko",
-      "published_at": "2025-03-17T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "CAN",
-      "country_name_ko": "캐나다",
-      "continent": "North America",
-      "target_platforms": [
-        "FA-50",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
-      "title_ko": "캐나다 총리, 취임 이틀 만에 영·불行…트럼프 대응방안 협의",
-      "briefing_date": "2025-03-31"
-    },
-    {
-      "id": "2025-03-16_664IOq1reuwq",
-      "title": "미 국방장관, 취임 뒤 첫 인도·태평양 순방서 한국 제외",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9KZ29Xdkh1eFJrRWdFdkctcWJnZTgzbnhvbUJlbzJTbXpZazlUd3JjbC04Y25wdHVMaWp2LUhqdjdaUGJnR3ZOQTl1UjR6V2d3ZHFtTUttQVE4Ylg1blgzSlM4U2ZWX0xpT1ZDdHY0cw?oc=5",
-      "source": "한겨레",
-      "lang": "ko",
-      "published_at": "2025-03-16T07:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "대통령·정상",
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "IND",
-      "country_name_ko": "인도",
-      "continent": "APAC",
-      "target_platforms": [
-        "KF-21",
-        "KUH"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-인도 방산·안보 고위급 접촉 — KF-21·KUH 세일즈 모멘텀",
-      "fleet_bridge": "MiG-21 외 220대(40년) → KF-21",
-      "title_ko": "미 국방장관, 취임 뒤 첫 인도·태평양 순방서 한국 제외",
-      "briefing_date": "2025-03-31"
-    },
-    {
       "id": "2025-03-07_7Jm46rWQ7J6l",
       "title": "외교장관, 폴란드 부총리 겸 국방장관 면담 및 대통령 예방",
       "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zck9VUnFoWGlRTG1lTERKR3pjckhOTGh3U1ViTzAxb0U3T2s5R1pTRmx2NVRkVmxYOWp5WGVVTUVueE9SbVpJR1VOVTl2c0Zxc3NhOUhWb2JPN0o2VjV3OEljSFhaSmtfVUM40gFvQVVfeXFMTTM0aTJKQmoyUVJWOHY5RF85Ty1GbEVQT29EZk5pMmJYVXUySFRZYURwMWowTlpuVGVIZnV5Zjk5cE9WQWxYUnY4U2tmZXh5YU81eHRSMnZmTGJEelEyUUkxR3NaY3E1c2kwOFZpV21B?oc=5",
@@ -2359,134 +1266,10 @@
       "polarity": "기회",
       "impact_score": 4,
       "summary_ko": "",
-      "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
+      "kai_implication": "한-폴란드 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
       "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
       "title_ko": "외교장관, 폴란드 부총리 겸 국방장관 면담 및 대통령 예방",
       "briefing_date": "2025-03-31"
-    },
-    {
-      "id": "2025-02-19_7Y0656A65OcI",
-      "title": "폴란드 대통령 \"동유럽 미군 유지 확답받아\"",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CbGtmQjA2UUlnRGFxdDRtdWRVVGZWN2lPcmVxREo3RDlvN2taNHBuamplM0cwYVZoNzBlTEV4UmppTFdLODJtMmN0VzFYWVU3RVNJYllkeGQwZkHSAWBBVV95cUxQVEVqZTFWSFhGaVVVdnFRbjVPVjNBVjZHeTdHTE5La3M2WElRMFA4MVBDWHdaS3JRSFFpbXdBSTZJa25yRnJydmcxazFRT2FNX3BiV0gxTzRCaHNFRVpFYkI?oc=5",
-      "source": "연합뉴스",
-      "lang": "ko",
-      "published_at": "2025-02-19T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "POL",
-      "country_name_ko": "폴란드",
-      "continent": "Europe",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-      "title_ko": "폴란드 대통령 \"동유럽 미군 유지 확답받아\"",
-      "briefing_date": "2025-02-28"
-    },
-    {
-      "id": "2025-02-17_7Yq46587ZSEI",
-      "title": "트럼프 대통령이 푸틴과 회담을 진행하겠다는 장소로 사우디아라비아를 제안한 이유는?",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEMDhFMlBqT3NpdjNHSi1CSFlZNldLdjBveFNBTl9qakVBOC1TUkk1V0V1RjRJZkgxUUhZSkE1OEx6VEZtbkh3enRWeFk1NEpPUTQzMVRZRV82ZVZD0gFiQVVfeXFMTnJlaXk2cGhocWlBWWdaeFpnWno5eTc3UEhhdjRGRy1QSFNFa1VkdnM5bVRrc0w0SkZ6T3J5cWQ4MS15ZE9idkpEbGdmZDNPUE5UVmtmT09naUUxLTJWNWN1N0E?oc=5",
-      "source": "BBC",
-      "lang": "ko",
-      "published_at": "2025-02-17T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "SAU",
-      "country_name_ko": "사우디아라비아",
-      "continent": "MENA",
-      "target_platforms": [
-        "KF-21",
-        "FA-50"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
-      "title_ko": "트럼프 대통령이 푸틴과 회담을 진행하겠다는 장소로 사우디아라비아를 제안한 이유는?",
-      "briefing_date": "2025-02-28"
-    },
-    {
-      "id": "2025-02-15_6646rWtIOq1r",
-      "title": "미국 국방장관 부인, 폴란드에서 금빛 하이힐로 시선 집중",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96d2pwM2QzVXoxSkFhYjE2amQycENMS3VyNXF4ZU9PdGJjQmItTHhqdjNEbFE4MGltS1NEUFhEVnhockJySnJERFFiX3VYTXdkQTFreUpicEVLdw?oc=5",
-      "source": "쿠쿠쿠뉴스",
-      "lang": "ko",
-      "published_at": "2025-02-15T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "방산·안보 의제",
-      "vip_roles": [
-        "국방장관"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": true,
-      "country_iso3": "POL",
-      "country_name_ko": "폴란드",
-      "continent": "Europe",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 4,
-      "summary_ko": "",
-      "kai_implication": "한-폴란드 방산·안보 고위급 접촉 — FA-50·KF-21 세일즈 모멘텀",
-      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
-      "title_ko": "미국 국방장관 부인, 폴란드에서 금빛 하이힐로 시선 집중",
-      "briefing_date": "2025-02-28"
-    },
-    {
-      "id": "2025-02-06_7Iuc7KeE7ZWR",
-      "title": "시진핑 중국 국가주석-패통탄 태국 총리 회담",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tYU8xak5ZaW13bTNqVGw2bmllckRjMTc4NkgxQU9oajBINGZmNHhISnpOU19KcmJOVUpKeFEzNkY3ZGtlVDRMNDdtQTZJbjA10gFTQVVfeXFMT0d6UXhESHR6ak00c3ZOc0dCOFlHc1VVTzZVXzJSdWFOSmJFU1lGXzk4TXdQeGhOeHlUYUlHamhILW9LQVJiVThSXzlLWWt4NUppcGM?oc=5",
-      "source": "VOA 한국어 홈페이지",
-      "lang": "ko",
-      "published_at": "2025-02-06T08:00:00.000Z",
-      "track": "C",
-      "vip_subtype": "비방산(경제·정상외교)",
-      "vip_roles": [
-        "대통령·정상"
-      ],
-      "has_korean_vip": true,
-      "is_defense_agenda": false,
-      "country_iso3": "THA",
-      "country_name_ko": "태국",
-      "continent": "APAC",
-      "target_platforms": [
-        "FA-50",
-        "KF-21"
-      ],
-      "competitors": [],
-      "signal_type": "G2G·외교협력",
-      "polarity": "기회",
-      "impact_score": 2,
-      "summary_ko": "",
-      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
-      "fleet_bridge": "F-5T 외 28대(39년) → FA-50",
-      "title_ko": "시진핑 중국 국가주석-패통탄 태국 총리 회담",
-      "briefing_date": "2025-02-28"
     },
     {
       "id": "2025-01-22_REFQQSBjaGll",
@@ -2518,6 +1301,657 @@
       "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
       "title_ko": "방사청장, 사우디아라비아와 방산 협력 방안 논의",
       "briefing_date": "2025-01-31"
+    },
+    {
+      "id": "2025-01-14_7J2464E64Sk7",
+      "title": "인도네시아 국방장관과 일본 국방장관 회담, 국방 분야 전략적 협력 방안 합의",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE15REdqYWpaaW8yZzlJSmJ6WkZyblkxbDE3V01Wb3pYb3k4X2F6dVdWWjlTX3dTRGdrbktrZ0xENXdGVzJ1bDRqajJZTjhUQQ?oc=5",
+      "source": "한인포스트",
+      "lang": "ko",
+      "published_at": "2025-01-14T08:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "국방장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "IDN",
+      "country_name_ko": "인도네시아",
+      "continent": "APAC",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-인도네시아 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "Hawk 109 외 32대(30년) → FA-50",
+      "title_ko": "인도네시아 국방장관과 일본 국방장관 회담, 국방 분야 전략적 협력 방안 합의",
+      "briefing_date": "2025-01-31"
+    },
+    {
+      "id": "2024-11-21_6647ZWc7J28w",
+      "title": "미한일·호주·필리핀 첫 국방장관 회담…인도태평양 협력 강화 의지 재확인",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5weEhWTkg1V3hNNWJVVmhCc1poSTZnRVMtc2Q4MlRSU05GaGtkZkVzcUVsUXZpcWhnalUySWVfc0c4WTFqaXZaN3U4U2lRVmU00gFTQVVfeXFMT1BSVzNuSkVLMk5vNmF2LUV4Z1lqVFNreDlLN2kyY1BhZHNzaVdtSUpyZkFyQzlOWVpTLUZxdFhyaFF2R2pBUEJ2YUlLa0tUMFpQaFU?oc=5",
+      "source": "VOA 한국어 홈페이지",
+      "lang": "ko",
+      "published_at": "2024-11-21T08:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "국방장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "PHL",
+      "country_name_ko": "필리핀",
+      "continent": "APAC",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-필리핀 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
+      "title_ko": "미한일·호주·필리핀 첫 국방장관 회담…인도태평양 협력 강화 의지 재확인",
+      "briefing_date": "2024-11-30"
+    },
+    {
+      "id": "2024-11-14_5bC564yA7Ya1",
+      "title": "尹대통령, 바이든·이시바와 15일 페루서 정상회의…트럼프와 만남 가능성은?",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBseXlDRXNmUWFFeTdWdWVUcWViTHFtWEd5QjA5dFh2Tlc5dlNhSUhCNTdjSkh1UDJEdmpCSGNUS1dha3E0QWlwNk5TSk5VWGVWY1ZQeGxOZmVXVXJhMzVPY3EwMUpHc3pBOGh3OVFuSdIBc0FVX3lxTE9ydnVSczVQTHJPRE94bVdwcjN3bmdMbFdQYkxpNE05aE5vYUo4Tkl1eTJ3UFppZWtyQUZ4bWxEdF9KRTZwTXdKOUZ0WVVrZkt1M0hKWktBZWxMNUdkX3ROUnMxSk5PcTNaa3U2aHhUOW9ESGM?oc=5",
+      "source": "데일리한국",
+      "lang": "ko",
+      "published_at": "2024-11-14T08:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "비방산(경제·정상외교)",
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": false,
+      "country_iso3": "PER",
+      "country_name_ko": "페루",
+      "continent": "Latin America",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 2,
+      "summary_ko": "",
+      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
+      "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
+      "title_ko": "尹대통령, 바이든·이시바와 15일 페루서 정상회의…트럼프와 만남 가능성은?",
+      "briefing_date": "2024-11-30"
+    },
+    {
+      "id": "2024-11-05_4oCYMzDsobAg",
+      "title": "‘30조 잭팟 터질까’…사우디 방위부 장관, 훈련 참관 후 국방장관 회담",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XWDNUS3Q3dkxULXpvd01fX1F5TmpQbldibGNJanV2VDJSbHlBdU5BSlN5TTlNbnRDcldVdGhfRHE0WnpqSGZrWF9yZ3g2VHNhUFNwNXB1bjlrNUU?oc=5",
+      "source": "KBS 뉴스",
+      "lang": "ko",
+      "published_at": "2024-11-05T08:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "국방장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "SAU",
+      "country_name_ko": "사우디아라비아",
+      "continent": "MENA",
+      "target_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-사우디아라비아 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
+      "title_ko": "‘30조 잭팟 터질까’…사우디 방위부 장관, 훈련 참관 후 국방장관 회담",
+      "briefing_date": "2024-11-30"
+    },
+    {
+      "id": "2024-10-24_7JykIOuMgO2G",
+      "title": "윤 대통령, 폴란드 대통령 정상회담‥공식환영식 김 여사 참석",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5jM2dyd0ZnNE00cWJ4RmhFd0NCZTlON3ZXalpoZGRmTk1QLUNycFRXUm9JYlNnelZSbEoydFR3dlJGZG9aMlJ1OTVDT3RiTlJzUEU2eno5Z0tuVzhDUF9TRnNCNGU2bzNDSndMUWRtSXUydjRUTkh1StIBeEFVX3lxTFB0UFNrRjZkUlEtYVZHSGc1UDFEQkhpeU4xQmM0NHBvVU9SS2gySlNkVTBhel9HY3B3SVprQjJVU3NpMUFkQ1g3REc4ZGFmWWhDTDFZMEVwNlU3Y1JPNFBaUlpud0RKOW83V3BnYmNSNXA2T3pwTzB5Qg?oc=5",
+      "source": "MBC 뉴스",
+      "lang": "ko",
+      "published_at": "2024-10-24T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "비방산(경제·정상외교)",
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": false,
+      "country_iso3": "POL",
+      "country_name_ko": "폴란드",
+      "continent": "Europe",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 2,
+      "summary_ko": "",
+      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
+      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
+      "title_ko": "윤 대통령, 폴란드 대통령 정상회담‥공식환영식 김 여사 참석",
+      "briefing_date": "2024-10-31"
+    },
+    {
+      "id": "2024-10-16_W2DnF0g7Jyk7",
+      "title": "[태] 윤석열 대통령, 태국 총리와 첫 정상회담 개최",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE0wYWhlcFUwcVlZWG9LdV9Bam9sZU00d1MzZE9ULS1HS0dQeXNBTk5tallFQjZESGc3dC1XaXFQS1ZScGVDclFTR0x2WEJMWHdoYkNaQ0ZUNnBCY1kzaVhkSks2aHNnQ1Q5U1ZwSEVmRld4QQ?oc=5",
+      "source": "아세안데일리 뉴스",
+      "lang": "ko",
+      "published_at": "2024-10-16T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "비방산(경제·정상외교)",
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": false,
+      "country_iso3": "THA",
+      "country_name_ko": "태국",
+      "continent": "APAC",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 2,
+      "summary_ko": "",
+      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
+      "fleet_bridge": "F-5T 외 28대(39년) → FA-50",
+      "title_ko": "[태] 윤석열 대통령, 태국 총리와 첫 정상회담 개최",
+      "briefing_date": "2024-10-31"
+    },
+    {
+      "id": "2024-10-13_7ZWcLe2VhOum",
+      "title": "한-필리핀 정상회담, 경제·국방 협력 및 전략적 동반자 관계 격상",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9mWTE1cHJlTkRxZXpQRFljWWNpMFY3VUdxQ2ZkalRETldIbGFoTTdyVC1ua1h5NE1RV1FCcTlzb3VrWVZLZXIwemh5c3g4WS1hX2t3eGMwVkxEV1RXLVQ4b2d2S1puNnEwYXphdGY5M3rSAXRBVV95cUxPSDJmRk9EYWc0Zm5XX1VpeGgtME5SRFJ2UE9nN2d6cVN3SEhmcXduMmhWeGhGbFVwOXlsMHIxdFdIXzNqZUVkaW8zRmJjcWVMUmlsOTc5SUcxTXJmeFNlMUNvQTl5MFkxU1FWTG1NSWJtZmMwdQ?oc=5",
+      "source": "산경투데이",
+      "lang": "ko",
+      "published_at": "2024-10-13T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "PHL",
+      "country_name_ko": "필리핀",
+      "continent": "APAC",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "중립",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "필리핀 FA-50·KF-21 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+      "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
+      "title_ko": "한-필리핀 정상회담, 경제·국방 협력 및 전략적 동반자 관계 격상",
+      "briefing_date": "2024-10-31"
+    },
+    {
+      "id": "2024-10-10_7JykIOuMgO2G",
+      "title": "윤 대통령, 태국과 교역·투자, 전기차, 방산 분야 협력 확대 추진",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5FNURfWGg5ZjhsQ2FldHI5RVgxcWNLSjVMZTAwV2lPUUU2NW1PRzFkVldGbE9EVjVVOVVoM1RTNzJoek9qemJFSkxBa2R3eDZtV19GVFN2RHBRank2UjFlRFVicUJGdkVMOVlNRw?oc=5",
+      "source": "대한민국 정책브리핑",
+      "lang": "ko",
+      "published_at": "2024-10-10T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "THA",
+      "country_name_ko": "태국",
+      "continent": "APAC",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-태국 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "F-5T 외 28대(39년) → FA-50",
+      "title_ko": "윤 대통령, 태국과 교역·투자, 전기차, 방산 분야 협력 확대 추진",
+      "briefing_date": "2024-10-31"
+    },
+    {
+      "id": "2024-10-09_7Y6Y66OoIOq1",
+      "title": "페루 국방부 장관, 한국과 전투기 부품 제조 독려",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iaEg1a0pwLTl3QmJoS2JSbDVKcTlzNU9sTHktLUtkS191Zmk5a1pTNGJmR0l0VWdxTWJaZjdXMEdrM1dRZTZWaE85WTJlMHRNa0hGMEdDWFkyM3VN?oc=5",
+      "source": "더구루",
+      "lang": "ko",
+      "published_at": "2024-10-09T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "국방장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "PER",
+      "country_name_ko": "페루",
+      "continent": "Latin America",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-페루 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "A-37B 외 32대(40년) → FA-50",
+      "title_ko": "페루 국방부 장관, 한국과 전투기 부품 제조 독려",
+      "briefing_date": "2024-10-31"
+    },
+    {
+      "id": "2024-10-07_7JykIOuMgO2G",
+      "title": "윤 대통령, 오늘 마르코스 필리핀 대통령과 정상회담",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4WFB2ZVFEaWpiZGVqemgxLVBiTDFudTYwc1VpcXd0d05hVVZRRXcyMm4xUElHNmJ0WkdJUGV6YlR2Y0hZTHFKNm5JLS16SzN1Zm96aVp4TmpuZC1hUlhPZDlzdEI5MWY5c3JtMGNhczBLTG1UY0dz0gF3QVVfeXFMTWxNTE9vODBGLXBxRGJod0lKOEpDUjdkY25Kaktpdm8wdzVremZmSHdVaDJtZUFTcTJ6WkRiRldCQThhQmV2UjBpQTNIcW9sUTNUUnRwRHdzdDhfWTk2UXpqQ0hzOWRhbzNjbUx1eU9XSTJyd1licGc?oc=5",
+      "source": "MBC 뉴스",
+      "lang": "ko",
+      "published_at": "2024-10-07T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "비방산(경제·정상외교)",
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": false,
+      "country_iso3": "PHL",
+      "country_name_ko": "필리핀",
+      "continent": "APAC",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 2,
+      "summary_ko": "",
+      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
+      "fleet_bridge": "FA-50PH 추가 도입 (LIFT) 외 12대(10년) → FA-50",
+      "title_ko": "윤 대통령, 오늘 마르코스 필리핀 대통령과 정상회담",
+      "briefing_date": "2024-10-31"
+    },
+    {
+      "id": "2024-09-23_7Jyh6rWw7LC4",
+      "title": "육군참모총장, 폴란드·루마니아 방문",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9IdWNmSXZmMXpTRTY1Mm55M1RSUUxVOG5NS3BqSGlpUGhaa0J3endHS0RJNVN2M01BMThtMjZGQWd2Rjlfam5CckJDZ2FiNjlVc1RDX1dxWGNVLVdvb2psc3VNamkwT2FaRlI3dA?oc=5",
+      "source": "디펜스투데이",
+      "lang": "ko",
+      "published_at": "2024-09-23T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "참모총장"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "POL",
+      "country_name_ko": "폴란드",
+      "continent": "Europe",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-폴란드 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
+      "title_ko": "육군참모총장, 폴란드·루마니아 방문",
+      "briefing_date": "2024-09-30"
+    },
+    {
+      "id": "2024-07-18_7ZWcLey6kOuC",
+      "title": "한-캐나다 외교장관 회담 '안보 및 한반도 정세 논의' [TF사진관]",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5nRjFmZHhvSjZTZmFtcDRJMGtaa1BPUWlQRnAxNFJUUjlTck9nMUR3YnJwZGduMk1JMmJHcGI4STRWSUY5S2hGWW9VOUV6SExVUHBGYUh3ZWt3NUxQVlHSAVhBVV95cUxNYzFGelYxM0JBbGF4dkgtYU9oNWdBWEhRZE5xVXh1YzRHLWktVUE1SFg1LXRUOXBwS0ZvNWJKYkRuWVNCNHhOT2drVVdseEt3em1MME5nRU1N?oc=5",
+      "source": "더팩트",
+      "lang": "ko",
+      "published_at": "2024-07-18T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "외교장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "CAN",
+      "country_name_ko": "캐나다",
+      "continent": "North America",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-캐나다 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "CT-155 Hawk 고등훈련기 외 18대(26년) → FA-50",
+      "title_ko": "한-캐나다 외교장관 회담 '안보 및 한반도 정세 논의' [TF사진관]",
+      "briefing_date": "2024-07-31"
+    },
+    {
+      "id": "2024-06-21_7Y0656A65OcI",
+      "title": "폴란드 국방장관 \"9월 한국과 무기 거래 체결 가능성 있다\"",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9TcXVCQ0xTQi1lYUVtWDBUNjNDdEpHejEtWTUtQzA2MlBpYWw5a2dJenFkRnBJZ2tIZG5oVktTcXNNYzh3OXozUHlNcU0zQ3hZTXFZ?oc=5",
+      "source": "뉴스1",
+      "lang": "ko",
+      "published_at": "2024-06-21T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "국방장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "POL",
+      "country_name_ko": "폴란드",
+      "continent": "Europe",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-폴란드 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
+      "title_ko": "폴란드 국방장관 \"9월 한국과 무기 거래 체결 가능성 있다\"",
+      "briefing_date": "2024-06-30"
+    },
+    {
+      "id": "2024-05-23_7L2U66as7JWE",
+      "title": "코리아넷뉴스 - UAE 대통령 28~29일 첫 국빈 방한",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2WEhCaXNuNmpkbXVPeXlfYTAzTWk2NlVrSkR1M1lHNkdocXRYaWpkalYzT1VYTmpJci1sYjVHYlRhVVBENzJJQTI4aFZrZVVwN1VuNjlOQTgzZG9MRDE2Qy1vMko4RWhpM1R3?oc=5",
+      "source": "문화체육관광부 한국문화원",
+      "lang": "ko",
+      "published_at": "2024-05-23T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "비방산(경제·정상외교)",
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": false,
+      "country_iso3": "ARE",
+      "country_name_ko": "아랍에미리트(UAE)",
+      "continent": "MENA",
+      "target_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 2,
+      "summary_ko": "",
+      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
+      "fleet_bridge": "Mirage 2000-9 외 136대(23년) → KF-21",
+      "title_ko": "코리아넷뉴스 - UAE 대통령 28~29일 첫 국빈 방한",
+      "briefing_date": "2024-05-31"
+    },
+    {
+      "id": "2024-04-25_7ZWcwrfro6jr",
+      "title": "한·루마니아 “전략적 동반자 관계 강화 방산·원전 등 협력 확대” - K-공감",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOV0I1OWw1Y0lHajVlTE9mcFVKdGxMMk9fTFp0am40cGdaNC1nLXoteHJ1REwzT2o0Y1g5bnlnT0hfT0h3SG81TE9EcFV4NlRHS010aTRtZlA4VUwtUVZzcHVpajZGOThVMi1yOGV1WHpGQzdRZ2tNd3ZlUUowVEVqdlp6azVZblFGMld6bFRLM3N6SU1YVW9ILVBYRk83ZzlXUWVwZXRqWVAyZ2g5UG9sRFNhSnRvXzkx?oc=5",
+      "source": "K-공감",
+      "lang": "ko",
+      "published_at": "2024-04-25T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "ROU",
+      "country_name_ko": "루마니아",
+      "continent": "Europe",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "중립",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "루마니아 FA-50·KUH 관련 핵심 동향 — 수출 경쟁력 및 후속 사업 연계 점검",
+      "fleet_bridge": "IAR-99 Soim 훈련기 외 21대(35년) → FA-50",
+      "title_ko": "한·루마니아 “전략적 동반자 관계 강화 방산·원전 등 협력 확대” - K-공감",
+      "briefing_date": "2024-04-30"
+    },
+    {
+      "id": "2024-04-23_6rWt67Cp7J6l",
+      "title": "국방장관, 폴란드 국방차관 접견…방산협력 논의",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9aR29Sa0tTSjZ4Nk9FWWRmdUExR2lRaVNfM1BzYWNBcnBtNHFnRnpvQVFudXdLTVY0ejJRNko1enVzdXlQMU1WQlJacm1EWXNISXZnNEFLa2RwaUk?oc=5",
+      "source": "KBS 뉴스",
+      "lang": "ko",
+      "published_at": "2024-04-23T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "국방장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "POL",
+      "country_name_ko": "폴란드",
+      "continent": "Europe",
+      "target_platforms": [
+        "FA-50",
+        "KF-21"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-폴란드 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "MiG-29 외 32대(37년) → KF-21",
+      "title_ko": "국방장관, 폴란드 국방차관 접견…방산협력 논의",
+      "briefing_date": "2024-04-30"
+    },
+    {
+      "id": "2024-04-23_7JykIOuMgO2G",
+      "title": "윤 대통령, 정상회의서 \"한국-루마니아 방산·원전 결실 희망\"",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kOWFvYmlkUkZHUnFJUVRLUHBTb3lXWHk2a3VCWkU3dnIxTS1Vbk5kc3o5dHdHaWZQdFoyd0xUYmE1S1JIdnZBS1ZxdXNNZTdhaUFGYzhXc1hBbDYyVjRsaUdjTkEyY2wxZnc?oc=5",
+      "source": "뉴스포스트",
+      "lang": "ko",
+      "published_at": "2024-04-23T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "ROU",
+      "country_name_ko": "루마니아",
+      "continent": "Europe",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-루마니아 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "IAR-99 Soim 훈련기 외 21대(35년) → FA-50",
+      "title_ko": "윤 대통령, 정상회의서 \"한국-루마니아 방산·원전 결실 희망\"",
+      "briefing_date": "2024-04-30"
+    },
+    {
+      "id": "2024-04-19_5bC5LCDri6Ts",
+      "title": "尹, 다음주 방한 루마니아 대통령과 정상회담",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1BRC1MblhQakhrZi1tU3Q4QnhmcDk2c2tTQU5sYWFacDBMODNnYlpSZGxpbE50MDFkN3RDZFdqUmxtcDV6VHdLWWJ1a2pZNkxTWlQ4Zm1NQWg2RVItbk5nTkFvaHlGdHBORlE?oc=5",
+      "source": "SPN 서울평양뉴스",
+      "lang": "ko",
+      "published_at": "2024-04-19T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "비방산(경제·정상외교)",
+      "vip_roles": [
+        "대통령·정상"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": false,
+      "country_iso3": "ROU",
+      "country_name_ko": "루마니아",
+      "continent": "Europe",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 2,
+      "summary_ko": "",
+      "kai_implication": "비방산 정상·고위급 접점 — 후속 교류 시 G2G 방산 의제화 기회",
+      "fleet_bridge": "IAR-99 Soim 훈련기 외 21대(35년) → FA-50",
+      "title_ko": "尹, 다음주 방한 루마니아 대통령과 정상회담",
+      "briefing_date": "2024-04-30"
+    },
+    {
+      "id": "2024-04-13_RGVmZW5zZSBN",
+      "title": "Defense Minister hails Kuwait Air Force modernization efforts",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZkkwVUxfZ1FDczJMWU1ubzV1LXE0V09sWi0tUlFDS0lGQXpIUDZUVDYxUG9ILUduMVREZXlKRk5kR0wtcmxsMkJfWHZIaUtKQlFzc0xLYjE3VVhCWmZfUWx0UFpjYnhMY3FBR0IwQ1RKUFdETC1iakNacFBUbzlCSmlncm1UTFJxdS1LYldHRQ?oc=5",
+      "source": "Times Kuwait",
+      "lang": "en",
+      "published_at": "2024-04-13T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "국방장관"
+      ],
+      "has_korean_vip": false,
+      "is_defense_agenda": true,
+      "country_iso3": "KWT",
+      "country_name_ko": "쿠웨이트",
+      "continent": "MENA",
+      "target_platforms": [
+        "FA-50",
+        "KUH"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 3,
+      "summary_ko": "",
+      "kai_implication": "쿠웨이트 공군 현대화 사업 본격화에 따른 FA-50 및 수리온 마케팅 강화",
+      "fleet_bridge": "Hawk Mk.64 훈련기 외 10대(40년) → FA-50",
+      "title_ko": "쿠웨이트 국방장관, 공군 현대화 추진 의지 표명",
+      "briefing_date": "2024-04-30"
+    },
+    {
+      "id": "2024-03-21_7ZWcLeydtOud",
+      "title": "한-이라크 국방장관회담…\"국방방산 협력 강화\"",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3cUNyT1Y4Z0F4UHJwMlRkSkxaSWo5b2I5b3lHYmRyMnU4R1VRNElfUWdyUUROMHU1eWpXQW5oYVY5c1VIa29wcDlmVGVPVnJfS1pfTWhITjJ1NVNqMkh0VjFhQzdnZjA?oc=5",
+      "source": "연합뉴스TV",
+      "lang": "ko",
+      "published_at": "2024-03-21T07:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "국방장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "IRQ",
+      "country_name_ko": "이라크",
+      "continent": "MENA",
+      "target_platforms": [
+        "KUH",
+        "FA-50"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-이라크 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "T-50IQ (기존) & L-159 외 34대(10년) → FA-50",
+      "title_ko": "한-이라크 국방장관회담…\"국방방산 협력 강화\"",
+      "briefing_date": "2024-03-31"
+    },
+    {
+      "id": "2024-02-05_7ZWc6rWtLeyC",
+      "title": "한국-사우디 국방장관, 안보협력협정 체결",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9TVS1fZWoyNWJmeDhvQ2VaZVZNLXZRbTRqUm1JNlBhUHQ0bWdqZzQteVFoRnl4ZTdFS2VaVHRPcXVhejVoREoxbWY1WngxUmVv0gFTQVVfeXFMT1kyVldhYWJnMkV5UHBqckN4dlB4MkZiSk9FTVZwa0QyeDJ6RWVoZi1SR0hub0RSeGZKaUZJWjF0VWltRF9tVG1PZXNrSTk0eGtIVjA?oc=5",
+      "source": "VOA 한국어 홈페이지",
+      "lang": "ko",
+      "published_at": "2024-02-05T08:00:00.000Z",
+      "track": "C",
+      "vip_subtype": "방산·안보 의제",
+      "vip_roles": [
+        "국방장관"
+      ],
+      "has_korean_vip": true,
+      "is_defense_agenda": true,
+      "country_iso3": "SAU",
+      "country_name_ko": "사우디아라비아",
+      "continent": "MENA",
+      "target_platforms": [
+        "KF-21",
+        "FA-50"
+      ],
+      "competitors": [],
+      "signal_type": "G2G·외교협력",
+      "polarity": "기회",
+      "impact_score": 4,
+      "summary_ko": "",
+      "kai_implication": "한-사우디아라비아 최고위급 방산·안보 접촉 — 항공 협력 의제화 여건 점검",
+      "fleet_bridge": "Tornado IDS 외 140대(40년) → KF-21",
+      "title_ko": "한국-사우디 국방장관, 안보협력협정 체결",
+      "briefing_date": "2024-02-29"
     }
   ]
 }
