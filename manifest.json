@@ -1,8 +1,9 @@
 {
+  "id": "/kai-export-intel/?mr24=4",
   "name": "MarketRadar24",
   "short_name": "Market24",
   "description": "KAI Export Intelligence — Global Market Radar",
-  "start_url": "./",
+  "start_url": "./?mr24=4",
   "scope": "./",
   "display": "standalone",
   "orientation": "any",
