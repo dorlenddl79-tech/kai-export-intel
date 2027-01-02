@@ -78,6 +78,7 @@ const state = {
   mapPeriod: 'ALL',
   vipRole: 'ALL',
   selectedIso: 'SAU',
+  mapFocused: false,
   dailyPlatform: 'ALL',
   dailyPeriod: 'ALL',
   dailyChartMode: 'compare',
@@ -116,7 +117,7 @@ let aircraftCatalog = null;
 const chronCache = {};
 const periodStatsCache = {};
 
-let svg, gRoot, gWorld, gFocus, gLabels, gPieces, projection, pathGen, zoomBeh, currentZoomK = 1;
+let svg, gRoot, gWorld, gFocus, gLabels, gPieces, projection, pathGen, zoomBeh, currentZoomK = 1, mapW = 900, mapH = 500, baseGlobeR = 200;
 let charts = {};
 
 function esc(s) {
@@ -393,6 +394,8 @@ function initMap() {
   const rect = box.getBoundingClientRect();
   const w = Math.max(280, Math.round(rect.width || box.clientWidth || 360));
   const h = Math.max(220, Math.round(rect.height || box.clientHeight || 260));
+  mapW = w;
+  mapH = h;
   svg = d3.select('#mapSvg').attr('viewBox', `0 0 ${w} ${h}`).attr('preserveAspectRatio', 'xMidYMid meet');
   svg.selectAll('*').remove();
 
@@ -404,13 +407,18 @@ function initMap() {
   document.getElementById('globeQuickNav').style.display = is3d ? 'flex' : 'none';
 
   if (is3d) {
-    const r = Math.min(w, h) * 0.46;
-    projection = d3.geoOrthographic().scale(r).translate([w / 2, h / 2]).rotate(state.globeRot).clipAngle(90);
+    baseGlobeR = Math.min(w, h) * 0.46;
+    projection = d3.geoOrthographic().scale(baseGlobeR).translate([w / 2, h / 2]).rotate(state.globeRot).clipAngle(90);
   } else {
     // Tight edge-to-edge fit with ZERO wasted outer margins!
     projection = d3.geoNaturalEarth1().fitExtent([[2, 4], [w - 2, h - 4]], geo50);
   }
   pathGen = d3.geoPath(projection);
+
+  // Clicking empty ocean smoothly resets back to global world map when focused
+  svg.on('click', (ev) => {
+    if (ev.target === svg.node() && state.mapFocused) resetMapFocus();
+  });
 
   gRoot = svg.append('g');
   if (is3d) {
@@ -462,14 +470,14 @@ function initMap() {
     svg.on('.zoom', null).call(drag);
     document.getElementById('zIn').onclick = () => { projection.scale(Math.min(1200, projection.scale() * 1.25)); redrawGlobeFrame(); };
     document.getElementById('zOut').onclick = () => { projection.scale(Math.max(160, projection.scale() / 1.25)); redrawGlobeFrame(); };
-    document.getElementById('zReset').onclick = () => { state.globeRot = [-62, -20]; initMap(); };
+    document.getElementById('zReset').onclick = () => resetMapFocus();
   } else {
     currentZoomK = 1;
     zoomBeh = d3.zoom().scaleExtent([1, 6.5]).on('zoom', ev => {
       currentZoomK = ev.transform.k;
       gRoot.attr('transform', ev.transform);
-      gWorld.selectAll('path').attr('stroke-width', d => (d.properties.iso3 === state.selectedIso ? 1.0 : 0.6) / Math.sqrt(currentZoomK));
-      gLabels.selectAll('text').attr('font-size', d => (d.sel ? 11.5 : 10) / Math.sqrt(currentZoomK));
+      gWorld.selectAll('path').attr('stroke-width', d => (d.properties.iso3 === state.selectedIso && state.mapFocused ? 1.5 : d.properties.iso3 === state.selectedIso ? 1.0 : 0.6) / Math.sqrt(currentZoomK));
+      gLabels.selectAll('text').attr('font-size', d => (d.sel ? 12 : 10) / Math.sqrt(currentZoomK));
       const vw = document.getElementById('mapViewport')?.clientWidth || 900;
       const ps = (vw < 480 ? 0.62 : vw < 820 ? 0.78 : 1) / Math.sqrt(currentZoomK);
       gPieces.selectAll('g.vip-piece').attr('transform', d => `translate(${d.px},${d.py}) scale(${ps})`);
@@ -478,10 +486,11 @@ function initMap() {
     svg.on('.drag', null).call(zoomBeh);
     document.getElementById('zIn').onclick = () => svg.transition().duration(240).call(zoomBeh.scaleBy, 1.45);
     document.getElementById('zOut').onclick = () => svg.transition().duration(240).call(zoomBeh.scaleBy, 1 / 1.45);
-    document.getElementById('zReset').onclick = () => svg.transition().duration(280).call(zoomBeh.transform, d3.zoomIdentity);
+    document.getElementById('zReset').onclick = () => resetMapFocus();
   }
 
   renderMapStyles();
+  updateMapFocusBar();
 }
 
 function redrawGlobeFrame() {
@@ -510,16 +519,17 @@ function renderMapStyles() {
     .attr('fill-opacity', d => {
       const iso = d.properties.iso3;
       const c = byIso[iso];
-      if (!c || (state.mapPlatform !== 'ALL' && !c.target_platforms.includes(state.mapPlatform))) return 1;
-      if (!state.selectedIso) return 0.92;
-      return iso === state.selectedIso ? 1 : 0.62; // Clean spotlight without yellow island spiderweb!
+      if (!c || (state.mapPlatform !== 'ALL' && !c.target_platforms.includes(state.mapPlatform))) return state.mapFocused ? 0.58 : 1;
+      if (!state.mapFocused) return 0.92;
+      return iso === state.selectedIso ? 1 : 0.36; // Crisp spotlight dimming when zoomed onto selected country!
     })
     .attr('stroke', d => {
       const iso = d.properties.iso3;
+      if (iso === state.selectedIso && state.mapFocused) return '#F0F5FA';
       if (iso === state.selectedIso) return GRAPHITE_THEME.focusRing;
       return byIso[iso] ? GRAPHITE_THEME.activeBorder : GRAPHITE_THEME.border;
     })
-    .attr('stroke-width', d => (d.properties.iso3 === state.selectedIso ? 1.0 : 0.6) / Math.sqrt(currentZoomK));
+    .attr('stroke-width', d => (d.properties.iso3 === state.selectedIso && state.mapFocused ? 1.5 : d.properties.iso3 === state.selectedIso ? 1.0 : 0.6) / Math.sqrt(currentZoomK));
 
   renderFocusBeacon();
   renderMapLabels();
@@ -537,15 +547,17 @@ function renderFocusBeacon() {
     .attr('class', 'focus-beacon')
     .attr('transform', `translate(${pt[0]},${pt[1]}) scale(${1 / Math.sqrt(currentZoomK)})`)
     .style('pointer-events', 'none');
-  bg.append('circle').attr('r', 11).attr('fill', 'none').attr('stroke', GRAPHITE_THEME.focusRing).attr('stroke-width', 1.25).attr('stroke-dasharray', '3 2.5').attr('opacity', 0.8);
-  bg.append('circle').attr('r', 3.2).attr('fill', GRAPHITE_THEME.focusRing).attr('stroke', '#1E242C').attr('stroke-width', 1.2);
+  bg.append('circle').attr('class', 'focus-pulse-ring').attr('r', 12).attr('fill', 'none').attr('stroke', '#4CC3EA').attr('stroke-width', 1.4).attr('opacity', 0.85);
+  bg.append('circle').attr('r', 11).attr('fill', 'none').attr('stroke', GRAPHITE_THEME.focusRing).attr('stroke-width', 1.25).attr('stroke-dasharray', '3 2.5').attr('opacity', 0.85);
+  bg.append('circle').attr('r', 3.4).attr('fill', GRAPHITE_THEME.focusRing).attr('stroke', '#1E242C').attr('stroke-width', 1.2);
 }
 
 function renderMapLabels() {
   const placed = [];
   const vpW = document.getElementById('mapViewport')?.clientWidth || 900;
-  const minDx = vpW < 480 ? 58 : vpW < 820 ? 48 : 42;
-  const minDy = vpW < 480 ? 22 : vpW < 820 ? 18 : 15;
+  const zoomDiv = Math.sqrt(Math.max(1, currentZoomK));
+  const minDx = (vpW < 480 ? 58 : vpW < 820 ? 48 : 42) / zoomDiv;
+  const minDy = (vpW < 480 ? 22 : vpW < 820 ? 18 : 15) / zoomDiv;
   const baseFont = vpW < 480 ? 8.5 : 10;
 
   const ordered = [...countries].sort((a, b) => {
@@ -647,16 +659,108 @@ function renderVipPiecesOnMap() {
   badge.append('text').attr('x', d => d.count >= 10 ? 13 : 11).attr('y', -3.3).attr('text-anchor', 'middle').attr('font-size', 7.5).attr('font-weight', 800).attr('fill', '#FFFFFF').text(d => d.count);
 }
 
-function selectCountryOnMap(iso) {
+function updateMapFocusBar() {
+  const bar = document.getElementById('mapFocusBar');
+  if (!bar) return;
+  const c = byIso[state.selectedIso];
+  if (!state.mapFocused || !c) {
+    bar.style.display = 'none';
+    return;
+  }
+  bar.style.display = 'inline-flex';
+  document.getElementById('mfbDot').style.background = STAGE_BADGE_LIGHT[c.stage_tier || 2] || '#4CC3EA';
+  document.getElementById('mfbName').textContent = c.name_ko;
+  document.getElementById('mfbEn').textContent = c.name_en || c.iso3;
+}
+
+function flyToCountryOnMap(iso) {
+  const c = byIso[iso];
+  if (!c || !svg || !projection) return;
+
+  if (state.mapEngine === '3d') {
+    const startRot = [...state.globeRot];
+    const endRot = [-c.coords[0], -c.coords[1]];
+    const startScale = projection.scale();
+    const targetScale = Math.min(baseGlobeR * 1.42, 420);
+    const interpRot = d3.interpolate(startRot, endRot);
+    const interpScale = d3.interpolateNumber(startScale, targetScale);
+    d3.transition().duration(760).ease(d3.easeCubicOut).tween('globeFly', () => t => {
+      state.globeRot = interpRot(t);
+      projection.rotate(state.globeRot).scale(interpScale(t));
+      redrawGlobeFrame();
+    });
+    return;
+  }
+
+  if (!zoomBeh) return;
+  const feat = geo50?.features?.find(f => f.properties.iso3 === iso);
+  const pt = projection(c.coords);
+  if (!pt) return;
+
+  let cx = pt[0], cy = pt[1], k = 3.2;
+  const giantScale = { USA: 2.35, CAN: 2.1, AUS: 2.45, BRA: 2.3, IND: 2.8, SAU: 3.1 };
+  if (giantScale[iso]) {
+    k = giantScale[iso];
+  } else if (feat) {
+    const b = pathGen.bounds(feat);
+    const dx = Math.abs(b[1][0] - b[0][0]);
+    const dy = Math.abs(b[1][1] - b[0][1]);
+    // Guard against antimeridian/overseas-territory bounding boxes (e.g. France, USA)
+    if (dx > 0.5 && dy > 0.5 && dx < mapW * 0.58 && dy < mapH * 0.65) {
+      cx = (b[0][0] + b[1][0]) / 2;
+      cy = (b[0][1] + b[1][1]) / 2;
+      k = Math.min(5.2, Math.max(2.1, 0.36 / Math.max(dx / mapW, dy / mapH)));
+    }
+  }
+
+  const targetT = d3.zoomIdentity.translate(mapW / 2 - k * cx, mapH / 2 - k * cy).scale(k);
+  svg.interrupt()
+    .transition()
+    .duration(720)
+    .ease(d3.easeCubicOut)
+    .call(zoomBeh.transform, targetT)
+    .on('end', () => renderMapLabels());
+}
+
+function resetMapFocus() {
+  state.mapFocused = false;
+  updateMapFocusBar();
+  renderMapStyles();
+  if (!svg || !projection) return;
+  if (state.mapEngine === '3d') {
+    const startRot = [...state.globeRot];
+    const startScale = projection.scale();
+    const interpRot = d3.interpolate(startRot, [-62, -20]);
+    const interpScale = d3.interpolateNumber(startScale, baseGlobeR);
+    d3.transition().duration(580).ease(d3.easeCubicOut).tween('globeReset', () => t => {
+      state.globeRot = interpRot(t);
+      projection.rotate(state.globeRot).scale(interpScale(t));
+      redrawGlobeFrame();
+    });
+  } else if (zoomBeh) {
+    svg.interrupt()
+      .transition()
+      .duration(520)
+      .ease(d3.easeCubicOut)
+      .call(zoomBeh.transform, d3.zoomIdentity)
+      .on('end', () => renderMapLabels());
+  }
+}
+
+function selectCountryOnMap(iso, { flyTo = true } = {}) {
   state.selectedIso = iso;
   state.chronTrack = 'ALL';
-  if (state.mapEngine === '3d' && byIso[iso]) {
-    state.globeRot = [-byIso[iso].coords[0], -byIso[iso].coords[1]];
-    projection.rotate(state.globeRot);
-    redrawGlobeFrame();
-  }
+  if (flyTo) state.mapFocused = true;
   renderMapStyles();
+  updateMapFocusBar();
+  if (flyTo) flyToCountryOnMap(iso);
   renderCountrySpec(iso, 'countryDrawer');
+  const drw = document.getElementById('countryDrawer');
+  if (drw) {
+    drw.classList.remove('spec-reveal');
+    void drw.offsetWidth;
+    drw.classList.add('spec-reveal');
+  }
   document.querySelectorAll('#arBody .ar-card').forEach(c => c.classList.toggle('active-host', c.dataset.iso === iso));
 }
 
@@ -2149,12 +2253,21 @@ function resizeAllCharts() {
       renderVipPieceBar();
       renderMapStyles();
     });
+    document.getElementById('mfbResetBtn')?.addEventListener('click', e => {
+      e.stopPropagation();
+      resetMapFocus();
+    });
     document.getElementById('globeQuickNav').addEventListener('click', e => {
       const b = e.target.closest('button'); if (!b) return;
       document.querySelectorAll('#globeQuickNav button').forEach(x => x.classList.toggle('active', x === b));
-      state.globeRot = b.dataset.rot.split(',').map(Number);
-      projection.rotate(state.globeRot);
-      redrawGlobeFrame();
+      const targetRot = b.dataset.rot.split(',').map(Number);
+      const startRot = [...state.globeRot];
+      const interp = d3.interpolate(startRot, targetRot);
+      d3.transition().duration(620).ease(d3.easeCubicOut).tween('quickRot', () => t => {
+        state.globeRot = interp(t);
+        projection.rotate(state.globeRot);
+        redrawGlobeFrame();
+      });
     });
 
     // Daily Platform & 3-Year Period Filter + Copy Briefing

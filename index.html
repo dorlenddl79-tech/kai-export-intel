@@ -17,7 +17,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Noto+Sans+KR:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=10.5" />
+  <link rel="stylesheet" href="./style.css?v=10.7" />
   <script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js"></script>
   <script src="https://cdn.jsdelivr.net/npm/echarts@5.5.1/dist/echarts.min.js"></script>
 </head>
@@ -86,6 +86,12 @@
 
           <div class="map-viewport" id="mapViewport">
             <svg id="mapSvg"></svg>
+            <div class="map-focus-bar" id="mapFocusBar" style="display:none">
+              <span class="mfb-dot" id="mfbDot"></span>
+              <strong id="mfbName"></strong>
+              <span class="mfb-en" id="mfbEn"></span>
+              <button id="mfbResetBtn" class="mfb-reset" type="button" title="전체 세계지도로 복귀">전체보기 ↺</button>
+            </div>
             <div class="globe-quick-nav" id="globeQuickNav" style="display:none">
               <button class="active" data-rot="-62,-20" type="button">중동·아태</button>
               <button data-rot="-16,-48" type="button">유럽</button>
@@ -658,6 +664,6 @@
     </div>
   </div>
 
-  <script src="./app.js?v=10.5"></script>
+  <script src="./app.js?v=10.7"></script>
 </body>
 </html>

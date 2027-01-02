@@ -94,6 +94,77 @@ body {
   user-select: none;
 }
 
+/* Smooth Fly-to Focus Bar, Radar Pulse & Spec Reveal (v10.7) */
+.c-path { transition: fill-opacity 0.36s ease; }
+.map-focus-bar {
+  position: absolute;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 12;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 8px 5px 11px;
+  border-radius: 999px;
+  background: rgba(20, 25, 34, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(76, 195, 234, 0.42);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.32);
+  color: #F4F7FA;
+  font-size: 12px;
+  max-width: calc(100% - 20px);
+  animation: mfbSlideDown 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.mfb-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.map-focus-bar strong { font-weight: 800; white-space: nowrap; }
+.mfb-en {
+  font-size: 11px;
+  color: #A5B0C0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.mfb-reset {
+  background: rgba(76, 195, 234, 0.16);
+  color: #7ED4F0;
+  border: 1px solid rgba(76, 195, 234, 0.38);
+  border-radius: 999px;
+  padding: 2px 9px;
+  font-size: 11px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.14s, color 0.14s;
+}
+.mfb-reset:hover { background: #2FA4CE; color: #FFFFFF; border-color: #2FA4CE; }
+
+@keyframes mfbSlideDown {
+  from { opacity: 0; transform: translate(-50%, -8px); }
+  to { opacity: 1; transform: translate(-50%, 0); }
+}
+@keyframes focusPulse {
+  0% { r: 7; opacity: 0.9; }
+  100% { r: 22; opacity: 0; }
+}
+.focus-pulse-ring {
+  animation: focusPulse 1.8s cubic-bezier(0.2, 0.8, 0.4, 1) infinite;
+}
+@keyframes specRevealIn {
+  from { opacity: 0.42; transform: translateX(8px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+.spec-reveal > * {
+  animation: specRevealIn 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
 .app-main { width: 100%; }
 .tab-view { display: none; }
 .tab-view.active { display: block; }
