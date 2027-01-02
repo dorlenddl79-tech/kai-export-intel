@@ -1,0 +1,28 @@
+<svg viewBox="0 0 512 512" width="512" height="512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="discBg" cx="45%" cy="38%" r="60%">
+      <stop offset="0%" stop-color="#22344F"/>
+      <stop offset="100%" stop-color="#111A28"/>
+    </radialGradient>
+    <linearGradient id="swSp" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#4CC3EA" stop-opacity="0.46"/>
+      <stop offset="100%" stop-color="#2FA4CE" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <!-- Transparent outer canvas -> ZERO white square border on OS splash! -->
+  <g transform="translate(256,256)" fill="none">
+    <circle r="214" stroke="#48BDE6" stroke-opacity="0.40" stroke-width="4" stroke-dasharray="7 18"/>
+    <circle r="186" fill="url(#discBg)" stroke="#48BDE6" stroke-opacity="0.92" stroke-width="9"/>
+    <path d="M0 0 L0 -181 A181 181 0 0 1 157 -90 Z" fill="url(#swSp)"/>
+    <ellipse rx="92" ry="186" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="4"/>
+    <line x1="-186" y1="0" x2="186" y2="0" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="4"/>
+    <line x1="0" y1="-186" x2="0" y2="186" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="3"/>
+    <circle cx="-106" cy="-52" r="11" fill="#2FA4CE"/>
+    <circle cx="-106" cy="-52" r="21" stroke="#2FA4CE" stroke-opacity="0.48" stroke-width="3.2"/>
+    <circle cx="114" cy="46" r="10.5" fill="#E5AE3C"/>
+    <g transform="translate(8,-5) rotate(38) scale(1.48)">
+      <path d="M0 -110 L15 -46 L94 24 L94 44 L20 20 L16 66 L48 92 L48 104 L11 94 L0 104 L-11 94 L-48 104 L-48 92 L-16 66 L-20 20 L-94 44 L-94 24 L-15 -46 Z" fill="#FFFFFF" stroke="#152030" stroke-width="11" stroke-linejoin="round" paint-order="stroke"/>
+      <path d="M0 -80 L5 -34 L0 -23 L-5 -34 Z" fill="#2FA4CE"/>
+    </g>
+  </g>
+</svg>
